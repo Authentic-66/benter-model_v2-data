@@ -1,0 +1,653 @@
+========================================================================
+ DPv1 dpv1.3.2-5track-stretch — DED 2026-11-21
+ generated 2026-11-21 07:40
+========================================================================
+ P(ITM) is the model's own opinion, formed without odds.
+ ML is the morning line, shown for comparison only — it is not a model input.
+ cov is how much of the 96-feature set was available; low cov means a
+ near-prior guess, not a real assessment.
+ PP text reader: bridge pdfplumber; staged rows pdfplumber
+ name matching: ON (config: ON from 2026-11-05); alias matches 0, new-person rows 0 at load
+
+--- Race 1  (10 horses)  MAIDENSPECIALWEIGHT  1430  Dirt  $35,000
+    ⚠ MAIDEN with underraced horses — high variance, model recommends handicapping directly
+      (7 of 10 = 70% have under 3 career starts)
+    feature coverage 81%
+ rank pgm             horse  P(ITM)  base  P(win)  cov   ML PrimePwr  +/-
+    1   5     Perfect Saint    47.9  47.8    17.7   89  8/1    107.8     
+        ↑ speed figure last race           +0.16
+        ↑ finish placement (last race)     +0.13
+        ↑ trainer win% at track            +0.10
+        ↓ last race field size             -0.13
+        ↓ closer last race                 -0.10
+        ↓ no data: trainer win% off layoff -0.07
+    2   8         Lost Hero    45.0  42.5    15.6   91  7/2    104.9 +2.5
+        ↑ finish placement (last race)     +0.13
+        ↑ shipping in today                +0.08
+        ↑ trainer home track = EVD         +0.08
+        ↓ no data: trainer win% off layoff -0.07
+        ↓ blinkers change                  -0.06
+        ↓ jockey win% on surface           -0.06
+    3   9       Not Behavin    43.8  35.8    15.2   93 10/1    109.3 +8.0
+        ↑ career win%                      +0.14
+        ↑ career ITM%                      +0.13
+        ↑ finish placement (last race)     +0.13
+        ↓ career starts                    -0.10
+        ↓ class rating change vs last      -0.08
+        ↓ moving up in class               -0.08
+    4   7      Zong's Creed    37.3  38.1    11.7   93 12/1    105.6     
+        ↑ finish placement (last race)     +0.22
+        ↑ career win%                      +0.10
+        ↑ last race was maiden             +0.07
+        ↓ trainer win% at track            -0.09
+        ↓ class rating change vs last      -0.08
+        ↓ moving up in class               -0.08
+    5   4 Alotlikechocolate    25.6  23.6     8.2   92 15/1    102.3     
+        ↑ finish placement (last race)     +0.22
+        ↑ avg finish placement (last 3)    +0.11
+        ↑ speed figure last race           +0.08
+        ↓ weight (lbs)                     -0.13
+        ↓ career starts                    -0.10
+        ↓ career ITM%                      -0.09
+    6   1     Drycreek Gold    24.2  20.5     7.7   89 20/1     98.7 +3.7
+        ↑ last race field size             +0.25
+        ↑ post position                    +0.09
+        ↑ shipping in today                +0.08
+        ↓ finish placement (last race)     -0.46
+        ↓ trainer home track = LAD         -0.18
+        ↓ purse change vs last             -0.17
+    7   2            Mr. Mo    22.8  26.2     7.3   89  9/2    104.1 -3.4
+        ↑ blinkers change                  +0.22
+        ↑ jockey win% on surface           +0.13
+        ↑ purse change vs last             +0.11
+        ↓ finish placement (last race)     -0.46
+        ↓ first-time blinkers              -0.22
+        ↓ speed figure last race           -0.20
+    8  10            Guidon    20.5  26.0     6.6   53 12/1          -5.4
+        ↑ jockey home track = DED          +0.06
+        ↑ pace type last race    MISSING =  +0.06
+        ↑ purse change vs last             +0.06
+        ↓ last race was maiden             -0.15
+        ↓ no data: won last race           -0.13
+        ↓ no data: finish placement (last race) -0.13
+        ⚠ SHIPPER — check PP directly, model may be blind to prior form
+    9   3   Waittilnextyear    18.7  18.5     5.5   62  3/1    104.6     
+        ↑ pace type last race    MISSING =  +0.06
+        ↑ purse change vs last             +0.06
+        ↑ distance change vs last          +0.06
+        ↓ last race was maiden             -0.15
+        ↓ no data: won last race           -0.13
+        ↓ no data: finish placement (last race) -0.13
+        ⚠ SHIPPER — check PP directly, model may be blind to prior form
+   10   6  Flashy Rich Deal    14.3  21.2     4.5   64  5/1    102.0 -7.0
+        ↑ blinkers change                  +0.22
+        ↑ pace type last race    MISSING =  +0.06
+        ↑ purse change vs last             +0.06
+        ↓ first-time blinkers              -0.22
+        ↓ last race was maiden             -0.15
+        ↓ speed figure last race           -0.14
+        ⚠ SHIPPER — check PP directly, model may be blind to prior form
+
+--- Race 2  (7 horses)  CLAIMING  1540  Dirt  $23,000
+    feature coverage 93%
+ rank pgm            horse  P(ITM)  base  P(win)  cov   ML PrimePwr  +/-
+    1   4    Sunday Breeze    56.5  56.4    20.1   94  2/1    117.0     
+        ↑ career win%                      +0.15
+        ↑ speed figure last race           +0.15
+        ↑ avg finish placement (last 3)    +0.10
+        ↓ career win% on surface           -0.08
+        ↓ mid-pack last race               -0.06
+    2   3          Play Mo    51.4  51.6    17.3   94  3/1    117.2     
+        ↑ blinkers change                  +0.24
+        ↑ speed figure last race           +0.11
+        ↑ career wins                      +0.11
+        ↓ first-time blinkers              -0.23
+        ↓ finish placement (last race)     -0.18
+        ↓ career starts                    -0.17
+    3   2 Brittany's Dream    48.2  40.7    16.2   93  4/1    104.1 +7.5
+        ↑ jockey win% on surface           +0.11
+        ↑ career starts                    +0.11
+        ↑ shipping in today                +0.09
+        ↓ speed figure last race           -0.21
+        ↓ finish placement (last race)     -0.18
+        ↓ last race field size             -0.17
+    4   6     Deacon Jones    47.7  44.8    15.9   93  8/1    107.9 +3.0
+        ↑ career starts                    +0.13
+        ↑ purse change vs last             +0.13
+        ↑ last race field size             +0.13
+        ↓ finish placement (last race)     -0.18
+        ↓ speed figure last race           -0.14
+        ↓ trainer home track = EVD         -0.07
+    5   1     My Pal Sweet    46.4  49.3    15.1   93  8/1    107.6 -2.9
+        ↑ finish placement (last race)     +0.21
+        ↑ trainer win% at track            +0.09
+        ↑ shipping in today                +0.09
+        ↓ purse change vs last             -0.15
+        ↓ avg finish placement (last 3)    -0.10
+        ↓ last race field size             -0.10
+    6   7        Coattails    29.7  33.2     9.4   93  5/1    112.6 -3.5
+        ↑ career starts                    +0.08
+        ↑ speed figure last race           +0.07
+        ↑ closer last race                 +0.05
+        ↓ career win%                      -0.08
+        ↓ stretch-run rank last race       -0.08
+        ↓ jockey win% on surface           -0.07
+    7   5       Zippy Toga    20.0  23.9     6.0   90 12/1    106.4 -3.9
+        ↑ finish placement (last race)     +0.30
+        ↑ career win%                      +0.14
+        ↑ avg finish placement (last 3)    +0.10
+        ↓ won last race                    -0.20
+        ↓ purse change vs last             -0.18
+        ↓ career starts                    -0.13
+
+--- Race 3  (11 horses)  CLAIMING  1100  Dirt  $14,000
+    feature coverage 92%
+ rank pgm             horse  P(ITM)  base  P(win)  cov   ML PrimePwr  +/-
+    1   6   Jamesy's Empire    50.2  48.9    17.8   93  5/2    113.3     
+        ↑ finish placement (last race)     +0.25
+        ↑ avg finish placement (last 3)    +0.21
+        ↑ career ITM%                      +0.13
+        ↓ career win%                      -0.12
+        ↓ margin over next finisher (last race) -0.08
+        ↓ jockey win% on surface           -0.08
+    2   4             V Cut    49.1  49.2    18.1   93  6/1    109.8     
+        ↑ jockey win% on surface           +0.14
+        ↑ stretch-run rank last race       +0.12
+        ↑ speed figure last race           +0.12
+        ↓ career win%                      -0.10
+        ↓ margin over next finisher (last race) -0.08
+        ↓ mid-pack last race               -0.05
+    3   2      Storm Sniper    41.2  40.3    14.4   93  7/2    114.0     
+        ↑ career ITM%                      +0.21
+        ↑ avg finish placement (last 3)    +0.16
+        ↑ finish placement (last race)     +0.15
+        ↓ career win%                      -0.19
+        ↓ jockey win% on surface           -0.11
+        ↓ margin over next finisher (last race) -0.07
+    4   3      Josh's Dream    40.7  35.6    13.8   93  6/1    109.9 +5.0
+        ↑ finish placement (last race)     +0.25
+        ↑ career win%                      +0.13
+        ↑ career starts                    +0.12
+        ↓ trainer home track = LAD         -0.18
+        ↓ closer last race                 -0.11
+        ↓ career win% on surface           -0.07
+    5   8 Flotation Station    26.7  24.9     8.1   92 10/1    110.3     
+        ↑ speed figure last race           +0.17
+        ↑ career win%                      +0.16
+        ↑ last race field size             +0.16
+        ↓ finish placement (last race)     -0.14
+        ↓ stretch-run rank last race       -0.09
+        ↓ career win% on surface           -0.08
+    6   5     Cajun Country    22.8  26.0     6.9   92 10/1    107.7 -3.1
+        ↑ finish placement (last race)     +0.34
+        ↑ stretch-run rank last race       +0.12
+        ↑ stretch run last race (lengths gained) +0.06
+        ↓ won last race                    -0.22
+        ↓ career ITM%                      -0.16
+        ↓ pace progression last race       -0.08
+    7  10   Theboyz Warning    15.8  18.8     4.5   91  8/1    103.9 -3.0
+        ↑ career ITM%                      +0.13
+        ↑ jockey home track = DED          +0.08
+        ↑ avg finish placement (last 3)    +0.07
+        ↓ finish placement (last race)     -0.24
+        ↓ speed figure last race           -0.12
+        ↓ stretch-run rank last race       -0.09
+    8  11   Mud On My Boots    15.5  14.9     5.0   93 20/1     99.7     
+        ↑ blinkers change                  +0.25
+        ↑ career win%                      +0.23
+        ↑ speed figure last race           +0.07
+        ↓ first-time blinkers              -0.25
+        ↓ career ITM%                      -0.22
+        ↓ finish placement (last race)     -0.14
+    9   9     Trabr's Creed    14.8  16.8     4.5   92 20/1    100.1 -2.0
+        ↑ career win% on surface           +0.08
+        ↑ career ITM%                      +0.07
+        ↓ career win%                      -0.16
+        ↓ avg finish placement (last 3)    -0.15
+        ↓ jockey win% on surface           -0.08
+   10   7        FJ's Flaco    13.5  13.0     3.9   93 15/1    103.8     
+        ↑ margin over next finisher (last race) +0.44
+        ↑ shipping in today                +0.11
+        ↑ speed trend (last 3)             +0.10
+        ↓ speed figure last race           -0.38
+        ↓ finish placement (last race)     -0.24
+        ↓ avg finish placement (last 3)    -0.20
+   11   1        U Rascal U     9.8  11.5     3.0   90 12/1    106.2     
+        ↑ post position                    +0.10
+        ↑ jockey win% on surface           +0.09
+        ↑ distance change vs last          +0.09
+        ↓ finish placement (last race)     -0.24
+        ↓ career ITM%                      -0.20
+        ↓ avg finish placement (last 3)    -0.18
+
+--- Race 4  (12 horses)  CLAIMING  1430  Dirt  $13,000
+    feature coverage 89%
+ rank pgm          horse  P(ITM)  base  P(win)  cov   ML PrimePwr  +/-
+    1   9 Redriver Storm    38.9  38.0    13.6   91  5/1    111.4     
+        ↑ speed figure last race           +0.16
+        ↑ trainer home track = EVD         +0.08
+        ↑ jockey home track = DED          +0.08
+        ↓ margin over next finisher (last race) -0.06
+        ↓ at jockey's home track           -0.05
+        ↓ post position                    -0.05
+    2   1          Ry Ry    38.2  32.6    13.5   92  8/1     99.4 +5.6
+        ↑ speed figure last race           +0.12
+        ↑ post position                    +0.11
+        ↑ jockey win% on surface           +0.09
+        ↓ closer last race                 -0.08
+        ↓ weight (lbs)                     -0.07
+        ↓ margin over next finisher (last race) -0.06
+    3   5  Annie's Allie    35.7  39.6    12.6   93  4/1    114.1 -3.9
+        ↑ avg finish placement (last 3)    +0.16
+        ↑ trainer home track = EVD         +0.08
+        ↑ finish placement (last race)     +0.06
+        ↓ stretch-run rank last race       -0.08
+        ↓ last race field size             -0.06
+    4   2   Breaker Wave    34.8  33.5    11.7   89  6/1    103.8     
+        ↑ finish placement (last race)     +0.26
+        ↑ avg finish placement (last 3)    +0.20
+        ↑ post position                    +0.09
+        ↓ closer last race                 -0.08
+        ↓ distance change vs last          -0.07
+        ↓ margin over next finisher (last race) -0.05
+    5   6    Voodoo Lady    25.0  27.6     8.0   92 12/1    101.5 -2.7
+        ↑ finish placement (last race)     +0.36
+        ↑ last race was maiden             +0.20
+        ↑ last race field size             +0.09
+        ↓ won last race                    -0.22
+        ↓ moving up in class               -0.12
+        ↓ pace progression last race       -0.09
+    6   4           Vern    22.9  20.6     7.6   88 12/1     93.4 +2.3
+        ↑ blinkers change                  +0.26
+        ↑ career starts                    +0.08
+        ↑ distance change vs last          +0.06
+        ↓ finish placement (last race)     -0.13
+        ↓ jockey win% on surface           -0.09
+        ↓ avg finish placement (last 3)    -0.09
+    7   8   Goodby Faith    22.4  23.3     7.0   94  8/1     95.7     
+        ↑ career win%                      +0.14
+        ↑ career ITM%                      +0.13
+        ↑ shipping in today                +0.10
+        ↓ career starts                    -0.19
+        ↓ jockey home track = LAD          -0.10
+        ↓ no data: trainer win% off layoff -0.08
+    8   3  Great Fortune    22.2  21.1     7.1   94 15/1     89.0     
+        ↑ shipping in today                +0.10
+        ↑ jockey home track = DED          +0.08
+        ↑ career win% on surface           +0.07
+        ↓ speed figure last race           -0.23
+        ↓ career win%                      -0.14
+        ↓ trainer win% on surface          -0.09
+    9  10         Galene    22.0  20.1     7.0   66  3/1     98.9     
+        ↑ career starts                    +0.09
+        ↑ pace type last race    MISSING =  +0.07
+        ↑ no data: trainer win% first-time starters +0.07
+        ↓ no data: won last race           -0.17
+        ↓ no data: finish placement (last race) -0.17
+        ↓ no data: avg finish placement (last 3) -0.08
+        ⚠ SHIPPER — check PP directly, model may be blind to prior form
+   10   7       Mo Kitty    17.0  22.2     5.6   86 15/1     94.9 -5.2
+        ↑ speed figure last race           +0.14
+        ↑ career starts                    +0.08
+        ↑ purse change vs last             +0.06
+        ↓ finish placement (last race)     -0.23
+        ↓ avg finish placement (last 3)    -0.16
+   11  12  She'sa Target    13.1  12.0     3.8   92 15/1     95.2     
+        ↑ last race field size             +0.09
+        ↑ career win%                      +0.08
+        ↑ stretch-run rank last race       +0.08
+        ↓ career ITM%                      -0.22
+        ↓ finish placement (last race)     -0.13
+        ↓ post position                    -0.11
+   12  11   Magical Deal     7.9   9.4     2.6   93 20/1     88.6     
+        ↑ margin over next finisher (last race) +0.40
+        ↑ career win%                      +0.13
+        ↑ last race field size             +0.09
+        ↓ finish placement (last race)     -0.42
+        ↓ speed figure last race           -0.32
+        ↓ avg finish placement (last 3)    -0.21
+
+--- Race 5  (12 horses)  CLAIMING  1100  Dirt  $14,000
+    feature coverage 92%
+ rank pgm            horse  P(ITM)  base  P(win)  cov   ML PrimePwr  +/-
+    1   3       Ole Mister    44.5  44.0    15.0   92  9/2     98.6     
+        ↑ finish placement (last race)     +0.35
+        ↑ trainer win% on surface          +0.14
+        ↑ career ITM%                      +0.13
+        ↓ trainer home track = LAD         -0.17
+        ↓ last race field size             -0.16
+        ↓ purse change vs last             -0.08
+    2  11 Louisiana Native    44.3  37.8    15.6   92  7/2     99.9 +6.5
+        ↑ finish placement (last race)     +0.44
+        ↑ margin over next finisher (last race) +0.15
+        ↑ stretch-run rank last race       +0.12
+        ↓ trainer recency (days since win) -0.16
+        ↓ post position                    -0.09
+        ↓ trainer win% on surface          -0.07
+    3   2 That's Apriority    43.2  44.6    15.4   93  5/2    102.1     
+        ↑ avg finish placement (last 3)    +0.17
+        ↑ speed figure last race           +0.16
+        ↑ career ITM%                      +0.15
+        ↓ margin over next finisher (last race) -0.06
+    4  12           Ahooga    39.0  35.8    13.2   91 15/1    100.9 +3.2
+        ↑ finish placement (last race)     +0.25
+        ↑ speed figure last race           +0.23
+        ↑ avg finish placement (last 3)    +0.19
+        ↓ post position                    -0.11
+        ↓ margin over next finisher (last race) -0.09
+        ↓ closer last race                 -0.08
+    5   7         Sly Jack    32.7  33.6    11.0   93  4/1     99.0     
+        ↑ avg finish placement (last 3)    +0.17
+        ↑ finish placement (last race)     +0.15
+        ↑ stretch run last race (lengths gained) +0.10
+        ↓ margin over next finisher (last race) -0.09
+        ↓ career ITM%                      -0.07
+        ↓ career win%                      -0.06
+    6   8   High Adventure    21.5  24.0     6.9   94  8/1    103.7 -2.5
+        ↑ career ITM%                      +0.13
+        ↑ stretch run last race (lengths gained) +0.11
+        ↑ avg finish placement (last 3)    +0.10
+        ↓ finish placement (last race)     -0.14
+        ↓ jockey home track = LAD          -0.09
+        ↓ closer last race                 -0.08
+    7   5   Dauntless Star    16.5  19.2     5.1   93  5/1     92.6 -2.7
+        ↑ shipping in today                +0.09
+        ↑ speed figure last race           +0.09
+        ↑ career starts                    +0.08
+        ↓ career win%                      -0.16
+        ↓ finish placement (last race)     -0.14
+        ↓ margin over next finisher (last race) -0.09
+    8   1    Count On Rain    14.0  14.2     4.3   93 20/1     93.4     
+        ↑ speed figure last race           +0.22
+        ↑ career win%                      +0.20
+        ↑ post position                    +0.11
+        ↓ career ITM%                      -0.21
+        ↓ career starts                    -0.21
+        ↓ career win% on surface           -0.12
+    9   6  No Deal Or Deal    13.5  14.7     4.3   92 10/1     96.9     
+        ↑ margin over next finisher (last race) +0.53
+        ↑ trouble in last trip             +0.07
+        ↑ trainer home track = EVD         +0.07
+        ↓ speed figure last race           -0.30
+        ↓ avg finish placement (last 3)    -0.17
+        ↓ finish placement (last race)     -0.14
+   10   4 Codeof Parapluie    10.9  10.7     3.3   91 20/1     90.3     
+        ↑ shipping in today                +0.09
+        ↑ post position                    +0.05
+        ↓ finish placement (last race)     -0.23
+        ↓ speed figure last race           -0.14
+        ↓ stretch run last race (lengths gained) -0.13
+   11   9  Imperial Bandit    10.3  10.9     3.1   90 15/1     92.4     
+        ↑ jockey win% on surface           +0.08
+        ↑ trouble in last trip             +0.07
+        ↑ last race field size             +0.07
+        ↓ finish placement (last race)     -0.33
+        ↓ avg finish placement (last 3)    -0.24
+        ↓ speed figure last race           -0.22
+   12  10         Borongan     9.5  10.6     2.7   90 15/1     81.3     
+        ↑ blinkers change                  +0.26
+        ↑ purse change vs last             +0.10
+        ↑ jockey win% on surface           +0.09
+        ↓ first-time blinkers              -0.25
+        ↓ finish placement (last race)     -0.23
+        ↓ trainer home track = LAD         -0.17
+
+--- Race 6  (7 horses)  CLAIMING  1540  Dirt  $11,000
+    feature coverage 92%
+ rank pgm             horse  P(ITM)  base  P(win)  cov   ML PrimePwr  +/-
+    1   1    Miss River Rat    65.0  66.9    25.0   92  8/5    115.9     
+        ↑ trainer win% on surface          +0.18
+        ↑ finish placement (last race)     +0.15
+        ↑ trainer win% at track            +0.14
+        ↓ trainer home track = LAD         -0.17
+        ↓ trainer win% at other tracks     -0.10
+        ↓ purse change vs last             -0.06
+    2   4     Marina's Gold    49.9  44.9    16.3   93  4/1    105.8 +5.0
+        ↑ finish placement (last race)     +0.25
+        ↑ career win% on surface           +0.15
+        ↑ margin over next finisher (last race) +0.08
+        ↓ career win%                      -0.24
+        ↓ last race field size             -0.23
+        ↓ purse change vs last             -0.11
+    3   7        Misty Mood    48.2  46.2    16.3   94  3/1    104.4     
+        ↑ career starts                    +0.17
+        ↑ purse change vs last             +0.14
+        ↑ career win%                      +0.10
+        ↓ last race field size             -0.15
+        ↓ career win% on surface           -0.07
+        ↓ career wins                      -0.07
+    4   3 Milliganmikeandme    46.9  41.3    15.3   88  8/1    103.3 +5.6
+        ↑ career starts                    +0.21
+        ↑ last race field size             +0.15
+        ↑ jockey home track = DED          +0.08
+        ↓ career ITM%                      -0.09
+        ↓ closer last race                 -0.09
+        ↓ distance change vs last          -0.08
+    5   5          Beulah K    34.0  42.9    10.5   95  5/1    107.6 -8.9
+        ↑ purse change vs last             +0.15
+        ↑ career win%                      +0.11
+        ↑ class rating change vs last      +0.09
+        ↓ career starts                    -0.19
+        ↓ starts at this track             -0.10
+        ↓ closer last race                 -0.09
+    6   2        Molto Vino    30.3  31.0     9.0   94 12/1    105.2     
+        ↑ last race field size             +0.08
+        ↑ career wins                      +0.07
+        ↑ shipping in today                +0.07
+        ↓ finish placement (last race)     -0.24
+        ↓ career win%                      -0.14
+        ↓ trainer win% on surface          -0.09
+    7   6             Agami    25.7  26.8     7.5   91 12/1     97.7     
+        ↑ last race field size             +0.23
+        ↑ career win%                      +0.08
+        ↑ trainer home track = EVD         +0.07
+        ↓ career starts                    -0.25
+        ↓ finish placement (last race)     -0.24
+        ↓ career ITM%                      -0.11
+
+--- Race 7  (12 horses)  CLAIMING  1540  Dirt  $11,000
+    feature coverage 92%
+ rank pgm             horse  P(ITM)  base  P(win)  cov   ML PrimePwr  +/-
+    1  11             Uxmal    40.7  36.6    14.4   93 15/1    110.7 +4.1
+        ↑ career win%                      +0.14
+        ↑ finish placement (last race)     +0.14
+        ↑ last race field size             +0.08
+        ↓ post position                    -0.09
+        ↓ career starts                    -0.08
+        ↓ career win% on surface           -0.07
+    2   9        Simplexity    38.1  40.0    13.4   92  5/2    115.5     
+        ↑ speed figure last race           +0.17
+        ↑ career starts                    +0.15
+        ↑ jockey win% on surface           +0.14
+        ↓ trainer home track = LAD         -0.15
+        ↓ closer last race                 -0.09
+        ↓ trainer win% at other tracks     -0.08
+    3   5         Game Port    36.2  34.8    12.6   93  5/1    112.1     
+        ↑ finish placement (last race)     +0.33
+        ↑ stretch-run rank last race       +0.12
+        ↑ stretch run last race (lengths gained) +0.11
+        ↓ won last race                    -0.20
+        ↓ career win%                      -0.09
+    4   1    Pathto Success    32.3  35.1    11.0   93  7/2    117.0 -2.7
+        ↑ trainer win% on surface          +0.13
+        ↑ post position                    +0.11
+        ↑ stretch-run rank last race       +0.09
+        ↓ trainer home track = LAD         -0.15
+        ↓ career starts                    -0.14
+        ↓ closer last race                 -0.09
+    5  10      Stroller Boy    26.5  27.4     8.6   93 12/1    109.7     
+        ↑ career starts                    +0.16
+        ↑ speed figure last race           +0.16
+        ↑ finish placement (last race)     +0.14
+        ↓ closer last race                 -0.09
+        ↓ jockey win% on surface           -0.07
+        ↓ trainer win% on surface          -0.07
+    6   3     Crimson Storm    23.6  25.2     7.5   94 10/1    111.0     
+        ↑ avg finish placement (last 3)    +0.14
+        ↑ shipping in today                +0.08
+        ↑ career wins                      +0.07
+        ↓ career starts                    -0.25
+        ↓ stretch run last race (lengths gained) -0.08
+        ↓ starts at this track             -0.07
+    7   8       West Island    23.5  22.8     7.6   89  8/1    109.5     
+        ↑ finish placement (last race)     +0.33
+        ↑ avg finish placement (last 3)    +0.24
+        ↑ career starts                    +0.19
+        ↓ won last race                    -0.20
+        ↓ career win%                      -0.10
+        ↓ pace progression last race       -0.09
+    8   6      It'sa Secret    23.2  21.0     7.3   93 10/1    111.1 +2.2
+        ↑ speed figure last race           +0.16
+        ↓ career ITM%                      -0.18
+        ↓ avg finish placement (last 3)    -0.10
+        ↓ trainer win% on surface          -0.07
+    9   7 Runninginthemoney    20.1  21.0     6.4   95 12/1    110.2     
+        ↑ career wins                      +0.16
+        ↑ career win% on surface           +0.15
+        ↑ trainer home track = EVD         +0.08
+        ↓ career win%                      -0.24
+        ↓ career starts                    -0.16
+        ↓ finish placement (last race)     -0.15
+   10   2          All West    16.7  15.8     5.2   92 20/1    109.6     
+        ↑ career ITM%                      +0.09
+        ↑ post position                    +0.09
+        ↑ trainer home track = EVD         +0.08
+        ↓ last race field size             -0.14
+        ↓ speed figure last race           -0.13
+        ↓ weight (lbs)                     -0.08
+   11   4           Charbon    15.4  16.7     4.8   92  8/1    111.6     
+        ↑ purse change vs last             +0.16
+        ↑ class rating change vs last      +0.11
+        ↑ career starts                    +0.10
+        ↓ finish placement (last race)     -0.54
+        ↓ avg finish placement (last 3)    -0.18
+        ↓ speed figure last race           -0.14
+   12  12          Forsaken     3.7   3.6     1.1   91 12/1    104.1     
+        ↑ career win%                      +0.29
+        ↑ career starts                    +0.10
+        ↓ finish placement (last race)     -0.35
+        ↓ avg finish placement (last 3)    -0.22
+        ↓ speed figure last race           -0.20
+
+--- Race 8  (6 horses)  ALLOWANCE  1100  Dirt  $46,000
+    feature coverage 93%
+ rank pgm            horse  P(ITM)  base  P(win)  cov  ML PrimePwr +/-
+    1   4  He's Just Lucky    74.1  73.0    29.5   94 8/5    136.7    
+        ↑ career win% on surface           +0.19
+        ↑ avg finish placement (last 3)    +0.12
+        ↑ finish placement (last race)     +0.10
+        ↓ career win%                      -0.29
+    2   5     Double Salty    62.9  63.7    22.0   92 5/1    129.0    
+        ↑ avg finish placement (last 3)    +0.12
+        ↑ finish placement (last race)     +0.10
+        ↑ jockey win% on surface           +0.10
+        ↓ purse change vs last             -0.06
+        ↓ shipping in today                -0.06
+    3   2     Ragtime Wine    55.8  56.9    18.0   93 5/2    137.3    
+        ↑ avg finish placement (last 3)    +0.10
+        ↑ career starts                    +0.10
+        ↑ purse change vs last             +0.09
+        ↓ career win%                      -0.18
+        ↓ jockey home track = DED          -0.05
+        ↓ wins at this track               -0.05
+    4   1      Mr Mo Money    46.2  45.9    13.6   94 8/1    121.6    
+        ↑ career win%                      +0.11
+        ↑ career ITM%                      +0.07
+        ↑ shipping in today                +0.06
+        ↓ finish placement (last race)     -0.19
+        ↓ avg finish placement (last 3)    -0.15
+        ↓ stretch-run rank last race       -0.09
+    5   6        Scar Ship    41.7  42.1    11.7   92 9/2    126.1    
+        ↑ finish placement (last race)     +0.19
+        ↑ career starts                    +0.07
+        ↑ trainer home track = EVD         +0.07
+        ↓ won last race                    -0.20
+        ↓ jockey win% on surface           -0.09
+        ↓ purse change vs last             -0.06
+    6   3 Tripple D Ruller    19.2  18.4     5.2   92 8/1    113.3    
+        ↑ career win%                      +0.41
+        ↑ trainer win% at other tracks     +0.06
+        ↓ avg finish placement (last 3)    -0.24
+        ↓ career win% on surface           -0.22
+        ↓ career starts                    -0.21
+
+--- Race 9  (10 horses)  MAIDENCLAIMING  1430  Dirt  $10,000
+    feature coverage 90%
+ rank pgm           horse  P(ITM)  base  P(win)  cov   ML PrimePwr  +/-
+    1   3    One Sure Hit    63.7  53.9    25.1   92  6/1     99.3 +9.8
+        ↑ finish placement (last race)     +0.31
+        ↑ career ITM%                      +0.26
+        ↑ speed figure last race           +0.12
+        ↓ trainer home track = LAD         -0.16
+    2   2    Fruit Basket    50.8  48.4    17.8   93  6/1    101.7 +2.4
+        ↑ speed figure last race           +0.15
+        ↑ avg finish placement (last 3)    +0.14
+        ↑ jockey win% on surface           +0.13
+        ↓ mid-pack last race               -0.05
+    3  10        Wolfcamp    39.4  38.1    12.6   91  9/5    105.5     
+        ↑ finish placement (last race)     +0.31
+        ↑ purse change vs last             +0.12
+        ↑ distance change vs last          +0.11
+        ↓ speed figure last race           -0.15
+        ↓ jockey win% on surface           -0.12
+        ↓ post position                    -0.09
+    4   6     Greatizlove    36.4  41.0    11.9   93  4/1     99.9 -4.7
+        ↑ finish placement (last race)     +0.41
+        ↑ avg finish placement (last 3)    +0.31
+        ↑ career win%                      +0.15
+        ↓ trainer home track = LAD         -0.16
+        ↓ career starts                    -0.14
+        ↓ career win% on surface           -0.08
+    5   7     Texano Hero    25.5  27.3     7.4   89 20/1     85.6     
+        ↑ blinkers change                  +0.25
+        ↑ weight (lbs)                     +0.07
+        ↑ margin over next finisher (last race) +0.07
+        ↓ finish placement (last race)     -0.17
+        ↓ avg finish placement (last 3)    -0.13
+        ↓ purse change vs last             -0.07
+    6   4            Daat    23.5  17.7     7.2   91  8/1     91.6 +5.8
+        ↑ trainer home track = EVD         +0.06
+        ↑ career win%                      +0.05
+        ↓ finish placement (last race)     -0.27
+        ↓ speed figure last race           -0.18
+        ↓ trainer win% on surface          -0.07
+    7   1  In Full Motion    21.3  19.9     6.3   86 15/1     53.4     
+        ↑ post position                    +0.09
+        ↑ shipping in today                +0.08
+        ↑ trouble in last trip             +0.08
+        ↓ stretch run last race (lengths gained) -0.19
+        ↓ finish placement (last race)     -0.17
+        ↓ avg finish placement (last 3)    -0.13
+    8   8 Biblical Stones    14.2  19.0     4.0   90 10/1     86.3 -4.8
+        ↑ speed figure last race           +0.10
+        ↑ last race field size             +0.07
+        ↑ trainer home track = EVD         +0.06
+        ↓ finish placement (last race)     -0.27
+        ↓ avg finish placement (last 3)    -0.17
+        ↓ jockey win% on surface           -0.09
+    9   5       Red Power    13.7  19.7     4.3   86 20/1     84.4 -6.1
+        ↑ speed figure last race           +0.07
+        ↓ weight (lbs)                     -0.10
+        ↓ career win%                      -0.08
+        ↓ finish placement (last race)     -0.08
+   10   9   Geaux Warrior    11.4  14.9     3.4   92 12/1     75.8 -3.5
+        ↑ jockey win% on surface           +0.09
+        ↑ shipping in today                +0.08
+        ↑ jockey home track = DED          +0.06
+        ↓ career ITM%                      -0.14
+        ↓ jockey home track = LAD          -0.09
+        ↓ stretch-run rank last race       -0.09
+
+========================================================================
+ CARD SUMMARY — top pick per race
+========================================================================
+ R           top pick  P(ITM)%   ML  cov%
+ 1   #5 Perfect Saint     47.9  8/1    81
+ 2   #4 Sunday Breeze     56.5  2/1    93
+ 3 #6 Jamesy's Empire     50.2  5/2    92
+ 4  #9 Redriver Storm     38.9  5/1    89
+ 5      #3 Ole Mister     44.5  9/2    92
+ 6  #1 Miss River Rat     65.0  8/5    92
+ 7          #11 Uxmal     40.7 15/1    92
+ 8 #4 He's Just Lucky     74.1  8/5    93
+ 9    #3 One Sure Hit     63.7  6/1    90
