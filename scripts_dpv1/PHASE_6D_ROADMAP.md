@@ -7219,37 +7219,40 @@ the logged 1.3.2 record run reproduced row for row on every card. In short:
     its own.
   * Doug writes the chosen mark (A, B, C or another) here, dated, before the
     40th qualifying race is graded.
-* **PASS MARK SET 2026-11-21 (Doug; pre-registered the morning of 11/21,
-  before the 11/21 races; 25 of 40 graded, the 3 logged 11/21 qualifiers
-  R6/R8/R9 ungraded).** This replaces the OPEN item above.
-  * **Pass at 40:** the $2 place ROI on the 40 qualifying horses is above
-    0% **and** their place hit rate is above the break-even rate for those
-    40 horses. The break-even rate is $2 / their average $2 place payout on a
-    hit, computed from the 40 horses' actual chart payouts. Win and show
-    (and the over-4-1 subset) are reported but **do not decide it**. There
-    is no ITM guard (option B without A).
-  * **If it passes:** run a second, separate 40-horse test with **real $2
-    place bets on high-confidence #1s only** (same qualifying rule as
-    above). No other bets change. Its result is not pooled with this test.
-    Its own pass mark and stop rule are still to be written; set them before
-    its first real bet.
-  * **If it fails:** the model project goes on hold, with a HOLD_STATUS
-    wrap-up. No `HOLD_STATUS` file exists yet; it is written at that point.
-  * **Note 1, the two conditions are one test.** Hit rate > $2 / (average
-    payout on a hit) is the same inequality as total place return > $2 x 40,
-    which is place ROI > 0%. With the break-even computed from the same 40
-    horses' payouts, the second condition never changes the outcome. It is
-    recorded as Doug gave it. If he meant a break-even from another source
-    (e.g. the horses' odds, or a fixed figure), that has to be written here
-    before race 40.
-  * **Note 2, set with the tally in view.** The 25 graded so far are known:
-    17 placed, $57.90 back on $50 (place ROI +15.8%; hit rate 68.0% vs
-    break-even 58.7%). Win 10 of 25, ROI −4.8%; ITM 18 of 25. The mark
-    passes if the remaining 15 return more than $22.10 on their $30 (a place
-    ROI better than −26.3% over those 15). So most of the 40 are already in
-    hand, and a pass is weaker evidence than a 40-race place ROI above 0%
-    sounds. The sampling error drafted on 11/15 (about ±16 points, 1 SE, at
-    40) still applies.
+* **PASS MARK SET 2026-11-21 (Doug; revised the same morning, before the
+  11/21 races; 25 of 40 graded, the 3 logged 11/21 qualifiers R6/R8/R9
+  ungraded).** This replaces the OPEN item above. It also replaces a first
+  draft from earlier that morning, which had a hit-rate condition that was
+  redundant (commit ea34fcb).
+  * **Test 1 (the current test, to 40 qualifying horses).** It passes if
+    the **$2 place ROI over all 40 is above 0%**. Win, show and the
+    over-4-1 subset are reported, but they do not decide it.
+    * **What a pass shows.** 25 of the 40 were already graded when this was
+      set. They placed 17 times and returned $57.90 on $50 (place ROI
+      +15.8%). The test passes if the last 15 return more than $22.10 on
+      their $30, i.e. any place ROI better than −26.3% over those 15. **A
+      pass only shows that the result has not collapsed. It is not evidence
+      of an edge.** The deciding test is Test 2.
+  * **Test 2 (decides; fresh horses only).**
+    * **Start:** the first card after the card on which Test 1 passes.
+      Qualifiers on the card that completes Test 1 are in neither test.
+    * **Horses:** the next **60** high-confidence #1s. The qualifying rule
+      is unchanged from this test: the model's post-scratch #1 (highest
+      logged P(ITM) among the horses that run, from the record run) with
+      logged P(ITM) **above 0.60**.
+    * **Bets:** a $2 place bet on each, **paper only**. Logged pre-race and
+      graded at scoring as now (`tracking/high_conf_top1.csv`, with a test
+      label).
+    * **Pass:** place ROI of **+5% or better** over the 60.
+    * **Early stop:** after 30 horses, stop if the place ROI is below −20%.
+    * **Reported, not judged:** the win and show lines.
+    * **Frozen during the test:** no changes to the model, the reranker or
+      the 0.60 threshold. Any change ends the test.
+  * **If Test 1 fails, or Test 2 fails or stops early:** the model goes on
+    hold, and HOLD_STATUS is written then. No `HOLD_STATUS` file exists
+    yet.
+  * **If Test 2 passes:** Doug and Claude discuss real bets. No money goes
+    on it before that discussion.
 * **Inputs inside the window.** Name matching is ON for all of it (from
   11/05). The starter-allowance loader fix (`bb5b1a5`) changes race-type
   input from DED 11/07, the first card loaded after it (11/07 has no
