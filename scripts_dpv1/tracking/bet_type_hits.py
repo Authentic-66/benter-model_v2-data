@@ -205,5 +205,128 @@ for name, _, _ in BETS:
     rs = [f"{(cres[s][name][3] - cres[s][name][2]) / cres[s][name][2]:+.0%}" if cres[s][name][2] else "–" for s in SRC]
     H.append(f"| {name} | " + " | ".join(hs) + " | " + " | ".join(rs) + " |")
 o += H + [""]
+
+# ---- breakdowns (place, show, top-2 exacta box) -----------------------------
+odds, rtype = {}, {}
+for d, rn, pgm, fo, rt in db.execute(f"""select rd.race_date, r.race_num, e.program_num, e.final_odds, r.race_type
+        {J} where t.code='DED' and rd.race_date in ({q}) and coalesce(e.non_betting,0)=0""", CARDS):
+    odds[(d, rn, str(pgm))] = fo; rtype[(d, rn)] = rt or ""
+
+def oband(o_):
+    return ("under 2/1" if o_ < 2 else "2/1 to under 4/1" if o_ < 4 else "4/1 to under 8/1" if o_ < 8 else "8/1 and up")
+def fband(n):
+    return "7 or fewer" if n <= 7 else "8-9" if n <= 9 else "10 or more"
+OB = ["under 2/1", "2/1 to under 4/1", "4/1 to under 8/1", "8/1 and up"]
+FB = ["7 or fewer", "8-9", "10 or more"]
+RB = ["maiden", "non-maiden"]
+
+def outcomes(P, k):
+    """(place return, show return, exacta-box-2 return or None) for $2 / $2 / 2 x $1."""
+    top = P[k][0]; v = pay[(k[0], k[1], top)]
+    ex = ordered(k, "Exacta", list(permutations(P[k][:2]))) if len(P[k]) >= 2 else None
+    return v[1], v[2], ex
+
+def brow(label, rets):
+    """rets: list of returns on a $2 stake. Hits, rate, avg payout, break-even rate, ROI."""
+    n = len(rets); h = sum(1 for r in rets if r > 0)
+    if not n:
+        return f"| {label} | 0 | – | – | – | – | – |"
+    avg = sum(rets) / h if h else 0.0
+    be = f"{2.0 / avg:.0%}" if h else "–"
+    return (f"| {label} | {h} / {n} | {h / n:.0%} | {be} | " + (f"${avg:.2f}" if h else "–")
+            + f" | {(sum(rets) - 2.0 * n) / (2.0 * n):+.0%} |")
+
+BH = ["| Band | Hits / opps | Hit rate | Break-even rate | Avg payout on a hit | ROI |", "|---|---:|---:|---:|---:|---:|"]
+o += ["## Breakdowns: place, show and the top-2 exacta box", "",
+      "Same picks and rules as above. Odds bands use the top pick's **final** odds (2/1 means 2.0-1; the lower edge is in "
+      "the band, so a 4.0-1 horse is in 4/1 to under 8/1). Maidens = maiden special weight and maiden claiming. Field size = "
+      "horses that ran. Every bet here costs $2 (place, show, or the 2-combo $1 exacta box), so the **break-even rate** is "
+      "$2 / the band's average payout on a hit: the hit rate needed to get the stake back at that band's prices. "
+      "The exacta box is banded by its top pick's odds, too.", ""]
+for s, P in SRC.items():
+    o += [f"### {s}", ""]
+    for bi, bet in enumerate(("Place ($2)", "Show ($2)", "Exacta box top 2 ($1 x 2)")):
+        groups = defaultdict(list)
+        for k in sorted(P):
+            r = outcomes(P, k)[bi]
+            if r is None:
+                continue
+            groups[("odds", oband(odds[(k[0], k[1], P[k][0])]))].append(r)
+            groups[("type", "maiden" if rtype[k].upper().startswith("MAIDEN") else "non-maiden")].append(r)
+            groups[("field", fband(len(runners[k])))].append(r)
+            groups[("all", "all")].append(r)
+        o += [f"**{bet}**", ""] + BH
+        o += [brow(f"odds {b}", groups[("odds", b)]) for b in OB]
+        o += [brow(b, groups[("type", b)]) for b in RB]
+        o += [brow(f"field {b}", groups[("field", b)]) for b in FB]
+        o += [brow("**all**", groups[("all", "all")]), ""]
+
+# ---- subsets: high-confidence model picks, no-data shippers -----------------
+def ps_rows(label, keys):
+    """keys: (date, race, pgm) horses bet $2 place and $2 show each."""
+    keys = sorted(set(keys))
+    pl = [pay[k][1] for k in keys]; sh = [pay[k][2] for k in keys]
+    return [brow(f"{label}: place", pl), brow(f"{label}: show", sh)]
+
+# High-confidence: (a) the pre-registered forward test rows (high_conf_top1.csv, from 11/06), graded when the
+# horse ran; (b) every included race where the model's post-scratch #1 had a logged P(ITM) over 0.60.
+hc_csv = [(r["race_date"], int(r["race_num"]), r["pgm"]) for r in csv.DictReader(
+    open(ROOT / "scripts_dpv1/tracking/high_conf_top1.csv", encoding="utf-8"))
+    if r["track"] == "DED" and r["race_date"] in CARDS and (r["race_date"], int(r["race_num"]), r["pgm"]) in pay]
+pitm = {}
+for r in PRED:
+    k = (r["race_date"], r["race_num"], r["pgm"])
+    if k not in pitm or r["generated_at"] > pitm[k][0]:
+        pitm[k] = (r["generated_at"], r["p_itm"])
+hc_all = [(k[0], k[1], P0[0]) for k, P0 in SRC["Model"].items() if P0 and pitm[(k[0], k[1], P0[0])][1] > 0.60]
+
+# No-data shippers: the horse's last PP race line is at a track with no data in the DB. The DB's track list has
+# not changed this meet (8 codes in every -run.bak), so the current list is the run-time list.
+sys.path.insert(0, str(ROOT / "scripts_dpv1")); sys.path.insert(0, str(ROOT / "scripts"))
+import io, contextlib, logging, re
+logging.disable(logging.WARNING)
+import brisnet_pp_parser as bp
+CAP = []; _orig = bp.last_finish_and_margin
+def _cap(b, p=None):
+    CAP.append(b); return _orig(b, p)
+bp.last_finish_and_margin = _cap
+corpus = {r[0] for r in db.execute("select code from tracks")}
+nodata = {}
+for d in CARDS:
+    CAP.clear()
+    with contextlib.redirect_stdout(io.StringIO()):
+        out = bp.parse_pp_file(str(ROOT / "Delta Downs/ded-pps-files" / f"ded{d[5:7]}{d[8:10]}y.pdf"))
+    for race in out["races"]:
+        rn = race.get("race_num")
+        for h in race.get("horses", []):
+            pgm = str(h.get("program_num") or h.get("pgm")); name = h.get("horse_name") or h.get("name")
+            blk = next((b for b in CAP if b and re.match(r"^\s*" + re.escape(pgm) + r"\s+" + re.escape(name) + r"(?![A-Za-z])", b[0])), None)
+            dated = [(bp._pp_line_date(l), l) for l in (blk or []) if bp._pp_line_date(l)]
+            if dated:
+                trk = re.match(r"^\s*\d{1,2}[A-Za-z]{3}\d{2}([A-Za-z]+)", max(dated, key=lambda x: x[0])[1]).group(1).upper()
+                if trk not in corpus:
+                    nodata[(d, rn, pgm)] = trk
+nd_top = {s: [(k[0], k[1], P[k][0]) for k in P if (k[0], k[1], P[k][0]) in nodata] for s, P in SRC.items()}
+nd_any = {s: [(k[0], k[1], p) for k in P for p in P[k][:4] if (k[0], k[1], p) in nodata] for s, P in SRC.items()}
+nd_pool = sorted(set().union(*nd_any.values()))
+nd_ran = [k for k in nodata if k in pay]
+
+o += ["## Subsets: place and show", "",
+      "$2 place and $2 show on each horse in the subset; break-even rate as above.", "",
+      "**High-confidence model picks**", "",
+      f"- *Forward test*: the pre-registered rows in `high_conf_top1.csv` (from 11/06; the full-field pre-race #1 over 0.60), "
+      f"graded when the horse ran ({len(hc_csv)} horses).",
+      f"- *Meet-wide*: every included race where the model's post-scratch #1 had a logged P(ITM) over 0.60 ({len(hc_all)} horses, "
+      "includes cards before the forward test).", ""] + BH
+o += ps_rows("forward test", hc_csv) + ps_rows("meet-wide", hc_all) + [""]
+o += ["**No-data shippers**: horses whose last PP race was at a track with no data in the DB "
+      f"({len(nd_ran)} such starters on the {len(CARDS)} cards; tracks: "
+      + ", ".join(f"{t} {n}" for t, n in sorted(defaultdict(int, {t: sum(1 for k in nd_ran if nodata[k] == t) for t in set(nodata.values())}).items(), key=lambda x: -x[1]) if n)
+      + "). *Top pick* = the source's #1 was one; *on the list* = every one in the source's top four, "
+      "each bet on its own; *any list* = every distinct one on at least one of the three lists.", ""] + BH
+for s in SRC:
+    o += ps_rows(f"{s} top pick", nd_top[s]) + ps_rows(f"{s} on the list", nd_any[s])
+o += ps_rows("any list (distinct horses)", nd_pool) + ps_rows("every no-data starter (reference)", nd_ran) + [""]
+
 OUT.write_text("\n".join(o) + "\n", encoding="utf-8")
 print(OUT.read_text(encoding="utf-8"))

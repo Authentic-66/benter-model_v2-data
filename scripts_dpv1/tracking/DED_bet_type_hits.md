@@ -17,6 +17,25 @@ Through 11/20 (11/21 not yet charted). The numbers are by hand; update them afte
 - **Singling the top pick in every Pick leg fails for everyone:** Pick 3 hits 1–3%, and Pick 4/5 never hit. Using the top two in every leg is the only Pick approach that returned anything. The bigger extra boxes (exacta top 3, trifecta top 4) hit more often, but they lose on cost for all three. Don's exacta top-3 box comes closest at −5%.
 - **Caveat:** samples are small (about 140–190 races, 30–45 Pick 4/5 sequences), and exotic returns depend on a few payouts. None of these ROIs is evidence of an edge. This fits the 11/20 overlay test, which found no model edge against the tote.
 
+**Breakdowns and subsets** (added 11/21; sections at the end):
+
+- **High-confidence model picks are the one model line at or above break-even.** In the forward test (25 horses), place hit 68% against a 59% break-even (+16%). Show hit 72% against 75% (−5%). The meet-wide set (50 horses, overlapping the forward test) is similar: place +20%, show +1%. That is still only 25–50 bets.
+- **The model's place and show are close to break-even when its top pick is a favourite or second choice.**
+  - Under 2/1, show hits 82% against an 83% break-even, and place hits 66% against 72%.
+  - At 2/1 to 4/1, show hits 64% against 67%.
+  - It loses most at 4/1 to 8/1 (show −27%) and in maidens (place −36%, show −19%), where its hit rate is far below break-even.
+  - Non-maiden races and fields of 7 or fewer are about even (show −1% and +1%).
+- **Doug and Don** are each well short of break-even on place and show with a top pick under 2/1 (Doug show 75% vs 84%, Don 68% vs 83%). Both lose least on place with a top pick at 2/1 to 4/1 (Doug −1%, Don −6%).
+  - Doug's top-2 exacta box is positive at 2/1 to 4/1 (+40%), in non-maidens (+2%), in small fields (+48%) and in fields of 10 or more (+33%).
+  - Don's top-2 exacta profit comes from top picks at 2/1 to 8/1 (+22%, +72%), maidens (+40%) and fields of 10 or more (+88%). With a top pick under 2/1 he loses (−10%).
+  - Every one of these bands has 4–20 hits, so a single payout moves it a lot.
+- **No-data shippers** (134 starters, last race at a track with no DB data):
+  - As a group they lose: $2 on every one returns place −19%, show −14%.
+  - When the model's top pick was one (9 races), place hit 4 of 9 (+11%).
+  - Don's and Doug's list horses from no-data tracks are near even on place (Don +8% on 59, Doug −1% on 50).
+  - Nothing here is a big enough sample to act on. It is a pointer for the feeder-track work (1.4 item 4), not a betting rule.
+- **Break-even rates** come from each band's own average payout, so in a band with only 1–3 hits they are rough.
+
 ## Rules
 
 - **Picks:** model = post-scratch top four by P(ITM) from the latest logged run per race; Doug = `doug_picks.csv`; Don = `don_picks.csv` (his alt fills a scratched slot, as in `ticket_replay.py`). Scratched horses drop out and the rest move up.
@@ -108,4 +127,186 @@ Through 11/20 (11/21 not yet charted). The numbers are by hand; update them afte
 | Pick 5 top 2 ($0.50, 32 combos) | 0 / 29 | 0 / 29 | 3 / 29 | -100% | -100% | -3% |
 | Extra: exacta box top 3 ($1, 6 combos) | 36 / 138 | 37 / 134 | 51 / 138 | -34% | -26% | -2% |
 | Extra: trifecta box top 4 ($0.50, 24 combos) | 28 / 138 | 22 / 116 | 35 / 121 | -34% | -50% | -19% |
+
+## Breakdowns: place, show and the top-2 exacta box
+
+Same picks and rules as above. Odds bands use the top pick's **final** odds (2/1 means 2.0-1; the lower edge is in the band, so a 4.0-1 horse is in 4/1 to under 8/1). Maidens = maiden special weight and maiden claiming. Field size = horses that ran. Every bet here costs $2 (place, show, or the 2-combo $1 exacta box), so the **break-even rate** is $2 / the band's average payout on a hit: the hit rate needed to get the stake back at that band's prices. The exacta box is banded by its top pick's odds, too.
+
+### Model
+
+**Place ($2)**
+
+| Band | Hits / opps | Hit rate | Break-even rate | Avg payout on a hit | ROI |
+|---|---:|---:|---:|---:|---:|
+| odds under 2/1 | 49 / 74 | 66% | 72% | $2.77 | -8% |
+| odds 2/1 to under 4/1 | 33 / 73 | 45% | 50% | $3.97 | -10% |
+| odds 4/1 to under 8/1 | 8 / 28 | 29% | 31% | $6.42 | -8% |
+| odds 8/1 and up | 2 / 18 | 11% | 18% | $11.00 | -39% |
+| maiden | 24 / 57 | 42% | 66% | $3.04 | -36% |
+| non-maiden | 68 / 136 | 50% | 51% | $3.93 | -2% |
+| field 7 or fewer | 28 / 51 | 55% | 52% | $3.82 | +5% |
+| field 8-9 | 44 / 91 | 48% | 59% | $3.40 | -18% |
+| field 10 or more | 20 / 51 | 39% | 48% | $4.17 | -18% |
+| **all** | 92 / 193 | 48% | 54% | $3.70 | -12% |
+
+**Show ($2)**
+
+| Band | Hits / opps | Hit rate | Break-even rate | Avg payout on a hit | ROI |
+|---|---:|---:|---:|---:|---:|
+| odds under 2/1 | 61 / 74 | 82% | 83% | $2.42 | -0% |
+| odds 2/1 to under 4/1 | 47 / 73 | 64% | 67% | $2.97 | -4% |
+| odds 4/1 to under 8/1 | 11 / 28 | 39% | 54% | $3.71 | -27% |
+| odds 8/1 and up | 5 / 18 | 28% | 29% | $6.88 | -4% |
+| maiden | 35 / 57 | 61% | 75% | $2.65 | -19% |
+| non-maiden | 89 / 136 | 65% | 66% | $3.03 | -1% |
+| field 7 or fewer | 35 / 51 | 69% | 68% | $2.95 | +1% |
+| field 8-9 | 62 / 91 | 68% | 73% | $2.75 | -6% |
+| field 10 or more | 27 / 51 | 53% | 61% | $3.29 | -13% |
+| **all** | 124 / 193 | 64% | 68% | $2.92 | -6% |
+
+**Exacta box top 2 ($1 x 2)**
+
+| Band | Hits / opps | Hit rate | Break-even rate | Avg payout on a hit | ROI |
+|---|---:|---:|---:|---:|---:|
+| odds under 2/1 | 11 / 74 | 15% | 21% | $9.64 | -28% |
+| odds 2/1 to under 4/1 | 6 / 73 | 8% | 16% | $12.43 | -49% |
+| odds 4/1 to under 8/1 | 0 / 28 | 0% | – | – | -100% |
+| odds 8/1 and up | 0 / 18 | 0% | – | – | -100% |
+| maiden | 4 / 57 | 7% | 28% | $7.20 | -75% |
+| non-maiden | 13 / 136 | 10% | 17% | $11.68 | -44% |
+| field 7 or fewer | 5 / 51 | 10% | 21% | $9.38 | -54% |
+| field 8-9 | 9 / 91 | 10% | 19% | $10.68 | -47% |
+| field 10 or more | 3 / 51 | 6% | 16% | $12.53 | -63% |
+| **all** | 17 / 193 | 9% | 19% | $10.62 | -53% |
+
+### Doug
+
+**Place ($2)**
+
+| Band | Hits / opps | Hit rate | Break-even rate | Avg payout on a hit | ROI |
+|---|---:|---:|---:|---:|---:|
+| odds under 2/1 | 37 / 61 | 61% | 73% | $2.74 | -17% |
+| odds 2/1 to under 4/1 | 18 / 37 | 49% | 49% | $4.07 | -1% |
+| odds 4/1 to under 8/1 | 8 / 29 | 28% | 40% | $5.05 | -30% |
+| odds 8/1 and up | 1 / 12 | 8% | 59% | $3.40 | -86% |
+| maiden | 24 / 38 | 63% | 58% | $3.43 | +8% |
+| non-maiden | 40 / 101 | 40% | 59% | $3.40 | -33% |
+| field 7 or fewer | 22 / 40 | 55% | 56% | $3.56 | -2% |
+| field 8-9 | 30 / 68 | 44% | 65% | $3.09 | -32% |
+| field 10 or more | 12 / 31 | 39% | 51% | $3.93 | -24% |
+| **all** | 64 / 139 | 46% | 59% | $3.41 | -22% |
+
+**Show ($2)**
+
+| Band | Hits / opps | Hit rate | Break-even rate | Avg payout on a hit | ROI |
+|---|---:|---:|---:|---:|---:|
+| odds under 2/1 | 46 / 61 | 75% | 84% | $2.38 | -10% |
+| odds 2/1 to under 4/1 | 22 / 37 | 59% | 64% | $3.12 | -7% |
+| odds 4/1 to under 8/1 | 12 / 29 | 41% | 53% | $3.79 | -22% |
+| odds 8/1 and up | 1 / 12 | 8% | 91% | $2.20 | -91% |
+| maiden | 27 / 38 | 71% | 72% | $2.79 | -1% |
+| non-maiden | 54 / 101 | 53% | 72% | $2.78 | -26% |
+| field 7 or fewer | 26 / 40 | 65% | 73% | $2.74 | -11% |
+| field 8-9 | 40 / 68 | 59% | 73% | $2.73 | -20% |
+| field 10 or more | 15 / 31 | 48% | 67% | $3.01 | -27% |
+| **all** | 81 / 139 | 58% | 72% | $2.79 | -19% |
+
+**Exacta box top 2 ($1 x 2)**
+
+| Band | Hits / opps | Hit rate | Break-even rate | Avg payout on a hit | ROI |
+|---|---:|---:|---:|---:|---:|
+| odds under 2/1 | 10 / 60 | 17% | 21% | $9.56 | -20% |
+| odds 2/1 to under 4/1 | 6 / 37 | 16% | 12% | $17.23 | +40% |
+| odds 4/1 to under 8/1 | 3 / 29 | 10% | 10% | $19.90 | +3% |
+| odds 8/1 and up | 1 / 12 | 8% | 47% | $4.30 | -82% |
+| maiden | 7 / 37 | 19% | 25% | $8.09 | -24% |
+| non-maiden | 13 / 101 | 13% | 13% | $15.88 | +2% |
+| field 7 or fewer | 9 / 39 | 23% | 16% | $12.87 | +48% |
+| field 8-9 | 7 / 68 | 10% | 22% | $9.21 | -53% |
+| field 10 or more | 4 / 31 | 13% | 10% | $20.68 | +33% |
+| **all** | 20 / 138 | 14% | 15% | $13.15 | -5% |
+
+### Don
+
+**Place ($2)**
+
+| Band | Hits / opps | Hit rate | Break-even rate | Avg payout on a hit | ROI |
+|---|---:|---:|---:|---:|---:|
+| odds under 2/1 | 51 / 92 | 55% | 72% | $2.78 | -23% |
+| odds 2/1 to under 4/1 | 32 / 70 | 46% | 49% | $4.09 | -6% |
+| odds 4/1 to under 8/1 | 8 / 21 | 38% | 38% | $5.25 | +0% |
+| odds 8/1 and up | 0 / 4 | 0% | – | – | -100% |
+| maiden | 30 / 55 | 55% | 59% | $3.39 | -7% |
+| non-maiden | 61 / 132 | 46% | 57% | $3.49 | -19% |
+| field 7 or fewer | 26 / 49 | 53% | 58% | $3.42 | -9% |
+| field 8-9 | 45 / 90 | 50% | 60% | $3.36 | -16% |
+| field 10 or more | 20 / 48 | 42% | 54% | $3.74 | -22% |
+| **all** | 91 / 187 | 49% | 58% | $3.46 | -16% |
+
+**Show ($2)**
+
+| Band | Hits / opps | Hit rate | Break-even rate | Avg payout on a hit | ROI |
+|---|---:|---:|---:|---:|---:|
+| odds under 2/1 | 63 / 92 | 68% | 83% | $2.40 | -18% |
+| odds 2/1 to under 4/1 | 40 / 70 | 57% | 66% | $3.04 | -13% |
+| odds 4/1 to under 8/1 | 10 / 21 | 48% | 52% | $3.82 | -9% |
+| odds 8/1 and up | 1 / 4 | 25% | 42% | $4.80 | -40% |
+| maiden | 33 / 55 | 60% | 72% | $2.79 | -16% |
+| non-maiden | 81 / 132 | 61% | 72% | $2.76 | -15% |
+| field 7 or fewer | 32 / 49 | 65% | 73% | $2.74 | -11% |
+| field 8-9 | 56 / 90 | 62% | 74% | $2.70 | -16% |
+| field 10 or more | 26 / 48 | 54% | 68% | $2.95 | -20% |
+| **all** | 114 / 187 | 61% | 72% | $2.77 | -16% |
+
+**Exacta box top 2 ($1 x 2)**
+
+| Band | Hits / opps | Hit rate | Break-even rate | Avg payout on a hit | ROI |
+|---|---:|---:|---:|---:|---:|
+| odds under 2/1 | 20 / 92 | 22% | 24% | $8.29 | -10% |
+| odds 2/1 to under 4/1 | 10 / 70 | 14% | 12% | $17.12 | +22% |
+| odds 4/1 to under 8/1 | 4 / 21 | 19% | 11% | $18.10 | +72% |
+| odds 8/1 and up | 0 / 4 | 0% | – | – | -100% |
+| maiden | 10 / 55 | 18% | 13% | $15.37 | +40% |
+| non-maiden | 24 / 132 | 18% | 19% | $10.65 | -3% |
+| field 7 or fewer | 10 / 49 | 20% | 21% | $9.57 | -2% |
+| field 8-9 | 14 / 90 | 16% | 21% | $9.50 | -26% |
+| field 10 or more | 10 / 48 | 21% | 11% | $18.06 | +88% |
+| **all** | 34 / 187 | 18% | 17% | $12.04 | +9% |
+
+## Subsets: place and show
+
+$2 place and $2 show on each horse in the subset; break-even rate as above.
+
+**High-confidence model picks**
+
+- *Forward test*: the pre-registered rows in `high_conf_top1.csv` (from 11/06; the full-field pre-race #1 over 0.60), graded when the horse ran (25 horses).
+- *Meet-wide*: every included race where the model's post-scratch #1 had a logged P(ITM) over 0.60 (50 horses, includes cards before the forward test).
+
+| Band | Hits / opps | Hit rate | Break-even rate | Avg payout on a hit | ROI |
+|---|---:|---:|---:|---:|---:|
+| forward test: place | 17 / 25 | 68% | 59% | $3.41 | +16% |
+| forward test: show | 18 / 25 | 72% | 75% | $2.65 | -5% |
+| meet-wide: place | 35 / 50 | 70% | 58% | $3.43 | +20% |
+| meet-wide: show | 38 / 50 | 76% | 75% | $2.67 | +1% |
+
+**No-data shippers**: horses whose last PP race was at a track with no data in the DB (134 such starters on the 23 cards; tracks: SWF 20, PRM 15, LS 15, GIL 13, ARP 11, CBY 10, RP 8, ATO 7, HCN 6, OP 5, DEL 2, KEE 2, HOU 2, CD 2, EUR 2, IND 2, WO 2, AQU 1, BAQ 1, DMR 1, CNL 1, FON 1, BTP 1, MED 1, SAR 1, ALB 1, LEG 1). *Top pick* = the source's #1 was one; *on the list* = every one in the source's top four, each bet on its own; *any list* = every distinct one on at least one of the three lists.
+
+| Band | Hits / opps | Hit rate | Break-even rate | Avg payout on a hit | ROI |
+|---|---:|---:|---:|---:|---:|
+| Model top pick: place | 4 / 9 | 44% | 40% | $5.00 | +11% |
+| Model top pick: show | 4 / 9 | 44% | 66% | $3.05 | -32% |
+| Model on the list: place | 13 / 43 | 30% | 44% | $4.57 | -31% |
+| Model on the list: show | 20 / 43 | 47% | 54% | $3.67 | -15% |
+| Doug top pick: place | 5 / 12 | 42% | 68% | $2.94 | -39% |
+| Doug top pick: show | 5 / 12 | 42% | 78% | $2.56 | -47% |
+| Doug on the list: place | 18 / 50 | 36% | 36% | $5.52 | -1% |
+| Doug on the list: show | 25 / 50 | 50% | 53% | $3.78 | -6% |
+| Don top pick: place | 4 / 13 | 31% | 73% | $2.73 | -58% |
+| Don top pick: show | 6 / 13 | 46% | 71% | $2.83 | -35% |
+| Don on the list: place | 21 / 59 | 36% | 33% | $6.05 | +8% |
+| Don on the list: show | 27 / 59 | 46% | 53% | $3.79 | -13% |
+| any list (distinct horses): place | 26 / 86 | 30% | 33% | $6.12 | -7% |
+| any list (distinct horses): show | 38 / 86 | 44% | 50% | $4.00 | -12% |
+| every no-data starter (reference): place | 32 / 134 | 24% | 29% | $6.79 | -19% |
+| every no-data starter (reference): show | 49 / 134 | 37% | 43% | $4.70 | -14% |
 
