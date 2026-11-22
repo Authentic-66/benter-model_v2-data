@@ -380,3 +380,99 @@ compute time is in section e.
   * The feeder load is aimed at a different, measured problem: the no-data
     shippers' calibration gap.
   * Judge it on the target group first (step 7a/7d), not on overall ROI.
+
+---
+
+## Feeder tracks: build log
+
+Decisions (Doug, 2026-11-22) are in `PHASE_6D_ROADMAP.md`, 1.4 item 4,
+"DECISIONS 2026-11-22": top 10 tracks 2022–26, history only, point-in-time
+pars first, parser gaps and breed issue fixed before loading, and the
+pre-registered pass mark. Everything here runs on scratch copies. The live
+parser, live DB, model, runbook and nightly pipeline are unchanged.
+
+### Step 1: parser fixes (2026-11-22) — fixes work; identity check NOT met, decision needed
+
+**What was built** (`scripts_dpv1/candidate_1_4/`):
+* `equibase_pdf_parser_cand.py`: a copy of `scripts/equibase_pdf_parser.py`
+  (0.1.0, sha256 `736efc72…`, untouched; the nightly loader imports it) with
+  three changes, version `0.2.0-cand1.4`:
+  * (a) bare `FinalTime:` fallback when the `FractionalTimes … FinalTime:`
+    pattern does not match;
+  * (b) race-header alias for Fairmount 2022–24, "FanDuel Sportsbook and
+    Horse Racing";
+  * (c) "Forty" as a distance word ("One Mile And Forty Yards" = 1,800 yd).
+  * Optional item (d), foreign last-race codes, was not done (3 DED starters).
+* `load_with_candidate.py`: runs the unchanged `db_loader` with the candidate
+  parser. It refuses the live DB path and refuses a cache written by
+  another parser version. The loader reuses cached JSON by sha256 without
+  checking the parser version, so every candidate load needs a new cache
+  directory.
+* `purge_non_tb.py`: the breed fix. It works on the named feeder tracks
+  only and runs as a dry run unless `--execute` is given. It purges
+  QuarterHorse, **Arabian** and Mixed races with their entries, and NULL-breed
+  races that have no entries. NULL-breed races **with** entries are kept and
+  listed for review. In the live DB the only ones are two GP TB stakes whose
+  "Thoroughbred" wrapped onto the next line, which a positive TB-only filter
+  would wrongly delete. It deletes the whole dependency chain, as
+  `db_loader.purge_day` does.
+* `reparse_identity.py`: extracts each chart's text once, runs both
+  parsers on it, and compares the output with `parser_version` dropped.
+
+**Feeder sample (the 174 scoping charts).** The comparison is in
+`out/feeder_sample_changes.csv`. Every change goes from missing to a value:
+* bare final times: GIL 26, SWF 22, ATO 16, DEL 1 races;
+* FAN: 3 charts now parse (23 races, 14 of them TB);
+* TAM: 15 races now have a distance (1,800 yd).
+
+A scratch load with the candidate (`out/sample_load_pipeline.log`) gave
+**174 of 174 charts loaded, 0 skipped** (was 171 and 3), 1,563 races and
+9,614 entries, in 314 s. The purge removed 313 races and their 57 entries
+(the Arabian races: 8 races, 57 entries; plus QH, Mixed and empty NULL
+races). Afterwards the feeder tracks have **0 non-TB entries**, and **0 TB
+races without a final time or distance**. FAN loads as track code `FAN`,
+separate from `FP`; it needs a code alias if Fairmount is ever loaded. It is
+not in the top 10.
+
+**Identity re-parse on the live DB's 4,959 charts** (`out/live_reparse_identity.csv`,
+1,898 s):
+* **4,548 identical, 411 different.**
+* Fixes (b) and (c) change nothing on any live chart.
+* **Every difference is fix (a): 580 TB races gain a final time**
+  (`out/live_changed_races.csv`): GP 283, MNR 110, LAD 109, EVD 31, DED 30,
+  FG 10, CT 7, spread over 2019–2026. No other field changes, and no entry
+  rows change.
+* **Why they lack one today.** The live parser's FractionalTimes pattern
+  accepts only digits, so the final time is lost:
+  * when any fraction prints as `N/A` (474 races, e.g.
+    `FractionalTimes:24.72 48.83 N/A FinalTime:1:21.36`);
+  * when there is no fractions line at all (106 races: 105 MNR two-furlong
+    races, 1 GP).
+* **What it costs live.** These are 580 of the live DB's 594 TB races with no
+  final time. Their **4,391 entries have no speed figure today** (all 4,391
+  rows in `computed_speed_figures_dpv1` are NULL).
+* **The recovered times are the chart's own.** For the 458 races with a
+  same-track/surface/distance cell, time ÷ cell median: median 1.004, 5–95%
+  0.978–1.041. Only 12 fall outside 0.97–1.06, e.g. a LAD chart that prints
+  a final time slower than its time from the gate.
+
+**So step 1's "done when" (identical output on the live tracks) is not met.**
+Fix (a) cannot be identical on live charts without being switched off for
+them. **Doug to choose:**
+1. **Keep fix (a) everywhere (recommended).** The 580 live-track races get
+   final times, and so figures, in the 1.4 candidate. This is a second
+   input change on live tracks. It needs its own PHASE_6E entry, and the
+   step-6 **control arm must use the same parser**, so that the feeder effect
+   stays separate from it. The point-in-time par rebuild (item 2) changes
+   every figure anyway, so this does not add a retrain.
+2. **Gate fix (a) to the feeder tracks.** The live tracks stay identical and
+   the gap stays. That is simpler to compare, but it keeps a known data
+   defect, and the feeder tracks get a rule the live tracks don't.
+3. **Narrow fix (a)** to "no FractionalTimes line" only. That covers GIL,
+   SWF and ATO and still changes 106 live races (MNR 105, GP 1), so it is not
+   identical either.
+
+Once Doug chooses, step 1 is finished by re-running `reparse_identity.py`:
+either all 4,959 identical (option 2), or the 580 listed races as the only
+differences (option 1). Then comes step 2, the scratch DB and the top-10
+load (about 1 hour of compute).

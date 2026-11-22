@@ -1,0 +1,10 @@
+2026-11-22 16:43:00,920 [INFO] created C:\Users\bornr\AppData\Local\Temp\claude\4f22c0db0d78fb97\8d070e46-591c-41dc-a6a2-e075f27a3808\scratchpad\c14\load\sample_cand.db
+2026-11-22 16:43:00,924 [INFO] found 174 PDFs under C:\Users\bornr\AppData\Local\Temp\claude\4f22c0db0d78fb97\8d070e46-591c-41dc-a6a2-e075f27a3808\scratchpad\feed\parse\pdfs
+2026-11-22 16:43:26,334 [INFO]   progress: 25/174  (59.0 PDFs/min)
+2026-11-22 16:44:10,053 [INFO]   progress: 50/174  (43.4 PDFs/min)
+2026-11-22 16:44:51,214 [INFO]   progress: 75/174  (40.8 PDFs/min)
+2026-11-22 16:45:34,730 [INFO]   progress: 100/174  (39.0 PDFs/min)
+2026-11-22 16:46:26,663 [INFO]   progress: 125/174  (36.5 PDFs/min)
+2026-11-22 16:47:21,191 [INFO]   progress: 150/174  (34.6 PDFs/min)
+2026-11-22 16:48:14,505 [INFO] done: 174 ok, 0 skipped (non-chart), 0 resumed, 0 err in 313.6s (33.3 PDFs/min)
+  totals: 1563 races, 9614 entries, 7601 exotics

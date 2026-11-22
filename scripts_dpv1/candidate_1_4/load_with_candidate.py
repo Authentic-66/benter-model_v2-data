@@ -1,0 +1,43 @@
+"""1.4: run scripts/db_loader.py with the CANDIDATE parser, on a scratch DB only.
+
+The candidate parser (equibase_pdf_parser_cand.py, 0.2.0-cand1.4) is installed as
+the module `equibase_pdf_parser` before db_loader is imported, so db_loader's
+own code is used unchanged. Refuses the live DB path.
+
+  python -I load_with_candidate.py pipeline --db <scratch.db> --schema scripts/db_schema.sql \
+      --pdf-dir <dir> --cache <NEW cache dir> [--resume]
+
+Use a NEW cache directory: db_loader reuses a cached JSON when the PDF's sha256
+matches and does not check parser_version, so a cache written by the live
+parser (0.1.0) would bypass the candidate's fixes.
+"""
+import importlib.util, json, sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+LIVE_DB = (ROOT / "scripts" / "racing_full.db").resolve()
+
+if "--db" not in sys.argv:
+    sys.exit("--db is required")
+db = Path(sys.argv[sys.argv.index("--db") + 1]).resolve()
+if db == LIVE_DB or db.name == "racing_full.db":
+    sys.exit(f"refused: {db} is the live DB (or named like it); use a scratch copy")
+if "--cache" in sys.argv:
+    cache = Path(sys.argv[sys.argv.index("--cache") + 1])
+    for f in list(cache.glob("*.json"))[:50] if cache.exists() else []:
+        v = json.loads(f.read_text(encoding="utf-8")).get("parser_version")
+        if v != "0.2.0-cand1.4":
+            sys.exit(f"refused: cache {cache} holds parser_version {v!r} JSONs ({f.name}); use a new cache dir")
+
+spec = importlib.util.spec_from_file_location("equibase_pdf_parser", HERE / "equibase_pdf_parser_cand.py")
+mod = importlib.util.module_from_spec(spec)
+sys.modules["equibase_pdf_parser"] = mod
+spec.loader.exec_module(mod)
+assert mod.PARSER_VERSION == "0.2.0-cand1.4"
+sys.path.insert(0, str(ROOT / "scripts"))
+import db_loader  # noqa: E402  (imports the candidate via sys.modules)
+assert db_loader.parser is mod
+
+if __name__ == "__main__":
+    sys.exit(db_loader.main(sys.argv[1:]))

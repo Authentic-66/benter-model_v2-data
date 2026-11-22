@@ -7253,6 +7253,23 @@ the logged 1.3.2 record run reproduced row for row on every card. In short:
     yet.
   * **If Test 2 passes:** Doug and Claude discuss real bets. No money goes
     on it before that discussion.
+* **DECISION 2026-11-22 (Doug): high-confidence place has no edge; Test 2
+  CANCELLED.** This replaces the Test 2 and "If Test 2 passes" items above.
+  * **Deciding evidence:** the out-of-sample check (`tracking/overlay_test.md`
+    section 6, commit aeef260). The same rule on 1,055 out-of-sample races
+    gave **625 $2 place bets, place ROI −17.1% (90% interval −23.0% to
+    −11.2%)**. It is the same with Test 1's races and horses taken out
+    (−16.7%). The model is calibrated on these horses (69% predicted, 68% in
+    the money), but they are short-priced.
+  * **Test 1 continues to 40 as pre-registered, for the record.** Its pass
+    mark is unchanged and it is still graded at scoring. A pass is not
+    evidence of an edge (as set on 11/21) and does not reopen Test 2.
+  * **Test 2 is cancelled because of the out-of-sample result, not because
+    of Test 1's outcome.** It was not started. No paper or real place bets
+    follow from this rule, whatever Test 1 shows.
+  * The "If Test 1 fails … HOLD_STATUS" item still applies as written for
+    Test 1. Test 1 completing is still a condition for anything going live
+    (see the 1.4 pass mark below).
 * **Inputs inside the window.** Name matching is ON for all of it (from
   11/05). The starter-allowance loader fix (`bb5b1a5`) changes race-type
   input from DED 11/07, the first card loaded after it (11/07 has no
@@ -7330,6 +7347,38 @@ when it is built, and an OFF switch that reproduces 1.3.2's logged runs.
      the read-only count of DED starters by last-race track over the meet,
      to pick the few feeder tracks (PRM, ARP, GIL, LS look first) whose
      charts would be loaded, with pars, before the 1.4 retrain.
+   * **Scoping done 2026-11-22** (read-only, `tracking/feeder_tracks_scoping.md`,
+     aeef260): 1,586 of 25,775 DED starters 2022–26 (6.2%) last ran at one
+     of 55 no-data tracks; the top 10 are all on disk.
+   * **DECISIONS 2026-11-22 (Doug; step 0 of the scoping plan).** Work runs
+     on a scratch copy only. No changes to the live model, live DB, runbook
+     or nightly pipeline.
+     * **Tracks:** the top 10: RP, PRM, LS, OP, CBY, HOU, ARP, CD, GIL, IND,
+       2022–2026.
+     * **History only.** Feeder races are used as past performance for
+       horses that ran there. The training races stay the current five
+       tracks.
+     * **Pars:** build point-in-time pars (item 2) first, and give the feeder
+       tracks pars through them. No frozen `pars-v2`.
+     * **Before loading,** fix the three parser gaps from the scoping (bare
+       final time at GIL/SWF/ATO, the Fairmount "FanDuel" header, "One Mile
+       And Forty Yards") and the breed issue (Arabian races carry entries).
+     * **PASS MARK (pre-registered 2026-11-22, before any result).** The 1.4
+       candidate passes only if, against 1.3.2 on the **same out-of-sample
+       races**:
+       1. it has better ITM log loss **overall**;
+       2. it has better ITM log loss on the **no-data-shipper horses**
+          (last race at a track with no data in the live DB);
+       3. its calibration on those shippers is **closer to actual**
+          (predicted vs actual ITM);
+       4. it is **no worse on the rest** (horses whose last race is at a
+          data track, and first-time starters).
+     * **The overlay test is rerun and reported, but it does not decide.**
+     * **Nothing goes live until the side-by-side streak passes and Test 1
+       is complete.** A promotion still needs the PHASE_6E input-change
+       entry and its own live load step (scoping plan step 8).
+     * Progress: see "Feeder tracks: build log" in
+       `tracking/feeder_tracks_scoping.md`.
 5. **Same-day features as of start of day** (added 2026-11-09, Doug). Compute
    `days_since_jockey_last_win` and `days_since_trainer_last_win` from wins
    on dates **strictly before** the race date, the rule every other
