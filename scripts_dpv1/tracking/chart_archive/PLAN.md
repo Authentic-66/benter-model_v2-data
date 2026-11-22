@@ -643,6 +643,32 @@ and ded1119y, and Doug's bet logs; every bet-log code is in `tracks.csv`):
   contacts Equibase. No further runs, and no change to the request, until
   then.
 * Claude makes **no requests to Equibase**; Doug runs every download.
+* **Updated 2026-11-21 (Doug), after the test run in section 17:** the pause
+  now runs to **2026-11-28**. **No more test runs before 11/28.** Nightly DED
+  charts are downloaded by hand in Doug's browser (not with the
+  downloader).
+
+## 17. Block test run (Doug, 2026-11-21 08:24–08:25)
+
+A small run by Doug to see whether the Equibase block had cleared. Log
+`chart_download_log_20261121.csv`; transcript
+`chart_download_transcript_20261121_082459.txt` (gitignored, like the
+others).
+
+* **Jobs file:** `batches/batch_14.csv` (1,500 jobs; 15,999 charts on disk
+  at the index step). The downloader's default delays were used (5 s between
+  the two requests), not the section 16 resume settings.
+* **2 requests, 2 errors, 0 charts:** LA 2026-01-11 and LA 2026-01-17, both
+  `not a PDF`. These are the same first two batch_14 jobs that hit the bot
+  check on 11/18 and 11/19. No 403s.
+* **The run ended after the 2nd request.** There is no 3rd request, no
+  `stop` row and no transcript end, so it was ended by hand before the
+  3-in-a-row stop rule could fire.
+* **Result: still blocked.** 2 of 2 requests came back as not-a-PDF, the
+  bot-check response, and none returned a PDF. The stop rule did not fire,
+  so this is a reading of the 2 responses, not a downloader STOP.
+* Action (Doug): the archive stays paused to 11/28, with no test runs
+  before then (section 16).
 
 ## Not done / open
 
@@ -662,7 +688,9 @@ and ded1119y, and Doug's bet logs; every bet-log code is in `tracks.csv`):
   through 11/19 committed.
 * **Blocked since 11/18 09:46** (the Imperva page; batch_13 and two restarts
   stopped on not-a-PDF). Nothing to change in the downloader. **Paused until
-  at least 2026-11-27 (Doug, 11/20; section 16): then one batch a day, 10–15 s
+  2026-11-28 (Doug, 11/20, extended 11/21 after a 2-request test run that was
+  still blocked; sections 16–17): no test runs before then; nightly DED
+  charts by hand in Doug's browser. Then one batch a day, 10–15 s
   delays, 500 requests per run; if blocked again at that pace, the archive
   stops and Doug contacts Equibase.** Next run, after the pause:
   `mopup_01.csv` (2 requests) first; if both come back as a PDF or a 404, then
