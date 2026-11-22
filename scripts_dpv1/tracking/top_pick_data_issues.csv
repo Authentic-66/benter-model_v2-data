@@ -93,3 +93,12 @@ DED,2026-11-20,6,5,Time to Tell,2.7,1,0,0,0,16,16,0,on,none; high-confidence qua
 DED,2026-11-20,7,9,Seeking Aces,1.0,1,0,0,0,30,30,0,on,none; high-confidence qualifier
 DED,2026-11-20,8,3,Jewlz,1.7,2,0,0,0,22,22,0,on,none; high-confidence qualifier. Winner #6 Lady Orient was a SAR shipper with her last race missing (no-data track)
 DED,2026-11-20,9,3,Miss Landlock,1.4,2,0,0,0,16,16,0,on,none
+DED,2026-11-21,1,5,Perfect Saint,2.1,5,0,0,1,50,196,0,on,"stale last race: DEL 2026-10-02 (track not in corpus); DB last race EVD 2026-05-09 (1 DB start). Winner #10 Guidon was a first-time starter (model 8th, cov 53%)"
+DED,2026-11-21,2,4,Sunday Breeze,2.2,2,0,0,0,23,23,0,on,none
+DED,2026-11-21,3,6,Jamesy's Empire,4.6,2,0,0,0,28,28,0,on,none; reranked #1 (base #1 #4 V Cut 7th)
+DED,2026-11-21,4,9,Redriver Storm,2.3,2,0,0,0,23,23,0,on,none; reranked #1 (base #1 #5 Annie's Allie won)
+DED,2026-11-21,5,3,Ole Mister,3.7,1,0,0,0,75,75,0,on,none; reranked #1 (base #1 #2 That's Apriority 4th)
+DED,2026-11-21,6,1,Miss River Rat,0.4,1,0,0,0,15,15,0,on,none; high-confidence qualifier
+DED,2026-11-21,7,9,Simplexity,2.2,1,0,0,0,52,52,0,on,"post-scratch #1 (full-field #1 #11 Uxmal scratched, also-eligible); base #1 too"
+DED,2026-11-21,8,4,He's Just Lucky,1.4,2,0,0,0,82,82,0,on,none; high-confidence qualifier and consensus #1. Hopped at the start
+DED,2026-11-21,9,3,One Sure Hit,2.3,4,0,0,0,23,23,0,on,none; high-confidence qualifier (+9.8 from the reranker)
