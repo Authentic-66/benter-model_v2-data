@@ -297,13 +297,14 @@ all 703 earlier rows unchanged (`886a0ff`).
 |---|---|---|---|
 | POD | R4 #5 Annie's Allie (ML 4/1) | – | **WON** at 0.9-1 (fav), $3.80 |
 | EP4 R2–R5 | 3,4,7 / 2,3,6 / 2,5,9 / 2,3 (54 × $0.50) | $27 | lost in R3 (#8 Flotation Station, 6.0-1); the R2, R4 and R5 legs were right |
-| LP4 R6–R9 | 1,5 / 1,5,9 / 2,4 / 2,6,10 (36 × $0.50) | $18 | **HIT** 1-9-2-10: **$30.65** |
+| LP4 R6–R9 | 1,5 / 1,5,9 / 2,4 / 2,6,10 (36 × $0.50) | $18 | **HIT twice**: 1-9-2-10 and 5-9-2-10, $30.65 each = **$61.30** |
 
-$45 on the two Pick 4s, **$30.65 back** as reported. **Check for Doug:** the
-chart's R6 leg is `1/5`. His #5 Beulah K was scratched and took the post-time
-favourite, #1, who won. So his 5-9-2-10 combination is a second winner: **$61.30
-back if TwinSpires pays both**. It is logged as $30.65 until Doug confirms.
-Also, the R2 leg's scratched #7 took the favourite #3 (on the ticket; won).
+$45 on the two Pick 4s, **$61.30 back** (+36.2%). The LP4 paid **two
+combinations**: his R6 #5 Beulah K was scratched, and the track substitutes the
+post-time favourite for a scratched horse in multi-race bets. So #5 became #1
+Miss River Rat, who won (the chart's R6 leg is `1/5`). Both 1-9-2-10 and
+5-9-2-10 won (confirmed by Doug, 11/21). In the EP4, the R2 leg's scratched
+#7 likewise took the favourite #3 (on the ticket; won).
 
 ### Doug's bets (`tracking/doug_bets.csv`)
 
@@ -380,10 +381,10 @@ Meet tally after 11/21 (`watch_people_tally.csv`; logged record runs only):
 
 ## Things that look off
 
-1. **Don's LP4 may have paid double.** The R6 leg `1/5` makes his scratched
-   #5 count as the winning favourite, so 5-9-2-10 is a second winning
-   combination ($61.30 if both pay). It is logged as $30.65, as Doug
-   reported; Doug to confirm.
+1. **Don's LP4 paid two combinations, $61.30** (confirmed by Doug: the track
+   substitutes the post-time favourite for a scratched horse in multi-race
+   bets). The ticket replay and `bet_type_hits.py` now grade Pick 3/4/5 tickets
+   the same way (see `DED_ticket_replay.md`).
 2. **Fourteen scratches, including four model top-two horses**: R4 #1 Ry Ry,
    R5 #11 Louisiana Native, R8 #5 Double Salty, and the reranked R7 #1 Uxmal
    (an also-eligible). The reranker's R7 change could not be judged.
