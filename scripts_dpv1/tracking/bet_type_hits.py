@@ -4,8 +4,12 @@ Usage: python scripts_dpv1/tracking/bet_type_hits.py [out.md]
 
 Sources: the model (latest logged run per race, re-ranked by P(ITM) among the
 horses that ran), Doug (doug_picks.csv) and Don (don_picks.csv; his alt fills a
-scratched slot, as in ticket_replay.py). Scratched horses drop out and the rest
-move up. Every DED card with a loaded chart and a logged model run counts.
+scratched slot, as in ticket_replay.py). For win/place/show and the boxes,
+scratched horses drop out and the rest move up. Pick 3/4/5 follow the track's
+scratch rule instead (Doug, 2026-11-21): each leg uses the list as made, before
+scratches (no alt, no move-up), and a scratched pick runs as the post-time
+favourite (the chart's *); two picks on the same horse are two combinations.
+Every DED card with a loaded chart and a logged model run counts.
 
 Excluded (not pre-post picks): the model's 10/14 R1-R4 (logged after post,
 PHASE_6E_LOGGING), Don's 11/04 R1 (arrived after R1 ran), Doug's MISSING,
@@ -37,13 +41,22 @@ CARDS = sorted(d for d in {r["race_date"] for r in PRED} if db.execute(
     f"select count(*) {J} where t.code='DED' and rd.race_date=? and e.official_finish_pos=1", (d,)).fetchone()[0])
 EXCLUDE = {"Model": {("2026-10-14", n) for n in (1, 2, 3, 4)}, "Don": {("2026-11-04", 1)}, "Doug": set()}
 
-runners = defaultdict(list); pay = {}
+runners = defaultdict(list); pay = {}; favs = defaultdict(list)
 q = ",".join("?" * len(CARDS))
-for d, rn, pgm, wp, pp, sp, nb in db.execute(f"""select rd.race_date, r.race_num, e.program_num, e.win_payout,
-        e.place_payout, e.show_payout, e.non_betting {J} where t.code='DED' and rd.race_date in ({q})""", CARDS):
+for d, rn, pgm, wp, pp, sp, nb, isf in db.execute(f"""select rd.race_date, r.race_num, e.program_num, e.win_payout,
+        e.place_payout, e.show_payout, e.non_betting, e.is_favorite {J} where t.code='DED' and rd.race_date in ({q})""", CARDS):
     if nb:
         continue
     runners[(d, rn)].append(str(pgm)); pay[(d, rn, str(pgm))] = (wp or 0.0, pp or 0.0, sp or 0.0)
+    if isf:
+        favs[(d, rn)].append(str(pgm))
+FAV = {k: (v[0] if len(v) == 1 else None) for k, v in favs.items()}
+BADFAV = sorted(k for k in runners if FAV.get(k) is None)   # reported; a Pick leg there is not substituted
+
+def pick_leg(k, picks):
+    """Track rule for multi-race bets: a scratched pick runs as the post-time favourite."""
+    ran = set(runners.get(k, [])); f = FAV.get(k)
+    return [p if p in ran else f for p in picks if p in ran or f]
 pools = defaultdict(list)
 for d, rn, w, nums, qual, po in db.execute(f"""select rd.race_date, r.race_num, x.wager_name, x.winning_numbers,
         x.qualifier, x.payoff from exotic_payouts x join races r on r.id=x.race_id join race_days rd on rd.id=r.race_day_id
@@ -63,10 +76,15 @@ def model():
             best[k] = (r["generated_at"], {})
         if r["generated_at"] == best[k][0]:
             best[k][1][r["pgm"]] = r["p_itm"]
+    for k, (_, ps) in best.items():
+        if runners.get(k):
+            RAW["Model"][k] = sorted(ps, key=lambda p: -ps[p])   # full field as logged (Pick tickets)
     return {k: sorted([p for p in runners[k] if p in ps], key=lambda p: -ps[p])
             for k, (_, ps) in best.items() if runners.get(k)}
 
-def from_csv(name, use_alt):
+RAW = {"Model": {}, "Doug": {}, "Don": {}}   # lists as made, before scratches (Pick tickets)
+
+def from_csv(name, use_alt, src):
     out = {}
     for r in csv.DictReader(open(ROOT / f"scripts_dpv1/tracking/{name}.csv", encoding="utf-8")):
         if r["track"] != "DED" or r["race_date"] not in CARDS or (r.get("pass_flag") or "").strip() == "1":
@@ -75,6 +93,7 @@ def from_csv(name, use_alt):
         picks = [r[f"pick{i}"].strip() for i in range(1, 5) if r[f"pick{i}"].strip()]
         if not picks or not runners.get(k):
             continue
+        RAW[src][k] = picks
         ran = set(runners[k]); keep = [p for p in picks if p in ran]
         alt = (r.get("alt") or "").strip()
         if use_alt and alt in ran and alt not in keep and len(keep) < len(picks):
@@ -82,10 +101,10 @@ def from_csv(name, use_alt):
         out[k] = keep
     return out
 
-SRC = {"Model": model(), "Doug": from_csv("doug_picks", False), "Don": from_csv("don_picks", True)}
+SRC = {"Model": model(), "Doug": from_csv("doug_picks", False, "Doug"), "Don": from_csv("don_picks", True, "Don")}
 for s, ex in EXCLUDE.items():
     for k in ex:
-        SRC[s].pop(k, None)
+        SRC[s].pop(k, None); RAW[s].pop(k, None)
 
 # ---- grading
 def ordered(k, w, combos):
@@ -120,7 +139,7 @@ BETS = [("Win ($2)", "s", 0), ("Place ($2)", "s", 1), ("Show ($2)", "s", 2),
         ("Extra: exacta box top 3 ($1, 6 combos)", "x", ("Exacta", 3, 1.0, 2)),
         ("Extra: trifecta box top 4 ($0.50, 24 combos)", "x", ("Trifecta", 4, 0.5, 3))]
 
-def tally(P, races, seqs):
+def tally(P, races, seqs, R):
     """races: race keys to grade; seqs: (date, last, n) Pick sequences to grade."""
     acc = {b[0]: [0, 0, 0.0, 0.0, 0] for b in BETS}   # opps, hits, cost, return, consolations
     for name, kind, arg in BETS:
@@ -144,7 +163,7 @@ def tally(P, races, seqs):
             for d, last, nn in seqs:
                 if nn != n:
                     continue
-                legs = [P[(d, r)][:width] for r in range(last - n + 1, last + 1)]
+                legs = [pick_leg((d, r), R[(d, r)][:width]) for r in range(last - n + 1, last + 1)]
                 ret, full, cons = pick_grade(d, last, n, legs)
                 nc = 1
                 for l in legs: nc *= len(l)
@@ -166,10 +185,12 @@ def table(acc):
         L.append(f"| {name} | {h} / {o} | {h / o:.0%} | ${c:,.2f} | ${r:,.2f}{note} | {(r - c) / c:+.0%} |")
     return "\n".join(L)
 
-res = {s: tally(P, sorted(P), seqs_for([P])) for s, P in SRC.items()}
+res = {s: tally(P, sorted(P), seqs_for([RAW[s]]), RAW[s]) for s, P in SRC.items()}
 common = sorted(set.intersection(*[set(P) for P in SRC.values()]))
-cseq = seqs_for(list(SRC.values()))
-cres = {s: tally(P, common, cseq) for s, P in SRC.items()}
+cseq = seqs_for(list(RAW.values()))
+cres = {s: tally(P, common, cseq, RAW[s]) for s, P in SRC.items()}
+if BADFAV:
+    print("races without exactly one chart favourite (Pick legs not substituted):", BADFAV)
 
 # ---- report
 days = {s: sorted({k[0] for k in P}) for s, P in SRC.items()}
@@ -184,18 +205,21 @@ if OUT.exists():
         o += [prev[prev.index("## Summary"):prev.index("## Rules")].rstrip(), ""]
 o += ["## Rules", "",
      "- **Picks:** model = post-scratch top four by P(ITM) from the latest logged run per race; Doug = `doug_picks.csv`; "
-     "Don = `don_picks.csv` (his alt fills a scratched slot, as in `ticket_replay.py`). Scratched horses drop out and the rest move up.",
+     "Don = `don_picks.csv` (his alt fills a scratched slot, as in `ticket_replay.py`). For win/place/show and the boxes, scratched horses drop out and the rest move up.",
      "- **Excluded:** the model's 10/14 R1-R4 (logged after post), Don's 11/04 R1 (arrived after R1 ran), "
      "Doug's MISSING nights, PASS races (10/23 R3, R5) and the reference-only 11/19 R1. Don's 11/13 picks count, as logged.",
      "- **Payouts:** chart figures. Win/place/show at $2; exacta $1, trifecta $0.50, superfecta $0.10, Picks $0.50. "
      "A dead heat pays both horses (and either finish order in the exotics). A DNF stays in the list and cannot hit.",
      "- **Pick 3/4/5:** only the sequences the chart lists. A sequence counts for a source only when it has picks in every leg. "
+     "**Scratches follow the track's rule** (Doug, 2026-11-21): each leg uses the top one or two as made, before scratches "
+     "(no alt, no move-up), and a scratched pick runs as the post-time favourite (the chart's `*`). "
+     "Two picks on the same horse are two combinations, and both pay. "
      "A hit means all legs right; consolation payouts (e.g. 4 of 5) are added to the return and shown in brackets. "
      "The 11/18 Pick pools that included the cancelled R6 drop out (no picks for that leg).",
      "- **Win/place/show** use the top pick. Boxes use the top 2/3/4; a source with fewer horses left after scratches skips that box.",
      ""]
 for s in SRC:
-    o += [f"## {s}", "", f"{len(SRC[s])} races on {len(days[s])} cards; {len(seqs_for([SRC[s]]))} Pick sequences.", "", table(res[s]), ""]
+    o += [f"## {s}", "", f"{len(SRC[s])} races on {len(days[s])} cards; {len(seqs_for([RAW[s]]))} Pick sequences.", "", table(res[s]), ""]
 o += ["## Head to head: races all three picked", "",
       f"{len(common)} races on {len(sorted({k[0] for k in common}))} cards, and {len(cseq)} Pick sequences where all three had every leg.", ""]
 H = ["| Bet | " + " | ".join(f"{s} hits/opps" for s in SRC) + " | " + " | ".join(f"{s} ROI" for s in SRC) + " |",
