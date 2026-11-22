@@ -1,0 +1,5726 @@
+{
+"rows": [
+{
+"card": "ded1118y.pdf",
+"race": 1,
+"pgm": "1",
+"horse": "Wild Bert",
+"last_trk": "DED",
+"last_date": "2026-11-06"
+},
+{
+"card": "ded1118y.pdf",
+"race": 1,
+"pgm": "2",
+"horse": "Castille",
+"last_trk": "LAD",
+"last_date": "2026-09-30"
+},
+{
+"card": "ded1118y.pdf",
+"race": 1,
+"pgm": "3",
+"horse": "Truvy's Bandit",
+"last_trk": "EVD",
+"last_date": "2026-07-31"
+},
+{
+"card": "ded1118y.pdf",
+"race": 1,
+"pgm": "4",
+"horse": "Scooteria",
+"last_trk": "LAD",
+"last_date": "2026-08-24"
+},
+{
+"card": "ded1118y.pdf",
+"race": 1,
+"pgm": "5",
+"horse": "Sand Street",
+"last_trk": "EVD",
+"last_date": "2026-07-24"
+},
+{
+"card": "ded1118y.pdf",
+"race": 1,
+"pgm": "6",
+"horse": "Born Flawless",
+"last_trk": "OP",
+"last_date": "2026-02-26"
+},
+{
+"card": "ded1118y.pdf",
+"race": 1,
+"pgm": "7",
+"horse": "Alterana",
+"last_trk": "DED",
+"last_date": "2026-10-22"
+},
+{
+"card": "ded1118y.pdf",
+"race": 1,
+"pgm": "8",
+"horse": "Adieu Aces",
+"last_trk": "DED",
+"last_date": "2025-10-24"
+},
+{
+"card": "ded1118y.pdf",
+"race": 1,
+"pgm": "9",
+"horse": "Rocketeightyeight",
+"last_trk": "DED",
+"last_date": "2026-10-14"
+},
+{
+"card": "ded1118y.pdf",
+"race": 2,
+"pgm": "1",
+"horse": "Emily's Boy",
+"last_trk": "DED",
+"last_date": "2026-10-21"
+},
+{
+"card": "ded1118y.pdf",
+"race": 2,
+"pgm": "2",
+"horse": "Unlawful",
+"last_trk": "DED",
+"last_date": "2026-10-16"
+},
+{
+"card": "ded1118y.pdf",
+"race": 2,
+"pgm": "3",
+"horse": "Rexinator",
+"last_trk": "EVD",
+"last_date": "2026-04-03"
+},
+{
+"card": "ded1118y.pdf",
+"race": 2,
+"pgm": "4",
+"horse": "Tincan Cat",
+"last_trk": "DED",
+"last_date": "2026-10-21"
+},
+{
+"card": "ded1118y.pdf",
+"race": 2,
+"pgm": "5",
+"horse": "Prince Perfecta",
+"last_trk": "DED",
+"last_date": "2026-10-21"
+},
+{
+"card": "ded1118y.pdf",
+"race": 2,
+"pgm": "6",
+"horse": "Top Notch Protocol",
+"last_trk": "DED",
+"last_date": "2026-10-21"
+},
+{
+"card": "ded1118y.pdf",
+"race": 2,
+"pgm": "7",
+"horse": "Toms Lucky Mo",
+"last_trk": "DED",
+"last_date": "2026-10-21"
+},
+{
+"card": "ded1118y.pdf",
+"race": 2,
+"pgm": "8",
+"horse": "Witchology",
+"last_trk": "EVD",
+"last_date": "2026-09-04"
+},
+{
+"card": "ded1118y.pdf",
+"race": 2,
+"pgm": "9",
+"horse": "Senor Smoke",
+"last_trk": "DED",
+"last_date": "2026-10-21"
+},
+{
+"card": "ded1118y.pdf",
+"race": 2,
+"pgm": "10",
+"horse": "Moon Trip",
+"last_trk": "EVD",
+"last_date": "2026-08-08"
+},
+{
+"card": "ded1118y.pdf",
+"race": 2,
+"pgm": "11",
+"horse": "Seeking Aces",
+"last_trk": "DED",
+"last_date": "2026-10-21"
+},
+{
+"card": "ded1118y.pdf",
+"race": 2,
+"pgm": "12",
+"horse": "Taurean",
+"last_trk": "DED",
+"last_date": "2026-10-22"
+},
+{
+"card": "ded1118y.pdf",
+"race": 3,
+"pgm": "1",
+"horse": "G's Soxy",
+"last_trk": "DED",
+"last_date": "2026-10-16"
+},
+{
+"card": "ded1118y.pdf",
+"race": 3,
+"pgm": "2",
+"horse": "Fast Money Diva",
+"last_trk": null,
+"note": "first-time starter"
+},
+{
+"card": "ded1118y.pdf",
+"race": 3,
+"pgm": "3",
+"horse": "Aloha Angel",
+"last_trk": "DED",
+"last_date": "2026-11-07"
+},
+{
+"card": "ded1118y.pdf",
+"race": 3,
+"pgm": "4",
+"horse": "Sarahsrunningbayou",
+"last_trk": null,
+"note": "first-time starter"
+},
+{
+"card": "ded1118y.pdf",
+"race": 3,
+"pgm": "5",
+"horse": "Gaming Girl",
+"last_trk": null,
+"note": "first-time starter"
+},
+{
+"card": "ded1118y.pdf",
+"race": 3,
+"pgm": "6",
+"horse": "Free Deal",
+"last_trk": "DED",
+"last_date": "2026-10-21"
+},
+{
+"card": "ded1118y.pdf",
+"race": 3,
+"pgm": "7",
+"horse": "Powerful Rose",
+"last_trk": "DED",
+"last_date": "2026-11-07"
+},
+{
+"card": "ded1118y.pdf",
+"race": 3,
+"pgm": "8",
+"horse": "Something Wild",
+"last_trk": null,
+"note": "first-time starter"
+},
+{
+"card": "ded1118y.pdf",
+"race": 3,
+"pgm": "9",
+"horse": "Mac Betsy",
+"last_trk": null,
+"note": "first-time starter"
+},
+{
+"card": "ded1118y.pdf",
+"race": 3,
+"pgm": "10",
+"horse": "Secret Hint",
+"last_trk": "DED",
+"last_date": "2026-10-22"
+},
+{
+"card": "ded1118y.pdf",
+"race": 4,
+"pgm": "1",
+"horse": "Little Z",
+"last_trk": "DED",
+"last_date": "2026-10-23"
+},
+{
+"card": "ded1118y.pdf",
+"race": 4,
+"pgm": "2",
+"horse": "Blessed Assurance",
+"last_trk": "DED",
+"last_date": "2026-10-24"
+},
+{
+"card": "ded1118y.pdf",
+"race": 4,
+"pgm": "3",
+"horse": "Tarkington Girl",
+"last_trk": "DED",
+"last_date": "2026-10-28"
+},
+{
+"card": "ded1118y.pdf",
+"race": 4,
+"pgm": "4",
+"horse": "Tiffany's Ferrari",
+"last_trk": "DED",
+"last_date": "2026-10-24"
+},
+{
+"card": "ded1118y.pdf",
+"race": 4,
+"pgm": "5",
+"horse": "Radiant Rebel",
+"last_trk": "DED",
+"last_date": "2026-10-10"
+},
+{
+"card": "ded1118y.pdf",
+"race": 4,
+"pgm": "6",
+"horse": "Roberts Revenge",
+"last_trk": "DED",
+"last_date": "2026-10-23"
+},
+{
+"card": "ded1118y.pdf",
+"race": 4,
+"pgm": "7",
+"horse": "Lassie Bee",
+"last_trk": "DED",
+"last_date": "2026-10-23"
+},
+{
+"card": "ded1118y.pdf",
+"race": 4,
+"pgm": "8",
+"horse": "Plum Wine",
+"last_trk": "DED",
+"last_date": "2026-10-23"
+},
+{
+"card": "ded1118y.pdf",
+"race": 4,
+"pgm": "9",
+"horse": "Taken It",
+"last_trk": "DED",
+"last_date": "2026-10-23"
+},
+{
+"card": "ded1118y.pdf",
+"race": 4,
+"pgm": "10",
+"horse": "Easy Bet",
+"last_trk": "DED",
+"last_date": "2026-10-24"
+},
+{
+"card": "ded1118y.pdf",
+"race": 4,
+"pgm": "11",
+"horse": "Molto Vino",
+"last_trk": "EVD",
+"last_date": "2026-09-04"
+},
+{
+"card": "ded1118y.pdf",
+"race": 4,
+"pgm": "12",
+"horse": "Agami",
+"last_trk": "EVD",
+"last_date": "2026-08-13"
+},
+{
+"card": "ded1118y.pdf",
+"race": 5,
+"pgm": "1",
+"horse": "Flirti Birdi",
+"last_trk": "DED",
+"last_date": "2026-10-23"
+},
+{
+"card": "ded1118y.pdf",
+"race": 5,
+"pgm": "2",
+"horse": "Zarlana",
+"last_trk": "DED",
+"last_date": "2026-11-05"
+},
+{
+"card": "ded1118y.pdf",
+"race": 5,
+"pgm": "3",
+"horse": "Shinovar",
+"last_trk": "DED",
+"last_date": "2026-10-23"
+},
+{
+"card": "ded1118y.pdf",
+"race": 5,
+"pgm": "4",
+"horse": "Steal Tiz One",
+"last_trk": "DED",
+"last_date": "2026-10-17"
+},
+{
+"card": "ded1118y.pdf",
+"race": 5,
+"pgm": "5",
+"horse": "Nectar of the Gods",
+"last_trk": "ELP",
+"last_date": "2026-07-06"
+},
+{
+"card": "ded1118y.pdf",
+"race": 5,
+"pgm": "6",
+"horse": "Kisses for Cooper",
+"last_trk": "EVD",
+"last_date": "2026-08-29"
+},
+{
+"card": "ded1118y.pdf",
+"race": 5,
+"pgm": "7",
+"horse": "Comedy Hall",
+"last_trk": "DED",
+"last_date": "2026-10-17"
+},
+{
+"card": "ded1118y.pdf",
+"race": 6,
+"pgm": "1",
+"horse": "Fern Spirit",
+"last_trk": "DED",
+"last_date": "2026-10-14"
+},
+{
+"card": "ded1118y.pdf",
+"race": 6,
+"pgm": "2",
+"horse": "Nicely Unified",
+"last_trk": "DED",
+"last_date": "2026-10-28"
+},
+{
+"card": "ded1118y.pdf",
+"race": 6,
+"pgm": "3",
+"horse": "Mo Diva",
+"last_trk": "DED",
+"last_date": "2026-10-14"
+},
+{
+"card": "ded1118y.pdf",
+"race": 6,
+"pgm": "4",
+"horse": "Perfect Deal",
+"last_trk": "DED",
+"last_date": "2026-10-22"
+},
+{
+"card": "ded1118y.pdf",
+"race": 6,
+"pgm": "5",
+"horse": "Eskenforave and Ak",
+"last_trk": "DED",
+"last_date": "2026-11-05"
+},
+{
+"card": "ded1118y.pdf",
+"race": 6,
+"pgm": "6",
+"horse": "Perfect Delight",
+"last_trk": "DED",
+"last_date": "2026-10-31"
+},
+{
+"card": "ded1118y.pdf",
+"race": 6,
+"pgm": "7",
+"horse": "Queen Berkeley",
+"last_trk": "DED",
+"last_date": "2026-10-14"
+},
+{
+"card": "ded1118y.pdf",
+"race": 6,
+"pgm": "8",
+"horse": "My Idea",
+"last_trk": "DED",
+"last_date": "2026-10-14"
+},
+{
+"card": "ded1118y.pdf",
+"race": 7,
+"pgm": "1",
+"horse": "Tater Time",
+"last_trk": null,
+"note": "first-time starter"
+},
+{
+"card": "ded1118y.pdf",
+"race": 7,
+"pgm": "2",
+"horse": "Rhone Valley",
+"last_trk": "DED",
+"last_date": "2026-10-31"
+},
+{
+"card": "ded1118y.pdf",
+"race": 7,
+"pgm": "3",
+"horse": "Lowkeylegend",
+"last_trk": "DED",
+"last_date": "2026-10-24"
+},
+{
+"card": "ded1118y.pdf",
+"race": 7,
+"pgm": "4",
+"horse": "Riscatto",
+"last_trk": null,
+"note": "first-time starter"
+},
+{
+"card": "ded1118y.pdf",
+"race": 7,
+"pgm": "5",
+"horse": "Spodie Odie",
+"last_trk": "DED",
+"last_date": "2026-10-09"
+},
+{
+"card": "ded1118y.pdf",
+"race": 7,
+"pgm": "6",
+"horse": "Kai Aloha",
+"last_trk": null,
+"note": "first-time starter"
+},
+{
+"card": "ded1118y.pdf",
+"race": 7,
+"pgm": "7",
+"horse": "Loving Creed",
+"last_trk": "LAD",
+"last_date": "2026-09-28"
+},
+{
+"card": "ded1118y.pdf",
+"race": 7,
+"pgm": "8",
+"horse": "Mindful Keeper",
+"last_trk": "CD",
+"last_date": "2026-04-25"
+},
+{
+"card": "ded1118y.pdf",
+"race": 8,
+"pgm": "1",
+"horse": "Taste of Freedom",
+"last_trk": "DED",
+"last_date": "2026-10-23"
+},
+{
+"card": "ded1118y.pdf",
+"race": 8,
+"pgm": "2",
+"horse": "Dagwoods Legacy",
+"last_trk": "DED",
+"last_date": "2026-10-09"
+},
+{
+"card": "ded1118y.pdf",
+"race": 8,
+"pgm": "3",
+"horse": "Caroom's Croupier",
+"last_trk": "DED",
+"last_date": "2026-10-09"
+},
+{
+"card": "ded1118y.pdf",
+"race": 8,
+"pgm": "4",
+"horse": "Armaleese",
+"last_trk": "DED",
+"last_date": "2026-10-09"
+},
+{
+"card": "ded1118y.pdf",
+"race": 8,
+"pgm": "5",
+"horse": "Echo Juliet",
+"last_trk": "DED",
+"last_date": "2026-10-09"
+},
+{
+"card": "ded1118y.pdf",
+"race": 8,
+"pgm": "6",
+"horse": "Hit Song",
+"last_trk": "DED",
+"last_date": "2026-10-09"
+},
+{
+"card": "ded1118y.pdf",
+"race": 8,
+"pgm": "7",
+"horse": "The Long Embrace",
+"last_trk": "EVD",
+"last_date": "2026-08-21"
+},
+{
+"card": "ded1118y.pdf",
+"race": 8,
+"pgm": "8",
+"horse": "Sister Speaker",
+"last_trk": "DED",
+"last_date": "2026-10-17"
+},
+{
+"card": "ded1118y.pdf",
+"race": 8,
+"pgm": "9",
+"horse": "Above the World",
+"last_trk": "EVD",
+"last_date": "2026-08-31"
+},
+{
+"card": "ded1118y.pdf",
+"race": 8,
+"pgm": "10",
+"horse": "Irish Punch",
+"last_trk": "LS",
+"last_date": "2026-06-21"
+},
+{
+"card": "ded1118y.pdf",
+"race": 8,
+"pgm": "11",
+"horse": "Opaque",
+"last_trk": "EVD",
+"last_date": "2026-08-20"
+},
+{
+"card": "ded1119y.pdf",
+"race": 1,
+"pgm": "1",
+"horse": "Toomush",
+"last_trk": "DED",
+"last_date": "2026-10-22"
+},
+{
+"card": "ded1119y.pdf",
+"race": 1,
+"pgm": "2",
+"horse": "Ancho",
+"last_trk": "DED",
+"last_date": "2026-11-05"
+},
+{
+"card": "ded1119y.pdf",
+"race": 1,
+"pgm": "3",
+"horse": "Lucky Bead Lady",
+"last_trk": "LAD",
+"last_date": "2026-09-15"
+},
+{
+"card": "ded1119y.pdf",
+"race": 1,
+"pgm": "4",
+"horse": "Call Fern",
+"last_trk": "DED",
+"last_date": "2026-11-05"
+},
+{
+"card": "ded1119y.pdf",
+"race": 1,
+"pgm": "5",
+"horse": "Mo Pumpkin",
+"last_trk": "DED",
+"last_date": "2026-10-22"
+},
+{
+"card": "ded1119y.pdf",
+"race": 1,
+"pgm": "6",
+"horse": "Awree",
+"last_trk": "DED",
+"last_date": "2026-10-22"
+},
+{
+"card": "ded1119y.pdf",
+"race": 1,
+"pgm": "7",
+"horse": "Day Storm",
+"last_trk": "DED",
+"last_date": "2026-10-22"
+},
+{
+"card": "ded1119y.pdf",
+"race": 1,
+"pgm": "8",
+"horse": "All Star Tout",
+"last_trk": "DED",
+"last_date": "2026-10-22"
+},
+{
+"card": "ded1119y.pdf",
+"race": 2,
+"pgm": "1",
+"horse": "Don'tstopthaspirit",
+"last_trk": "DED",
+"last_date": "2026-10-30"
+},
+{
+"card": "ded1119y.pdf",
+"race": 2,
+"pgm": "2",
+"horse": "Donegal Light",
+"last_trk": "EVD",
+"last_date": "2026-08-14"
+},
+{
+"card": "ded1119y.pdf",
+"race": 2,
+"pgm": "3",
+"horse": "Polar Wolf",
+"last_trk": "DED",
+"last_date": "2026-10-24"
+},
+{
+"card": "ded1119y.pdf",
+"race": 2,
+"pgm": "4",
+"horse": "Liamster",
+"last_trk": "AQU",
+"last_date": "2026-02-12"
+},
+{
+"card": "ded1119y.pdf",
+"race": 2,
+"pgm": "5",
+"horse": "Yalla Vamos",
+"last_trk": "DED",
+"last_date": "2026-10-29"
+},
+{
+"card": "ded1119y.pdf",
+"race": 2,
+"pgm": "6",
+"horse": "Miracle Mula",
+"last_trk": "DED",
+"last_date": "2026-10-28"
+},
+{
+"card": "ded1119y.pdf",
+"race": 2,
+"pgm": "7",
+"horse": "Army Wildcatter",
+"last_trk": "ELP",
+"last_date": "2026-07-05"
+},
+{
+"card": "ded1119y.pdf",
+"race": 2,
+"pgm": "8",
+"horse": "Duke de Vere",
+"last_trk": "EVD",
+"last_date": "2026-08-31"
+},
+{
+"card": "ded1119y.pdf",
+"race": 2,
+"pgm": "9",
+"horse": "Range Goat",
+"last_trk": "EVD",
+"last_date": "2026-05-09"
+},
+{
+"card": "ded1119y.pdf",
+"race": 2,
+"pgm": "10",
+"horse": "Unbridled's Heir",
+"last_trk": "DED",
+"last_date": "2026-10-10"
+},
+{
+"card": "ded1119y.pdf",
+"race": 3,
+"pgm": "1",
+"horse": "Uncle Eugene",
+"last_trk": "DED",
+"last_date": "2026-11-04"
+},
+{
+"card": "ded1119y.pdf",
+"race": 3,
+"pgm": "2",
+"horse": "Skyrocketinflight",
+"last_trk": "LAD",
+"last_date": "2026-07-21"
+},
+{
+"card": "ded1119y.pdf",
+"race": 3,
+"pgm": "3",
+"horse": "Debriseason",
+"last_trk": "EVD",
+"last_date": "2026-06-20"
+},
+{
+"card": "ded1119y.pdf",
+"race": 3,
+"pgm": "4",
+"horse": "Our Shining Star",
+"last_trk": "EVD",
+"last_date": "2025-07-10"
+},
+{
+"card": "ded1119y.pdf",
+"race": 3,
+"pgm": "5",
+"horse": "Ready to Ride",
+"last_trk": "DED",
+"last_date": "2026-10-28"
+},
+{
+"card": "ded1119y.pdf",
+"race": 3,
+"pgm": "6",
+"horse": "Truvy's T Rex",
+"last_trk": "DED",
+"last_date": "2026-10-30"
+},
+{
+"card": "ded1119y.pdf",
+"race": 3,
+"pgm": "7",
+"horse": "Minimus Maximus",
+"last_trk": "DED",
+"last_date": "2026-10-30"
+},
+{
+"card": "ded1119y.pdf",
+"race": 3,
+"pgm": "8",
+"horse": "Petty Officer",
+"last_trk": "DED",
+"last_date": "2026-10-28"
+},
+{
+"card": "ded1119y.pdf",
+"race": 3,
+"pgm": "9",
+"horse": "Countryspiritrisin",
+"last_trk": "DED",
+"last_date": "2026-10-22"
+},
+{
+"card": "ded1119y.pdf",
+"race": 4,
+"pgm": "1",
+"horse": "Northernreflection",
+"last_trk": "DED",
+"last_date": "2026-10-29"
+},
+{
+"card": "ded1119y.pdf",
+"race": 4,
+"pgm": "2",
+"horse": "Donegal Freedom",
+"last_trk": "DED",
+"last_date": "2026-10-28"
+},
+{
+"card": "ded1119y.pdf",
+"race": 4,
+"pgm": "3",
+"horse": "Huey Duey",
+"last_trk": "DED",
+"last_date": "2026-10-30"
+},
+{
+"card": "ded1119y.pdf",
+"race": 4,
+"pgm": "4",
+"horse": "Last Attack",
+"last_trk": "DED",
+"last_date": "2026-11-04"
+},
+{
+"card": "ded1119y.pdf",
+"race": 4,
+"pgm": "5",
+"horse": "Vodka Martini",
+"last_trk": "DED",
+"last_date": "2026-11-04"
+},
+{
+"card": "ded1119y.pdf",
+"race": 4,
+"pgm": "6",
+"horse": "Chupapi Munyayo",
+"last_trk": "DED",
+"last_date": "2026-10-23"
+},
+{
+"card": "ded1119y.pdf",
+"race": 4,
+"pgm": "7",
+"horse": "Highstakes Hustler",
+"last_trk": "DED",
+"last_date": "2026-10-29"
+},
+{
+"card": "ded1119y.pdf",
+"race": 4,
+"pgm": "8",
+"horse": "Powerful",
+"last_trk": "EUR",
+"last_date": "2026-10-25"
+},
+{
+"card": "ded1119y.pdf",
+"race": 5,
+"pgm": "1",
+"horse": "Epic Stolen Kiss",
+"last_trk": "DED",
+"last_date": "2026-10-24"
+},
+{
+"card": "ded1119y.pdf",
+"race": 5,
+"pgm": "2",
+"horse": "Peppermint Stripe",
+"last_trk": "LAD",
+"last_date": "2026-09-23"
+},
+{
+"card": "ded1119y.pdf",
+"race": 5,
+"pgm": "3",
+"horse": "Pride of Heaven",
+"last_trk": null,
+"note": "first-time starter"
+},
+{
+"card": "ded1119y.pdf",
+"race": 5,
+"pgm": "4",
+"horse": "Eme's Party Gal",
+"last_trk": null,
+"note": "first-time starter"
+},
+{
+"card": "ded1119y.pdf",
+"race": 5,
+"pgm": "5",
+"horse": "Zarianzaeli",
+"last_trk": "DED",
+"last_date": "2026-10-24"
+},
+{
+"card": "ded1119y.pdf",
+"race": 5,
+"pgm": "6",
+"horse": "See a Lady",
+"last_trk": "DED",
+"last_date": "2026-10-21"
+},
+{
+"card": "ded1119y.pdf",
+"race": 5,
+"pgm": "7",
+"horse": "Global Warrior",
+"last_trk": null,
+"note": "first-time starter"
+},
+{
+"card": "ded1119y.pdf",
+"race": 5,
+"pgm": "8",
+"horse": "Autism Unique",
+"last_trk": "DED",
+"last_date": "2026-10-24"
+},
+{
+"card": "ded1119y.pdf",
+"race": 6,
+"pgm": "1",
+"horse": "Jabran",
+"last_trk": "DED",
+"last_date": "2026-11-06"
+},
+{
+"card": "ded1119y.pdf",
+"race": 6,
+"pgm": "2",
+"horse": "Mongolian Champ",
+"last_trk": "DED",
+"last_date": "2026-10-09"
+},
+{
+"card": "ded1119y.pdf",
+"race": 6,
+"pgm": "3",
+"horse": "Call My Banker",
+"last_trk": "DED",
+"last_date": "2026-11-06"
+},
+{
+"card": "ded1119y.pdf",
+"race": 6,
+"pgm": "4",
+"horse": "Max Is G Money",
+"last_trk": "DED",
+"last_date": "2026-10-30"
+},
+{
+"card": "ded1119y.pdf",
+"race": 6,
+"pgm": "5",
+"horse": "Field Study",
+"last_trk": "DED",
+"last_date": "2026-11-11"
+},
+{
+"card": "ded1119y.pdf",
+"race": 6,
+"pgm": "6",
+"horse": "Castle Island",
+"last_trk": "DED",
+"last_date": "2026-10-14"
+},
+{
+"card": "ded1119y.pdf",
+"race": 6,
+"pgm": "7",
+"horse": "Skip the Line",
+"last_trk": "DED",
+"last_date": "2026-10-14"
+},
+{
+"card": "ded1119y.pdf",
+"race": 6,
+"pgm": "8",
+"horse": "Special Moment",
+"last_trk": "DED",
+"last_date": "2026-11-06"
+},
+{
+"card": "ded1119y.pdf",
+"race": 7,
+"pgm": "1",
+"horse": "The Donegal Clan",
+"last_trk": "DED",
+"last_date": "2026-10-31"
+},
+{
+"card": "ded1119y.pdf",
+"race": 7,
+"pgm": "2",
+"horse": "Mr McGregor",
+"last_trk": "DED",
+"last_date": "2026-10-31"
+},
+{
+"card": "ded1119y.pdf",
+"race": 7,
+"pgm": "3",
+"horse": "Same Play",
+"last_trk": "DED",
+"last_date": "2026-10-17"
+},
+{
+"card": "ded1119y.pdf",
+"race": 7,
+"pgm": "4",
+"horse": "Ridgewood Runner",
+"last_trk": "RP",
+"last_date": "2026-09-27"
+},
+{
+"card": "ded1119y.pdf",
+"race": 7,
+"pgm": "5",
+"horse": "Sweet Fantasy",
+"last_trk": "DED",
+"last_date": "2026-10-17"
+},
+{
+"card": "ded1119y.pdf",
+"race": 7,
+"pgm": "6",
+"horse": "Perry County",
+"last_trk": "EVD",
+"last_date": "2026-08-15"
+},
+{
+"card": "ded1119y.pdf",
+"race": 7,
+"pgm": "7",
+"horse": "Otello",
+"last_trk": "KEE",
+"last_date": "2026-10-10"
+},
+{
+"card": "ded1119y.pdf",
+"race": 8,
+"pgm": "1",
+"horse": "Izzy's Baby Boy",
+"last_trk": "DED",
+"last_date": "2026-10-30"
+},
+{
+"card": "ded1119y.pdf",
+"race": 8,
+"pgm": "2",
+"horse": "My Chulupa",
+"last_trk": "DED",
+"last_date": "2026-10-24"
+},
+{
+"card": "ded1119y.pdf",
+"race": 8,
+"pgm": "3",
+"horse": "Courtman",
+"last_trk": "EVD",
+"last_date": "2026-07-31"
+},
+{
+"card": "ded1119y.pdf",
+"race": 8,
+"pgm": "4",
+"horse": "Bind Faith",
+"last_trk": "DED",
+"last_date": "2026-11-04"
+},
+{
+"card": "ded1119y.pdf",
+"race": 8,
+"pgm": "5",
+"horse": "Ampitup",
+"last_trk": "DED",
+"last_date": "2026-11-04"
+},
+{
+"card": "ded1119y.pdf",
+"race": 8,
+"pgm": "6",
+"horse": "Beach Blanket",
+"last_trk": "DED",
+"last_date": "2026-10-30"
+},
+{
+"card": "ded1119y.pdf",
+"race": 8,
+"pgm": "7",
+"horse": "Cajun Cyclone",
+"last_trk": "LAD",
+"last_date": "2026-09-09"
+},
+{
+"card": "ded1119y.pdf",
+"race": 8,
+"pgm": "8",
+"horse": "Aller Vite",
+"last_trk": "EVD",
+"last_date": "2026-05-30"
+},
+{
+"card": "ded1119y.pdf",
+"race": 8,
+"pgm": "9",
+"horse": "You Good",
+"last_trk": "DED",
+"last_date": "2026-10-29"
+},
+{
+"card": "ded1119y.pdf",
+"race": 8,
+"pgm": "10",
+"horse": "Fast Verdict",
+"last_trk": "DED",
+"last_date": "2026-10-30"
+},
+{
+"card": "ded1119y.pdf",
+"race": 8,
+"pgm": "11",
+"horse": "Deal Em Justice",
+"last_trk": "DED",
+"last_date": "2026-11-06"
+},
+{
+"card": "ded1120y.pdf",
+"race": 1,
+"pgm": "1",
+"horse": "Big Country Boy",
+"last_trk": "DED",
+"last_date": "2026-10-28"
+},
+{
+"card": "ded1120y.pdf",
+"race": 1,
+"pgm": "2",
+"horse": "Cause I'm Rollin",
+"last_trk": "DED",
+"last_date": "2026-10-22"
+},
+{
+"card": "ded1120y.pdf",
+"race": 1,
+"pgm": "3",
+"horse": "After Party",
+"last_trk": "DED",
+"last_date": "2026-10-16"
+},
+{
+"card": "ded1120y.pdf",
+"race": 1,
+"pgm": "4",
+"horse": "Vamos Ya",
+"last_trk": "DED",
+"last_date": "2026-10-10"
+},
+{
+"card": "ded1120y.pdf",
+"race": 1,
+"pgm": "5",
+"horse": "Moondoggie",
+"last_trk": "DED",
+"last_date": "2026-10-30"
+},
+{
+"card": "ded1120y.pdf",
+"race": 1,
+"pgm": "6",
+"horse": "Gone Elvis",
+"last_trk": "DED",
+"last_date": "2026-11-07"
+},
+{
+"card": "ded1120y.pdf",
+"race": 1,
+"pgm": "7",
+"horse": "Sherkhan",
+"last_trk": "DED",
+"last_date": "2026-10-15"
+},
+{
+"card": "ded1120y.pdf",
+"race": 1,
+"pgm": "8",
+"horse": "Adelyn's Rocking",
+"last_trk": "DED",
+"last_date": "2026-10-16"
+},
+{
+"card": "ded1120y.pdf",
+"race": 2,
+"pgm": "1",
+"horse": "My Sweet Angel",
+"last_trk": "LAD",
+"last_date": "2026-09-23"
+},
+{
+"card": "ded1120y.pdf",
+"race": 2,
+"pgm": "2",
+"horse": "Tough Love Torres",
+"last_trk": "EVD",
+"last_date": "2026-06-18"
+},
+{
+"card": "ded1120y.pdf",
+"race": 2,
+"pgm": "3",
+"horse": "True Chief",
+"last_trk": "DED",
+"last_date": "2026-10-24"
+},
+{
+"card": "ded1120y.pdf",
+"race": 2,
+"pgm": "4",
+"horse": "Railey Jean",
+"last_trk": "HCN",
+"last_date": "2026-08-08"
+},
+{
+"card": "ded1120y.pdf",
+"race": 2,
+"pgm": "5",
+"horse": "Tarkington Sunrise",
+"last_trk": "DED",
+"last_date": "2026-10-23"
+},
+{
+"card": "ded1120y.pdf",
+"race": 2,
+"pgm": "6",
+"horse": "My Lucky Break",
+"last_trk": "DED",
+"last_date": "2026-10-24"
+},
+{
+"card": "ded1120y.pdf",
+"race": 2,
+"pgm": "7",
+"horse": "Cranky Sheila",
+"last_trk": "DED",
+"last_date": "2026-10-23"
+},
+{
+"card": "ded1120y.pdf",
+"race": 2,
+"pgm": "8",
+"horse": "Stormy Lou",
+"last_trk": "DED",
+"last_date": "2026-11-06"
+},
+{
+"card": "ded1120y.pdf",
+"race": 2,
+"pgm": "9",
+"horse": "Welcometomyholiday",
+"last_trk": "DED",
+"last_date": "2026-10-14"
+},
+{
+"card": "ded1120y.pdf",
+"race": 2,
+"pgm": "10",
+"horse": "Millie's Stardust",
+"last_trk": "DED",
+"last_date": "2026-10-24"
+},
+{
+"card": "ded1120y.pdf",
+"race": 3,
+"pgm": "1",
+"horse": "Sailor Mike",
+"last_trk": "DED",
+"last_date": "2026-10-30"
+},
+{
+"card": "ded1120y.pdf",
+"race": 3,
+"pgm": "2",
+"horse": "Straight Dropbilly",
+"last_trk": "DED",
+"last_date": "2026-10-16"
+},
+{
+"card": "ded1120y.pdf",
+"race": 3,
+"pgm": "3",
+"horse": "Gulf Diver",
+"last_trk": "EVD",
+"last_date": "2026-06-18"
+},
+{
+"card": "ded1120y.pdf",
+"race": 3,
+"pgm": "4",
+"horse": "Gallabye",
+"last_trk": "DED",
+"last_date": "2026-11-05"
+},
+{
+"card": "ded1120y.pdf",
+"race": 3,
+"pgm": "5",
+"horse": "Gary P",
+"last_trk": "DED",
+"last_date": "2026-10-15"
+},
+{
+"card": "ded1120y.pdf",
+"race": 3,
+"pgm": "6",
+"horse": "Money Drop",
+"last_trk": "DED",
+"last_date": "2026-10-30"
+},
+{
+"card": "ded1120y.pdf",
+"race": 3,
+"pgm": "7",
+"horse": "Here Comes Benny",
+"last_trk": "DED",
+"last_date": "2026-11-05"
+},
+{
+"card": "ded1120y.pdf",
+"race": 3,
+"pgm": "8",
+"horse": "Seize the Port",
+"last_trk": "DED",
+"last_date": "2026-10-31"
+},
+{
+"card": "ded1120y.pdf",
+"race": 4,
+"pgm": "1",
+"horse": "Butwaitthere'smore",
+"last_trk": "DED",
+"last_date": "2026-10-16"
+},
+{
+"card": "ded1120y.pdf",
+"race": 4,
+"pgm": "2",
+"horse": "Hwy Twenty Ride",
+"last_trk": "EVD",
+"last_date": "2026-08-14"
+},
+{
+"card": "ded1120y.pdf",
+"race": 4,
+"pgm": "3",
+"horse": "Chatty Milligan",
+"last_trk": "DED",
+"last_date": "2026-11-05"
+},
+{
+"card": "ded1120y.pdf",
+"race": 4,
+"pgm": "4",
+"horse": "Obvious Conclusion",
+"last_trk": "DED",
+"last_date": "2026-11-07"
+},
+{
+"card": "ded1120y.pdf",
+"race": 4,
+"pgm": "5",
+"horse": "El Chavo",
+"last_trk": "DED",
+"last_date": "2026-11-04"
+},
+{
+"card": "ded1120y.pdf",
+"race": 4,
+"pgm": "6",
+"horse": "Velocity Storm",
+"last_trk": "DED",
+"last_date": "2026-10-15"
+},
+{
+"card": "ded1120y.pdf",
+"race": 4,
+"pgm": "7",
+"horse": "Ongoing Challenge",
+"last_trk": "DED",
+"last_date": "2026-11-06"
+},
+{
+"card": "ded1120y.pdf",
+"race": 4,
+"pgm": "8",
+"horse": "Eligio",
+"last_trk": "DED",
+"last_date": "2026-10-30"
+},
+{
+"card": "ded1120y.pdf",
+"race": 5,
+"pgm": "1",
+"horse": "Anchors Away",
+"last_trk": null,
+"note": "first-time starter"
+},
+{
+"card": "ded1120y.pdf",
+"race": 5,
+"pgm": "2",
+"horse": "Faith and Credit",
+"last_trk": null,
+"note": "first-time starter"
+},
+{
+"card": "ded1120y.pdf",
+"race": 5,
+"pgm": "3",
+"horse": "Tuition Man",
+"last_trk": null,
+"note": "first-time starter"
+},
+{
+"card": "ded1120y.pdf",
+"race": 5,
+"pgm": "4",
+"horse": "Tevs Fast Dash",
+"last_trk": "EVD",
+"last_date": "2026-08-22"
+},
+{
+"card": "ded1120y.pdf",
+"race": 5,
+"pgm": "5",
+"horse": "Heart of a Hero",
+"last_trk": "ELP",
+"last_date": "2026-07-19"
+},
+{
+"card": "ded1120y.pdf",
+"race": 5,
+"pgm": "6",
+"horse": "Its Billy Baroo",
+"last_trk": "DED",
+"last_date": "2026-10-31"
+},
+{
+"card": "ded1120y.pdf",
+"race": 5,
+"pgm": "7",
+"horse": "Kipster",
+"last_trk": "DED",
+"last_date": "2026-10-23"
+},
+{
+"card": "ded1120y.pdf",
+"race": 5,
+"pgm": "8",
+"horse": "Vinny Vee",
+"last_trk": null,
+"note": "first-time starter"
+},
+{
+"card": "ded1120y.pdf",
+"race": 5,
+"pgm": "9",
+"horse": "Salty Strike",
+"last_trk": null,
+"note": "first-time starter"
+},
+{
+"card": "ded1120y.pdf",
+"race": 6,
+"pgm": "1",
+"horse": "My Golden M",
+"last_trk": "GIL",
+"last_date": "2026-08-30"
+},
+{
+"card": "ded1120y.pdf",
+"race": 6,
+"pgm": "2",
+"horse": "Petitfor",
+"last_trk": "DED",
+"last_date": "2026-11-04"
+},
+{
+"card": "ded1120y.pdf",
+"race": 6,
+"pgm": "3",
+"horse": "Sir Tristan",
+"last_trk": "DED",
+"last_date": "2026-11-06"
+},
+{
+"card": "ded1120y.pdf",
+"race": 6,
+"pgm": "4",
+"horse": "Three Echoes",
+"last_trk": "SWF",
+"last_date": "2026-09-19"
+},
+{
+"card": "ded1120y.pdf",
+"race": 6,
+"pgm": "5",
+"horse": "Time to Tell",
+"last_trk": "DED",
+"last_date": "2026-11-04"
+},
+{
+"card": "ded1120y.pdf",
+"race": 6,
+"pgm": "6",
+"horse": "Flashy Lover",
+"last_trk": "DED",
+"last_date": "2026-11-06"
+},
+{
+"card": "ded1120y.pdf",
+"race": 6,
+"pgm": "7",
+"horse": "Bettys Cash",
+"last_trk": "SWF",
+"last_date": "2026-08-21"
+},
+{
+"card": "ded1120y.pdf",
+"race": 7,
+"pgm": "1",
+"horse": "Awesome William",
+"last_trk": "DED",
+"last_date": "2026-10-28"
+},
+{
+"card": "ded1120y.pdf",
+"race": 7,
+"pgm": "2",
+"horse": "Running Production",
+"last_trk": "DED",
+"last_date": "2026-10-28"
+},
+{
+"card": "ded1120y.pdf",
+"race": 7,
+"pgm": "3",
+"horse": "Go Easy",
+"last_trk": "DED",
+"last_date": "2026-10-30"
+},
+{
+"card": "ded1120y.pdf",
+"race": 7,
+"pgm": "4",
+"horse": "Taurean",
+"last_trk": "DED",
+"last_date": "2026-10-22"
+},
+{
+"card": "ded1120y.pdf",
+"race": 7,
+"pgm": "5",
+"horse": "Life's Ride",
+"last_trk": "DED",
+"last_date": "2026-11-05"
+},
+{
+"card": "ded1120y.pdf",
+"race": 7,
+"pgm": "6",
+"horse": "Doss",
+"last_trk": "DED",
+"last_date": "2026-11-04"
+},
+{
+"card": "ded1120y.pdf",
+"race": 7,
+"pgm": "7",
+"horse": "Bellamy Brother",
+"last_trk": "EVD",
+"last_date": "2026-06-05"
+},
+{
+"card": "ded1120y.pdf",
+"race": 7,
+"pgm": "8",
+"horse": "S D's Takeover",
+"last_trk": "DED",
+"last_date": "2026-11-04"
+},
+{
+"card": "ded1120y.pdf",
+"race": 7,
+"pgm": "9",
+"horse": "Seeking Aces",
+"last_trk": "DED",
+"last_date": "2026-10-21"
+},
+{
+"card": "ded1120y.pdf",
+"race": 7,
+"pgm": "10",
+"horse": "Native Requite",
+"last_trk": "DED",
+"last_date": "2026-10-28"
+},
+{
+"card": "ded1120y.pdf",
+"race": 7,
+"pgm": "11",
+"horse": "Parole Drama",
+"last_trk": "DED",
+"last_date": "2026-11-05"
+},
+{
+"card": "ded1120y.pdf",
+"race": 7,
+"pgm": "12",
+"horse": "Saucer Eyes",
+"last_trk": "DED",
+"last_date": "2026-11-05"
+},
+{
+"card": "ded1120y.pdf",
+"race": 8,
+"pgm": "1",
+"horse": "Max's Redemption",
+"last_trk": "EVD",
+"last_date": "2026-08-01"
+},
+{
+"card": "ded1120y.pdf",
+"race": 8,
+"pgm": "2",
+"horse": "Classy'n Connected",
+"last_trk": "DED",
+"last_date": "2026-10-31"
+},
+{
+"card": "ded1120y.pdf",
+"race": 8,
+"pgm": "3",
+"horse": "Jewlz",
+"last_trk": "DED",
+"last_date": "2026-10-29"
+},
+{
+"card": "ded1120y.pdf",
+"race": 8,
+"pgm": "4",
+"horse": "Paintbrush",
+"last_trk": "LS",
+"last_date": "2026-07-12"
+},
+{
+"card": "ded1120y.pdf",
+"race": 8,
+"pgm": "5",
+"horse": "Best Performer",
+"last_trk": "DED",
+"last_date": "2026-11-07"
+},
+{
+"card": "ded1120y.pdf",
+"race": 8,
+"pgm": "6",
+"horse": "Lady Orient",
+"last_trk": "SAR",
+"last_date": "2026-08-02"
+},
+{
+"card": "ded1120y.pdf",
+"race": 9,
+"pgm": "1",
+"horse": "One Fancy Lady",
+"last_trk": "DED",
+"last_date": "2026-10-22"
+},
+{
+"card": "ded1120y.pdf",
+"race": 9,
+"pgm": "2",
+"horse": "My Pal Magic",
+"last_trk": "DED",
+"last_date": "2026-10-29"
+},
+{
+"card": "ded1120y.pdf",
+"race": 9,
+"pgm": "3",
+"horse": "Miss Landlock",
+"last_trk": "DED",
+"last_date": "2026-11-04"
+},
+{
+"card": "ded1120y.pdf",
+"race": 9,
+"pgm": "4",
+"horse": "One Sweet Deal",
+"last_trk": "EVD",
+"last_date": "2026-07-31"
+},
+{
+"card": "ded1120y.pdf",
+"race": 9,
+"pgm": "5",
+"horse": "Educated Wish",
+"last_trk": "EVD",
+"last_date": "2026-07-31"
+},
+{
+"card": "ded1120y.pdf",
+"race": 9,
+"pgm": "6",
+"horse": "Regal Time",
+"last_trk": "DED",
+"last_date": "2026-11-07"
+},
+{
+"card": "ded1120y.pdf",
+"race": 9,
+"pgm": "7",
+"horse": "Faye L.",
+"last_trk": "DED",
+"last_date": "2026-11-04"
+},
+{
+"card": "ded1120y.pdf",
+"race": 9,
+"pgm": "8",
+"horse": "Sid's Chica",
+"last_trk": "DED",
+"last_date": "2026-11-06"
+},
+{
+"card": "ded1120y.pdf",
+"race": 9,
+"pgm": "9",
+"horse": "Reaux Day",
+"last_trk": "DED",
+"last_date": "2026-10-21"
+},
+{
+"card": "ded1120y.pdf",
+"race": 9,
+"pgm": "10",
+"horse": "Be Back Again",
+"last_trk": "EVD",
+"last_date": "2026-06-20"
+},
+{
+"card": "ded1120y.pdf",
+"race": 9,
+"pgm": "11",
+"horse": "Our Indian Girl",
+"last_trk": "EVD",
+"last_date": "2026-08-27"
+},
+{
+"card": "ded1121y.pdf",
+"race": 1,
+"pgm": "1",
+"horse": "Drycreek Gold",
+"last_trk": "LAD",
+"last_date": "2026-09-12"
+},
+{
+"card": "ded1121y.pdf",
+"race": 1,
+"pgm": "2",
+"horse": "Mr. Mo",
+"last_trk": "DED",
+"last_date": "2026-10-28"
+},
+{
+"card": "ded1121y.pdf",
+"race": 1,
+"pgm": "3",
+"horse": "Waittilnextyear",
+"last_trk": "IND",
+"last_date": "2026-07-27"
+},
+{
+"card": "ded1121y.pdf",
+"race": 1,
+"pgm": "4",
+"horse": "Alotlikechocolate",
+"last_trk": "DED",
+"last_date": "2026-10-24"
+},
+{
+"card": "ded1121y.pdf",
+"race": 1,
+"pgm": "5",
+"horse": "Perfect Saint",
+"last_trk": "DEL",
+"last_date": "2026-10-02"
+},
+{
+"card": "ded1121y.pdf",
+"race": 1,
+"pgm": "6",
+"horse": "Flashy Rich Deal",
+"last_trk": "CD",
+"last_date": "2026-06-27"
+},
+{
+"card": "ded1121y.pdf",
+"race": 1,
+"pgm": "7",
+"horse": "Zong's Creed",
+"last_trk": "DED",
+"last_date": "2026-11-12"
+},
+{
+"card": "ded1121y.pdf",
+"race": 1,
+"pgm": "8",
+"horse": "Lost Hero",
+"last_trk": "EVD",
+"last_date": "2026-08-14"
+},
+{
+"card": "ded1121y.pdf",
+"race": 1,
+"pgm": "9",
+"horse": "Not Behavin",
+"last_trk": "DED",
+"last_date": "2026-10-24"
+},
+{
+"card": "ded1121y.pdf",
+"race": 1,
+"pgm": "10",
+"horse": "Guidon",
+"last_trk": null,
+"note": "first-time starter"
+},
+{
+"card": "ded1121y.pdf",
+"race": 2,
+"pgm": "1",
+"horse": "My Pal Sweet",
+"last_trk": "EVD",
+"last_date": "2026-06-12"
+},
+{
+"card": "ded1121y.pdf",
+"race": 2,
+"pgm": "2",
+"horse": "Brittany's Dream",
+"last_trk": "LAD",
+"last_date": "2026-07-03"
+},
+{
+"card": "ded1121y.pdf",
+"race": 2,
+"pgm": "3",
+"horse": "Play Mo",
+"last_trk": "DED",
+"last_date": "2026-10-29"
+},
+{
+"card": "ded1121y.pdf",
+"race": 2,
+"pgm": "4",
+"horse": "Sunday Breeze",
+"last_trk": "DED",
+"last_date": "2026-10-29"
+},
+{
+"card": "ded1121y.pdf",
+"race": 2,
+"pgm": "5",
+"horse": "Zippy Toga",
+"last_trk": "DED",
+"last_date": "2026-11-05"
+},
+{
+"card": "ded1121y.pdf",
+"race": 2,
+"pgm": "6",
+"horse": "Deacon Jones",
+"last_trk": "DED",
+"last_date": "2026-10-09"
+},
+{
+"card": "ded1121y.pdf",
+"race": 2,
+"pgm": "7",
+"horse": "Coattails",
+"last_trk": "DED",
+"last_date": "2026-11-11"
+},
+{
+"card": "ded1121y.pdf",
+"race": 3,
+"pgm": "1",
+"horse": "U Rascal U",
+"last_trk": "DED",
+"last_date": "2026-10-29"
+},
+{
+"card": "ded1121y.pdf",
+"race": 3,
+"pgm": "2",
+"horse": "Storm Sniper",
+"last_trk": "DED",
+"last_date": "2026-10-24"
+},
+{
+"card": "ded1121y.pdf",
+"race": 3,
+"pgm": "3",
+"horse": "Josh's Dream",
+"last_trk": "DED",
+"last_date": "2026-11-06"
+},
+{
+"card": "ded1121y.pdf",
+"race": 3,
+"pgm": "4",
+"horse": "V Cut",
+"last_trk": "DED",
+"last_date": "2026-10-24"
+},
+{
+"card": "ded1121y.pdf",
+"race": 3,
+"pgm": "5",
+"horse": "Cajun Country",
+"last_trk": "DED",
+"last_date": "2026-10-29"
+},
+{
+"card": "ded1121y.pdf",
+"race": 3,
+"pgm": "6",
+"horse": "Jamesy's Empire",
+"last_trk": "DED",
+"last_date": "2026-10-24"
+},
+{
+"card": "ded1121y.pdf",
+"race": 3,
+"pgm": "7",
+"horse": "F J's Flaco",
+"last_trk": "EVD",
+"last_date": "2026-08-28"
+},
+{
+"card": "ded1121y.pdf",
+"race": 3,
+"pgm": "8",
+"horse": "Flotation Station",
+"last_trk": "DED",
+"last_date": "2026-10-30"
+},
+{
+"card": "ded1121y.pdf",
+"race": 3,
+"pgm": "9",
+"horse": "Trabr's Creed",
+"last_trk": "DED",
+"last_date": "2026-11-06"
+},
+{
+"card": "ded1121y.pdf",
+"race": 3,
+"pgm": "10",
+"horse": "Theboyz Warning",
+"last_trk": "DED",
+"last_date": "2026-11-06"
+},
+{
+"card": "ded1121y.pdf",
+"race": 3,
+"pgm": "11",
+"horse": "Mud On My Boots",
+"last_trk": "DED",
+"last_date": "2026-11-06"
+},
+{
+"card": "ded1121y.pdf",
+"race": 4,
+"pgm": "1",
+"horse": "Ry Ry",
+"last_trk": "DED",
+"last_date": "2026-10-21"
+},
+{
+"card": "ded1121y.pdf",
+"race": 4,
+"pgm": "2",
+"horse": "Breaker Wave",
+"last_trk": "DED",
+"last_date": "2026-10-17"
+},
+{
+"card": "ded1121y.pdf",
+"race": 4,
+"pgm": "3",
+"horse": "Great Fortune",
+"last_trk": "EVD",
+"last_date": "2026-04-08"
+},
+{
+"card": "ded1121y.pdf",
+"race": 4,
+"pgm": "4",
+"horse": "Vern",
+"last_trk": "DED",
+"last_date": "2026-10-29"
+},
+{
+"card": "ded1121y.pdf",
+"race": 4,
+"pgm": "5",
+"horse": "Annie's Allie",
+"last_trk": "DED",
+"last_date": "2026-10-29"
+},
+{
+"card": "ded1121y.pdf",
+"race": 4,
+"pgm": "6",
+"horse": "Voodoo Lady",
+"last_trk": "DED",
+"last_date": "2026-10-15"
+},
+{
+"card": "ded1121y.pdf",
+"race": 4,
+"pgm": "7",
+"horse": "Mo Kitty",
+"last_trk": "DED",
+"last_date": "2026-10-29"
+},
+{
+"card": "ded1121y.pdf",
+"race": 4,
+"pgm": "8",
+"horse": "Good by Faith",
+"last_trk": "EVD",
+"last_date": "2026-05-14"
+},
+{
+"card": "ded1121y.pdf",
+"race": 4,
+"pgm": "9",
+"horse": "Redriver Storm",
+"last_trk": "DED",
+"last_date": "2026-10-29"
+},
+{
+"card": "ded1121y.pdf",
+"race": 4,
+"pgm": "10",
+"horse": "Galene",
+"last_trk": "BTP",
+"last_date": "2026-10-02"
+},
+{
+"card": "ded1121y.pdf",
+"race": 4,
+"pgm": "11",
+"horse": "Magical Deal",
+"last_trk": "DED",
+"last_date": "2026-11-04"
+},
+{
+"card": "ded1121y.pdf",
+"race": 4,
+"pgm": "12",
+"horse": "She's a Target",
+"last_trk": "DED",
+"last_date": "2026-11-04"
+},
+{
+"card": "ded1121y.pdf",
+"race": 5,
+"pgm": "1",
+"horse": "Count On Rain",
+"last_trk": "DED",
+"last_date": "2026-10-28"
+},
+{
+"card": "ded1121y.pdf",
+"race": 5,
+"pgm": "2",
+"horse": "That's Apriority",
+"last_trk": "DED",
+"last_date": "2026-10-28"
+},
+{
+"card": "ded1121y.pdf",
+"race": 5,
+"pgm": "3",
+"horse": "Ole Mister",
+"last_trk": "LAD",
+"last_date": "2026-09-07"
+},
+{
+"card": "ded1121y.pdf",
+"race": 5,
+"pgm": "4",
+"horse": "Code of Parapluie",
+"last_trk": "LAD",
+"last_date": "2026-09-16"
+},
+{
+"card": "ded1121y.pdf",
+"race": 5,
+"pgm": "5",
+"horse": "Dauntless Star",
+"last_trk": "EVD",
+"last_date": "2026-05-14"
+},
+{
+"card": "ded1121y.pdf",
+"race": 5,
+"pgm": "6",
+"horse": "No Deal Or Deal",
+"last_trk": "DED",
+"last_date": "2026-10-28"
+},
+{
+"card": "ded1121y.pdf",
+"race": 5,
+"pgm": "7",
+"horse": "Sly Jack",
+"last_trk": "DED",
+"last_date": "2026-10-16"
+},
+{
+"card": "ded1121y.pdf",
+"race": 5,
+"pgm": "8",
+"horse": "High Adventure",
+"last_trk": "DED",
+"last_date": "2025-12-13"
+},
+{
+"card": "ded1121y.pdf",
+"race": 5,
+"pgm": "9",
+"horse": "Imperial Bandit",
+"last_trk": "DED",
+"last_date": "2026-10-16"
+},
+{
+"card": "ded1121y.pdf",
+"race": 5,
+"pgm": "10",
+"horse": "Borongan",
+"last_trk": "DED",
+"last_date": "2026-10-16"
+},
+{
+"card": "ded1121y.pdf",
+"race": 5,
+"pgm": "11",
+"horse": "Louisiana Native",
+"last_trk": "DED",
+"last_date": "2026-10-28"
+},
+{
+"card": "ded1121y.pdf",
+"race": 5,
+"pgm": "12",
+"horse": "Ahooga",
+"last_trk": "DED",
+"last_date": "2026-10-28"
+},
+{
+"card": "ded1121y.pdf",
+"race": 6,
+"pgm": "1",
+"horse": "Miss River Rat",
+"last_trk": "DED",
+"last_date": "2026-11-06"
+},
+{
+"card": "ded1121y.pdf",
+"race": 6,
+"pgm": "2",
+"horse": "Molto Vino",
+"last_trk": "EVD",
+"last_date": "2026-09-04"
+},
+{
+"card": "ded1121y.pdf",
+"race": 6,
+"pgm": "3",
+"horse": "Milliganmikeandme",
+"last_trk": "DED",
+"last_date": "2026-10-24"
+},
+{
+"card": "ded1121y.pdf",
+"race": 6,
+"pgm": "4",
+"horse": "Marina's Gold",
+"last_trk": "LAD",
+"last_date": "2026-09-15"
+},
+{
+"card": "ded1121y.pdf",
+"race": 6,
+"pgm": "5",
+"horse": "Beulah K",
+"last_trk": "DED",
+"last_date": "2026-02-06"
+},
+{
+"card": "ded1121y.pdf",
+"race": 6,
+"pgm": "6",
+"horse": "Agami",
+"last_trk": "EVD",
+"last_date": "2026-08-13"
+},
+{
+"card": "ded1121y.pdf",
+"race": 6,
+"pgm": "7",
+"horse": "Misty Mood",
+"last_trk": "ARP",
+"last_date": "2026-06-20"
+},
+{
+"card": "ded1121y.pdf",
+"race": 7,
+"pgm": "1",
+"horse": "Path to Success",
+"last_trk": "DED",
+"last_date": "2026-10-31"
+},
+{
+"card": "ded1121y.pdf",
+"race": 7,
+"pgm": "2",
+"horse": "All West",
+"last_trk": "DED",
+"last_date": "2026-10-28"
+},
+{
+"card": "ded1121y.pdf",
+"race": 7,
+"pgm": "3",
+"horse": "Crimson Storm",
+"last_trk": "EVD",
+"last_date": "2026-08-29"
+},
+{
+"card": "ded1121y.pdf",
+"race": 7,
+"pgm": "4",
+"horse": "Charbon",
+"last_trk": "DED",
+"last_date": "2026-10-28"
+},
+{
+"card": "ded1121y.pdf",
+"race": 7,
+"pgm": "5",
+"horse": "Game Port",
+"last_trk": "DED",
+"last_date": "2026-10-16"
+},
+{
+"card": "ded1121y.pdf",
+"race": 7,
+"pgm": "6",
+"horse": "It's a Secret",
+"last_trk": "DED",
+"last_date": "2026-10-31"
+},
+{
+"card": "ded1121y.pdf",
+"race": 7,
+"pgm": "7",
+"horse": "Runninginthemoney",
+"last_trk": "EVD",
+"last_date": "2026-07-11"
+},
+{
+"card": "ded1121y.pdf",
+"race": 7,
+"pgm": "8",
+"horse": "West Island",
+"last_trk": "DED",
+"last_date": "2026-10-09"
+},
+{
+"card": "ded1121y.pdf",
+"race": 7,
+"pgm": "9",
+"horse": "Simplexity",
+"last_trk": "LAD",
+"last_date": "2026-09-30"
+},
+{
+"card": "ded1121y.pdf",
+"race": 7,
+"pgm": "10",
+"horse": "Stroller Boy",
+"last_trk": "DED",
+"last_date": "2026-10-30"
+},
+{
+"card": "ded1121y.pdf",
+"race": 7,
+"pgm": "11",
+"horse": "Uxmal",
+"last_trk": "EUR",
+"last_date": "2026-10-31"
+},
+{
+"card": "ded1121y.pdf",
+"race": 7,
+"pgm": "12",
+"horse": "Forsaken",
+"last_trk": "DED",
+"last_date": "2026-11-06"
+},
+{
+"card": "ded1121y.pdf",
+"race": 8,
+"pgm": "1",
+"horse": "Mr Mo Money",
+"last_trk": "LAD",
+"last_date": "2026-09-19"
+},
+{
+"card": "ded1121y.pdf",
+"race": 8,
+"pgm": "2",
+"horse": "Ragtime Wine",
+"last_trk": "EVD",
+"last_date": "2026-06-06"
+},
+{
+"card": "ded1121y.pdf",
+"race": 8,
+"pgm": "3",
+"horse": "Tripple D Ruller",
+"last_trk": "DED",
+"last_date": "2026-11-07"
+},
+{
+"card": "ded1121y.pdf",
+"race": 8,
+"pgm": "4",
+"horse": "He's Just Lucky",
+"last_trk": "EVD",
+"last_date": "2026-08-31"
+},
+{
+"card": "ded1121y.pdf",
+"race": 8,
+"pgm": "5",
+"horse": "Double Salty",
+"last_trk": "DED",
+"last_date": "2026-10-23"
+},
+{
+"card": "ded1121y.pdf",
+"race": 8,
+"pgm": "6",
+"horse": "Scar Ship",
+"last_trk": "DED",
+"last_date": "2026-10-23"
+},
+{
+"card": "ded1121y.pdf",
+"race": 9,
+"pgm": "1",
+"horse": "In Full Motion",
+"last_trk": "EVD",
+"last_date": "2026-08-20"
+},
+{
+"card": "ded1121y.pdf",
+"race": 9,
+"pgm": "2",
+"horse": "Fruit Basket",
+"last_trk": "DED",
+"last_date": "2026-10-29"
+},
+{
+"card": "ded1121y.pdf",
+"race": 9,
+"pgm": "3",
+"horse": "One Sure Hit",
+"last_trk": "DED",
+"last_date": "2026-10-29"
+},
+{
+"card": "ded1121y.pdf",
+"race": 9,
+"pgm": "4",
+"horse": "Daat",
+"last_trk": "DED",
+"last_date": "2026-11-11"
+},
+{
+"card": "ded1121y.pdf",
+"race": 9,
+"pgm": "5",
+"horse": "Red Power",
+"last_trk": "DED",
+"last_date": "2026-11-11"
+},
+{
+"card": "ded1121y.pdf",
+"race": 9,
+"pgm": "6",
+"horse": "Greatizlove",
+"last_trk": "DED",
+"last_date": "2026-11-11"
+},
+{
+"card": "ded1121y.pdf",
+"race": 9,
+"pgm": "7",
+"horse": "Texano Hero",
+"last_trk": "DED",
+"last_date": "2026-11-11"
+},
+{
+"card": "ded1121y.pdf",
+"race": 9,
+"pgm": "8",
+"horse": "Biblical Stones",
+"last_trk": "DED",
+"last_date": "2026-10-29"
+},
+{
+"card": "ded1121y.pdf",
+"race": 9,
+"pgm": "9",
+"horse": "Geaux Warrior",
+"last_trk": "LAD",
+"last_date": "2026-09-08"
+},
+{
+"card": "ded1121y.pdf",
+"race": 9,
+"pgm": "10",
+"horse": "Wolfcamp",
+"last_trk": "ELP",
+"last_date": "2026-07-12"
+}
+],
+"all_lines": {
+"DED": 708,
+"EVD": 825,
+"LAD": 262,
+"FG": 157,
+"CD": 29,
+"OP": 59,
+"KEE": 5,
+"ELP": 9,
+"ATO": 5,
+"HCN": 16,
+"HPO": 4,
+"LEG": 11,
+"FON": 43,
+"LS": 72,
+"HOU": 30,
+"ARP": 26,
+"EDR": 4,
+"IND": 12,
+"DEL": 10,
+"MTH": 1,
+"TAM": 11,
+"GP": 2,
+"AQU": 8,
+"CBY": 14,
+"RP": 11,
+"EUR": 2,
+"TDN": 1,
+"MVR": 2,
+"BTP": 10,
+"GIL": 14,
+"SAR": 9,
+"PRX": 1,
+"BAQ": 6,
+"HAW": 2,
+"FMT": 8,
+"PRM": 24,
+"SWF": 9,
+"WRD": 3,
+"WO": 2,
+"FE": 7,
+"TP": 5,
+"KD": 1,
+"LRC": 1,
+"CNL": 2,
+"SA": 2,
+"DMR": 3
+},
+"pairs": [
+[
+"AQU",
+"2024-03-22"
+],
+[
+"AQU",
+"2025-11-14"
+],
+[
+"AQU",
+"2025-11-29"
+],
+[
+"AQU",
+"2026-01-15"
+],
+[
+"AQU",
+"2026-01-22"
+],
+[
+"AQU",
+"2026-02-12"
+],
+[
+"AQU",
+"2026-04-04"
+],
+[
+"AQU",
+"2026-04-25"
+],
+[
+"ARP",
+"2026-06-12"
+],
+[
+"ARP",
+"2026-06-14"
+],
+[
+"ARP",
+"2026-06-20"
+],
+[
+"ARP",
+"2026-06-26"
+],
+[
+"ARP",
+"2026-07-03"
+],
+[
+"ARP",
+"2026-07-04"
+],
+[
+"ARP",
+"2026-07-05"
+],
+[
+"ARP",
+"2026-07-11"
+],
+[
+"ARP",
+"2026-07-17"
+],
+[
+"ARP",
+"2026-07-19"
+],
+[
+"ARP",
+"2026-07-24"
+],
+[
+"ARP",
+"2026-07-26"
+],
+[
+"ARP",
+"2026-08-01"
+],
+[
+"ARP",
+"2026-08-07"
+],
+[
+"ARP",
+"2026-08-09"
+],
+[
+"ARP",
+"2026-08-14"
+],
+[
+"ATO",
+"2026-08-29"
+],
+[
+"ATO",
+"2026-09-06"
+],
+[
+"ATO",
+"2026-09-07"
+],
+[
+"BAQ",
+"2024-05-10"
+],
+[
+"BAQ",
+"2025-09-25"
+],
+[
+"BAQ",
+"2025-10-23"
+],
+[
+"BAQ",
+"2026-05-01"
+],
+[
+"BAQ",
+"2026-05-23"
+],
+[
+"BAQ",
+"2026-06-27"
+],
+[
+"BTP",
+"2025-09-10"
+],
+[
+"BTP",
+"2025-09-18"
+],
+[
+"BTP",
+"2025-10-04"
+],
+[
+"BTP",
+"2026-06-05"
+],
+[
+"BTP",
+"2026-07-05"
+],
+[
+"BTP",
+"2026-07-16"
+],
+[
+"BTP",
+"2026-07-30"
+],
+[
+"BTP",
+"2026-08-26"
+],
+[
+"BTP",
+"2026-09-09"
+],
+[
+"BTP",
+"2026-10-02"
+],
+[
+"CBY",
+"2025-07-02"
+],
+[
+"CBY",
+"2025-07-24"
+],
+[
+"CBY",
+"2025-08-20"
+],
+[
+"CBY",
+"2025-08-23"
+],
+[
+"CBY",
+"2025-08-30"
+],
+[
+"CBY",
+"2025-09-10"
+],
+[
+"CBY",
+"2026-06-04"
+],
+[
+"CBY",
+"2026-06-25"
+],
+[
+"CBY",
+"2026-07-09"
+],
+[
+"CBY",
+"2026-07-23"
+],
+[
+"CBY",
+"2026-08-09"
+],
+[
+"CBY",
+"2026-08-13"
+],
+[
+"CBY",
+"2026-09-12"
+],
+[
+"CD",
+"2025-06-06"
+],
+[
+"CD",
+"2025-06-18"
+],
+[
+"CD",
+"2025-09-12"
+],
+[
+"CD",
+"2025-09-24"
+],
+[
+"CD",
+"2025-09-26"
+],
+[
+"CD",
+"2025-09-27"
+],
+[
+"CD",
+"2025-10-29"
+],
+[
+"CD",
+"2025-11-05"
+],
+[
+"CD",
+"2025-11-12"
+],
+[
+"CD",
+"2025-11-16"
+],
+[
+"CD",
+"2025-11-28"
+],
+[
+"CD",
+"2026-04-25"
+],
+[
+"CD",
+"2026-04-26"
+],
+[
+"CD",
+"2026-04-28"
+],
+[
+"CD",
+"2026-04-29"
+],
+[
+"CD",
+"2026-05-09"
+],
+[
+"CD",
+"2026-05-17"
+],
+[
+"CD",
+"2026-05-24"
+],
+[
+"CD",
+"2026-05-25"
+],
+[
+"CD",
+"2026-06-11"
+],
+[
+"CD",
+"2026-06-19"
+],
+[
+"CD",
+"2026-06-25"
+],
+[
+"CD",
+"2026-06-26"
+],
+[
+"CD",
+"2026-06-27"
+],
+[
+"CNL",
+"2025-08-23"
+],
+[
+"CNL",
+"2025-09-13"
+],
+[
+"DED",
+"2023-11-16"
+],
+[
+"DED",
+"2024-01-06"
+],
+[
+"DED",
+"2024-10-16"
+],
+[
+"DED",
+"2024-10-17"
+],
+[
+"DED",
+"2024-10-25"
+],
+[
+"DED",
+"2024-11-05"
+],
+[
+"DED",
+"2024-11-14"
+],
+[
+"DED",
+"2024-11-20"
+],
+[
+"DED",
+"2024-11-29"
+],
+[
+"DED",
+"2024-12-06"
+],
+[
+"DED",
+"2024-12-12"
+],
+[
+"DED",
+"2024-12-20"
+],
+[
+"DED",
+"2024-12-21"
+],
+[
+"DED",
+"2025-01-08"
+],
+[
+"DED",
+"2025-01-16"
+],
+[
+"DED",
+"2025-01-17"
+],
+[
+"DED",
+"2025-01-18"
+],
+[
+"DED",
+"2025-01-24"
+],
+[
+"DED",
+"2025-01-25"
+],
+[
+"DED",
+"2025-01-29"
+],
+[
+"DED",
+"2025-01-30"
+],
+[
+"DED",
+"2025-02-01"
+],
+[
+"DED",
+"2025-02-14"
+],
+[
+"DED",
+"2025-02-15"
+],
+[
+"DED",
+"2025-02-20"
+],
+[
+"DED",
+"2025-10-10"
+],
+[
+"DED",
+"2025-10-11"
+],
+[
+"DED",
+"2025-10-15"
+],
+[
+"DED",
+"2025-10-16"
+],
+[
+"DED",
+"2025-10-17"
+],
+[
+"DED",
+"2025-10-18"
+],
+[
+"DED",
+"2025-10-22"
+],
+[
+"DED",
+"2025-10-23"
+],
+[
+"DED",
+"2025-10-24"
+],
+[
+"DED",
+"2025-10-25"
+],
+[
+"DED",
+"2025-10-29"
+],
+[
+"DED",
+"2025-10-30"
+],
+[
+"DED",
+"2025-10-31"
+],
+[
+"DED",
+"2025-11-01"
+],
+[
+"DED",
+"2025-11-05"
+],
+[
+"DED",
+"2025-11-06"
+],
+[
+"DED",
+"2025-11-07"
+],
+[
+"DED",
+"2025-11-08"
+],
+[
+"DED",
+"2025-11-12"
+],
+[
+"DED",
+"2025-11-13"
+],
+[
+"DED",
+"2025-11-14"
+],
+[
+"DED",
+"2025-11-15"
+],
+[
+"DED",
+"2025-11-19"
+],
+[
+"DED",
+"2025-11-20"
+],
+[
+"DED",
+"2025-11-21"
+],
+[
+"DED",
+"2025-11-22"
+],
+[
+"DED",
+"2025-11-25"
+],
+[
+"DED",
+"2025-11-26"
+],
+[
+"DED",
+"2025-11-28"
+],
+[
+"DED",
+"2025-11-29"
+],
+[
+"DED",
+"2025-12-03"
+],
+[
+"DED",
+"2025-12-04"
+],
+[
+"DED",
+"2025-12-05"
+],
+[
+"DED",
+"2025-12-06"
+],
+[
+"DED",
+"2025-12-10"
+],
+[
+"DED",
+"2025-12-11"
+],
+[
+"DED",
+"2025-12-12"
+],
+[
+"DED",
+"2025-12-13"
+],
+[
+"DED",
+"2025-12-17"
+],
+[
+"DED",
+"2025-12-18"
+],
+[
+"DED",
+"2025-12-19"
+],
+[
+"DED",
+"2025-12-20"
+],
+[
+"DED",
+"2025-12-22"
+],
+[
+"DED",
+"2025-12-23"
+],
+[
+"DED",
+"2025-12-29"
+],
+[
+"DED",
+"2025-12-30"
+],
+[
+"DED",
+"2026-01-02"
+],
+[
+"DED",
+"2026-01-03"
+],
+[
+"DED",
+"2026-01-07"
+],
+[
+"DED",
+"2026-01-08"
+],
+[
+"DED",
+"2026-01-09"
+],
+[
+"DED",
+"2026-01-10"
+],
+[
+"DED",
+"2026-01-14"
+],
+[
+"DED",
+"2026-01-15"
+],
+[
+"DED",
+"2026-01-16"
+],
+[
+"DED",
+"2026-01-17"
+],
+[
+"DED",
+"2026-01-21"
+],
+[
+"DED",
+"2026-01-22"
+],
+[
+"DED",
+"2026-01-23"
+],
+[
+"DED",
+"2026-01-24"
+],
+[
+"DED",
+"2026-01-28"
+],
+[
+"DED",
+"2026-01-29"
+],
+[
+"DED",
+"2026-01-30"
+],
+[
+"DED",
+"2026-01-31"
+],
+[
+"DED",
+"2026-02-04"
+],
+[
+"DED",
+"2026-02-05"
+],
+[
+"DED",
+"2026-02-06"
+],
+[
+"DED",
+"2026-02-07"
+],
+[
+"DED",
+"2026-02-11"
+],
+[
+"DED",
+"2026-02-12"
+],
+[
+"DED",
+"2026-02-13"
+],
+[
+"DED",
+"2026-02-14"
+],
+[
+"DED",
+"2026-02-18"
+],
+[
+"DED",
+"2026-02-19"
+],
+[
+"DED",
+"2026-02-20"
+],
+[
+"DED",
+"2026-02-21"
+],
+[
+"DED",
+"2026-10-09"
+],
+[
+"DED",
+"2026-10-10"
+],
+[
+"DED",
+"2026-10-14"
+],
+[
+"DED",
+"2026-10-15"
+],
+[
+"DED",
+"2026-10-16"
+],
+[
+"DED",
+"2026-10-17"
+],
+[
+"DED",
+"2026-10-21"
+],
+[
+"DED",
+"2026-10-22"
+],
+[
+"DED",
+"2026-10-23"
+],
+[
+"DED",
+"2026-10-24"
+],
+[
+"DED",
+"2026-10-28"
+],
+[
+"DED",
+"2026-10-29"
+],
+[
+"DED",
+"2026-10-30"
+],
+[
+"DED",
+"2026-10-31"
+],
+[
+"DED",
+"2026-11-04"
+],
+[
+"DED",
+"2026-11-05"
+],
+[
+"DED",
+"2026-11-06"
+],
+[
+"DED",
+"2026-11-07"
+],
+[
+"DED",
+"2026-11-11"
+],
+[
+"DED",
+"2026-11-12"
+],
+[
+"DEL",
+"2025-10-02"
+],
+[
+"DEL",
+"2026-05-13"
+],
+[
+"DEL",
+"2026-06-27"
+],
+[
+"DEL",
+"2026-07-10"
+],
+[
+"DEL",
+"2026-07-24"
+],
+[
+"DEL",
+"2026-07-30"
+],
+[
+"DEL",
+"2026-08-21"
+],
+[
+"DEL",
+"2026-09-10"
+],
+[
+"DEL",
+"2026-09-25"
+],
+[
+"DEL",
+"2026-10-02"
+],
+[
+"DMR",
+"2025-07-25"
+],
+[
+"DMR",
+"2025-08-22"
+],
+[
+"DMR",
+"2025-11-08"
+],
+[
+"EDR",
+"2026-05-23"
+],
+[
+"EDR",
+"2026-05-30"
+],
+[
+"EDR",
+"2026-05-31"
+],
+[
+"ELP",
+"2025-07-06"
+],
+[
+"ELP",
+"2025-07-21"
+],
+[
+"ELP",
+"2025-08-10"
+],
+[
+"ELP",
+"2026-07-05"
+],
+[
+"ELP",
+"2026-07-06"
+],
+[
+"ELP",
+"2026-07-11"
+],
+[
+"ELP",
+"2026-07-12"
+],
+[
+"ELP",
+"2026-07-19"
+],
+[
+"EUR",
+"2026-10-25"
+],
+[
+"EUR",
+"2026-10-31"
+],
+[
+"EVD",
+"2024-08-24"
+],
+[
+"EVD",
+"2025-04-05"
+],
+[
+"EVD",
+"2025-04-10"
+],
+[
+"EVD",
+"2025-04-12"
+],
+[
+"EVD",
+"2025-04-18"
+],
+[
+"EVD",
+"2025-04-19"
+],
+[
+"EVD",
+"2025-04-25"
+],
+[
+"EVD",
+"2025-04-26"
+],
+[
+"EVD",
+"2025-04-30"
+],
+[
+"EVD",
+"2025-05-03"
+],
+[
+"EVD",
+"2025-05-07"
+],
+[
+"EVD",
+"2025-05-09"
+],
+[
+"EVD",
+"2025-05-10"
+],
+[
+"EVD",
+"2025-05-14"
+],
+[
+"EVD",
+"2025-05-15"
+],
+[
+"EVD",
+"2025-05-16"
+],
+[
+"EVD",
+"2025-05-17"
+],
+[
+"EVD",
+"2025-05-21"
+],
+[
+"EVD",
+"2025-05-22"
+],
+[
+"EVD",
+"2025-05-23"
+],
+[
+"EVD",
+"2025-05-24"
+],
+[
+"EVD",
+"2025-05-29"
+],
+[
+"EVD",
+"2025-05-31"
+],
+[
+"EVD",
+"2025-06-05"
+],
+[
+"EVD",
+"2025-06-06"
+],
+[
+"EVD",
+"2025-06-07"
+],
+[
+"EVD",
+"2025-06-12"
+],
+[
+"EVD",
+"2025-06-13"
+],
+[
+"EVD",
+"2025-06-14"
+],
+[
+"EVD",
+"2025-06-19"
+],
+[
+"EVD",
+"2025-06-20"
+],
+[
+"EVD",
+"2025-06-26"
+],
+[
+"EVD",
+"2025-06-27"
+],
+[
+"EVD",
+"2025-06-28"
+],
+[
+"EVD",
+"2025-07-03"
+],
+[
+"EVD",
+"2025-07-04"
+],
+[
+"EVD",
+"2025-07-05"
+],
+[
+"EVD",
+"2025-07-10"
+],
+[
+"EVD",
+"2025-07-11"
+],
+[
+"EVD",
+"2025-07-12"
+],
+[
+"EVD",
+"2025-07-17"
+],
+[
+"EVD",
+"2025-07-18"
+],
+[
+"EVD",
+"2025-07-19"
+],
+[
+"EVD",
+"2025-07-24"
+],
+[
+"EVD",
+"2025-07-25"
+],
+[
+"EVD",
+"2025-07-26"
+],
+[
+"EVD",
+"2025-07-31"
+],
+[
+"EVD",
+"2025-08-01"
+],
+[
+"EVD",
+"2025-08-02"
+],
+[
+"EVD",
+"2025-08-07"
+],
+[
+"EVD",
+"2025-08-14"
+],
+[
+"EVD",
+"2025-08-15"
+],
+[
+"EVD",
+"2025-08-16"
+],
+[
+"EVD",
+"2025-08-21"
+],
+[
+"EVD",
+"2025-08-22"
+],
+[
+"EVD",
+"2025-08-23"
+],
+[
+"EVD",
+"2025-08-28"
+],
+[
+"EVD",
+"2025-08-29"
+],
+[
+"EVD",
+"2025-08-30"
+],
+[
+"EVD",
+"2025-09-01"
+],
+[
+"EVD",
+"2026-04-03"
+],
+[
+"EVD",
+"2026-04-04"
+],
+[
+"EVD",
+"2026-04-08"
+],
+[
+"EVD",
+"2026-04-09"
+],
+[
+"EVD",
+"2026-04-10"
+],
+[
+"EVD",
+"2026-04-11"
+],
+[
+"EVD",
+"2026-04-15"
+],
+[
+"EVD",
+"2026-04-16"
+],
+[
+"EVD",
+"2026-04-17"
+],
+[
+"EVD",
+"2026-04-18"
+],
+[
+"EVD",
+"2026-04-22"
+],
+[
+"EVD",
+"2026-04-23"
+],
+[
+"EVD",
+"2026-04-24"
+],
+[
+"EVD",
+"2026-04-25"
+],
+[
+"EVD",
+"2026-04-29"
+],
+[
+"EVD",
+"2026-04-30"
+],
+[
+"EVD",
+"2026-05-01"
+],
+[
+"EVD",
+"2026-05-02"
+],
+[
+"EVD",
+"2026-05-07"
+],
+[
+"EVD",
+"2026-05-08"
+],
+[
+"EVD",
+"2026-05-09"
+],
+[
+"EVD",
+"2026-05-14"
+],
+[
+"EVD",
+"2026-05-15"
+],
+[
+"EVD",
+"2026-05-16"
+],
+[
+"EVD",
+"2026-05-21"
+],
+[
+"EVD",
+"2026-05-22"
+],
+[
+"EVD",
+"2026-05-23"
+],
+[
+"EVD",
+"2026-05-28"
+],
+[
+"EVD",
+"2026-05-29"
+],
+[
+"EVD",
+"2026-05-30"
+],
+[
+"EVD",
+"2026-06-04"
+],
+[
+"EVD",
+"2026-06-05"
+],
+[
+"EVD",
+"2026-06-06"
+],
+[
+"EVD",
+"2026-06-11"
+],
+[
+"EVD",
+"2026-06-12"
+],
+[
+"EVD",
+"2026-06-13"
+],
+[
+"EVD",
+"2026-06-18"
+],
+[
+"EVD",
+"2026-06-19"
+],
+[
+"EVD",
+"2026-06-20"
+],
+[
+"EVD",
+"2026-06-25"
+],
+[
+"EVD",
+"2026-06-26"
+],
+[
+"EVD",
+"2026-06-27"
+],
+[
+"EVD",
+"2026-07-02"
+],
+[
+"EVD",
+"2026-07-03"
+],
+[
+"EVD",
+"2026-07-04"
+],
+[
+"EVD",
+"2026-07-09"
+],
+[
+"EVD",
+"2026-07-10"
+],
+[
+"EVD",
+"2026-07-11"
+],
+[
+"EVD",
+"2026-07-16"
+],
+[
+"EVD",
+"2026-07-17"
+],
+[
+"EVD",
+"2026-07-18"
+],
+[
+"EVD",
+"2026-07-23"
+],
+[
+"EVD",
+"2026-07-24"
+],
+[
+"EVD",
+"2026-07-25"
+],
+[
+"EVD",
+"2026-07-30"
+],
+[
+"EVD",
+"2026-07-31"
+],
+[
+"EVD",
+"2026-08-01"
+],
+[
+"EVD",
+"2026-08-06"
+],
+[
+"EVD",
+"2026-08-07"
+],
+[
+"EVD",
+"2026-08-08"
+],
+[
+"EVD",
+"2026-08-13"
+],
+[
+"EVD",
+"2026-08-14"
+],
+[
+"EVD",
+"2026-08-15"
+],
+[
+"EVD",
+"2026-08-20"
+],
+[
+"EVD",
+"2026-08-21"
+],
+[
+"EVD",
+"2026-08-22"
+],
+[
+"EVD",
+"2026-08-27"
+],
+[
+"EVD",
+"2026-08-28"
+],
+[
+"EVD",
+"2026-08-29"
+],
+[
+"EVD",
+"2026-08-31"
+],
+[
+"EVD",
+"2026-09-04"
+],
+[
+"EVD",
+"2026-09-05"
+],
+[
+"EVD",
+"2026-09-07"
+],
+[
+"FE",
+"2024-08-05"
+],
+[
+"FE",
+"2024-09-10"
+],
+[
+"FE",
+"2024-09-30"
+],
+[
+"FE",
+"2024-10-07"
+],
+[
+"FE",
+"2024-10-21"
+],
+[
+"FE",
+"2025-08-04"
+],
+[
+"FE",
+"2025-09-16"
+],
+[
+"FG",
+"2023-11-18"
+],
+[
+"FG",
+"2023-12-09"
+],
+[
+"FG",
+"2024-01-01"
+],
+[
+"FG",
+"2025-01-20"
+],
+[
+"FG",
+"2025-02-16"
+],
+[
+"FG",
+"2025-02-22"
+],
+[
+"FG",
+"2025-02-27"
+],
+[
+"FG",
+"2025-03-03"
+],
+[
+"FG",
+"2025-03-04"
+],
+[
+"FG",
+"2025-03-08"
+],
+[
+"FG",
+"2025-03-09"
+],
+[
+"FG",
+"2025-03-13"
+],
+[
+"FG",
+"2025-03-18"
+],
+[
+"FG",
+"2025-03-19"
+],
+[
+"FG",
+"2025-03-22"
+],
+[
+"FG",
+"2025-11-20"
+],
+[
+"FG",
+"2025-11-22"
+],
+[
+"FG",
+"2025-11-27"
+],
+[
+"FG",
+"2025-11-28"
+],
+[
+"FG",
+"2025-11-29"
+],
+[
+"FG",
+"2025-12-04"
+],
+[
+"FG",
+"2025-12-06"
+],
+[
+"FG",
+"2025-12-07"
+],
+[
+"FG",
+"2025-12-11"
+],
+[
+"FG",
+"2025-12-12"
+],
+[
+"FG",
+"2025-12-13"
+],
+[
+"FG",
+"2025-12-19"
+],
+[
+"FG",
+"2025-12-20"
+],
+[
+"FG",
+"2025-12-21"
+],
+[
+"FG",
+"2025-12-28"
+],
+[
+"FG",
+"2026-01-01"
+],
+[
+"FG",
+"2026-01-03"
+],
+[
+"FG",
+"2026-01-04"
+],
+[
+"FG",
+"2026-01-08"
+],
+[
+"FG",
+"2026-01-09"
+],
+[
+"FG",
+"2026-01-11"
+],
+[
+"FG",
+"2026-01-15"
+],
+[
+"FG",
+"2026-01-17"
+],
+[
+"FG",
+"2026-01-19"
+],
+[
+"FG",
+"2026-01-22"
+],
+[
+"FG",
+"2026-01-23"
+],
+[
+"FG",
+"2026-01-25"
+],
+[
+"FG",
+"2026-01-30"
+],
+[
+"FG",
+"2026-01-31"
+],
+[
+"FG",
+"2026-02-01"
+],
+[
+"FG",
+"2026-02-05"
+],
+[
+"FG",
+"2026-02-06"
+],
+[
+"FG",
+"2026-02-12"
+],
+[
+"FG",
+"2026-02-13"
+],
+[
+"FG",
+"2026-02-14"
+],
+[
+"FG",
+"2026-02-16"
+],
+[
+"FG",
+"2026-02-20"
+],
+[
+"FG",
+"2026-02-26"
+],
+[
+"FG",
+"2026-02-27"
+],
+[
+"FG",
+"2026-02-28"
+],
+[
+"FG",
+"2026-03-01"
+],
+[
+"FG",
+"2026-03-05"
+],
+[
+"FG",
+"2026-03-06"
+],
+[
+"FG",
+"2026-03-07"
+],
+[
+"FG",
+"2026-03-08"
+],
+[
+"FG",
+"2026-03-09"
+],
+[
+"FG",
+"2026-03-12"
+],
+[
+"FG",
+"2026-03-13"
+],
+[
+"FG",
+"2026-03-14"
+],
+[
+"FG",
+"2026-03-15"
+],
+[
+"FG",
+"2026-03-16"
+],
+[
+"FG",
+"2026-03-19"
+],
+[
+"FG",
+"2026-03-20"
+],
+[
+"FG",
+"2026-03-21"
+],
+[
+"FG",
+"2026-03-22"
+],
+[
+"FMT",
+"2026-06-03"
+],
+[
+"FMT",
+"2026-06-04"
+],
+[
+"FMT",
+"2026-06-24"
+],
+[
+"FMT",
+"2026-07-08"
+],
+[
+"FMT",
+"2026-07-10"
+],
+[
+"FMT",
+"2026-07-17"
+],
+[
+"FON",
+"2026-02-15"
+],
+[
+"FON",
+"2026-02-22"
+],
+[
+"FON",
+"2026-02-27"
+],
+[
+"FON",
+"2026-02-28"
+],
+[
+"FON",
+"2026-03-01"
+],
+[
+"FON",
+"2026-03-06"
+],
+[
+"FON",
+"2026-03-08"
+],
+[
+"FON",
+"2026-03-13"
+],
+[
+"FON",
+"2026-03-14"
+],
+[
+"FON",
+"2026-03-20"
+],
+[
+"FON",
+"2026-03-21"
+],
+[
+"FON",
+"2026-03-22"
+],
+[
+"FON",
+"2026-03-27"
+],
+[
+"FON",
+"2026-03-28"
+],
+[
+"FON",
+"2026-03-29"
+],
+[
+"FON",
+"2026-04-10"
+],
+[
+"FON",
+"2026-04-11"
+],
+[
+"FON",
+"2026-04-12"
+],
+[
+"FON",
+"2026-04-17"
+],
+[
+"FON",
+"2026-04-18"
+],
+[
+"FON",
+"2026-04-24"
+],
+[
+"FON",
+"2026-04-25"
+],
+[
+"FON",
+"2026-05-02"
+],
+[
+"GIL",
+"2025-07-19"
+],
+[
+"GIL",
+"2025-08-09"
+],
+[
+"GIL",
+"2026-07-04"
+],
+[
+"GIL",
+"2026-07-05"
+],
+[
+"GIL",
+"2026-07-18"
+],
+[
+"GIL",
+"2026-07-19"
+],
+[
+"GIL",
+"2026-08-15"
+],
+[
+"GIL",
+"2026-08-16"
+],
+[
+"GIL",
+"2026-08-29"
+],
+[
+"GIL",
+"2026-08-30"
+],
+[
+"GP",
+"2025-09-13"
+],
+[
+"GP",
+"2025-11-02"
+],
+[
+"HAW",
+"2025-10-05"
+],
+[
+"HAW",
+"2025-10-26"
+],
+[
+"HCN",
+"2026-07-24"
+],
+[
+"HCN",
+"2026-07-31"
+],
+[
+"HCN",
+"2026-08-01"
+],
+[
+"HCN",
+"2026-08-07"
+],
+[
+"HCN",
+"2026-08-08"
+],
+[
+"HCN",
+"2026-08-09"
+],
+[
+"HCN",
+"2026-08-14"
+],
+[
+"HCN",
+"2026-08-15"
+],
+[
+"HCN",
+"2026-08-21"
+],
+[
+"HCN",
+"2026-08-23"
+],
+[
+"HOU",
+"2025-01-25"
+],
+[
+"HOU",
+"2025-02-22"
+],
+[
+"HOU",
+"2025-03-09"
+],
+[
+"HOU",
+"2026-01-03"
+],
+[
+"HOU",
+"2026-01-04"
+],
+[
+"HOU",
+"2026-01-17"
+],
+[
+"HOU",
+"2026-01-24"
+],
+[
+"HOU",
+"2026-02-07"
+],
+[
+"HOU",
+"2026-02-15"
+],
+[
+"HOU",
+"2026-02-20"
+],
+[
+"HOU",
+"2026-02-21"
+],
+[
+"HOU",
+"2026-03-01"
+],
+[
+"HOU",
+"2026-03-06"
+],
+[
+"HOU",
+"2026-03-07"
+],
+[
+"HOU",
+"2026-03-08"
+],
+[
+"HOU",
+"2026-03-14"
+],
+[
+"HOU",
+"2026-03-15"
+],
+[
+"HOU",
+"2026-03-20"
+],
+[
+"HOU",
+"2026-03-21"
+],
+[
+"HOU",
+"2026-03-22"
+],
+[
+"HOU",
+"2026-03-27"
+],
+[
+"HOU",
+"2026-03-28"
+],
+[
+"HOU",
+"2026-03-29"
+],
+[
+"HOU",
+"2026-04-04"
+],
+[
+"HPO",
+"2026-07-03"
+],
+[
+"HPO",
+"2026-07-11"
+],
+[
+"HPO",
+"2026-07-12"
+],
+[
+"IND",
+"2025-08-19"
+],
+[
+"IND",
+"2025-09-08"
+],
+[
+"IND",
+"2025-09-30"
+],
+[
+"IND",
+"2025-10-22"
+],
+[
+"IND",
+"2025-11-11"
+],
+[
+"IND",
+"2026-05-21"
+],
+[
+"IND",
+"2026-06-09"
+],
+[
+"IND",
+"2026-06-13"
+],
+[
+"IND",
+"2026-06-18"
+],
+[
+"IND",
+"2026-07-06"
+],
+[
+"IND",
+"2026-07-27"
+],
+[
+"KD",
+"2025-09-06"
+],
+[
+"KEE",
+"2025-10-10"
+],
+[
+"KEE",
+"2025-10-11"
+],
+[
+"KEE",
+"2025-10-24"
+],
+[
+"KEE",
+"2026-04-10"
+],
+[
+"KEE",
+"2026-10-10"
+],
+[
+"LAD",
+"2023-08-27"
+],
+[
+"LAD",
+"2023-09-02"
+],
+[
+"LAD",
+"2024-06-05"
+],
+[
+"LAD",
+"2024-06-26"
+],
+[
+"LAD",
+"2024-07-10"
+],
+[
+"LAD",
+"2024-07-24"
+],
+[
+"LAD",
+"2024-08-07"
+],
+[
+"LAD",
+"2024-08-14"
+],
+[
+"LAD",
+"2024-08-27"
+],
+[
+"LAD",
+"2024-09-03"
+],
+[
+"LAD",
+"2024-09-09"
+],
+[
+"LAD",
+"2024-09-10"
+],
+[
+"LAD",
+"2024-09-23"
+],
+[
+"LAD",
+"2024-09-24"
+],
+[
+"LAD",
+"2025-05-13"
+],
+[
+"LAD",
+"2025-05-20"
+],
+[
+"LAD",
+"2025-05-27"
+],
+[
+"LAD",
+"2025-06-07"
+],
+[
+"LAD",
+"2025-06-09"
+],
+[
+"LAD",
+"2025-06-10"
+],
+[
+"LAD",
+"2025-06-17"
+],
+[
+"LAD",
+"2025-06-22"
+],
+[
+"LAD",
+"2025-07-14"
+],
+[
+"LAD",
+"2025-07-15"
+],
+[
+"LAD",
+"2025-07-16"
+],
+[
+"LAD",
+"2025-07-21"
+],
+[
+"LAD",
+"2025-07-23"
+],
+[
+"LAD",
+"2025-07-28"
+],
+[
+"LAD",
+"2025-07-29"
+],
+[
+"LAD",
+"2025-08-12"
+],
+[
+"LAD",
+"2025-08-13"
+],
+[
+"LAD",
+"2025-08-19"
+],
+[
+"LAD",
+"2025-08-20"
+],
+[
+"LAD",
+"2025-08-25"
+],
+[
+"LAD",
+"2025-08-26"
+],
+[
+"LAD",
+"2025-08-30"
+],
+[
+"LAD",
+"2025-09-02"
+],
+[
+"LAD",
+"2025-09-06"
+],
+[
+"LAD",
+"2025-09-08"
+],
+[
+"LAD",
+"2025-09-09"
+],
+[
+"LAD",
+"2025-09-10"
+],
+[
+"LAD",
+"2025-09-15"
+],
+[
+"LAD",
+"2025-09-17"
+],
+[
+"LAD",
+"2026-05-02"
+],
+[
+"LAD",
+"2026-05-04"
+],
+[
+"LAD",
+"2026-05-05"
+],
+[
+"LAD",
+"2026-05-12"
+],
+[
+"LAD",
+"2026-05-16"
+],
+[
+"LAD",
+"2026-05-18"
+],
+[
+"LAD",
+"2026-05-25"
+],
+[
+"LAD",
+"2026-05-26"
+],
+[
+"LAD",
+"2026-06-01"
+],
+[
+"LAD",
+"2026-06-02"
+],
+[
+"LAD",
+"2026-06-06"
+],
+[
+"LAD",
+"2026-06-08"
+],
+[
+"LAD",
+"2026-06-09"
+],
+[
+"LAD",
+"2026-06-15"
+],
+[
+"LAD",
+"2026-06-16"
+],
+[
+"LAD",
+"2026-06-22"
+],
+[
+"LAD",
+"2026-06-23"
+],
+[
+"LAD",
+"2026-06-24"
+],
+[
+"LAD",
+"2026-06-29"
+],
+[
+"LAD",
+"2026-06-30"
+],
+[
+"LAD",
+"2026-07-03"
+],
+[
+"LAD",
+"2026-07-20"
+],
+[
+"LAD",
+"2026-07-21"
+],
+[
+"LAD",
+"2026-07-22"
+],
+[
+"LAD",
+"2026-07-27"
+],
+[
+"LAD",
+"2026-07-28"
+],
+[
+"LAD",
+"2026-07-29"
+],
+[
+"LAD",
+"2026-08-03"
+],
+[
+"LAD",
+"2026-08-04"
+],
+[
+"LAD",
+"2026-08-05"
+],
+[
+"LAD",
+"2026-08-10"
+],
+[
+"LAD",
+"2026-08-11"
+],
+[
+"LAD",
+"2026-08-12"
+],
+[
+"LAD",
+"2026-08-24"
+],
+[
+"LAD",
+"2026-08-25"
+],
+[
+"LAD",
+"2026-08-26"
+],
+[
+"LAD",
+"2026-09-02"
+],
+[
+"LAD",
+"2026-09-07"
+],
+[
+"LAD",
+"2026-09-08"
+],
+[
+"LAD",
+"2026-09-09"
+],
+[
+"LAD",
+"2026-09-12"
+],
+[
+"LAD",
+"2026-09-14"
+],
+[
+"LAD",
+"2026-09-15"
+],
+[
+"LAD",
+"2026-09-16"
+],
+[
+"LAD",
+"2026-09-19"
+],
+[
+"LAD",
+"2026-09-21"
+],
+[
+"LAD",
+"2026-09-22"
+],
+[
+"LAD",
+"2026-09-23"
+],
+[
+"LAD",
+"2026-09-28"
+],
+[
+"LAD",
+"2026-09-29"
+],
+[
+"LAD",
+"2026-09-30"
+],
+[
+"LEG",
+"2026-05-16"
+],
+[
+"LEG",
+"2026-05-17"
+],
+[
+"LEG",
+"2026-05-25"
+],
+[
+"LEG",
+"2026-05-30"
+],
+[
+"LEG",
+"2026-05-31"
+],
+[
+"LEG",
+"2026-06-06"
+],
+[
+"LEG",
+"2026-06-07"
+],
+[
+"LRC",
+"2025-12-06"
+],
+[
+"LS",
+"2025-04-25"
+],
+[
+"LS",
+"2025-05-11"
+],
+[
+"LS",
+"2025-05-17"
+],
+[
+"LS",
+"2025-05-24"
+],
+[
+"LS",
+"2025-05-31"
+],
+[
+"LS",
+"2025-06-20"
+],
+[
+"LS",
+"2025-06-28"
+],
+[
+"LS",
+"2025-07-03"
+],
+[
+"LS",
+"2025-07-11"
+],
+[
+"LS",
+"2026-04-17"
+],
+[
+"LS",
+"2026-04-18"
+],
+[
+"LS",
+"2026-04-25"
+],
+[
+"LS",
+"2026-04-26"
+],
+[
+"LS",
+"2026-05-01"
+],
+[
+"LS",
+"2026-05-02"
+],
+[
+"LS",
+"2026-05-08"
+],
+[
+"LS",
+"2026-05-09"
+],
+[
+"LS",
+"2026-05-16"
+],
+[
+"LS",
+"2026-05-23"
+],
+[
+"LS",
+"2026-05-24"
+],
+[
+"LS",
+"2026-05-25"
+],
+[
+"LS",
+"2026-05-30"
+],
+[
+"LS",
+"2026-05-31"
+],
+[
+"LS",
+"2026-06-05"
+],
+[
+"LS",
+"2026-06-06"
+],
+[
+"LS",
+"2026-06-07"
+],
+[
+"LS",
+"2026-06-11"
+],
+[
+"LS",
+"2026-06-13"
+],
+[
+"LS",
+"2026-06-14"
+],
+[
+"LS",
+"2026-06-19"
+],
+[
+"LS",
+"2026-06-21"
+],
+[
+"LS",
+"2026-06-26"
+],
+[
+"LS",
+"2026-06-27"
+],
+[
+"LS",
+"2026-06-28"
+],
+[
+"LS",
+"2026-07-04"
+],
+[
+"LS",
+"2026-07-05"
+],
+[
+"LS",
+"2026-07-11"
+],
+[
+"LS",
+"2026-07-12"
+],
+[
+"MTH",
+"2026-07-05"
+],
+[
+"MVR",
+"2025-11-06"
+],
+[
+"MVR",
+"2026-03-26"
+],
+[
+"OP",
+"2025-02-17"
+],
+[
+"OP",
+"2025-03-14"
+],
+[
+"OP",
+"2025-04-06"
+],
+[
+"OP",
+"2025-04-11"
+],
+[
+"OP",
+"2025-04-24"
+],
+[
+"OP",
+"2025-12-12"
+],
+[
+"OP",
+"2025-12-19"
+],
+[
+"OP",
+"2025-12-21"
+],
+[
+"OP",
+"2025-12-27"
+],
+[
+"OP",
+"2025-12-28"
+],
+[
+"OP",
+"2026-01-03"
+],
+[
+"OP",
+"2026-01-04"
+],
+[
+"OP",
+"2026-02-06"
+],
+[
+"OP",
+"2026-02-07"
+],
+[
+"OP",
+"2026-02-13"
+],
+[
+"OP",
+"2026-02-14"
+],
+[
+"OP",
+"2026-02-15"
+],
+[
+"OP",
+"2026-02-16"
+],
+[
+"OP",
+"2026-02-20"
+],
+[
+"OP",
+"2026-02-26"
+],
+[
+"OP",
+"2026-02-27"
+],
+[
+"OP",
+"2026-03-01"
+],
+[
+"OP",
+"2026-03-05"
+],
+[
+"OP",
+"2026-03-07"
+],
+[
+"OP",
+"2026-03-08"
+],
+[
+"OP",
+"2026-03-12"
+],
+[
+"OP",
+"2026-03-15"
+],
+[
+"OP",
+"2026-03-19"
+],
+[
+"OP",
+"2026-03-20"
+],
+[
+"OP",
+"2026-03-21"
+],
+[
+"OP",
+"2026-03-26"
+],
+[
+"OP",
+"2026-03-27"
+],
+[
+"OP",
+"2026-03-28"
+],
+[
+"OP",
+"2026-04-03"
+],
+[
+"OP",
+"2026-04-10"
+],
+[
+"OP",
+"2026-04-11"
+],
+[
+"OP",
+"2026-04-12"
+],
+[
+"OP",
+"2026-04-16"
+],
+[
+"OP",
+"2026-04-19"
+],
+[
+"OP",
+"2026-04-25"
+],
+[
+"OP",
+"2026-04-26"
+],
+[
+"OP",
+"2026-04-30"
+],
+[
+"OP",
+"2026-05-02"
+],
+[
+"PRM",
+"2025-09-06"
+],
+[
+"PRM",
+"2025-09-21"
+],
+[
+"PRM",
+"2025-09-22"
+],
+[
+"PRM",
+"2026-05-09"
+],
+[
+"PRM",
+"2026-05-17"
+],
+[
+"PRM",
+"2026-05-18"
+],
+[
+"PRM",
+"2026-05-31"
+],
+[
+"PRM",
+"2026-06-01"
+],
+[
+"PRM",
+"2026-06-15"
+],
+[
+"PRM",
+"2026-06-26"
+],
+[
+"PRM",
+"2026-07-04"
+],
+[
+"PRM",
+"2026-07-18"
+],
+[
+"PRM",
+"2026-07-20"
+],
+[
+"PRM",
+"2026-07-24"
+],
+[
+"PRM",
+"2026-07-30"
+],
+[
+"PRM",
+"2026-08-10"
+],
+[
+"PRM",
+"2026-08-15"
+],
+[
+"PRM",
+"2026-08-21"
+],
+[
+"PRM",
+"2026-08-28"
+],
+[
+"PRM",
+"2026-09-12"
+],
+[
+"PRM",
+"2026-09-24"
+],
+[
+"PRX",
+"2026-06-16"
+],
+[
+"RP",
+"2025-08-14"
+],
+[
+"RP",
+"2025-09-12"
+],
+[
+"RP",
+"2025-09-27"
+],
+[
+"RP",
+"2025-10-09"
+],
+[
+"RP",
+"2025-11-07"
+],
+[
+"RP",
+"2025-11-13"
+],
+[
+"RP",
+"2026-08-21"
+],
+[
+"RP",
+"2026-09-03"
+],
+[
+"RP",
+"2026-09-05"
+],
+[
+"RP",
+"2026-09-19"
+],
+[
+"RP",
+"2026-09-27"
+],
+[
+"SA",
+"2025-10-10"
+],
+[
+"SA",
+"2026-01-16"
+],
+[
+"SAR",
+"2025-07-11"
+],
+[
+"SAR",
+"2025-07-31"
+],
+[
+"SAR",
+"2025-08-02"
+],
+[
+"SAR",
+"2025-08-28"
+],
+[
+"SAR",
+"2026-07-17"
+],
+[
+"SAR",
+"2026-08-02"
+],
+[
+"SAR",
+"2026-08-14"
+],
+[
+"SAR",
+"2026-09-05"
+],
+[
+"SWF",
+"2026-08-21"
+],
+[
+"SWF",
+"2026-08-22"
+],
+[
+"SWF",
+"2026-08-23"
+],
+[
+"SWF",
+"2026-09-06"
+],
+[
+"SWF",
+"2026-09-13"
+],
+[
+"SWF",
+"2026-09-19"
+],
+[
+"SWF",
+"2026-09-25"
+],
+[
+"TAM",
+"2025-12-10"
+],
+[
+"TAM",
+"2025-12-27"
+],
+[
+"TAM",
+"2026-01-04"
+],
+[
+"TAM",
+"2026-01-11"
+],
+[
+"TAM",
+"2026-01-21"
+],
+[
+"TAM",
+"2026-02-14"
+],
+[
+"TAM",
+"2026-02-20"
+],
+[
+"TAM",
+"2026-03-08"
+],
+[
+"TAM",
+"2026-03-11"
+],
+[
+"TAM",
+"2026-04-01"
+],
+[
+"TAM",
+"2026-04-11"
+],
+[
+"TDN",
+"2026-05-02"
+],
+[
+"TP",
+"2024-12-14"
+],
+[
+"TP",
+"2025-12-21"
+],
+[
+"TP",
+"2025-12-26"
+],
+[
+"TP",
+"2026-01-08"
+],
+[
+"TP",
+"2026-02-12"
+],
+[
+"WO",
+"2025-11-29"
+],
+[
+"WO",
+"2025-12-12"
+],
+[
+"WRD",
+"2026-03-17"
+],
+[
+"WRD",
+"2026-04-14"
+],
+[
+"WRD",
+"2026-05-02"
+]
+]
+}

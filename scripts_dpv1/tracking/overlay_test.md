@@ -392,3 +392,126 @@ through Harville.
 * The one usable lesson is about the Harville conversion: a show or place
   price read off the win odds should be reshaped the way the blend does. That
   is a correction to how the tote is read, not an edge.
+
+## 6. High-confidence #1 place check, out of sample (2026-11-22)
+
+Read-only. Same scratch rerun as sections 1–2 (`rerun_rows.csv`, sha256
+`55dc7df2…`: 1,055 races, 7,958 charted starters, start-of-day jockey/trainer
+fix, frozen pars). Script `overlay_test/high_conf.py`; numbers in
+`overlay_test/high_conf_results.json`; qualifier lists in
+`high_conf_rerun_qualifiers.csv` and `high_conf_logged_qualifiers.csv`.
+
+**Rule, as live, nothing tuned:** the model's post-scratch #1 (highest
+reranked fundamental P(ITM) among the horses that actually ran) with P(ITM)
+**> 0.60**; $2 place and $2 show. A race is refunded when the DB lacks a
+payout for a horse that finished in the paying places (place: 6 races; show:
+94, mostly MNR short fields with no show pool). Break-even = the hit rate
+needed at the average payout these qualifiers actually returned. Intervals:
+90% bootstrap, 5,000 resamples (one bet per race, so by race = by bet).
+
+**631 qualifiers in 1,055 races** (60% of races; no ties at the top, no
+non-betting #1s). Median final odds 1.9-1; mean model P(ITM) 0.70.
+
+### $2 place
+
+| | bets | hits | hit rate | break-even | staked | returned | ROI | 90% interval |
+|---|---|---|---|---|---|---|---|---|
+| **all** | 625 | 326 | 52.2% | 62.9% | $1,250 | $1,036.20 | **−17.1%** | −23.0% to −11.2% |
+| DED | 72 | 39 | 54.2% | 57.1% | $144 | $136.70 | −5.1% | −24.9% to +14.9% |
+| CT | 46 | 33 | 71.7% | 71.6% | $92 | $92.20 | +0.2% | −16.7% to +17.4% |
+| GP | 28 | 14 | 50.0% | 62.8% | $56 | $44.60 | −20.4% | −46.4% to +5.7% |
+| MNR | 250 | 125 | 50.0% | 65.1% | $500 | $384.00 | −23.2% | −32.2% to −14.4% |
+| EVD | 182 | 92 | 50.5% | 61.5% | $364 | $299.40 | −17.7% | −29.5% to −6.3% |
+| LAD | 35 | 16 | 45.7% | 61.5% | $70 | $52.00 | −25.7% | −49.4% to −0.4% |
+| FG | 12 | 7 | 58.3% | 51.3% | $24 | $27.30 | +13.7% | −37.9% to +67.1% |
+| without the Test 1 races | 607 | 315 | 51.9% | 63.0% | $1,214 | $999.30 | **−17.7%** | −23.7% to −11.7% |
+| the Test 1 races only | 18 | 11 | 61.1% | 59.6% | $36 | $36.90 | +2.5% | −34.4% to +40.6% |
+| without Test 1 races or any Test 1 horse | 597 | 313 | 52.4% | 63.0% | $1,194 | $994.30 | −16.7% | −22.9% to −10.5% |
+| dated after training (after 10/17) | 185 | 100 | 54.1% | 64.1% | $370 | $311.90 | −15.7% | −26.5% to −4.9% |
+| earlier-dated, loaded later | 440 | 226 | 51.4% | 62.4% | $880 | $724.30 | −17.7% | −24.6% to −10.4% |
+
+### $2 show
+
+| | bets | hits | hit rate | break-even | staked | returned | ROI | 90% interval |
+|---|---|---|---|---|---|---|---|---|
+| **all** | 537 | 367 | 68.3% | 76.2% | $1,074 | $963.60 | **−10.3%** | −15.5% to −5.1% |
+| DED | 72 | 48 | 66.7% | 73.1% | $144 | $131.30 | −8.8% | −23.0% to +5.5% |
+| CT | 42 | 32 | 76.2% | 85.6% | $84 | $74.80 | −11.0% | −24.3% to +1.9% |
+| GP | 27 | 17 | 63.0% | 84.8% | $54 | $40.10 | −25.7% | −44.6% to −7.0% |
+| MNR | 174 | 114 | 65.5% | 72.4% | $348 | $314.80 | −9.5% | −19.4% to +1.2% |
+| EVD | 177 | 124 | 70.1% | 78.5% | $354 | $316.00 | −10.7% | −19.0% to −2.7% |
+| LAD | 35 | 25 | 71.4% | 79.4% | $70 | $63.00 | −10.0% | −27.7% to +7.1% |
+| FG | 10 | 7 | 70.0% | 59.3% | $20 | $23.60 | +18.0% | −29.0% to +61.0% |
+| without the Test 1 races | 519 | 355 | 68.4% | 76.2% | $1,038 | $931.30 | −10.3% | −15.6% to −5.2% |
+| the Test 1 races only | 18 | 12 | 66.7% | 74.3% | $36 | $32.30 | −10.3% | −38.3% to +16.9% |
+
+### Context (not part of the rule)
+
+* **Calibration is fine; price is the problem.** The qualifiers' mean model
+  P(ITM) was 0.694 and they finished in the money 68.3% of the time. They are
+  not over-rated. They are short-priced horses, and short-priced place and
+  show bets pay too little to clear the takeout.
+* **Same as the tote favourite.** $2 place on the tote favourite in the same
+  625 races: −14.7%. In all races: −14.9% (place on every horse: −26.3%). The
+  qualifier is the tote favourite in 293 of 625 races (−16.2%); in the other
+  332 it is not, and it hits place 41% of the time for −17.9%.
+
+### Overlap with Test 1
+
+* The rerun covers DED 10/21–11/19. **21 of Test 1's 28 graded races** fall in
+  it, and in all 21 the rerun's #1 is the same horse as the logged #1. **18**
+  of them qualify in the rerun; the other 3 fall below 0.60 there (The Red
+  Wicked One 0.518, Bearcat 0.565, Rhone Valley 0.595). The 11/18 R6 race was
+  cancelled. The 7 races from 11/20 and 11/21 are after the sample ends.
+* 10 more qualifiers are Test 1 horses running in a different race (by name).
+* **Taking them out changes nothing:** −17.1% → −17.7% (Test 1 races out) →
+  −16.7% (horses out too).
+* **Why the rerun gives the Test 1 races +2.5% and not Test 1's own numbers:**
+  the rerun scores the charted starters with no PP bridge, while Test 1 uses
+  the logged pre-race P(ITM) on the full field. So its qualifier set differs
+  by three horses.
+
+### Cross-check: the logged pre-race DED predictions
+
+These are the 136 DED races on 1.3.2 from 10/22 to 11/19, using the
+predictions as logged before post. The post-scratch #1 is the highest logged
+P(ITM) among the horses that ran.
+
+| | bets | hits | ROI place | 90% interval | ROI show |
+|---|---|---|---|---|---|
+| all | 35 | 23 place | +15.3% | −11.3% to +42.6% | −5.0% |
+| Test 1 races (11/06–11/19) | 21 | 13 | +4.5% | −28.8% to +38.3% | −11.7% |
+| before Test 1 (10/22–11/05, not pre-registered) | 14 | 10 | +31.4% | −10.7% to +76.4% | +5.0% |
+
+The live DED record is positive. That holds both before and during Test 1,
+but on 35 bets the interval spans zero. The rerun puts DED at −5.1% on 72.
+
+### Plain reading
+
+**This undercuts Test 1's +12.7%.** It does not refute it.
+
+* **The overall result.** On 625 out-of-sample races the same rule lost
+  **17% at place**. The 90% interval is −23% to −11%, wholly below zero.
+* **By track and period.**
+  * The loss shows at every track with more than 35 bets: MNR −23%, EVD
+    −18%, LAD −26%, GP −20%.
+  * It shows both before and after the training date.
+  * Removing the Test 1 races and horses leaves it unchanged.
+  * Only CT (+0.2%) and FG (+14% on 12 bets) are not negative, and neither
+    is distinguishable from the rest.
+* **What the rule is.** It picks the board's shortest-priced horses. The model
+  is well calibrated on them: 69% predicted, 68% in the money. The tote prices
+  them the same way, so place pays about what the tote favourite pays: around
+  −15% to −17%.
+* **DED.** In the rerun DED is −5% on 72 bets. The logged pre-race DED record
+  is +15% on 35. Test 1 is +12.7% on 28.
+* **So:**
+  * The DED positive is most likely one meet's favourable variance on a small
+    sample. It is not the rule's expected return.
+  * Test 1 can still pass its "ROI > 0 at 40" mark. That mark only shows the
+    result hasn't collapsed.
+  * Test 2's +5% bar is about 22 points above this sample's −17%. A pass at
+    60 would need DED to really behave differently from every other track
+    here.
+  * The 90% interval on 60 bets is roughly ±25 points, so Test 2 can pass by
+    luck alone.

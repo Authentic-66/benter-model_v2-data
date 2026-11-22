@@ -1,0 +1,382 @@
+# Feeder-track scoping for a 1.4 candidate (read-only, 2026-11-22)
+
+Scoping only. The live model, live DB, runbook and nightly pipeline were not
+changed. The live DB was opened read-only (`mode=ro`). The parse check went into
+a throwaway scratch DB in the session scratchpad, which is not kept. No
+Equibase requests were made.
+
+Scripts and outputs are in `tracking/feeder_tracks_scoping/`:
+
+| step | script | outputs |
+|---|---|---|
+| a | `demand.py` | `demand_charts.csv`, `demand_pp_meet.csv`, `demand_summary.json`; `lastrace_ded1118_1121.json` is the PP scan of the 4 newer cards |
+| b | `supply.py` | `supply.csv` |
+| c | `parse_check.py` | `parse_check.csv` |
+| d | `pars.py` | `pars_coverage.csv` |
+
+**Short answer:**
+* **Who to add.** About 6% of DED starters each year last ran at a track
+  not in the DB (1,586 of 25,775 since 2022; 155 of 1,882 this meet). Five
+  tracks supply half of them: RP, PRM, LS, OP and CBY.
+* **Charts.** All of the top 10 are on disk for 2022–2026 and nearly
+  complete.
+* **Parsing.** The existing parser reads them. There are three small
+  parser gaps:
+  * a bare "FinalTime" with no fractional times (the fair meets);
+  * Fairmount's "FanDuel" header;
+  * "One Mile And Forty Yards".
+* **Breeds.** Arabian races carry entries, so they need the breed purge.
+* **Pars.** The new tracks have no pars. Point-in-time pars (1.4 item 2)
+  are the natural way to add them.
+* **Size.** Loading the top 10 adds about 24,000 races and 184,000 entries
+  (+56%). That is roughly a 1.25 GB file, about 1 hour of parsing, and a
+  3.5–4 GB peak in the feature build. SQLite and 11.9 GB of RAM handle it.
+
+## a. Demand: where DED starters last ran
+
+### Sources
+
+* **Charts.** Every DED Thoroughbred starter 2022–2026 in the live DB
+  (25,775). The last-race track comes from the chart's "Last Raced" column
+  (Equibase codes).
+* **"Top-4".** The horse is in the model's top 4 by P(ITM) among the horses
+  that ran:
+  * **This meet (10/09 on):** the logged pre-race record run for each race
+    (1,808 ranked starters). These span the models that ran this meet:
+    1.3.0 to 10/17, 1.3.1 on 10/21, 1.3.2 after.
+  * **2023 to 10/17/2026:** 1.3.2's out-of-sample fold predictions
+    (`dpv1_fold_predictions.csv`, `p_fund`).
+  * **2022:** no fold predictions, so no rank.
+* **PP lines.** The 24 DED PP files this meet, every horse including
+  scratches (1,963 horses, Brisnet codes): `chart_archive/build/inputs/lastrace.json`
+  for 20 cards, plus a fresh scan of 11/18–11/21.
+
+### Totals
+
+| | |
+|---|---|
+| DED TB starters 2022–2026 | 25,775 (2022 5,520 · 2023 5,946 · 2024 4,944 · 2025 5,484 · 2026 3,881) |
+| last race at a DB track | 22,885 |
+| first-time starters | 1,301 |
+| **last race at a track not in the DB** | **1,586 (6.2%) at 55 tracks**; share by year 5.7% · 7.0% · 6.3% · 5.7% · 6.1% |
+| this meet | 155 of 1,882 starters (8.2%); **49 of them on the model's top-4 list** |
+| ranked no-data starters on the top-4 list | 534 of 1,263 (42%), vs 50% for horses whose last race is in the DB |
+| ITM rate, no-data vs DB last race | 40.8% vs 37.0% |
+
+* The no-data horses are ranked lower than the rest and finish in the money
+  more often. This is the same direction as the fetch test's no-data group
+  (14 ITM vs 9.3 expected).
+* Unparsed last races: 3 starters, all from abroad: ASC 2022, MEY 2023, HCH
+  2025. Foreign codes have no race number, so the chart regex skips them.
+  The KEE and CD sample charts have many such lines (MEY, LIN, DEA, LEO);
+  at DED it is 3 horses in 5 years.
+
+### Ranking (chart starters 2022–2026, not in the DB)
+
+| # | track | starters | 2022 | 2023 | 2024 | 2025 | 2026 | this meet | top-4 (ranked) | top-4 this meet | ITM | PP last race, this meet |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | RP Remington | 253 | 62 | 63 | 63 | 45 | 20 | 8 | 83 / 191 | 2 | 91 | 8 |
+| 2 | PRM Prairie Meadows | 245 | 67 | 99 | 34 | 27 | 18 | 17 | 48 / 178 | 5 | 102 | 16 |
+| 3 | LS Lone Star | 133 | 33 | 22 | 28 | 27 | 23 | 18 | 43 / 98 | 6 | 44 | 17 |
+| 4 | OP Oaklawn | 113 | 17 | 26 | 16 | 29 | 25 | 5 | 57 / 96 | 2 | 49 | 6 |
+| 5 | CBY Canterbury | 106 | 16 | 42 | 25 | 9 | 14 | 14 | 34 / 87 | 2 | 47 | 10 |
+| 6 | HOU Sam Houston | 84 | 17 | 20 | 7 | 21 | 19 | 3 | 24 / 67 | 0 | 36 | 2 |
+| 7 | ARP Arapahoe | 76 | 15 | 10 | 15 | 22 | 14 | 12 | 19 / 61 | 4 | 24 | 14 |
+| 8 | CD Churchill | 75 | 12 | 15 | 16 | 20 | 12 | 4 | 44 / 61 | 1 | 49 | 3 |
+| 9 | GIL Gillespie | 45 | 5 | 4 | 10 | 12 | 14 | 13 | 6 / 40 | 2 | 10 | 14 |
+| 10 | IND Horseshoe Indy | 44 | 7 | 8 | 6 | 19 | 4 | 3 | 27 / 37 | 2 | 25 | 3 |
+| 11 | DEL Delaware | 37 | 9 | 5 | 10 | 8 | 5 | 4 | 20 / 28 | 4 | 16 | 3 |
+| 12 | KEE Keeneland | 34 | 7 | 7 | 7 | 10 | 3 | 2 | 9 / 27 | 1 | 19 | 2 |
+| 13 | HAW Hawthorne | 30 | 6 | 8 | 7 | 8 | 1 | 0 | 10 / 24 | 0 | 10 | 0 |
+| 14 | EMD Emerald | 29 | 0 | 27 | 1 | 1 | 0 | 0 | 5 / 29 | 0 | 13 | 0 |
+| 15 | TP Turfway | 23 | 4 | 2 | 5 | 10 | 2 | 0 | 12 / 19 | 0 | 15 | 0 |
+| 16 | **SWF Sweetwater** | 22 | 0 | 0 | 0 | 0 | 22 | **22** | 8 / 22 | **8** | 8 | 21 |
+| 17 | TAM Tampa | 18 | 2 | 3 | 7 | 3 | 3 | 0 | 6 / 16 | 0 | 6 | 0 |
+| 20 | **HCN** (Columbus, Nebraska?) | 14 | 0 | 0 | 4 | 3 | 7 | 7 | 1 / 14 | 0 | 1 | 6 |
+| | ATO Atokad | 7 | 0 | 0 | 0 | 0 | 7 | 7 | 0 / 7 | 0 | 2 | 7 |
+| | EUR Eureka | 2 | 0 | 0 | 0 | 0 | 2 | 2 | 2 / 2 | 2 | 1 | 4 (last races 2026-10-17 and 10-25) |
+
+### By top-4 placings
+* **Ranked by placings over the whole period:** RP 83, OP 57, PRM 48, CD 44,
+  LS 43, CBY 34, IND 27, HOU 24, DEL 20, ARP 19.
+* **This meet:** SWF 8, LS 6, PRM 5, ARP 4, DEL 4.
+* **The meet is unusual.** SWF had no DED shippers at all in 2022–25. This
+  meet it has 22, from its 2026 meet.
+
+### Tracks named only in PP lines
+These codes appear in this meet's PP running lines but never as a chart
+last race at DED:
+
+| code | lines | note |
+|---|---|---|
+| EDR | 31 | Brisnet code; not identified in this pass |
+| HPO | 29 | Brisnet code; not identified in this pass |
+| FPK | 3 | Brisnet's code for Fairmount Park (Equibase FAN to 2024, FP from 2025) |
+| WYO | 2 | |
+| PRX | 1 | Brisnet code for Parx (Equibase PRX/PHA) |
+| SUN | 1 | |
+| FER | 1 | |
+| TIM | 1 | |
+
+HCN (16 lines) and EUR (2 lines; 4 PP last races) appear both ways. No
+European or other foreign codes appear in this meet's PP lines. "Europe" at
+DED is only the 3 chart starters above.
+
+## b. Supply: charts on disk, top 15 (+ SWF, HCN, ATO)
+
+* **How it was counted.** A full inventory of D:, including the archive
+  downloads, gives 16,001 good charts. "Expected" is the plan's race days
+  from `estimate_by_track_year.csv`: exact 2023 XML days, other years
+  estimated.
+* **Demand on disk.** Of the specific last-race dates the DED starters
+  above came from, this is how many are on disk. Most misses are 2021 dates,
+  which are outside the 2022+ window.
+
+| track | 2022 | 2023 | 2024 | 2025 | 2026 | on disk | MB | demand starters on disk | gaps |
+|---|---|---|---|---|---|---|---|---|---|
+| RP | 68/67 | 67/67 | 67/67 | 63/67 | 44/50 | 309 | 39 | 237/253 | misses are all 2021 |
+| PRM | 83/80 | 80/80 | 79/80 | 79/80 | 78/80 | 399 | 42 | 234/245 | 2021 ×5, 2022-09-29, 2024-09-26 |
+| LS | 43/42 | 42/42 | 40/42 | 41/42 | 40/42 | 206 | 29 | 108/133 | 2021 ×6; 2022-07-21..24, 2023-11-03/24, 2024-07-03/10-17/11-08 are not on disk and in no batch; also 2 charts corrupt at Equibase (2022-04-29, 2026-04-24; known_gaps, retry after 11/30) |
+| OP | 68/68 | 68/68 | 71/68 | 68/68 | 56/60 | 331 | 50 | 106/113 | 2021 only |
+| CBY | 65/53 | 53/53 | 54/53 | 52/53 | 51/53 | 275 | 27 | 103/106 | 2021 only |
+| HOU | 30/42 | 42/42 | 45/42 | 42/42 | 42/42 | 201 | 27 | 79/84 | **2022 short**: 4 Jan–Mar 2022 dates |
+| ARP | 28/36 | 36/36 | 33/36 | 30/36 | 30/36 | 157 | 12 | 68/76 | 2022-09-20/26/27, 10-04 (09-26 is in mopup_01) |
+| CD | 65/58 | 57/58 | 73/58 | 77/58 | 66/48 | 338 | 61 | 66/75 | 2021 ×7; 2024-06-26/27 not on disk and in no batch |
+| GIL | 8/7 | 7/7 | 8/7 | 8/7 | 8/7 | 39 | 3 | 42/45 | 2024-08-23 |
+| IND | 127/116 | 116/116 | 124/116 | 123/116 | 126/113 | 616 | 89 | 42/44 | 2021 |
+| DEL | 88/85 | 85/85 | 77/85 | 75/85 | 78/85 | 403 | 80 | 33/37 | 2021, 2025-09-28 |
+| KEE | 34/32 | 32/32 | 33/32 | 31/32 | 34/32 | 164 | 31 | 34/34 | none |
+| HAW | 0 | 0 | 0 | 0 | 0 | **0** | | 0/30 | **all pending** (unrun archive batches, paused to ≥11/27; 559 jobs) |
+| EMD | 0 | 0 | 0 | 0 | 0 | **0** | | 0/29 | all pending (423 jobs) |
+| TP | 0 | 0 | 0 | 0 | 0 | **0** | | 0/23 | all pending (468 jobs) |
+| SWF | 16 | 16 | 18 | 18 | 18 | 86 | 6 | 22/22 | none |
+| HCN | 0 | 0 | 0 | 0 | 0 | **0** | | 0/14 | **no jobs at all.** Code not verified (PLAN.md §1); 13 known dates in `extra_pp_only_tracks.csv` |
+| ATO | 0 | 2 | 2 | 1 | 5 | 10 | 0.5 | 7/7 | none |
+
+* **The top 10 by demand are all on disk** for 2022–2026: 2,871 charts,
+  377 MB. They cover 93% of their own demanded starters (1,085 of 1,174),
+  and the misses are nearly all 2021.
+* **Ranks 13–15 (HAW, EMD, TP) have no charts.** Their jobs wait on the
+  paused archive. Doug runs those, at 1 batch a day.
+* **HCN needs its code confirmed** before any download.
+
+## c. Parse check (existing parser, throwaway scratch DB)
+
+### Setup
+
+* Ten charts per track, two per year at the 1/3 and 2/3 points of each
+  year's dates. ATO and FP had only 7 to pick from.
+* They were copied to the scratchpad and loaded with the existing loader
+  into a new scratch DB:
+  `scripts/db_loader.py pipeline --db <scratch>/parse_check.db --schema scripts/db_schema.sql --pdf-dir <scratch>/pdfs --cache <scratch>/cache`.
+* DED and EVD were included as controls (known-good tracks).
+* **174 PDFs, 171 loaded, 3 skipped, 0 errors, 1,540 races, 9,525 entries,
+  in 229 s** (45.7 charts a minute, parse and load together).
+
+| track | charts ok | races | TB | QH | other | TB entries | entries = field | no final time (TB) | no distance | last race parsed | notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RP | 10/10 | 90 | 90 | 0 | | 737 | 100% | 0 | 0 | 100% | clean |
+| PRM | 10/10 | 105 | 70 | 35 | | 448 | 100% | 0 | 0 | 100% | QH races: header only, 0 entries |
+| LS | 10/10 | 92 | 92 | 0 | | 734 | 100% | 0 | 0 | 100% | clean (the spring TB meet) |
+| OP | 10/10 | 99 | 83 | 0 | NULL 16 | 702 | 100% | 0 | 0 | 99.9% | 16 races, no horse table, breed NULL, 0 entries |
+| CBY | 10/10 | 83 | 69 | 14 | | 448 | 100% | 0 | 0 | 100% | turf 27 races |
+| HOU | 10/10 | 90 | 83 | 0 | **Arabian 6** | 671 | 100% | 0 | 0 | 100% | **Arabian races carry entries** |
+| ARP | 10/10 | 79 | 64 | 15 | | 396 | 100% | 0 | 0 | 100% | 1 stakes race with 0 entries |
+| CD | 10/10 | 96 | 96 | 0 | | 807 | 100% | 0 | 0 | 99.5% | foreign last races (MEY, LIN, GAR) |
+| GIL | 10/10 | 104 | 24 | 72 | Mixed 6, **Arabian 2** | 199 | 100% | **24 of 24** | 0 | 100% | see below |
+| IND | 10/10 | 100 | 63 | 27 | NULL 10 | 473 | 100% | 0 | 0 | 100% | |
+| DEL | 10/10 | 83 | 69 | 0 | NULL 14 | 458 | 100% | 1 | 0 | 100% | |
+| KEE | 10/10 | 96 | 96 | 0 | | 865 | 100% | 0 | 0 | 98.3% | foreign last races (DEA, LEO, ASC…) |
+| SWF | 10/10 | 108 | 22 | 73 | NULL 13 | 154 | 100% | **22 of 22** | 0 | 100% | see below |
+| ATO | 7/7 | 23 | 23 | 0 | | 109 | 100% | **16 of 23** | 0 | 100% | hand-timed; 298 "row unparsed" warnings (FinalTime/Run-Up/WPS lines read as rows) |
+| FP | **4/7** | 31 | 31 | 0 | | 214 | 100% | 1 | 0 | 100% | **3 FAN charts skipped** (see below) |
+| TAM | 10/10 | 91 | 91 | 0 | | 745 | 100% | 0 | **15** | 100% | "One Mile And Forty Yards" not parsed |
+| DED (control) | 10/10 | 87 | 87 | 0 | | 699 | 100% | 0 | 0 | 100% | |
+| EVD (control) | 10/10 | 83 | 82 | 0 | NULL 1 | 609 | 100% | 0 | 0 | 100% | |
+
+Odds, jockey, trainer, weight and pace calls were present on 100% of TB
+entries at every track. Beaten lengths are missing on 13–19% of non-winners
+everywhere (ATO 27%), the same as the DED control (14%).
+
+### Format differences found
+
+1. **Final time lost when a chart has no fractional times** (GIL, SWF; most
+   of ATO).
+   * The chart prints a bare `FinalTime:1:19.46`.
+   * The parser only reads the final time from a
+     `FractionalTimes: … FinalTime:` line (`_parse_fractionals`).
+   * So those races get no final time, and therefore no speed figure. The
+     2023 XMLs do have winning times for these races.
+   * **Fix:** a fallback regex for a bare `FinalTime:`. This is a parser
+     change, so it needs re-parse checks on the existing tracks: their
+     output must be identical.
+2. **Fairmount 2022–2024 (FAN) charts are skipped as "not a result chart."**
+   * The race header reads `FanDuelSportsbookandHorse Racing - August 6, 2022 - Race 1`.
+   * It is mixed case, and `_HEADER_RE` only matches an upper-case track
+     name, so no race is found.
+   * The FP charts from 2025 on parse. (The skipped 2024-06-25 chart
+     opens with race 1 cancelled for weather.)
+   * **Fix:** a header alias. Fairmount's demand is small (13 starters).
+3. **TAM "One Mile And Forty Yards"** is not in the distance parser, so 15 of
+   91 sample races have no distance. TAM is outside the top 15, but the
+   same parser gap would hit any 1m40y race.
+4. **Non-Thoroughbred races.**
+   * **QH, Mixed and NULL-breed races** load as race headers with 0 entries
+     ("horse table header not found"). They are harmless, but they still
+     need deleting.
+   * **Arabian races load with entries** (HOU 6 of 90, GIL 2). The breed
+     purge must name them explicitly, as for the GP Arabian race (breed
+     filter lesson).
+   * **Breed mix in the sample (controls included):** TB 1,235, QH 236, NULL 55, Mixed 6,
+     Arabian 8.
+   * **TB share of races:** RP, LS, CD, KEE, TAM 100%; PRM 67%; IND 63%;
+     GIL 23%; SWF 20%.
+5. **Foreign last races** (no race number in the code, e.g. `26Mar22MEY16`)
+   are not matched by the last-race regex. They are common at KEE and CD,
+   and rare at DED.
+6. **Horse identity is by normalised name only** (`get_or_create_horse`).
+   With 10 more tracks, same-name collisions between different horses
+   become more likely. Audit this in the scratch load: same name, different
+   sire or dam, or two starts on one day.
+
+## d. Pars
+
+* **Why new pars are needed.** The frozen `pars-v1-20261108` has cells only
+  for the 8 DB tracks (354 fine, 114 coarse). Every new track needs its own
+  cells. Without them, its races get no speed figure, so `last_race_speed_figure`,
+  track bias and the class/cross-track terms stay blank for exactly the
+  shipper horses this is meant to help. The par never borrows from another
+  track.
+* **The cell rule** (`speed_figures_dpv1`):
+  * fine = (track, surface, distance, condition), at least 20 races;
+  * coarse = (track, surface, distance), at least 10 races.
+* **Source of these counts.** From the 2023 chart XMLs: TB races with a
+  winning time, by cell. They are scaled to 2022–26, and to a 2022–24
+  history window, by the number of charts on disk per year.
+
+| track | TB races 2023 | est. 2022–26 | coarse cells (2023) | coarse cells ≥10, 2022–26 | fine ≥20, 2022–26 | races with a par, 2022–26 | **with 2022–24 history only** | main cells |
+|---|---|---|---|---|---|---|---|---|
+| IND | 983 | 5,220 | 11 | 11 | 29 | 100% | 99.7% | D6f, D5.5f, T1m, D1m70y |
+| CD | 575 | 3,410 | 20 | 20 | 19 | 100% | 99.0% | D6f, D1 1/16, D7f |
+| OP | 654 | 3,183 | 8 | 5 | 14 | 99.4% | 99.4% | D6f (378), D1 1/16, D1m |
+| DEL | 680 | 3,224 | 19 | 15 | 26 | 99.1% | 97.4% | |
+| RP | 605 | 2,790 | 14 | 12 | 19 | 99.5% | 99.5% | D6f, D5.5f, D1m |
+| PRM | 556 | 2,773 | 8 | 7 | 11 | 99.8% | 99.8% | D6f, D5.5f, D1m |
+| CBY | 396 | 2,055 | 14 | 14 | 13 | 100% | 98.2% | D6f, T1m, D1m, T7.5f |
+| LS | 379 | 1,859 | 16 | 13 | 14 | 99.2% | 99.2% | |
+| HOU | 360 | 1,723 | 14 | 11 | 12 | 98.9% | 98.9% | |
+| KEE | 302 | 1,548 | 15 | 13 | 16 | 99.3% | 98.7% | |
+| ARP | 231 | 1,007 | 8 | 6 | 6 | 98.7% | 98.7% | D5.5f, D6f, D7f |
+| SWF | 54 | 290 | 5 | 4 | 4 | 98.1% | 98.1% | D5.5f |
+| GIL | 16 | 89 | 4 | 3 | 2 | 93.8% | **75%** | D4f, D5.5f |
+| ATO | 6 | 30 | 1 | 1 | 1 | | | |
+| HAW / EMD / TP | 527 / 431 / 579 (2023) | no charts | 13 / 8 / 8 | | | | | |
+
+* **Enough races for pars.** Every top-10 track except GIL has enough
+  races. With three years of history (2022–24), 98–100% of its timed races
+  fall in a cell that has a par. GIL, SWF and ATO are tiny meets:
+  * a handful of races a year;
+  * GIL's 4-furlong races are a cell no other track uses;
+  * GIL's figures would be thin even after the final-time parser fix.
+* **These counts are an upper bound for GIL, SWF and ATO.** The PDF parser
+  loses their final times today (c.1). The XML counts assume the fix.
+* **Tie to 1.4 item 2 (point-in-time pars).**
+  * Adding tracks means a new par set whichever way the par policy goes.
+  * Under the frozen policy, a `pars-v2` freeze would take whole-corpus
+    medians over the new tracks. That is the same mild look-ahead the
+    overlay test flagged (section 1), now on 10 more tracks.
+  * Under point-in-time pars (item 2), each race's par uses only races
+    before its date, so the new tracks are clean from the start. The cost
+    is a burn-in: until a cell has 10 or 20 earlier races there is no
+    figure. With charts only from 2022, roughly the first season at each
+    track has thin or missing figures.
+  * The scoring window should therefore start in 2025 or later, with
+    2022–24 as history. The "with 2022–24 history only" column is that
+    case.
+  * **Recommendation:** build item 2 first and give the feeder tracks pars
+    through it. Do not freeze a `pars-v2`. That way items 2 and 4 cost one
+    par rebuild and one retrain, not two.
+  * The cell-minimum and fine/coarse fallback need point-in-time versions
+    either way (item 2's own note).
+* **Track-condition codes.** The XMLs and the PDF parser use different
+  condition codes (FT/MY vs "Fast"/"Muddy"). The fine-cell counts above
+  are from the XML codes, so they are approximate.
+
+## e. Size and build time: top 10 feeders 2022–2026 in a scratch copy
+
+The top 10 are RP, PRM, LS, OP, CBY, HOU, ARP, CD, GIL and IND.
+
+| | today (live) | added | after |
+|---|---|---|---|
+| charts | (8 tracks) | 2,871 (377 MB of PDFs, all on disk) | |
+| TB races | 42,856 | about 24,100 (XML-scaled) | about 67,000 |
+| entries | 326,828 | about 184,000 (6.2–8.5 per race; PRM, ARP and CBY have small fields) | **about 511,000 (×1.56)** |
+| DB file | 797 MB (≈2.4 KB per entry, all tables) | about 450 MB | **about 1.25 GB** |
+
+**Time, measured or scaled from measured steps:**
+
+| step | estimate | basis |
+|---|---|---|
+| parse + load 2,871 charts | **about 63 min** | 45.7 charts/min in the parse check; the JSON cache makes a re-load fast |
+| breed purge + checks | minutes | SQL |
+| speed figures | under 10 s | 4 s at 326k entries (PHASE_7) |
+| feature build (full) | **about 4–5 min** | 155–165 s at 326k entries, scaling about linearly |
+| retrain (5-track fit + 4 folds) | **about 3–5 min** | arm s1 took about 1.5 min on 179k fitted starters. If feeders are also fitted, the fitted rows rise to about 360k |
+| out-of-sample rerun + analysis (as 11/20) | about 15–20 min | |
+
+**Memory.** The feature build peaks at 2.34 GB today, at the `to_sql` write
+of the 132-column frame. Linear scaling gives **about 3.5–4 GB** at 511k
+entries. The machine has 11.9 GB, with 4.7 GB free at the time of this check.
+PHASE_7 puts the tight point at about 25 tracks (0.8M entries).
+* **This load fits.** Close other heavy programs during the build. Do not
+  run it alongside a card night.
+* **SQLite is not a limit** at 1.25 GB for a single user (PHASE_7).
+* **Disk.** About 1.3 GB for the scratch copy, plus a backup, plus a 2–3 MB
+  JSON cache per 100 charts. D: has 747 GB free.
+
+**Larger scopes.** Adding ranks 11–15 (DEL, KEE, plus HAW, EMD and TP once
+downloaded) adds about 12,000 more races and 95,000 entries, to about
+605k. That is still under PHASE_7's 25-track mark.
+
+**A lean option.** RP, PRM, LS, OP, CBY, ARP and SWF together cover 948 of
+the 1,586 no-data starters (60%), and this meet's top movers. That is about
+14,000 races and 105,000 entries, against the top 10's 24,000 races,
+mostly because it leaves out IND and CD.
+* **IND and CD are the two biggest data loads** in the top 10 (5,220 and
+  3,410 races), and they supply only 44 and 75 starters.
+* **They are better kept as a second arm,** not left out entirely.
+
+## f. Proposed plan (each step in a scratch copy; nothing live)
+
+Each step ends at a checkpoint for Doug. Effort is Claude working time; the
+compute time is in section e.
+
+| # | step | what | done when | effort |
+|---|---|---|---|---|
+| 0 | **Decisions (Doug)** | Which tracks: top 10, lean 7, or both as arms. Whether feeders are history only or also fitted. Par route: item 2 first (recommended). Test window: suggest 2025-01-01 on, history 2022–24. Pre-register the comparison metrics and pass mark before any result is seen. | written into PHASE_6D_ROADMAP 1.4 | Doug |
+| 1 | **Parser fixes**, behind a version bump | (a) bare `FinalTime:` fallback; (b) FanDuel/Fairmount header alias; (c) "One Mile And Forty Yards"; (d) optional: foreign last-race codes. **Re-parse every live-DB chart into a scratch DB and require identical output** for the 8 tracks before using the new parser anywhere. | identical re-parse on live tracks; GIL/SWF final times present | 0.5–1 session |
+| 2 | **Scratch DB** | Byte copy of `racing_full.db` (sha256 recorded). Load the chosen tracks' 2022–26 charts with `db_loader pipeline --db <scratch>` (never the live path, never `retrain_pipeline --execute`). Purge non-TB races (QH, Mixed, NULL and **Arabian**, explicitly). Load log + per-track counts vs `supply.csv`. | counts match; 0 non-TB entries | 0.5 session (+1 h compute) |
+| 3 | **Data checks** | Per track: field size = entries, final time, distance, surface, odds, payouts. Horse-name collision audit (same name, different pedigree). **Link check:** for each DED no-data starter in `demand_charts.csv`, is the last race now in the DB under the same horse id? Target ≥ 95% for 2023+. Re-run `missing_last_race_tally.py` logic on the scratch copy. | link rate reported; collisions listed | 0.5 session |
+| 4 | **Point-in-time pars (1.4 item 2)** | Implement as-of-date pars (fine/coarse/minimums as of each date) in a scratch branch of `speed_figures_dpv1`. Report figure coverage by track and year, and the burn-in. **Validation:** on the 8 existing tracks, point-in-time figures vs frozen for 2025–26 (distribution, correlation), and an OFF switch that reproduces frozen pars exactly. | coverage table; OFF reproduces | 1–1.5 sessions |
+| 5 | **Feature build + shipper measurement** | Full feature build on the scratch copy (start-of-day item 5 applied). Before any retrain, measure on DED no-data starters with the **live 1.3.2** model: how their inputs change (last-race figure present, days off, connections), and P(ITM) log loss / Brier / #1 ITM on scored DED races, DB-as-is vs scratch. This shows whether data alone moves anything; the 11/14 fetch test says expect little or worse without a retrain. | before/after table | 0.5 session |
+| 6 | **1.4 candidate retrain** | Same feature set, retrained on the scratch copy (items 2, 4, 5; items 1 and 3 only if Doug bundles them, as the roadmap says). Arms in their own directories: (A) feeders as history only; (B) feeders also fitted; plus a **control** retrained on the same copy without the feeder charts, so the feeder effect is separate from the par/item-5 effect. | 2–3 pickles + folds, sha256 recorded | 1 session (+15 min compute) |
+| 7 | **Out-of-sample comparison vs 1.3.2** | (a) Fold metrics on the pre-registered window: #1 ITM, P(ITM) log loss, Brier, overall and for **DED no-data shippers** (the target group), with paired tests. (b) **DED paired comparison** on the logged cards (same starters; as `DED_paired_comparison_2026-11-01.md`). (c) **Overlay test rerun** (sections 2, 5, 6 of `overlay_test.md`) on the same 1,055 races plus the new tracks' 2026 races: rules A/B, the blend vs tote, the high-confidence place check. (d) The two-group missing-last-race tally under the candidate. | report + plain reading | 1–1.5 sessions |
+| 8 | **Decision (Doug)** | Promote, hold, or a second arm. Any promotion goes through the usual PHASE_6E input-change entry and the live load of the feeder charts, which is a separate step with its own backup and the load-with-the-commit rule. | | Doug |
+
+**Total: about 5–7 Claude sessions,** plus Doug's decisions at steps 0 and
+8. Most of the compute fits within a session.
+
+### Sequencing notes
+* **Timing.** None of this needs the live DB until step 8, so it doesn't
+  touch the high-confidence test or the side-by-side streak. Do steps 2–7 on
+  days without a card, or after the night's work.
+* **Downloads.** Steps 1–7 need no downloads for the top 10 or the lean 7.
+  HAW, EMD and TP wait for the archive to resume (≥11/27, 1 batch a day,
+  Doug).
+* **HCN** needs its code confirmed and its own job list first.
+* **What to expect.**
+  * The overlay test (section 3) argued that more tracks mainly tighten the
+    intervals around the same answer on pricing.
+  * The feeder load is aimed at a different, measured problem: the no-data
+    shippers' calibration gap.
+  * Judge it on the target group first (step 7a/7d), not on overall ROI.
