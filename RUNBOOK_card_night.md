@@ -93,7 +93,11 @@ Fill these for the scored card (all in `scripts_dpv1/tracking/`), then write
   against the card's own `-run.bak`, so scratched horses and charts loaded
   later no longer show up as gaps; it needs that card's `-run.bak` on disk.
   It takes about 20 minutes (it opens every card's `-run.bak`): run it in
-  the background to a file.
+  the background to a file. **Start it only after `score_predictions.py`
+  has finished for the card** (11/21 lesson). It reads
+  `scored_predictions.jsonl` when it starts, so a run started alongside the
+  scoring silently leaves the new card out. Check that the night's date is
+  in its `cards:` line.
 
 ## B. Card build
 
