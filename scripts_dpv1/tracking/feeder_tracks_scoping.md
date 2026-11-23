@@ -476,3 +476,50 @@ Once Doug chooses, step 1 is finished by re-running `reparse_identity.py`:
 either all 4,959 identical (option 2), or the 580 listed races as the only
 differences (option 1). Then comes step 2, the scratch DB and the top-10
 load (about 1 hour of compute).
+
+#### Step 1 closed, 2026-11-22: option 1 (Doug), plausibility and identity checks pass
+
+* **Doug's decision.** Option 1: keep fix (a) on all 8 live tracks in the 1.4
+  candidate.
+  * The live parser stays untouched. The fix lives only in `candidate_1_4/`.
+  * The control arm uses the same candidate parser.
+  * PHASE_6E entry: "Input change (1.4 candidate only, NOT live),
+    2026-11-22".
+* **Harness fix.** The first run's per-race detail keyed races by list
+  position. It now keys them by race number. Chart-level statuses were not
+  affected. `out/live_changed_races.csv` was rebuilt from a keyed rerun of
+  the 411 charts.
+* **Plausibility of the 580 recovered times.** Outputs are
+  `out/plausibility_races.csv`, `plausibility_groups.csv` (61
+  track/surface/distance groups, with median, min and max ratio),
+  `plausibility_spot_checks.csv` and `plausibility_hand_timed.csv`.
+  * **Against the group's timed live races:** 459 races. For the 121 races
+    whose group has fewer than 5 timed live races (mainly MNR two-furlong,
+    105), the group is the recovered races themselves.
+  * **Ratio to the group median:** median 1.003, min 0.948, max 1.460.
+  * **2023 XML WIN_TIME:** 29 of 29 match.
+  * **Printed final time:** 15 of 15 spot checks match, re-read with
+    `extract_words`, including 5 MNR two-furlong races.
+  * **|z| > 3: 21 races, all kept.**
+    * Hand-timed GP turf, all-weather and yielding races: 13.
+    * Wet dirt: DED 2021-11-11 R5 (muddy) and EVD 2022-04-13 R8 (sloppy).
+    * Two fast MNR two-furlong races (21.2 s, consistent with their gate
+      times).
+    * LAD 2022-07-17 R5: fast, 54.71 for about 5 furlongs on turf.
+    * MNR 2026-08-09 R6: 1¾ miles, but its distance doesn't parse, so it
+      gets no figure.
+    * **LAD 2022-07-16 R3: likely chart misprint** (final 1:39.91 against a
+      time from the gate of 1:31.10, z 6.2). Doug to decide whether to keep
+      it; it is not dropped.
+  * **Hand-timed:** 255 of the 580 (GP 245), median ratio 1.0043, against
+    1.0038 for the electronically timed ones.
+* **Identity rerun, all 4,959 live charts** (1,459 s):
+  * **4,548 identical** (the same 4,548 as the first run) and **411
+    different**.
+  * The race-level differences are **exactly the 580 listed races**: GP 283,
+    MNR 110, LAD 109, EVD 31, DED 30, FG 10, CT 7.
+  * Each one is final time NULL → value. **No other field changes and no
+    entry row changes.**
+* **Next: step 2.** Scratch copy of the DB, load the top 10's 2,871 charts
+  with `load_with_candidate.py` (new cache directory), `purge_non_tb.py`,
+  then count checks against `supply.csv`.

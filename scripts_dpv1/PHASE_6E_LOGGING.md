@@ -2098,6 +2098,61 @@ use: the 11/12 morning results load.**
     header/file-name date mismatch.
 * Runbook section A uses it; the hand `Copy-Item` backup step is gone.
 
+### Input change (1.4 candidate only, NOT live), 2026-11-22: candidate chart parser recovers 580 final times on the live tracks
+
+**Doug, 2026-11-22 (scoping step 1, option 1).** This applies to the 1.4
+candidate only. **The live parser `scripts/equibase_pdf_parser.py` (0.1.0) is
+unchanged**, and the nightly pipeline, live DB, model and runbook still use
+it. The fix lives only in `scripts_dpv1/candidate_1_4/equibase_pdf_parser_cand.py`
+(0.2.0-cand1.4) until the go-live conditions in PHASE_6D_ROADMAP 1.4 item 4
+are met. Build log: `tracking/feeder_tracks_scoping.md`, "Feeder tracks:
+build log".
+
+* **Known gap in the live pipeline, independent of 1.4.** When a chart has
+  no matching `FractionalTimes … FinalTime:` line, the live parser drops
+  the race's final time. With no final time, the race's entries get no
+  speed figure. The live DB has **594 TB races with no final time**. The
+  candidate's bare-`FinalTime:` fallback recovers **580** of them:
+  * by track: GP 283, MNR 110, LAD 109, EVD 31, DED 30, FG 10, CT 7, spread
+    over 2019–2026;
+  * cause 1: **474 races have an `N/A` fraction**
+    (`FractionalTimes:24.72 48.83 N/A FinalTime:1:21.36`). The pattern
+    accepts only digits;
+  * cause 2: **106 races have no fractions line at all** (MNR 105, almost
+    all two-furlong races; GP 1).
+  * **4,391 live-DB entries have no speed figure today** because of this.
+    All of their `computed_speed_figures_dpv1` rows are NULL.
+  * **Do not change the live parser as part of 1.4.** A live fix would be
+    its own input change, with its own entry, backup and figure rebuild,
+    decided separately.
+* **What else the candidate changes.** The Fairmount 2022–24 "FanDuel" race
+  header is now read, and "Forty" is read as a distance word. Both are
+  identical on every live chart.
+* **Identity on the live DB's 4,959 charts** (`candidate_1_4/reparse_identity.py`):
+  4,548 are identical. The other 411 differ only in those 580 races going
+  from no final time to a time, with no other field and no entry row
+  changing.
+* **Plausibility of the 580** (`candidate_1_4/plausibility.py`, outputs in
+  `candidate_1_4/out/plausibility_*.csv`):
+  * **Independent source:** the 2023 Equibase XML charts match all **29 of
+    29** recovered 2023 times to the hundredth.
+  * **Spot checks:** 15 of 15 match the printed final time (re-read through a
+    second PDF text path), including 5 MNR two-furlong races.
+  * **Against same track/surface/distance races:** median ratio 1.003,
+    range 0.948–1.460.
+  * **Flagged at more than 3 SD from their group: 21 races, kept, not
+    dropped.** Most are hand-timed GP turf, all-weather or yielding races.
+  * **Hand-timed:** 255 of the 580 say "hand timed" on the chart (GP 245).
+    That is why the fractions are `N/A`. Their median ratio is 1.0043,
+    against 1.0038 for the others.
+  * **One likely chart misprint:** LAD 2022-07-16 R3 prints a final time of
+    1:39.91 against a time from the gate of 1:31.10 (z = 6.2).
+  * **One race with no distance:** MNR 2026-08-09 R6, 1¾ miles, 3:08.72. Its
+    distance does not parse ("Three Fourth"), so it gets no par and no
+    figure either way.
+* **In the 1.4 comparison** the control arm uses the same candidate parser,
+  so the feeder effect stays separate from this parser effect.
+
 ### Follow-ups, not started
 
 Queued 2026-08-31. None of these are Phase 6E work; Phase 6E is complete.

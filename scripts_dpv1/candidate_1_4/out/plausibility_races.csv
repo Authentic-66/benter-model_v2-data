@@ -1,0 +1,581 @@
+track,date,race,surface,yards,recovered,secs,basis,group_n,group_median,ratio,z,flag_3sd,xml_win_time,xml_match,pdf
+CT,2021-03-03,2,Dirt,1430,1:21.36,81.36,live,2201,81.23,1.0016,0.08,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\CharlesTown\ct-results-2021\20210303-usa-ct-a-d.standard.pdf
+CT,2021-03-25,5,Dirt,1980,1:53.56,113.56,live,43,114.87,0.9886,-0.51,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\CharlesTown\ct-results-2021\20210325-usa-ct-a-d.standard.pdf
+CT,2022-02-03,7,Dirt,990,53.19,53.19,live,3033,53.1,1.0017,0.09,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\CharlesTown\ct-results-2022\20220203-usa-ct-a-d.standard.pdf
+CT,2025-01-04,5,Dirt,1540,1:28.33,88.33,live,1863,88.12,1.0024,0.16,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\CharlesTown\ct-results-2025\20250104-usa-ct-a-d.standard.pdf
+CT,2025-04-12,1,Dirt,990,52.46,52.46,live,3033,53.1,0.9879,-0.78,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\CharlesTown\ct-results-2025\20250412-usa-ct-a-d.standard.pdf
+CT,2026-08-28,13,Dirt,1540,1:25.72,85.72,live,1863,88.12,0.9728,-1.54,False,,,CharlesTown\ct-results-2026\CT082826USA.pdf
+CT,2026-10-17,8,Dirt,1430,1:20.83,80.83,live,2201,81.23,0.9951,-0.33,False,,,CharlesTown\ct-results-2026\CT101726USA.pdf
+DED,2021-01-06,3,Dirt,1430,1:23.15,83.15,live,1047,81.81,1.0164,1.06,False,,,Delta Downs\ded-results-2021\20210106-usa-ded-a-d.standard.pdf
+DED,2021-11-11,5,Dirt,1650,1:39.52,99.52000000000001,live,251,95.09,1.0466,3.19,True,,,Delta Downs\ded-results-2021\20211111-usa-ded-a-d.standard.pdf
+DED,2021-12-20,4,Dirt,1650,1:37.26,97.25999999999999,live,251,95.09,1.0228,1.55,False,,,Delta Downs\ded-results-2021\20211220-usa-ded-a-d.standard.pdf
+DED,2021-12-22,3,Dirt,1650,1:38.42,98.42,live,251,95.09,1.035,2.39,False,,,Delta Downs\ded-results-2021\20211222-usa-ded-a-d.standard.pdf
+DED,2024-10-10,5,Dirt,880,46.02,46.02,recovered,10,46.629999999999995,0.9869,-1.08,False,,,Delta Downs\ded-results-2024\20241010-usa-ded-a-d.standard.pdf
+DED,2024-10-12,2,Dirt,880,46.15,46.15,recovered,10,46.629999999999995,0.9897,-0.84,False,,,Delta Downs\ded-results-2024\20241012-usa-ded-a-d.standard.pdf
+DED,2024-10-23,5,Dirt,880,47.56,47.56,recovered,10,46.629999999999995,1.0199,1.78,False,,,Delta Downs\ded-results-2024\20241023-usa-ded-a-d.standard.pdf
+DED,2025-10-10,6,Dirt,880,45.65,45.65,recovered,10,46.629999999999995,0.979,-1.77,False,,,Delta Downs\ded-results-2025\20251010-usa-ded-a-d.standard.pdf
+DED,2025-10-11,4,Dirt,880,46.48,46.48,recovered,10,46.629999999999995,0.9968,-0.23,False,,,Delta Downs\ded-results-2025\20251011-usa-ded-a-d.standard.pdf
+DED,2025-10-22,6,Dirt,880,46.89,46.89,recovered,10,46.629999999999995,1.0056,0.54,False,,,Delta Downs\ded-results-2025\20251022-usa-ded-a-d.standard.pdf
+DED,2025-12-06,2,Dirt,880,46.45,46.45,recovered,10,46.629999999999995,0.9961,-0.28,False,,,Delta Downs\ded-results-2025\20251206-usa-ded-a-d.standard.pdf
+DED,2026-10-09,1,Dirt,1870,1:47.14,107.14,live,52,108.235,0.9899,-0.62,False,,,Delta Downs\ded-results-2026\DED100926USA.pdf
+DED,2026-10-09,2,Dirt,880,46.78,46.78,recovered,10,46.629999999999995,1.0032,0.33,False,,,Delta Downs\ded-results-2026\DED100926USA.pdf
+DED,2026-10-09,4,Dirt,1650,1:34.16,94.16,live,251,95.09,0.9902,-0.69,False,,,Delta Downs\ded-results-2026\DED100926USA.pdf
+DED,2026-10-09,6,Dirt,1650,1:33.64,93.64,live,251,95.09,0.9848,-1.07,False,,,Delta Downs\ded-results-2026\DED100926USA.pdf
+DED,2026-10-09,7,Dirt,1430,1:20.40,80.4,live,1047,81.81,0.9828,-1.16,False,,,Delta Downs\ded-results-2026\DED100926USA.pdf
+DED,2026-10-09,8,Dirt,1540,1:26.63,86.63,live,495,87.97,0.9848,-1.06,False,,,Delta Downs\ded-results-2026\DED100926USA.pdf
+DED,2026-10-10,1,Dirt,1540,1:28.46,88.46000000000001,live,495,87.97,1.0056,0.32,False,,,Delta Downs\ded-results-2026\DED101026USA.pdf
+DED,2026-10-10,2,Dirt,880,46.90,46.9,recovered,10,46.629999999999995,1.0058,0.56,False,,,Delta Downs\ded-results-2026\DED101026USA.pdf
+DED,2026-10-10,4,Dirt,1430,1:19.43,79.43,live,1047,81.81,0.9709,-1.95,False,,,Delta Downs\ded-results-2026\DED101026USA.pdf
+DED,2026-10-10,5,Dirt,1540,1:27.06,87.06,live,495,87.97,0.9897,-0.74,False,,,Delta Downs\ded-results-2026\DED101026USA.pdf
+DED,2026-10-10,6,Dirt,1650,1:34.52,94.52000000000001,live,251,95.09,0.994,-0.43,False,,,Delta Downs\ded-results-2026\DED101026USA.pdf
+DED,2026-10-10,7,Dirt,1430,1:20.77,80.77,live,1047,81.81,0.9873,-0.86,False,,,Delta Downs\ded-results-2026\DED101026USA.pdf
+DED,2026-10-10,8,Dirt,1540,1:24.79,84.78999999999999,live,495,87.97,0.9639,-2.45,False,,,Delta Downs\ded-results-2026\DED101026USA.pdf
+DED,2026-10-21,5,Dirt,880,47.13,47.13,recovered,10,46.629999999999995,1.0107,0.98,False,,,Delta Downs\ded-results-2026\DED102126USA.pdf
+DED,2026-10-30,6,Dirt,1650,1:32.34,92.34,live,251,95.09,0.9711,-2.01,False,,,Delta Downs\ded-results-2026\DED103026USA.pdf
+DED,2026-11-04,2,Dirt,1870,1:50.08,110.08,live,52,108.235,1.017,1.13,False,,,Delta Downs\ded-results-2026\DED110426USA.pdf
+DED,2026-11-06,1,Dirt,1540,1:27.57,87.57,live,495,87.97,0.9955,-0.35,False,,,Delta Downs\ded-results-2026\DED110626USA.pdf
+DED,2026-11-06,2,Dirt,1100,58.20,58.2,live,1275,59.93,0.9711,-1.92,False,,,Delta Downs\ded-results-2026\DED110626USA.pdf
+DED,2026-11-06,4,Dirt,1430,1:18.40,78.4,live,1047,81.81,0.9583,-2.78,False,,,Delta Downs\ded-results-2026\DED110626USA.pdf
+EVD,2022-04-13,8,Dirt,1540,1:31.33,91.33,live,377,85.75,1.0651,4.12,True,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220413-usa-evd-a-d.standard.pdf
+EVD,2022-04-27,4,Dirt,1430,1:20.94,80.94,live,213,78.86,1.0264,1.58,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220427-usa-evd-a-d.standard.pdf
+EVD,2022-04-27,5,Dirt,1430,1:20.80,80.8,live,213,78.86,1.0246,1.47,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220427-usa-evd-a-d.standard.pdf
+EVD,2022-04-28,1,Dirt,1430,1:19.37,79.37,live,213,78.86,1.0065,0.31,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220428-usa-evd-a-d.standard.pdf
+EVD,2022-04-28,2,Dirt,1540,1:26.07,86.07,live,377,85.75,1.0037,0.17,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220428-usa-evd-a-d.standard.pdf
+EVD,2022-04-28,4,Dirt,1430,1:18.89,78.89,live,213,78.86,1.0004,-0.08,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220428-usa-evd-a-d.standard.pdf
+EVD,2022-04-28,5,Dirt,1540,1:25.29,85.28999999999999,live,377,85.75,0.9946,-0.41,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220428-usa-evd-a-d.standard.pdf
+EVD,2022-04-28,6,Dirt,1430,1:19.63,79.63,live,213,78.86,1.0098,0.52,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220428-usa-evd-a-d.standard.pdf
+EVD,2022-04-29,1,Dirt,1100,59.72,59.72,live,426,59.435,1.0048,0.32,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220429-usa-evd-a-d.standard.pdf
+EVD,2022-04-29,3,Dirt,1100,59.22,59.22,live,426,59.435,0.9964,-0.23,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220429-usa-evd-a-d.standard.pdf
+EVD,2022-04-29,5,Dirt,1430,1:18.63,78.63,live,213,78.86,0.9971,-0.29,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220429-usa-evd-a-d.standard.pdf
+EVD,2022-04-29,6,Dirt,1430,1:17.20,77.2,live,213,78.86,0.979,-1.45,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220429-usa-evd-a-d.standard.pdf
+EVD,2022-05-14,3,Dirt,1210,1:06.26,66.26,live,342,65.68,1.0088,0.64,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220514-usa-evd-a-d.standard.pdf
+EVD,2022-05-14,7,Dirt,1210,1:05.03,65.03,live,342,65.68,0.9901,-0.73,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220514-usa-evd-a-d.standard.pdf
+EVD,2022-05-18,5,Turf,1870,1:44.89,104.89,live,22,104.525,1.0035,0.16,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220518-usa-evd-a-d.standard.pdf
+EVD,2022-06-03,8,Turf,1760,1:37.32,97.32,live,244,97.69500000000001,0.9962,-0.4,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220603-usa-evd-a-d.standard.pdf
+EVD,2022-06-16,1,Dirt,1760,1:39.95,99.95,live,690,100.69,0.9927,-0.59,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220616-usa-evd-a-d.standard.pdf
+EVD,2022-07-28,2,Dirt,1100,58.49,58.49,live,426,59.435,0.9841,-1.02,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220728-usa-evd-a-d.standard.pdf
+EVD,2022-08-27,1,Dirt,550,27.80,27.8,recovered,1,27.8,1.0,,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2022\20220827-usa-evd-a-d.standard.pdf
+EVD,2023-06-23,1,Turf,1760,1:39.11,99.11,live,244,97.69500000000001,1.0145,1.06,False,99.11,True,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2023\20230623-usa-evd-a-d.standard.pdf
+EVD,2024-05-25,3,Dirt,1210,1:05.06,65.06,live,342,65.68,0.9906,-0.7,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2024\20240525-usa-evd-a-d.standard.pdf
+EVD,2024-06-22,1,Dirt,1760,1:41.60,101.6,live,690,100.69,1.009,0.52,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2024\20240622-usa-evd-a-d.standard.pdf
+EVD,2024-07-19,6,Dirt,1320,1:11.54,71.53999999999999,live,431,72.41,0.988,-0.82,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2024\20240719-usa-evd-a-d.standard.pdf
+EVD,2024-08-03,6,Turf,1100,57.64,57.64,live,158,57.254999999999995,1.0067,0.6,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2024\20240803-usa-evd-a-d.standard.pdf
+EVD,2024-08-16,2,Dirt,1430,1:18.16,78.16,live,213,78.86,0.9911,-0.67,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2024\20240816-usa-evd-a-d.standard.pdf
+EVD,2024-08-17,9,Dirt,1430,1:18.60,78.6,live,213,78.86,0.9967,-0.32,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2024\20240817-usa-evd-a-d.standard.pdf
+EVD,2025-04-18,3,Dirt,1760,1:41.03,101.03,live,690,100.69,1.0034,0.13,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2025\20250418-usa-evd-a-d.standard.pdf
+EVD,2025-04-18,6,Dirt,1320,1:10.76,70.76,live,431,72.41,0.9772,-1.53,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2025\20250418-usa-evd-a-d.standard.pdf
+EVD,2026-06-13,4,Dirt,1540,1:25.89,85.89,live,377,85.75,1.0016,0.04,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2026\EVD061326USA.pdf
+EVD,2026-06-13,5,Turf,1760,1:37.52,97.52000000000001,live,244,97.69500000000001,0.9982,-0.23,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Evangeline Downs\evd-results-2026\EVD061326USA.pdf
+EVD,2026-08-01,2,Dirt,1320,1:12.87,72.87,live,431,72.41,1.0064,0.39,False,,,Evangeline Downs\evd-results-2026\20260801-usa-evd-a-d.standard.pdf
+FG,2021-12-10,5,Dirt,1760,1:39.59,99.59,live,333,100.75999999999999,0.9884,-0.72,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Fair Grounds\fg-results-2021\20211210-usa-fg-a-d.standard.pdf
+FG,2021-12-26,3,Turf,1760,1:37.16,97.16,live,281,99.68,0.9747,-1.13,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Fair Grounds\fg-results-2021\20211226-usa-fg-a-d.standard.pdf
+FG,2021-12-27,7,Turf,1760,1:38.08,98.08,live,281,99.68,0.9839,-0.73,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Fair Grounds\fg-results-2021\20211227-usa-fg-a-d.standard.pdf
+FG,2021-12-27,9,Turf,1760,1:38.56,98.56,live,281,99.68,0.9888,-0.52,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Fair Grounds\fg-results-2021\20211227-usa-fg-a-d.standard.pdf
+FG,2023-01-12,1,Dirt,1760,1:42.81,102.81,live,333,100.75999999999999,1.0203,1.33,False,102.81,True,D:\Benter Model_v2 Data\benter-model_v2-data\Fair Grounds\fg-results-2023\20230112-usa-fg-a-d.standard.pdf
+FG,2023-01-12,8,Dirt,1870,1:46.96,106.96000000000001,live,318,105.28999999999999,1.0159,1.13,False,106.96,True,D:\Benter Model_v2 Data\benter-model_v2-data\Fair Grounds\fg-results-2023\20230112-usa-fg-a-d.standard.pdf
+FG,2023-01-15,1,Dirt,1760,1:43.94,103.94,live,333,100.75999999999999,1.0316,2.04,False,103.94,True,D:\Benter Model_v2 Data\benter-model_v2-data\Fair Grounds\fg-results-2023\20230115-usa-fg-a-d.standard.pdf
+FG,2023-02-09,7,Dirt,1830,1:43.38,103.38,live,404,104.635,0.988,-0.84,False,103.38,True,D:\Benter Model_v2 Data\benter-model_v2-data\Fair Grounds\fg-results-2023\20230209-usa-fg-a-d.standard.pdf
+FG,2023-02-21,6,Dirt,1760,1:38.89,98.89,live,333,100.75999999999999,0.9814,-1.16,False,98.89,True,D:\Benter Model_v2 Data\benter-model_v2-data\Fair Grounds\fg-results-2023\20230221-usa-fg-a-d.standard.pdf
+FG,2023-03-26,14,Turf,1210,1:06.93,66.93,live,217,64.66,1.0351,1.85,False,66.93,True,D:\Benter Model_v2 Data\benter-model_v2-data\Fair Grounds\fg-results-2023\20230326-usa-fg-a-d.standard.pdf
+GP,2019-01-11,4,Turf,1760,1:38.51,98.50999999999999,live,1512,95.31,1.0336,2.38,False,,,Gulfstream Park\gp-results-2019\20190111-usa-gp-a-d.standard.pdf
+GP,2019-01-11,8,Turf,1100,55.86,55.86,live,1110,56.105000000000004,0.9956,-0.31,False,,,Gulfstream Park\gp-results-2019\20190111-usa-gp-a-d.standard.pdf
+GP,2019-01-25,8,Dirt,1540,1:23.56,83.56,live,1036,84.245,0.9919,-0.6,False,,,Gulfstream Park\gp-results-2019\20190125-usa-gp-a-d.standard.pdf
+GP,2019-01-26,10,Turf,2640,2:36.80,156.8,live,43,146.0,1.074,4.67,True,,,Gulfstream Park\gp-results-2019\20190126-usa-gp-a-d.standard.pdf
+GP,2019-01-26,8,Turf,2640,2:34.04,154.04,live,43,146.0,1.0551,3.43,True,,,Gulfstream Park\gp-results-2019\20190126-usa-gp-a-d.standard.pdf
+GP,2019-02-17,5,Dirt,1320,1:12.87,72.87,live,1972,71.45,1.0199,1.29,False,,,Gulfstream Park\gp-results-2019\20190217-usa-gp-a-d.standard.pdf
+GP,2019-02-18,1,Turf,1760,1:36.87,96.87,live,1512,95.31,1.0164,1.13,False,,,Gulfstream Park\gp-results-2019\20190218-usa-gp-a-d.standard.pdf
+GP,2019-02-24,8,Turf,1760,1:37.10,97.1,live,1512,95.31,1.0188,1.31,False,,,Gulfstream Park\gp-results-2019\20190224-usa-gp-a-d.standard.pdf
+GP,2019-02-27,2,Dirt,1100,58.46,58.46,live,288,59.06,0.9898,-0.7,False,,,Gulfstream Park\gp-results-2019\20190227-usa-gp-a-d.standard.pdf
+GP,2019-03-29,10,Turf,2420,2:16.07,136.07,live,29,133.85,1.0166,1.38,False,,,Gulfstream Park\gp-results-2019\20190329-usa-gp-a-d.standard.pdf
+GP,2019-03-30,13,Turf,2640,2:30.03,150.03,live,43,146.0,1.0276,1.62,False,,,Gulfstream Park\gp-results-2019\20190330-usa-gp-a-d.standard.pdf
+GP,2019-04-14,3,Dirt,1320,1:12.22,72.22,live,1972,71.45,1.0108,0.68,False,,,Gulfstream Park\gp-results-2019\20190414-usa-gp-a-d.standard.pdf
+GP,2019-04-21,4,Dirt,1760,1:37.73,97.72999999999999,live,1587,97.86,0.9987,-0.16,False,,,Gulfstream Park\gp-results-2019\20190421-usa-gp-a-d.standard.pdf
+GP,2019-04-21,5,Dirt,1760,1:38.16,98.16,live,1587,97.86,1.0031,0.14,False,,,Gulfstream Park\gp-results-2019\20190421-usa-gp-a-d.standard.pdf
+GP,2019-05-02,3,Dirt,1760,1:37.71,97.71000000000001,live,1587,97.86,0.9985,-0.17,False,,,Gulfstream Park\gp-results-2019\20190502-usa-gp-a-d.standard.pdf
+GP,2019-05-03,9,Dirt,1100,59.57,59.57,live,288,59.06,1.0086,0.61,False,,,Gulfstream Park\gp-results-2019\20190503-usa-gp-a-d.standard.pdf
+GP,2019-05-04,2,Dirt,1870,1:49.20,109.2,live,239,104.59,1.0441,3.06,True,,,Gulfstream Park\gp-results-2019\20190504-usa-gp-a-d.standard.pdf
+GP,2019-05-05,9,Dirt,1760,1:37.19,97.19,live,1587,97.86,0.9932,-0.53,False,,,Gulfstream Park\gp-results-2019\20190505-usa-gp-a-d.standard.pdf
+GP,2019-05-27,9,Turf,2640,2:28.89,148.89,live,43,146.0,1.0198,1.1,False,,,Gulfstream Park\gp-results-2019\20190527-usa-gp-a-d.standard.pdf
+GP,2019-06-06,1,Turf,1870,1:46.84,106.84,live,951,101.81,1.0494,3.26,True,,,Gulfstream Park\gp-results-2019\20190606-usa-gp-a-d.standard.pdf
+GP,2019-06-06,2,Dirt,1540,1:24.59,84.59,live,1036,84.245,1.0041,0.18,False,,,Gulfstream Park\gp-results-2019\20190606-usa-gp-a-d.standard.pdf
+GP,2019-06-06,4,Dirt,1100,59.47,59.47,live,288,59.06,1.0069,0.49,False,,,Gulfstream Park\gp-results-2019\20190606-usa-gp-a-d.standard.pdf
+GP,2019-06-06,5,Turf,1760,1:39.39,99.39,live,1512,95.31,1.0428,3.06,True,,,Gulfstream Park\gp-results-2019\20190606-usa-gp-a-d.standard.pdf
+GP,2019-06-07,8,Dirt,1760,1:38.57,98.57,live,1587,97.86,1.0073,0.42,False,,,Gulfstream Park\gp-results-2019\20190607-usa-gp-a-d.standard.pdf
+GP,2019-06-07,9,Dirt,1540,1:25.49,85.49,live,1036,84.245,1.0148,0.86,False,,,Gulfstream Park\gp-results-2019\20190607-usa-gp-a-d.standard.pdf
+GP,2019-06-08,11,Dirt,1760,1:38.52,98.52000000000001,live,1587,97.86,1.0067,0.38,False,,,Gulfstream Park\gp-results-2019\20190608-usa-gp-a-d.standard.pdf
+GP,2019-06-08,12,Dirt,1540,1:27.53,87.53,live,1036,84.245,1.039,2.41,False,,,Gulfstream Park\gp-results-2019\20190608-usa-gp-a-d.standard.pdf
+GP,2019-06-14,6,Dirt,1320,1:12.29,72.28999999999999,live,1972,71.45,1.0118,0.75,False,,,Gulfstream Park\gp-results-2019\20190614-usa-gp-a-d.standard.pdf
+GP,2019-06-14,8,Dirt,1320,1:10.98,70.98,live,1972,71.45,0.9934,-0.48,False,,,Gulfstream Park\gp-results-2019\20190614-usa-gp-a-d.standard.pdf
+GP,2019-06-15,1,Dirt,1870,1:48.86,108.86,live,239,104.59,1.0408,2.82,False,,,Gulfstream Park\gp-results-2019\20190615-usa-gp-a-d.standard.pdf
+GP,2019-06-20,1,Dirt,1760,1:38.14,98.14,live,1587,97.86,1.0029,0.12,False,,,Gulfstream Park\gp-results-2019\20190620-usa-gp-a-d.standard.pdf
+GP,2019-06-22,1,Dirt,1320,1:11.92,71.92,live,1972,71.45,1.0066,0.4,False,,,Gulfstream Park\gp-results-2019\20190622-usa-gp-a-d.standard.pdf
+GP,2019-06-27,2,Dirt,1320,1:12.39,72.39,live,1972,71.45,1.0132,0.84,False,,,Gulfstream Park\gp-results-2019\20190627-usa-gp-a-d.standard.pdf
+GP,2019-06-28,6,Dirt,1210,1:05.10,65.1,live,498,65.37,0.9959,-0.33,False,,,Gulfstream Park\gp-results-2019\20190628-usa-gp-a-d.standard.pdf
+GP,2019-07-04,10,Turf,2640,2:28.76,148.76,live,43,146.0,1.0189,1.05,False,,,Gulfstream Park\gp-results-2019\20190704-usa-gp-a-d.standard.pdf
+GP,2019-07-12,6,Dirt,1320,1:10.07,70.07,live,1972,71.45,0.9807,-1.33,False,,,Gulfstream Park\gp-results-2019\20190712-usa-gp-a-d.standard.pdf
+GP,2019-07-13,3,Turf,1100,58.71,58.71,live,1110,56.105000000000004,1.0464,2.87,False,,,Gulfstream Park\gp-results-2019\20190713-usa-gp-a-d.standard.pdf
+GP,2019-07-20,5,Dirt,1760,1:37.52,97.52000000000001,live,1587,97.86,0.9965,-0.31,False,,,Gulfstream Park\gp-results-2019\20190720-usa-gp-a-d.standard.pdf
+GP,2019-07-21,3,Dirt,1210,1:04.93,64.93,live,498,65.37,0.9933,-0.51,False,,,Gulfstream Park\gp-results-2019\20190721-usa-gp-a-d.standard.pdf
+GP,2019-08-01,3,Dirt,1100,59.48,59.48,live,288,59.06,1.0071,0.5,False,,,Gulfstream Park\gp-results-2019\20190801-usa-gp-a-d.standard.pdf
+GP,2019-08-09,4,Dirt,1760,1:40.46,100.46000000000001,live,1587,97.86,1.0266,1.72,False,,,Gulfstream Park\gp-results-2019\20190809-usa-gp-a-d.standard.pdf
+GP,2019-08-11,9,Dirt,1760,1:38.61,98.61,live,1587,97.86,1.0077,0.44,False,,,Gulfstream Park\gp-results-2019\20190811-usa-gp-a-d.standard.pdf
+GP,2019-08-16,5,Dirt,1760,1:37.10,97.1,live,1587,97.86,0.9922,-0.59,False,,,Gulfstream Park\gp-results-2019\20190816-usa-gp-a-d.standard.pdf
+GP,2019-08-25,8,Dirt,1760,1:38.51,98.50999999999999,live,1587,97.86,1.0066,0.38,False,,,Gulfstream Park\gp-results-2019\20190825-usa-gp-a-d.standard.pdf
+GP,2019-09-25,5,Dirt,1760,1:36.90,96.9,live,1587,97.86,0.9902,-0.73,False,,,Gulfstream Park\gp-results-2019\20190925-usa-gp-a-d.standard.pdf
+GP,2019-09-28,1,Turf,1760,1:38.10,98.1,live,1512,95.31,1.0293,2.07,False,,,Gulfstream Park\gp-results-2019\20190928-usa-gp-a-d.standard.pdf
+GP,2019-12-18,3,Dirt,1210,1:04.90,64.9,live,498,65.37,0.9928,-0.54,False,,,Gulfstream Park\gp-results-2019\20191218-usa-gp-a-d.standard.pdf
+GP,2019-12-19,2,Dirt,1760,1:38.15,98.15,live,1587,97.86,1.003,0.13,False,,,Gulfstream Park\gp-results-2019\20191219-usa-gp-a-d.standard.pdf
+GP,2019-12-21,4,Dirt,1760,1:36.90,96.9,live,1587,97.86,0.9902,-0.73,False,,,Gulfstream Park\gp-results-2019\20191221-usa-gp-a-d.standard.pdf
+GP,2019-12-22,8,Dirt,1760,1:37.20,97.2,live,1587,97.86,0.9933,-0.53,False,,,Gulfstream Park\gp-results-2019\20191222-usa-gp-a-d.standard.pdf
+GP,2020-01-04,10,Dirt,1760,1:35.53,95.53,live,1587,97.86,0.9762,-1.67,False,,,Gulfstream Park\gp-results-2020\20200104-usa-gp-a-d.standard.pdf
+GP,2020-01-15,3,Dirt,1760,1:37.78,97.78,live,1587,97.86,0.9992,-0.13,False,,,Gulfstream Park\gp-results-2020\20200115-usa-gp-a-d.standard.pdf
+GP,2020-01-16,4,Dirt,1760,1:37.91,97.91,live,1587,97.86,1.0005,-0.04,False,,,Gulfstream Park\gp-results-2020\20200116-usa-gp-a-d.standard.pdf
+GP,2020-01-20,5,Dirt,1760,1:38.75,98.75,live,1587,97.86,1.0091,0.54,False,,,Gulfstream Park\gp-results-2020\20200120-usa-gp-a-d.standard.pdf
+GP,2020-01-25,10,Turf,2640,2:26.16,146.16,live,43,146.0,1.0011,-0.13,False,,,Gulfstream Park\gp-results-2020\20200125-usa-gp-a-d.standard.pdf
+GP,2020-01-25,8,Turf,2640,2:28.36,148.36,live,43,146.0,1.0162,0.86,False,,,Gulfstream Park\gp-results-2020\20200125-usa-gp-a-d.standard.pdf
+GP,2020-02-01,10,Turf,1760,1:38.81,98.81,live,1512,95.31,1.0367,2.61,False,,,Gulfstream Park\gp-results-2020\20200201-usa-gp-a-d.standard.pdf
+GP,2020-02-01,8,Turf,1760,1:40.25,100.25,live,1512,95.31,1.0518,3.71,True,,,Gulfstream Park\gp-results-2020\20200201-usa-gp-a-d.standard.pdf
+GP,2020-02-02,3,Turf,1760,1:38.51,98.50999999999999,live,1512,95.31,1.0336,2.38,False,,,Gulfstream Park\gp-results-2020\20200202-usa-gp-a-d.standard.pdf
+GP,2020-02-05,10,Turf,1760,1:36.48,96.47999999999999,live,1512,95.31,1.0123,0.83,False,,,Gulfstream Park\gp-results-2020\20200205-usa-gp-a-d.standard.pdf
+GP,2020-02-08,4,Turf,1760,1:37.81,97.81,live,1512,95.31,1.0262,1.85,False,,,Gulfstream Park\gp-results-2020\20200208-usa-gp-a-d.standard.pdf
+GP,2020-02-08,9,Turf,1760,1:37.80,97.8,live,1512,95.31,1.0261,1.84,False,,,Gulfstream Park\gp-results-2020\20200208-usa-gp-a-d.standard.pdf
+GP,2020-02-29,13,Turf,2420,2:11.47,131.47,live,29,133.85,0.9822,-1.34,False,,,Gulfstream Park\gp-results-2020\20200229-usa-gp-a-d.standard.pdf
+GP,2020-03-22,8,Turf,2640,2:29.51,149.51,live,43,146.0,1.024,1.38,False,,,Gulfstream Park\gp-results-2020\20200322-usa-gp-a-d.standard.pdf
+GP,2020-03-25,9,Turf,2640,2:25.92,145.92000000000002,live,43,146.0,0.9995,-0.24,False,,,Gulfstream Park\gp-results-2020\20200325-usa-gp-a-d.standard.pdf
+GP,2020-04-18,12,Dirt,1210,1:07.16,67.16,live,498,65.37,1.0274,1.89,False,,,Gulfstream Park\gp-results-2020\20200418-usa-gp-a-d.standard.pdf
+GP,2020-04-18,2,Dirt,1210,1:06.56,66.56,live,498,65.37,1.0182,1.24,False,,,Gulfstream Park\gp-results-2020\20200418-usa-gp-a-d.standard.pdf
+GP,2020-04-18,9,Dirt,1760,1:38.21,98.21000000000001,live,1587,97.86,1.0036,0.17,False,,,Gulfstream Park\gp-results-2020\20200418-usa-gp-a-d.standard.pdf
+GP,2020-04-24,2,Dirt,1760,1:38.01,98.00999999999999,live,1587,97.86,1.0015,0.03,False,,,Gulfstream Park\gp-results-2020\20200424-usa-gp-a-d.standard.pdf
+GP,2020-05-09,12,Dirt,1760,1:37.19,97.19,live,1587,97.86,0.9932,-0.53,False,,,Gulfstream Park\gp-results-2020\20200509-usa-gp-a-d.standard.pdf
+GP,2020-05-14,5,Dirt,1760,1:37.01,97.00999999999999,live,1587,97.86,0.9913,-0.66,False,,,Gulfstream Park\gp-results-2020\20200514-usa-gp-a-d.standard.pdf
+GP,2020-05-16,9,Dirt,1760,1:36.37,96.37,live,1587,97.86,0.9848,-1.1,False,,,Gulfstream Park\gp-results-2020\20200516-usa-gp-a-d.standard.pdf
+GP,2020-05-24,3,Dirt,1760,1:35.01,95.00999999999999,live,1587,97.86,0.9709,-2.03,False,,,Gulfstream Park\gp-results-2020\20200524-usa-gp-a-d.standard.pdf
+GP,2020-05-25,4,Dirt,1760,1:37.36,97.36,live,1587,97.86,0.9949,-0.42,False,,,Gulfstream Park\gp-results-2020\20200525-usa-gp-a-d.standard.pdf
+GP,2020-05-25,8,Dirt,1760,1:37.41,97.41,live,1587,97.86,0.9954,-0.38,False,,,Gulfstream Park\gp-results-2020\20200525-usa-gp-a-d.standard.pdf
+GP,2020-05-28,1,Dirt,1760,1:40.38,100.38,live,1587,97.86,1.0258,1.66,False,,,Gulfstream Park\gp-results-2020\20200528-usa-gp-a-d.standard.pdf
+GP,2020-05-29,8,Dirt,1320,1:10.38,70.38,live,1972,71.45,0.985,-1.04,False,,,Gulfstream Park\gp-results-2020\20200529-usa-gp-a-d.standard.pdf
+GP,2020-05-30,6,Dirt,1760,1:38.91,98.91,live,1587,97.86,1.0107,0.65,False,,,Gulfstream Park\gp-results-2020\20200530-usa-gp-a-d.standard.pdf
+GP,2020-06-03,7,Dirt,1760,1:37.01,97.00999999999999,live,1587,97.86,0.9913,-0.66,False,,,Gulfstream Park\gp-results-2020\20200603-usa-gp-a-d.standard.pdf
+GP,2020-06-05,7,Dirt,1760,1:38.30,98.3,live,1587,97.86,1.0045,0.23,False,,,Gulfstream Park\gp-results-2020\20200605-usa-gp-a-d.standard.pdf
+GP,2020-06-06,1,Dirt,1760,1:37.61,97.61,live,1587,97.86,0.9974,-0.24,False,,,Gulfstream Park\gp-results-2020\20200606-usa-gp-a-d.standard.pdf
+GP,2020-06-10,8,Turf,1100,55.81,55.81,live,1110,56.105000000000004,0.9947,-0.36,False,,,Gulfstream Park\gp-results-2020\20200610-usa-gp-a-d.standard.pdf
+GP,2020-06-10,9,Dirt,1760,1:34.80,94.8,live,1587,97.86,0.9687,-2.18,False,,,Gulfstream Park\gp-results-2020\20200610-usa-gp-a-d.standard.pdf
+GP,2020-06-17,4,Dirt,1760,1:36.80,96.8,live,1587,97.86,0.9892,-0.8,False,,,Gulfstream Park\gp-results-2020\20200617-usa-gp-a-d.standard.pdf
+GP,2020-07-04,1,Turf,1870,1:44.89,104.89,live,951,101.81,1.0303,1.97,False,,,Gulfstream Park\gp-results-2020\20200704-usa-gp-a-d.standard.pdf
+GP,2020-07-15,1,Turf,1100,56.56,56.56,live,1110,56.105000000000004,1.0081,0.47,False,,,Gulfstream Park\gp-results-2020\20200715-usa-gp-a-d.standard.pdf
+GP,2020-07-18,10,Dirt,1760,1:38.04,98.03999999999999,live,1587,97.86,1.0018,0.05,False,,,Gulfstream Park\gp-results-2020\20200718-usa-gp-a-d.standard.pdf
+GP,2020-07-18,11,Dirt,1870,1:43.80,103.8,live,239,104.59,0.9924,-0.64,False,,,Gulfstream Park\gp-results-2020\20200718-usa-gp-a-d.standard.pdf
+GP,2020-07-18,12,Dirt,1100,57.42,57.42,live,288,59.06,0.9722,-1.92,False,,,Gulfstream Park\gp-results-2020\20200718-usa-gp-a-d.standard.pdf
+GP,2020-07-18,2,Dirt,1760,1:40.10,100.1,live,1587,97.86,1.0229,1.47,False,,,Gulfstream Park\gp-results-2020\20200718-usa-gp-a-d.standard.pdf
+GP,2020-07-18,3,Dirt,1430,1:18.66,78.66,live,636,77.84,1.0105,0.73,False,,,Gulfstream Park\gp-results-2020\20200718-usa-gp-a-d.standard.pdf
+GP,2020-07-18,4,Dirt,1320,1:11.64,71.64,live,1972,71.45,1.0027,0.14,False,,,Gulfstream Park\gp-results-2020\20200718-usa-gp-a-d.standard.pdf
+GP,2020-07-18,5,Dirt,1760,1:39.80,99.8,live,1587,97.86,1.0198,1.26,False,,,Gulfstream Park\gp-results-2020\20200718-usa-gp-a-d.standard.pdf
+GP,2020-07-18,6,Dirt,1320,1:11.69,71.69,live,1972,71.45,1.0034,0.19,False,,,Gulfstream Park\gp-results-2020\20200718-usa-gp-a-d.standard.pdf
+GP,2020-07-18,7,Dirt,1430,1:19.70,79.7,live,636,77.84,1.0239,1.67,False,,,Gulfstream Park\gp-results-2020\20200718-usa-gp-a-d.standard.pdf
+GP,2020-07-19,10,Dirt,1760,1:39.70,99.7,live,1587,97.86,1.0188,1.19,False,,,Gulfstream Park\gp-results-2020\20200719-usa-gp-a-d.standard.pdf
+GP,2020-07-19,2,Dirt,1760,1:39.10,99.1,live,1587,97.86,1.0127,0.78,False,,,Gulfstream Park\gp-results-2020\20200719-usa-gp-a-d.standard.pdf
+GP,2020-07-24,4,Dirt,1760,1:37.42,97.42,live,1587,97.86,0.9955,-0.37,False,,,Gulfstream Park\gp-results-2020\20200724-usa-gp-a-d.standard.pdf
+GP,2020-07-25,2,Dirt,1760,1:36.60,96.6,live,1587,97.86,0.9871,-0.94,False,,,Gulfstream Park\gp-results-2020\20200725-usa-gp-a-d.standard.pdf
+GP,2020-07-25,4,Dirt,1760,1:36.94,96.94,live,1587,97.86,0.9906,-0.7,False,,,Gulfstream Park\gp-results-2020\20200725-usa-gp-a-d.standard.pdf
+GP,2020-07-26,9,Dirt,1760,1:40.48,100.47999999999999,live,1587,97.86,1.0268,1.73,False,,,Gulfstream Park\gp-results-2020\20200726-usa-gp-a-d.standard.pdf
+GP,2020-07-30,7,Dirt,1760,1:36.46,96.46000000000001,live,1587,97.86,0.9857,-1.03,False,,,Gulfstream Park\gp-results-2020\20200730-usa-gp-a-d.standard.pdf
+GP,2020-08-02,6,Dirt,1760,1:38.49,98.49000000000001,live,1587,97.86,1.0064,0.36,False,,,Gulfstream Park\gp-results-2020\20200802-usa-gp-a-d.standard.pdf
+GP,2020-08-07,9,Dirt,1760,1:39.70,99.7,live,1587,97.86,1.0188,1.19,False,,,Gulfstream Park\gp-results-2020\20200807-usa-gp-a-d.standard.pdf
+GP,2020-08-15,10,Dirt,1760,1:36.84,96.84,live,1587,97.86,0.9896,-0.77,False,,,Gulfstream Park\gp-results-2020\20200815-usa-gp-a-d.standard.pdf
+GP,2020-08-15,6,Dirt,1760,1:36.31,96.31,live,1587,97.86,0.9842,-1.14,False,,,Gulfstream Park\gp-results-2020\20200815-usa-gp-a-d.standard.pdf
+GP,2020-08-20,9,Dirt,1760,1:38.42,98.42,live,1587,97.86,1.0057,0.31,False,,,Gulfstream Park\gp-results-2020\20200820-usa-gp-a-d.standard.pdf
+GP,2020-08-21,4,Dirt,1760,1:38.05,98.05,live,1587,97.86,1.0019,0.06,False,,,Gulfstream Park\gp-results-2020\20200821-usa-gp-a-d.standard.pdf
+GP,2020-08-23,1,Turf,1760,1:35.89,95.89,live,1512,95.31,1.0061,0.38,False,,,Gulfstream Park\gp-results-2020\20200823-usa-gp-a-d.standard.pdf
+GP,2020-08-23,3,Turf,1760,1:34.01,94.00999999999999,live,1512,95.31,0.9864,-1.06,False,,,Gulfstream Park\gp-results-2020\20200823-usa-gp-a-d.standard.pdf
+GP,2020-08-23,5,Turf,1760,1:34.38,94.38,live,1512,95.31,0.9902,-0.77,False,,,Gulfstream Park\gp-results-2020\20200823-usa-gp-a-d.standard.pdf
+GP,2020-08-27,3,Dirt,1760,1:37.01,97.00999999999999,live,1587,97.86,0.9913,-0.66,False,,,Gulfstream Park\gp-results-2020\20200827-usa-gp-a-d.standard.pdf
+GP,2020-09-03,8,Dirt,1430,1:16.34,76.34,live,636,77.84,0.9807,-1.37,False,,,Gulfstream Park\gp-results-2020\20200903-usa-gp-a-d.standard.pdf
+GP,2020-09-05,4,Dirt,1760,1:38.66,98.66,live,1587,97.86,1.0082,0.48,False,,,Gulfstream Park\gp-results-2020\20200905-usa-gp-a-d.standard.pdf
+GP,2020-09-05,9,Dirt,1760,1:37.01,97.00999999999999,live,1587,97.86,0.9913,-0.66,False,,,Gulfstream Park\gp-results-2020\20200905-usa-gp-a-d.standard.pdf
+GP,2020-09-07,7,Dirt,1760,1:39.01,99.00999999999999,live,1587,97.86,1.0118,0.72,False,,,Gulfstream Park\gp-results-2020\20200907-usa-gp-a-d.standard.pdf
+GP,2020-09-13,10,Dirt,1760,1:36.80,96.8,live,1587,97.86,0.9892,-0.8,False,,,Gulfstream Park\gp-results-2020\20200913-usa-gp-a-d.standard.pdf
+GP,2020-09-20,1,Turf,1100,56.20,56.2,live,1110,56.105000000000004,1.0017,0.07,False,,,Gulfstream Park\gp-results-2020\20200920-usa-gp-a-d.standard.pdf
+GP,2020-09-24,1,Turf,1100,56.52,56.52,live,1110,56.105000000000004,1.0074,0.43,False,,,Gulfstream Park\gp-results-2020\20200924-usa-gp-a-d.standard.pdf
+GP,2020-09-24,9,Turf,1100,56.01,56.01,live,1110,56.105000000000004,0.9983,-0.14,False,,,Gulfstream Park\gp-results-2020\20200924-usa-gp-a-d.standard.pdf
+GP,2020-09-27,1,Dirt,1760,1:39.56,99.56,live,1587,97.86,1.0174,1.1,False,,,Gulfstream Park\gp-results-2020\20200927-usa-gp-a-d.standard.pdf
+GP,2020-12-02,2,Dirt,1760,1:37.89,97.89,live,1587,97.86,1.0003,-0.05,False,,,Gulfstream Park\gp-results-2020\20201202-usa-gp-a-d.standard.pdf
+GP,2020-12-02,8,Dirt,1320,1:11.18,71.18,live,1972,71.45,0.9962,-0.29,False,,,Gulfstream Park\gp-results-2020\20201202-usa-gp-a-d.standard.pdf
+GP,2020-12-06,1,Turf,1100,56.94,56.94,live,1110,56.105000000000004,1.0149,0.9,False,,,Gulfstream Park\gp-results-2020\20201206-usa-gp-a-d.standard.pdf
+GP,2020-12-16,10,Turf,1760,1:37.28,97.28,live,1512,95.31,1.0207,1.44,False,,,Gulfstream Park\gp-results-2020\20201216-usa-gp-a-d.standard.pdf
+GP,2020-12-16,3,Turf,1760,1:35.91,95.91,live,1512,95.31,1.0063,0.4,False,,,Gulfstream Park\gp-results-2020\20201216-usa-gp-a-d.standard.pdf
+GP,2020-12-16,7,Turf,1760,1:39.51,99.50999999999999,live,1512,95.31,1.0441,3.15,True,,,Gulfstream Park\gp-results-2020\20201216-usa-gp-a-d.standard.pdf
+GP,2020-12-17,2,Dirt,1320,1:11.78,71.78,live,1972,71.45,1.0046,0.27,False,,,Gulfstream Park\gp-results-2020\20201217-usa-gp-a-d.standard.pdf
+GP,2020-12-18,1,Turf,1650,1:30.85,90.85,live,524,89.31,1.0172,1.07,False,,,Gulfstream Park\gp-results-2020\20201218-usa-gp-a-d.standard.pdf
+GP,2020-12-18,9,Turf,1760,1:37.10,97.1,live,1512,95.31,1.0188,1.31,False,,,Gulfstream Park\gp-results-2020\20201218-usa-gp-a-d.standard.pdf
+GP,2020-12-19,11,Turf,1760,1:37.28,97.28,live,1512,95.31,1.0207,1.44,False,,,Gulfstream Park\gp-results-2020\20201219-usa-gp-a-d.standard.pdf
+GP,2020-12-19,4,Turf,1760,1:38.23,98.22999999999999,live,1512,95.31,1.0306,2.17,False,,,Gulfstream Park\gp-results-2020\20201219-usa-gp-a-d.standard.pdf
+GP,2020-12-20,6,Turf,1760,1:37.10,97.1,live,1512,95.31,1.0188,1.31,False,,,Gulfstream Park\gp-results-2020\20201220-usa-gp-a-d.standard.pdf
+GP,2020-12-23,8,Dirt,1760,1:37.70,97.7,live,1587,97.86,0.9984,-0.18,False,,,Gulfstream Park\gp-results-2020\20201223-usa-gp-a-d.standard.pdf
+GP,2020-12-26,6,Turf,3520,3:19.48,199.48,recovered,2,200.54,0.9947,,False,,,Gulfstream Park\gp-results-2020\20201226-usa-gp-a-d.standard.pdf
+GP,2020-12-30,4,Dirt,1760,1:37.50,97.5,live,1587,97.86,0.9963,-0.32,False,,,Gulfstream Park\gp-results-2020\20201230-usa-gp-a-d.standard.pdf
+GP,2020-12-30,5,Turf,1980,1:48.50,108.5,live,86,108.265,1.0022,0.2,False,,,Gulfstream Park\gp-results-2020\20201230-usa-gp-a-d.standard.pdf
+GP,2020-12-31,1,Turf,1100,56.10,56.1,live,1110,56.105000000000004,0.9999,-0.04,False,,,Gulfstream Park\gp-results-2020\20201231-usa-gp-a-d.standard.pdf
+GP,2021-01-02,11,Turf,1870,1:40.24,100.24000000000001,live,951,101.81,0.9846,-1.1,False,,,Gulfstream Park\gp-results-2021\20210102-usa-gp-a-d.standard.pdf
+GP,2021-01-07,6,Dirt,1760,1:36.42,96.42,live,1587,97.86,0.9853,-1.06,False,,,Gulfstream Park\gp-results-2021\20210107-usa-gp-a-d.standard.pdf
+GP,2021-01-09,4,Turf,2420,2:15.23,135.23,live,29,133.85,1.0103,0.88,False,,,Gulfstream Park\gp-results-2021\20210109-usa-gp-a-d.standard.pdf
+GP,2021-01-14,2,Dirt,1430,1:19.61,79.61,live,636,77.84,1.0227,1.58,False,,,Gulfstream Park\gp-results-2021\20210114-usa-gp-a-d.standard.pdf
+GP,2021-01-14,9,Turf,2530,2:24.02,144.02,recovered,1,144.02,1.0,,False,,,Gulfstream Park\gp-results-2021\20210114-usa-gp-a-d.standard.pdf
+GP,2021-01-20,3,Turf,1760,1:35.29,95.28999999999999,live,1512,95.31,0.9998,-0.08,False,,,Gulfstream Park\gp-results-2021\20210120-usa-gp-a-d.standard.pdf
+GP,2021-01-23,3,Turf,1870,1:40.30,100.3,live,951,101.81,0.9852,-1.06,False,,,Gulfstream Park\gp-results-2021\20210123-usa-gp-a-d.standard.pdf
+GP,2021-01-23,4,Dirt,1760,1:35.49,95.49000000000001,live,1587,97.86,0.9758,-1.7,False,,,Gulfstream Park\gp-results-2021\20210123-usa-gp-a-d.standard.pdf
+GP,2021-01-24,10,Turf,1100,56.48,56.48,live,1110,56.105000000000004,1.0067,0.38,False,,,Gulfstream Park\gp-results-2021\20210124-usa-gp-a-d.standard.pdf
+GP,2021-01-24,11,Turf,1760,1:34.89,94.89,live,1512,95.31,0.9956,-0.38,False,,,Gulfstream Park\gp-results-2021\20210124-usa-gp-a-d.standard.pdf
+GP,2021-01-24,9,Dirt,1320,1:11.61,71.61,live,1972,71.45,1.0022,0.11,False,,,Gulfstream Park\gp-results-2021\20210124-usa-gp-a-d.standard.pdf
+GP,2021-01-28,4,Turf,1760,1:36.16,96.16,live,1512,95.31,1.0089,0.59,False,,,Gulfstream Park\gp-results-2021\20210128-usa-gp-a-d.standard.pdf
+GP,2021-02-06,5,Dirt,1320,1:11.25,71.25,live,1972,71.45,0.9972,-0.22,False,,,Gulfstream Park\gp-results-2021\20210206-usa-gp-a-d.standard.pdf
+GP,2021-02-07,3,Dirt,1760,1:40.10,100.1,live,1587,97.86,1.0229,1.47,False,,,Gulfstream Park\gp-results-2021\20210207-usa-gp-a-d.standard.pdf
+GP,2021-02-10,2,Dirt,1760,1:38.48,98.47999999999999,live,1587,97.86,1.0063,0.36,False,,,Gulfstream Park\gp-results-2021\20210210-usa-gp-a-d.standard.pdf
+GP,2021-02-17,1,Dirt,1760,1:39.11,99.11,live,1587,97.86,1.0128,0.79,False,,,Gulfstream Park\gp-results-2021\20210217-usa-gp-a-d.standard.pdf
+GP,2021-02-18,6,Turf,1870,1:42.40,102.4,live,951,101.81,1.0058,0.32,False,,,Gulfstream Park\gp-results-2021\20210218-usa-gp-a-d.standard.pdf
+GP,2021-02-27,12,Dirt,1760,1:36.89,96.89,live,1587,97.86,0.9901,-0.74,False,,,Gulfstream Park\gp-results-2021\20210227-usa-gp-a-d.standard.pdf
+GP,2021-02-27,7,Dirt,1760,1:35.88,95.88,live,1587,97.86,0.9798,-1.43,False,,,Gulfstream Park\gp-results-2021\20210227-usa-gp-a-d.standard.pdf
+GP,2021-03-03,4,Dirt,1760,1:40.35,100.35,live,1587,97.86,1.0254,1.64,False,,,Gulfstream Park\gp-results-2021\20210303-usa-gp-a-d.standard.pdf
+GP,2021-03-03,7,Turf,1760,1:34.38,94.38,live,1512,95.31,0.9902,-0.77,False,,,Gulfstream Park\gp-results-2021\20210303-usa-gp-a-d.standard.pdf
+GP,2021-03-05,5,Turf,1760,1:38.10,98.1,live,1512,95.31,1.0293,2.07,False,,,Gulfstream Park\gp-results-2021\20210305-usa-gp-a-d.standard.pdf
+GP,2021-03-06,12,Dirt,1760,1:38.28,98.28,live,1587,97.86,1.0043,0.22,False,,,Gulfstream Park\gp-results-2021\20210306-usa-gp-a-d.standard.pdf
+GP,2021-03-06,8,Dirt,1760,1:38.82,98.82,live,1587,97.86,1.0098,0.59,False,,,Gulfstream Park\gp-results-2021\20210306-usa-gp-a-d.standard.pdf
+GP,2021-03-13,10,Dirt,1760,1:36.40,96.4,live,1587,97.86,0.9851,-1.08,False,,,Gulfstream Park\gp-results-2021\20210313-usa-gp-a-d.standard.pdf
+GP,2021-03-20,4,Turf,1100,54.80,54.8,live,1110,56.105000000000004,0.9767,-1.49,False,,,Gulfstream Park\gp-results-2021\20210320-usa-gp-a-d.standard.pdf
+GP,2021-03-24,9,Dirt,1320,1:12.31,72.31,live,1972,71.45,1.012,0.77,False,,,Gulfstream Park\gp-results-2021\20210324-usa-gp-a-d.standard.pdf
+GP,2021-04-03,1,Turf,1100,57.17,57.17,live,1110,56.105000000000004,1.019,1.15,False,,,Gulfstream Park\gp-results-2021\20210403-usa-gp-a-d.standard.pdf
+GP,2021-04-10,8,Dirt,1760,1:37.80,97.8,live,1587,97.86,0.9994,-0.11,False,,,Gulfstream Park\gp-results-2021\20210410-usa-gp-a-d.standard.pdf
+GP,2021-04-16,8,Turf,1870,1:41.56,101.56,live,951,101.81,0.9975,-0.23,False,,,Gulfstream Park\gp-results-2021\20210416-usa-gp-a-d.standard.pdf
+GP,2021-04-17,2,Dirt,1760,1:37.91,97.91,live,1587,97.86,1.0005,-0.04,False,,,Gulfstream Park\gp-results-2021\20210417-usa-gp-a-d.standard.pdf
+GP,2021-04-17,8,Dirt,1760,1:38.66,98.66,live,1587,97.86,1.0082,0.48,False,,,Gulfstream Park\gp-results-2021\20210417-usa-gp-a-d.standard.pdf
+GP,2021-04-22,4,Turf,1650,1:31.48,91.48,live,524,89.31,1.0243,1.52,False,,,Gulfstream Park\gp-results-2021\20210422-usa-gp-a-d.standard.pdf
+GP,2021-04-24,10,Dirt,1760,1:38.38,98.38,live,1587,97.86,1.0053,0.29,False,,,Gulfstream Park\gp-results-2021\20210424-usa-gp-a-d.standard.pdf
+GP,2021-04-25,7,Dirt,1760,1:36.15,96.15,live,1587,97.86,0.9825,-1.25,False,,,Gulfstream Park\gp-results-2021\20210425-usa-gp-a-d.standard.pdf
+GP,2021-04-29,1,Dirt,1540,1:24.42,84.42,live,1036,84.245,1.0021,0.05,False,,,Gulfstream Park\gp-results-2021\20210429-usa-gp-a-d.standard.pdf
+GP,2021-04-30,1,Turf,1650,1:28.87,88.87,live,524,89.31,0.9951,-0.33,False,,,Gulfstream Park\gp-results-2021\20210430-usa-gp-a-d.standard.pdf
+GP,2021-04-30,7,Dirt,1320,1:11.60,71.6,live,1972,71.45,1.0021,0.1,False,,,Gulfstream Park\gp-results-2021\20210430-usa-gp-a-d.standard.pdf
+GP,2021-05-09,3,Dirt,1760,1:38.93,98.93,live,1587,97.86,1.0109,0.66,False,,,Gulfstream Park\gp-results-2021\20210509-usa-gp-a-d.standard.pdf
+GP,2021-05-09,4,Turf,1100,57.46,57.46,live,1110,56.105000000000004,1.0242,1.48,False,,,Gulfstream Park\gp-results-2021\20210509-usa-gp-a-d.standard.pdf
+GP,2021-05-09,6,Dirt,1760,1:35.64,95.64,live,1587,97.86,0.9773,-1.6,False,,,Gulfstream Park\gp-results-2021\20210509-usa-gp-a-d.standard.pdf
+GP,2021-05-14,1,Turf,1650,1:31.06,91.06,live,524,89.31,1.0196,1.22,False,,,Gulfstream Park\gp-results-2021\20210514-usa-gp-a-d.standard.pdf
+GP,2021-05-15,6,Dirt,1760,1:37.39,97.39,live,1587,97.86,0.9952,-0.39,False,,,Gulfstream Park\gp-results-2021\20210515-usa-gp-a-d.standard.pdf
+GP,2021-05-31,6,Dirt,1760,1:37.38,97.38,live,1587,97.86,0.9951,-0.4,False,,,Gulfstream Park\gp-results-2021\20210531-usa-gp-a-d.standard.pdf
+GP,2021-06-03,1,Turf,1100,57.78,57.78,live,1110,56.105000000000004,1.0299,1.83,False,,,Gulfstream Park\gp-results-2021\20210603-usa-gp-a-d.standard.pdf
+GP,2021-06-05,3,Turf,1870,1:43.83,103.83,live,951,101.81,1.0198,1.27,False,,,Gulfstream Park\gp-results-2021\20210605-usa-gp-a-d.standard.pdf
+GP,2021-06-19,8,Dirt,1760,1:36.81,96.81,live,1587,97.86,0.9893,-0.79,False,,,Gulfstream Park\gp-results-2021\20210619-usa-gp-a-d.standard.pdf
+GP,2021-06-20,9,Dirt,1760,1:35.35,95.35,live,1587,97.86,0.9744,-1.8,False,,,Gulfstream Park\gp-results-2021\20210620-usa-gp-a-d.standard.pdf
+GP,2021-06-26,11,Dirt,1760,1:37.38,97.38,live,1587,97.86,0.9951,-0.4,False,,,Gulfstream Park\gp-results-2021\20210626-usa-gp-a-d.standard.pdf
+GP,2021-06-27,10,Dirt,1760,1:38.60,98.6,live,1587,97.86,1.0076,0.44,False,,,Gulfstream Park\gp-results-2021\20210627-usa-gp-a-d.standard.pdf
+GP,2021-06-30,8,Dirt,1760,1:38.25,98.25,live,1587,97.86,1.004,0.2,False,,,Gulfstream Park\gp-results-2021\20210630-usa-gp-a-d.standard.pdf
+GP,2021-07-11,10,Dirt,1760,1:35.09,95.09,live,1587,97.86,0.9717,-1.98,False,,,Gulfstream Park\gp-results-2021\20210711-usa-gp-a-d.standard.pdf
+GP,2021-07-17,1,Turf,1650,1:32.10,92.1,live,524,89.31,1.0312,1.96,False,,,Gulfstream Park\gp-results-2021\20210717-usa-gp-a-d.standard.pdf
+GP,2021-07-18,3,Dirt,1760,1:36.48,96.47999999999999,live,1587,97.86,0.9859,-1.02,False,,,Gulfstream Park\gp-results-2021\20210718-usa-gp-a-d.standard.pdf
+GP,2021-07-18,7,Dirt,1760,1:36.61,96.61,live,1587,97.86,0.9872,-0.93,False,,,Gulfstream Park\gp-results-2021\20210718-usa-gp-a-d.standard.pdf
+GP,2021-07-23,1,Dirt,1760,1:36.80,96.8,live,1587,97.86,0.9892,-0.8,False,,,Gulfstream Park\gp-results-2021\20210723-usa-gp-a-d.standard.pdf
+GP,2021-07-23,2,Dirt,1760,1:39.10,99.1,live,1587,97.86,1.0127,0.78,False,,,Gulfstream Park\gp-results-2021\20210723-usa-gp-a-d.standard.pdf
+GP,2021-07-24,10,Dirt,1760,1:36.90,96.9,live,1587,97.86,0.9902,-0.73,False,,,Gulfstream Park\gp-results-2021\20210724-usa-gp-a-d.standard.pdf
+GP,2021-07-31,5,Dirt,1760,1:37.92,97.92,live,1587,97.86,1.0006,-0.03,False,,,Gulfstream Park\gp-results-2021\20210731-usa-gp-a-d.standard.pdf
+GP,2021-08-01,1,Turf,1100,57.30,57.3,live,1110,56.105000000000004,1.0213,1.3,False,,,Gulfstream Park\gp-results-2021\20210801-usa-gp-a-d.standard.pdf
+GP,2021-08-06,1,Turf,1100,57.36,57.36,live,1110,56.105000000000004,1.0224,1.36,False,,,Gulfstream Park\gp-results-2021\20210806-usa-gp-a-d.standard.pdf
+GP,2021-08-21,2,Dirt,1760,1:37.21,97.21000000000001,live,1587,97.86,0.9934,-0.52,False,,,Gulfstream Park\gp-results-2021\20210821-usa-gp-a-d.standard.pdf
+GP,2021-08-22,5,Dirt,1760,1:36.51,96.50999999999999,live,1587,97.86,0.9862,-1.0,False,,,Gulfstream Park\gp-results-2021\20210822-usa-gp-a-d.standard.pdf
+GP,2021-08-28,4,Dirt,1210,1:04.68,64.68,live,498,65.37,0.9894,-0.78,False,,,Gulfstream Park\gp-results-2021\20210828-usa-gp-a-d.standard.pdf
+GP,2021-08-28,9,Dirt,1540,1:23.81,83.81,live,1036,84.245,0.9948,-0.41,False,,,Gulfstream Park\gp-results-2021\20210828-usa-gp-a-d.standard.pdf
+GP,2021-08-29,9,Dirt,1760,1:36.81,96.81,live,1587,97.86,0.9893,-0.79,False,,,Gulfstream Park\gp-results-2021\20210829-usa-gp-a-d.standard.pdf
+GP,2021-09-03,5,Dirt,1760,1:38.25,98.25,live,1587,97.86,1.004,0.2,False,,,Gulfstream Park\gp-results-2021\20210903-usa-gp-a-d.standard.pdf
+GP,2021-09-04,11,Dirt,1760,1:35.91,95.91,live,1587,97.86,0.9801,-1.41,False,,,Gulfstream Park\gp-results-2021\20210904-usa-gp-a-d.standard.pdf
+GP,2021-09-05,6,Dirt,1320,1:12.96,72.96000000000001,live,1972,71.45,1.0211,1.38,False,,,Gulfstream Park\gp-results-2021\20210905-usa-gp-a-d.standard.pdf
+GP,2021-09-09,2,Dirt,1320,1:12.52,72.52,live,1972,71.45,1.015,0.97,False,,,Gulfstream Park\gp-results-2021\20210909-usa-gp-a-d.standard.pdf
+GP,2021-09-09,4,Dirt,1320,1:14.38,74.38,live,1972,71.45,1.041,2.71,False,,,Gulfstream Park\gp-results-2021\20210909-usa-gp-a-d.standard.pdf
+GP,2021-09-09,7,Dirt,1320,1:10.48,70.48,live,1972,71.45,0.9864,-0.95,False,,,Gulfstream Park\gp-results-2021\20210909-usa-gp-a-d.standard.pdf
+GP,2021-09-17,2,Turf,1760,1:38.31,98.31,live,1512,95.31,1.0315,2.23,False,,,Gulfstream Park\gp-results-2021\20210917-usa-gp-a-d.standard.pdf
+GP,2021-09-17,5,Dirt,1760,1:36.64,96.64,live,1587,97.86,0.9875,-0.91,False,,,Gulfstream Park\gp-results-2021\20210917-usa-gp-a-d.standard.pdf
+GP,2021-09-17,7,Dirt,1760,1:38.86,98.86,live,1587,97.86,1.0102,0.62,False,,,Gulfstream Park\gp-results-2021\20210917-usa-gp-a-d.standard.pdf
+GP,2021-09-23,6,Dirt,1760,1:39.60,99.6,live,1587,97.86,1.0178,1.13,False,,,Gulfstream Park\gp-results-2021\20210923-usa-gp-a-d.standard.pdf
+GP,2021-09-25,11,Dirt,1870,1:43.97,103.97,live,239,104.59,0.9941,-0.53,False,,,Gulfstream Park\gp-results-2021\20210925-usa-gp-a-d.standard.pdf
+GP,2021-09-25,8,Dirt,1760,1:37.25,97.25,live,1587,97.86,0.9938,-0.49,False,,,Gulfstream Park\gp-results-2021\20210925-usa-gp-a-d.standard.pdf
+GP,2021-09-25,9,Dirt,1870,1:45.34,105.34,live,239,104.59,1.0072,0.41,False,,,Gulfstream Park\gp-results-2021\20210925-usa-gp-a-d.standard.pdf
+GP,2021-09-30,3,AllWeather,1210,1:08.56,68.56,live,1057,64.05,1.0704,4.6,True,,,Gulfstream Park\gp-results-2021\20210930-usa-gp-a-d.standard.pdf
+GP,2021-10-08,3,AllWeather,1210,1:06.31,66.31,live,1057,64.05,1.0353,2.26,False,,,Gulfstream Park\gp-results-2021\20211008-usa-gp-a-d.standard.pdf
+GP,2021-10-16,6,AllWeather,1100,59.68,59.68,live,1004,57.055,1.046,3.1,True,,,Gulfstream Park\gp-results-2021\20211016-usa-gp-a-d.standard.pdf
+GP,2021-10-28,5,AllWeather,1100,59.38,59.38,live,1004,57.055,1.0408,2.74,False,,,Gulfstream Park\gp-results-2021\20211028-usa-gp-a-d.standard.pdf
+GP,2021-11-07,6,Dirt,1760,1:38.28,98.28,live,1587,97.86,1.0043,0.22,False,,,Gulfstream Park\gp-results-2021\20211107-usa-gp-a-d.standard.pdf
+GP,2021-11-18,6,AllWeather,1210,1:04.91,64.91,live,1057,64.05,1.0134,0.81,False,,,Gulfstream Park\gp-results-2021\20211118-usa-gp-a-d.standard.pdf
+GP,2021-12-03,10,Turf,1650,1:30.81,90.81,live,524,89.31,1.0168,1.05,False,,,Gulfstream Park\gp-results-2021\20211203-usa-gp-a-d.standard.pdf
+GP,2021-12-03,5,Turf,1100,55.59,55.59,live,1110,56.105000000000004,0.9908,-0.61,False,,,Gulfstream Park\gp-results-2021\20211203-usa-gp-a-d.standard.pdf
+GP,2021-12-03,6,Turf,1650,1:30.94,90.94,live,524,89.31,1.0183,1.14,False,,,Gulfstream Park\gp-results-2021\20211203-usa-gp-a-d.standard.pdf
+GP,2021-12-03,8,Turf,1760,1:35.72,95.72,live,1512,95.31,1.0043,0.25,False,,,Gulfstream Park\gp-results-2021\20211203-usa-gp-a-d.standard.pdf
+GP,2021-12-08,10,Turf,1100,59.66,59.66,live,1110,56.105000000000004,1.0634,3.93,True,,,Gulfstream Park\gp-results-2021\20211208-usa-gp-a-d.standard.pdf
+GP,2021-12-08,5,Turf,1760,1:39.67,99.67,live,1512,95.31,1.0457,3.27,True,,,Gulfstream Park\gp-results-2021\20211208-usa-gp-a-d.standard.pdf
+GP,2021-12-11,11,Turf,1870,1:45.47,105.47,live,951,101.81,1.0359,2.35,False,,,Gulfstream Park\gp-results-2021\20211211-usa-gp-a-d.standard.pdf
+GP,2021-12-12,4,Turf,1100,59.63,59.63,live,1110,56.105000000000004,1.0628,3.9,True,,,Gulfstream Park\gp-results-2021\20211212-usa-gp-a-d.standard.pdf
+GP,2021-12-12,9,Turf,1760,1:35.16,95.16,live,1512,95.31,0.9984,-0.18,False,,,Gulfstream Park\gp-results-2021\20211212-usa-gp-a-d.standard.pdf
+GP,2021-12-15,3,Turf,1760,1:37.25,97.25,live,1512,95.31,1.0204,1.42,False,,,Gulfstream Park\gp-results-2021\20211215-usa-gp-a-d.standard.pdf
+GP,2021-12-15,8,Turf,1100,59.65,59.65,live,1110,56.105000000000004,1.0632,3.92,True,,,Gulfstream Park\gp-results-2021\20211215-usa-gp-a-d.standard.pdf
+GP,2021-12-16,8,Turf,1760,1:38.66,98.66,live,1512,95.31,1.0351,2.5,False,,,Gulfstream Park\gp-results-2021\20211216-usa-gp-a-d.standard.pdf
+GP,2021-12-18,10,Turf,1980,1:45.60,105.6,live,86,108.265,0.9754,-1.79,False,,,Gulfstream Park\gp-results-2021\20211218-usa-gp-a-d.standard.pdf
+GP,2021-12-18,5,Turf,1760,1:34.19,94.19,live,1512,95.31,0.9882,-0.92,False,,,Gulfstream Park\gp-results-2021\20211218-usa-gp-a-d.standard.pdf
+GP,2021-12-22,10,Turf,1760,1:37.71,97.71000000000001,live,1512,95.31,1.0252,1.77,False,,,Gulfstream Park\gp-results-2021\20211222-usa-gp-a-d.standard.pdf
+GP,2021-12-23,5,Turf,1760,1:35.10,95.1,live,1512,95.31,0.9978,-0.22,False,,,Gulfstream Park\gp-results-2021\20211223-usa-gp-a-d.standard.pdf
+GP,2021-12-24,10,Turf,3520,3:21.60,201.6,recovered,2,200.54,1.0053,,False,,,Gulfstream Park\gp-results-2021\20211224-usa-gp-a-d.standard.pdf
+GP,2021-12-29,4,Turf,2420,2:13.64,133.64,live,29,133.85,0.9984,-0.06,False,,,Gulfstream Park\gp-results-2021\20211229-usa-gp-a-d.standard.pdf
+GP,2021-12-29,8,Dirt,1430,1:18.06,78.06,live,636,77.84,1.0028,0.19,False,,,Gulfstream Park\gp-results-2021\20211229-usa-gp-a-d.standard.pdf
+GP,2021-12-31,1,Turf,1100,55.78,55.78,live,1110,56.105000000000004,0.9942,-0.4,False,,,Gulfstream Park\gp-results-2021\20211231-usa-gp-a-d.standard.pdf
+GP,2021-12-31,5,Turf,2420,2:13.86,133.86,live,29,133.85,1.0001,0.07,False,,,Gulfstream Park\gp-results-2021\20211231-usa-gp-a-d.standard.pdf
+GP,2021-12-31,8,Turf,1100,55.86,55.86,live,1110,56.105000000000004,0.9956,-0.31,False,,,Gulfstream Park\gp-results-2021\20211231-usa-gp-a-d.standard.pdf
+GP,2022-01-01,5,Turf,1760,1:36.68,96.68,live,1512,95.31,1.0144,0.98,False,,,Gulfstream Park\gp-results-2022\20220101-usa-gp-a-d.standard.pdf
+GP,2022-01-01,9,Turf,1760,1:37.05,97.05,live,1512,95.31,1.0183,1.27,False,,,Gulfstream Park\gp-results-2022\20220101-usa-gp-a-d.standard.pdf
+GP,2022-01-07,10,Turf,1760,1:37.92,97.92,live,1512,95.31,1.0274,1.93,False,,,Gulfstream Park\gp-results-2022\20220107-usa-gp-a-d.standard.pdf
+GP,2022-01-19,5,Turf,1760,1:37.82,97.82,live,1512,95.31,1.0263,1.86,False,,,Gulfstream Park\gp-results-2022\20220119-usa-gp-a-d.standard.pdf
+GP,2022-01-19,8,Turf,1100,56.96,56.96,live,1110,56.105000000000004,1.0152,0.92,False,,,Gulfstream Park\gp-results-2022\20220119-usa-gp-a-d.standard.pdf
+GP,2022-01-26,5,Turf,1650,1:32.79,92.78999999999999,live,524,89.31,1.039,2.45,False,,,Gulfstream Park\gp-results-2022\20220126-usa-gp-a-d.standard.pdf
+GP,2022-01-26,8,Turf,1870,1:45.60,105.6,live,951,101.81,1.0372,2.44,False,,,Gulfstream Park\gp-results-2022\20220126-usa-gp-a-d.standard.pdf
+GP,2022-01-28,4,Turf,1100,59.19,59.19,live,1110,56.105000000000004,1.055,3.41,True,,,Gulfstream Park\gp-results-2022\20220128-usa-gp-a-d.standard.pdf
+GP,2022-01-28,9,Turf,1760,1:38.00,98.0,live,1512,95.31,1.0282,1.99,False,,,Gulfstream Park\gp-results-2022\20220128-usa-gp-a-d.standard.pdf
+GP,2022-01-29,11,Turf,1980,1:48.00,108.0,live,86,108.265,0.9976,-0.14,False,,,Gulfstream Park\gp-results-2022\20220129-usa-gp-a-d.standard.pdf
+GP,2022-01-30,10,Turf,1760,1:35.59,95.59,live,1512,95.31,1.0029,0.15,False,,,Gulfstream Park\gp-results-2022\20220130-usa-gp-a-d.standard.pdf
+GP,2022-02-03,9,Turf,1760,1:37.93,97.93,live,1512,95.31,1.0275,1.94,False,,,Gulfstream Park\gp-results-2022\20220203-usa-gp-a-d.standard.pdf
+GP,2022-02-04,10,Turf,1760,1:37.79,97.78999999999999,live,1512,95.31,1.026,1.83,False,,,Gulfstream Park\gp-results-2022\20220204-usa-gp-a-d.standard.pdf
+GP,2022-02-04,5,Turf,1760,1:37.09,97.09,live,1512,95.31,1.0187,1.3,False,,,Gulfstream Park\gp-results-2022\20220204-usa-gp-a-d.standard.pdf
+GP,2022-02-05,12,Turf,1760,1:36.09,96.09,live,1512,95.31,1.0082,0.53,False,,,Gulfstream Park\gp-results-2022\20220205-usa-gp-a-d.standard.pdf
+GP,2022-02-05,4,Turf,1760,1:36.50,96.5,live,1512,95.31,1.0125,0.85,False,,,Gulfstream Park\gp-results-2022\20220205-usa-gp-a-d.standard.pdf
+GP,2022-02-11,5,Turf,1650,1:32.42,92.42,live,524,89.31,1.0348,2.19,False,,,Gulfstream Park\gp-results-2022\20220211-usa-gp-a-d.standard.pdf
+GP,2022-02-12,12,Turf,1980,1:51.41,111.41,live,86,108.265,1.029,2.2,False,,,Gulfstream Park\gp-results-2022\20220212-usa-gp-a-d.standard.pdf
+GP,2022-02-16,1,Turf,1100,58.06,58.06,live,1110,56.105000000000004,1.0348,2.15,False,,,Gulfstream Park\gp-results-2022\20220216-usa-gp-a-d.standard.pdf
+GP,2022-02-16,4,Turf,1100,58.29,58.29,live,1110,56.105000000000004,1.0389,2.4,False,,,Gulfstream Park\gp-results-2022\20220216-usa-gp-a-d.standard.pdf
+GP,2022-02-19,1,Turf,1760,1:39.15,99.15,live,1512,95.31,1.0403,2.87,False,,,Gulfstream Park\gp-results-2022\20220219-usa-gp-a-d.standard.pdf
+GP,2022-02-19,12,Turf,1760,1:38.87,98.87,live,1512,95.31,1.0374,2.66,False,,,Gulfstream Park\gp-results-2022\20220219-usa-gp-a-d.standard.pdf
+GP,2022-02-23,7,Dirt,1760,1:35.61,95.61,live,1587,97.86,0.977,-1.62,False,,,Gulfstream Park\gp-results-2022\20220223-usa-gp-a-d.standard.pdf
+GP,2022-02-24,4,Turf,1760,1:34.75,94.75,live,1512,95.31,0.9941,-0.49,False,,,Gulfstream Park\gp-results-2022\20220224-usa-gp-a-d.standard.pdf
+GP,2022-02-24,7,Dirt,1760,1:36.25,96.25,live,1587,97.86,0.9835,-1.18,False,,,Gulfstream Park\gp-results-2022\20220224-usa-gp-a-d.standard.pdf
+GP,2022-02-24,9,Turf,1760,1:36.87,96.87,live,1512,95.31,1.0164,1.13,False,,,Gulfstream Park\gp-results-2022\20220224-usa-gp-a-d.standard.pdf
+GP,2022-02-26,8,Turf,1650,1:30.92,90.92,live,524,89.31,1.018,1.12,False,,,Gulfstream Park\gp-results-2022\20220226-usa-gp-a-d.standard.pdf
+GP,2022-03-02,6,Turf,1100,56.89,56.89,live,1110,56.105000000000004,1.014,0.84,False,,,Gulfstream Park\gp-results-2022\20220302-usa-gp-a-d.standard.pdf
+GP,2022-03-05,11,Turf,2420,2:14.07,134.07,live,29,133.85,1.0016,0.2,False,,,Gulfstream Park\gp-results-2022\20220305-usa-gp-a-d.standard.pdf
+GP,2022-03-05,13,Turf,1760,1:35.19,95.19,live,1512,95.31,0.9987,-0.15,False,,,Gulfstream Park\gp-results-2022\20220305-usa-gp-a-d.standard.pdf
+GP,2022-03-05,5,Turf,2420,2:15.92,135.92,live,29,133.85,1.0155,1.29,False,,,Gulfstream Park\gp-results-2022\20220305-usa-gp-a-d.standard.pdf
+GP,2022-03-05,7,Turf,1760,1:36.73,96.72999999999999,live,1512,95.31,1.0149,1.02,False,,,Gulfstream Park\gp-results-2022\20220305-usa-gp-a-d.standard.pdf
+GP,2022-03-06,7,Turf,1760,1:35.85,95.85,live,1512,95.31,1.0057,0.35,False,,,Gulfstream Park\gp-results-2022\20220306-usa-gp-a-d.standard.pdf
+GP,2022-03-12,6,Turf,1650,1:31.76,91.76,live,524,89.31,1.0274,1.72,False,,,Gulfstream Park\gp-results-2022\20220312-usa-gp-a-d.standard.pdf
+GP,2022-03-20,7,Dirt,1760,1:38.03,98.03,live,1587,97.86,1.0017,0.05,False,,,Gulfstream Park\gp-results-2022\20220320-usa-gp-a-d.standard.pdf
+GP,2022-03-27,2,Dirt,1760,1:41.21,101.21000000000001,live,1587,97.86,1.0342,2.23,False,,,Gulfstream Park\gp-results-2022\20220327-usa-gp-a-d.standard.pdf
+GP,2022-04-28,1,Dirt,1540,1:26.72,86.72,live,1036,84.245,1.0294,1.79,False,,,Gulfstream Park\gp-results-2022\20220428-usa-gp-a-d.standard.pdf
+GP,2026-03-01,8,Turf,1980,1:46.65,106.65,live,86,108.265,0.9851,-1.07,False,,,Gulfstream Park\gp-results-2026\GP030126.pdf
+LAD,2022-05-07,1,Dirt,1320,1:13.75,73.75,live,310,72.44,1.0181,1.28,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220507-usa-lad-a-d.standard.pdf
+LAD,2022-05-08,6,Dirt,1540,1:25.02,85.02,live,170,85.51,0.9943,-0.5,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220508-usa-lad-a-d.standard.pdf
+LAD,2022-05-09,2,Turf,1760,1:40.98,100.97999999999999,live,245,97.41,1.0366,2.07,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220509-usa-lad-a-d.standard.pdf
+LAD,2022-05-09,5,Turf,1650,1:34.05,94.05,live,198,90.965,1.0339,2.08,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220509-usa-lad-a-d.standard.pdf
+LAD,2022-05-09,7,Turf,1650,1:33.81,93.81,live,198,90.965,1.0313,1.91,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220509-usa-lad-a-d.standard.pdf
+LAD,2022-05-10,1,Turf,1760,1:41.02,101.02000000000001,live,245,97.41,1.0371,2.09,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220510-usa-lad-a-d.standard.pdf
+LAD,2022-05-10,3,Turf,1650,1:32.35,92.35,live,198,90.965,1.0152,0.88,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220510-usa-lad-a-d.standard.pdf
+LAD,2022-05-10,4,Dirt,1210,1:07.43,67.43,live,254,65.95,1.0224,1.59,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220510-usa-lad-a-d.standard.pdf
+LAD,2022-05-10,5,Turf,1760,1:39.02,99.02000000000001,live,245,97.41,1.0165,0.89,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220510-usa-lad-a-d.standard.pdf
+LAD,2022-05-14,3,Turf,1760,1:38.69,98.69,live,245,97.41,1.0131,0.69,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220514-usa-lad-a-d.standard.pdf
+LAD,2022-05-14,4,Dirt,1320,1:12.67,72.67,live,310,72.44,1.0032,0.23,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220514-usa-lad-a-d.standard.pdf
+LAD,2022-05-14,5,Turf,1650,1:32.42,92.42,live,198,90.965,1.016,0.93,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220514-usa-lad-a-d.standard.pdf
+LAD,2022-05-15,1,Turf,1760,1:37.32,97.32,live,245,97.41,0.9991,-0.13,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220515-usa-lad-a-d.standard.pdf
+LAD,2022-05-15,2,Dirt,1830,1:46.70,106.7,live,413,105.16,1.0146,1.01,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220515-usa-lad-a-d.standard.pdf
+LAD,2022-05-15,3,Turf,1760,1:35.99,95.99000000000001,live,245,97.41,0.9854,-0.93,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220515-usa-lad-a-d.standard.pdf
+LAD,2022-05-15,5,Turf,1650,1:31.25,91.25,live,198,90.965,1.0031,0.11,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220515-usa-lad-a-d.standard.pdf
+LAD,2022-05-16,1,Turf,1650,1:30.42,90.42,live,198,90.965,0.994,-0.48,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220516-usa-lad-a-d.standard.pdf
+LAD,2022-05-16,7,Turf,1650,1:30.23,90.23,live,198,90.965,0.9919,-0.62,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220516-usa-lad-a-d.standard.pdf
+LAD,2022-05-17,4,Turf,1760,1:36.62,96.62,live,245,97.41,0.9919,-0.56,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220517-usa-lad-a-d.standard.pdf
+LAD,2022-05-17,5,Dirt,1100,59.75,59.75,live,136,59.515,1.0039,0.25,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220517-usa-lad-a-d.standard.pdf
+LAD,2022-05-17,6,Dirt,1830,1:44.06,104.06,live,413,105.16,0.9895,-0.85,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220517-usa-lad-a-d.standard.pdf
+LAD,2022-05-21,1,Turf,1650,1:32.25,92.25,live,198,90.965,1.0141,0.81,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220521-usa-lad-a-d.standard.pdf
+LAD,2022-05-21,3,Dirt,1430,1:18.09,78.09,live,193,79.02,0.9882,-0.89,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220521-usa-lad-a-d.standard.pdf
+LAD,2022-05-21,4,Turf,1870,1:44.29,104.28999999999999,live,56,104.35,0.9994,-0.07,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220521-usa-lad-a-d.standard.pdf
+LAD,2022-05-21,6,Turf,1760,1:37.92,97.92,live,245,97.41,1.0052,0.23,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220521-usa-lad-a-d.standard.pdf
+LAD,2022-05-22,1,Dirt,1830,1:45.80,105.8,live,413,105.16,1.0061,0.37,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220522-usa-lad-a-d.standard.pdf
+LAD,2022-05-24,1,Dirt,1830,1:46.35,106.35,live,413,105.16,1.0113,0.76,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220524-usa-lad-a-d.standard.pdf
+LAD,2022-05-24,2,Dirt,990,53.71,53.71,live,8,53.59,1.0022,0.18,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220524-usa-lad-a-d.standard.pdf
+LAD,2022-05-24,3,Dirt,1830,1:44.41,104.41,live,413,105.16,0.9929,-0.6,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220524-usa-lad-a-d.standard.pdf
+LAD,2022-05-28,4,Turf,1760,1:39.05,99.05,live,245,97.41,1.0168,0.91,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220528-usa-lad-a-d.standard.pdf
+LAD,2022-05-28,7,Turf,1650,1:30.81,90.81,live,198,90.965,0.9983,-0.21,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220528-usa-lad-a-d.standard.pdf
+LAD,2022-05-29,1,Dirt,1320,1:11.76,71.76,live,310,72.44,0.9906,-0.66,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220529-usa-lad-a-d.standard.pdf
+LAD,2022-05-29,2,Turf,1650,1:31.01,91.01,live,198,90.965,1.0005,-0.06,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220529-usa-lad-a-d.standard.pdf
+LAD,2022-05-29,4,Turf,1760,1:39.00,99.0,live,245,97.41,1.0163,0.88,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220529-usa-lad-a-d.standard.pdf
+LAD,2022-05-29,6,Turf,1650,1:31.08,91.08,live,198,90.965,1.0013,-0.01,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220529-usa-lad-a-d.standard.pdf
+LAD,2022-05-30,1,Turf,1760,1:37.69,97.69,live,245,97.41,1.0029,0.09,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220530-usa-lad-a-d.standard.pdf
+LAD,2022-05-30,3,Turf,1760,1:37.62,97.62,live,245,97.41,1.0022,0.05,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220530-usa-lad-a-d.standard.pdf
+LAD,2022-05-30,4,Dirt,1830,1:44.06,104.06,live,413,105.16,0.9895,-0.85,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220530-usa-lad-a-d.standard.pdf
+LAD,2022-05-30,6,Dirt,1210,1:05.03,65.03,live,254,65.95,0.9861,-1.03,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220530-usa-lad-a-d.standard.pdf
+LAD,2022-05-30,7,Turf,1760,1:36.19,96.19,live,245,97.41,0.9875,-0.81,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220530-usa-lad-a-d.standard.pdf
+LAD,2022-05-31,2,Turf,1760,1:36.89,96.89,live,245,97.41,0.9947,-0.39,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220531-usa-lad-a-d.standard.pdf
+LAD,2022-06-04,3,Turf,1650,1:32.35,92.35,live,198,90.965,1.0152,0.88,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220604-usa-lad-a-d.standard.pdf
+LAD,2022-06-04,5,Turf,1650,1:31.85,91.85,live,198,90.965,1.0097,0.53,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220604-usa-lad-a-d.standard.pdf
+LAD,2022-06-05,1,Turf,1760,1:36.25,96.25,live,245,97.41,0.9881,-0.78,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220605-usa-lad-a-d.standard.pdf
+LAD,2022-06-05,3,Turf,1760,1:39.27,99.27000000000001,live,245,97.41,1.0191,1.04,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220605-usa-lad-a-d.standard.pdf
+LAD,2022-06-05,5,Dirt,1830,1:45.54,105.53999999999999,live,413,105.16,1.0036,0.19,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220605-usa-lad-a-d.standard.pdf
+LAD,2022-06-05,7,Turf,1650,1:30.64,90.64,live,198,90.965,0.9964,-0.33,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220605-usa-lad-a-d.standard.pdf
+LAD,2022-06-12,3,Turf,1650,1:32.05,92.05,live,198,90.965,1.0119,0.67,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220612-usa-lad-a-d.standard.pdf
+LAD,2022-06-13,5,Turf,1650,1:29.84,89.84,live,198,90.965,0.9876,-0.89,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220613-usa-lad-a-d.standard.pdf
+LAD,2022-06-14,7,Turf,1760,1:36.62,96.62,live,245,97.41,0.9919,-0.56,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220614-usa-lad-a-d.standard.pdf
+LAD,2022-06-18,5,Turf,1760,1:38.82,98.82,live,245,97.41,1.0145,0.77,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220618-usa-lad-a-d.standard.pdf
+LAD,2022-06-18,7,Turf,1760,1:39.22,99.22,live,245,97.41,1.0186,1.01,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220618-usa-lad-a-d.standard.pdf
+LAD,2022-06-20,1,Turf,1760,1:38.28,98.28,live,245,97.41,1.0089,0.44,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220620-usa-lad-a-d.standard.pdf
+LAD,2022-06-20,5,Turf,1650,1:31.38,91.38,live,198,90.965,1.0046,0.2,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220620-usa-lad-a-d.standard.pdf
+LAD,2022-06-20,7,Turf,1870,1:43.76,103.75999999999999,live,56,104.35,0.9943,-0.35,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220620-usa-lad-a-d.standard.pdf
+LAD,2022-06-21,5,Turf,1650,1:29.31,89.31,live,198,90.965,0.9818,-1.27,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220621-usa-lad-a-d.standard.pdf
+LAD,2022-06-25,3,Turf,1650,1:30.75,90.75,live,198,90.965,0.9976,-0.25,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220625-usa-lad-a-d.standard.pdf
+LAD,2022-06-25,4,Dirt,1210,1:04.48,64.48,live,254,65.95,0.9777,-1.63,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220625-usa-lad-a-d.standard.pdf
+LAD,2022-06-25,5,Turf,1650,1:29.28,89.28,live,198,90.965,0.9815,-1.29,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220625-usa-lad-a-d.standard.pdf
+LAD,2022-06-26,4,Turf,1650,1:29.05,89.05,live,198,90.965,0.9789,-1.45,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220626-usa-lad-a-d.standard.pdf
+LAD,2022-06-26,6,Turf,1760,1:36.15,96.15,live,245,97.41,0.9871,-0.84,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220626-usa-lad-a-d.standard.pdf
+LAD,2022-06-27,3,Turf,1760,1:37.36,97.36,live,245,97.41,0.9995,-0.11,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220627-usa-lad-a-d.standard.pdf
+LAD,2022-06-28,5,Turf,1650,1:29.77,89.77,live,198,90.965,0.9869,-0.94,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220628-usa-lad-a-d.standard.pdf
+LAD,2022-06-28,7,Turf,1650,1:28.25,88.25,live,198,90.965,0.9702,-2.01,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220628-usa-lad-a-d.standard.pdf
+LAD,2022-07-03,1,Dirt,1830,1:45.60,105.6,live,413,105.16,1.0042,0.23,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220703-usa-lad-a-d.standard.pdf
+LAD,2022-07-05,3,Dirt,1210,1:05.75,65.75,live,254,65.95,0.997,-0.24,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220705-usa-lad-a-d.standard.pdf
+LAD,2022-07-05,4,Turf,1760,1:39.86,99.86,live,245,97.41,1.0252,1.39,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220705-usa-lad-a-d.standard.pdf
+LAD,2022-07-05,7,Turf,1760,1:39.94,99.94,live,245,97.41,1.026,1.44,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220705-usa-lad-a-d.standard.pdf
+LAD,2022-07-09,2,Turf,1760,1:41.07,101.07,live,245,97.41,1.0376,2.12,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220709-usa-lad-a-d.standard.pdf
+LAD,2022-07-09,4,Turf,1760,1:38.95,98.95,live,245,97.41,1.0158,0.85,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220709-usa-lad-a-d.standard.pdf
+LAD,2022-07-09,6,Turf,1760,1:38.68,98.68,live,245,97.41,1.013,0.68,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220709-usa-lad-a-d.standard.pdf
+LAD,2022-07-10,5,Turf,1760,1:38.89,98.89,live,245,97.41,1.0152,0.81,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220710-usa-lad-a-d.standard.pdf
+LAD,2022-07-10,7,Turf,1650,1:32.62,92.62,live,198,90.965,1.0182,1.07,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220710-usa-lad-a-d.standard.pdf
+LAD,2022-07-11,3,Turf,1760,1:41.24,101.24000000000001,live,245,97.41,1.0393,2.22,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220711-usa-lad-a-d.standard.pdf
+LAD,2022-07-11,7,Turf,1760,1:40.79,100.78999999999999,live,245,97.41,1.0347,1.95,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220711-usa-lad-a-d.standard.pdf
+LAD,2022-07-16,3,Turf,1650,1:39.91,99.91,live,198,90.965,1.0983,6.22,True,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220716-usa-lad-a-d.standard.pdf
+LAD,2022-07-16,4,Dirt,1430,1:20.79,80.78999999999999,live,193,79.02,1.0224,1.45,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220716-usa-lad-a-d.standard.pdf
+LAD,2022-07-16,5,Turf,1870,1:42.15,102.15,live,56,104.35,0.9789,-1.19,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220716-usa-lad-a-d.standard.pdf
+LAD,2022-07-16,7,Turf,1100,56.42,56.42,live,172,57.705,0.9777,-1.45,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220716-usa-lad-a-d.standard.pdf
+LAD,2022-07-17,1,Turf,1760,1:35.65,95.65,live,245,97.41,0.9819,-1.14,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220717-usa-lad-a-d.standard.pdf
+LAD,2022-07-17,3,Turf,1760,1:35.09,95.09,live,245,97.41,0.9762,-1.48,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220717-usa-lad-a-d.standard.pdf
+LAD,2022-07-17,5,Turf,1100,54.71,54.71,live,172,57.705,0.9481,-3.3,True,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220717-usa-lad-a-d.standard.pdf
+LAD,2022-07-17,7,Turf,1760,1:35.25,95.25,live,245,97.41,0.9778,-1.38,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220717-usa-lad-a-d.standard.pdf
+LAD,2022-07-18,1,Dirt,1430,1:20.67,80.67,live,193,79.02,1.0209,1.34,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220718-usa-lad-a-d.standard.pdf
+LAD,2022-07-19,2,Turf,1650,1:30.31,90.31,live,198,90.965,0.9928,-0.56,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220719-usa-lad-a-d.standard.pdf
+LAD,2022-07-19,4,Turf,1650,1:29.12,89.12,live,198,90.965,0.9797,-1.4,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220719-usa-lad-a-d.standard.pdf
+LAD,2022-07-23,3,Turf,1650,1:34.72,94.72,live,198,90.965,1.0413,2.56,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220723-usa-lad-a-d.standard.pdf
+LAD,2022-07-23,7,Turf,1650,1:31.71,91.71000000000001,live,198,90.965,1.0082,0.43,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220723-usa-lad-a-d.standard.pdf
+LAD,2022-07-24,4,Turf,1650,1:33.05,93.05,live,198,90.965,1.0229,1.38,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220724-usa-lad-a-d.standard.pdf
+LAD,2022-07-25,1,Turf,1760,1:38.08,98.08,live,245,97.41,1.0069,0.32,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220725-usa-lad-a-d.standard.pdf
+LAD,2022-07-25,3,Turf,1760,1:39.63,99.63,live,245,97.41,1.0228,1.26,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220725-usa-lad-a-d.standard.pdf
+LAD,2022-07-25,5,Turf,1650,1:33.28,93.28,live,198,90.965,1.0254,1.54,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220725-usa-lad-a-d.standard.pdf
+LAD,2022-07-25,7,Turf,1650,1:33.92,93.92,live,198,90.965,1.0325,1.99,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220725-usa-lad-a-d.standard.pdf
+LAD,2022-07-26,5,Turf,1650,1:32.81,92.81,live,198,90.965,1.0203,1.21,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220726-usa-lad-a-d.standard.pdf
+LAD,2022-07-30,5,Turf,1650,1:31.91,91.91,live,198,90.965,1.0104,0.57,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220730-usa-lad-a-d.standard.pdf
+LAD,2022-07-31,4,Turf,1760,1:38.66,98.66,live,245,97.41,1.0128,0.67,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220731-usa-lad-a-d.standard.pdf
+LAD,2022-07-31,6,Turf,1650,1:30.71,90.71000000000001,live,198,90.965,0.9972,-0.28,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220731-usa-lad-a-d.standard.pdf
+LAD,2022-08-01,2,Dirt,1320,1:13.23,73.23,live,310,72.44,1.0109,0.78,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220801-usa-lad-a-d.standard.pdf
+LAD,2022-08-01,5,Turf,1760,1:38.22,98.22,live,245,97.41,1.0083,0.41,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220801-usa-lad-a-d.standard.pdf
+LAD,2022-08-02,3,Turf,1650,1:31.85,91.85,live,198,90.965,1.0097,0.53,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220802-usa-lad-a-d.standard.pdf
+LAD,2022-08-02,5,Turf,1760,1:37.39,97.39,live,245,97.41,0.9998,-0.09,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220802-usa-lad-a-d.standard.pdf
+LAD,2022-08-02,7,Turf,1650,1:31.86,91.86,live,198,90.965,1.0098,0.54,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220802-usa-lad-a-d.standard.pdf
+LAD,2022-08-16,7,Turf,1760,1:39.42,99.42,live,245,97.41,1.0206,1.13,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220816-usa-lad-a-d.standard.pdf
+LAD,2022-08-27,5,Dirt,1830,1:45.29,105.28999999999999,live,413,105.16,1.0012,0.01,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220827-usa-lad-a-d.standard.pdf
+LAD,2022-09-05,6,Turf,1760,1:38.16,98.16,live,245,97.41,1.0077,0.37,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220905-usa-lad-a-d.standard.pdf
+LAD,2022-09-27,9,Turf,2640,2:28.80,148.8,recovered,1,148.8,1.0,,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2022\20220927-usa-lad-a-d.standard.pdf
+LAD,2024-08-26,7,Dirt,1210,1:05.89,65.89,live,254,65.95,0.9991,-0.09,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2024\20240826-usa-lad-a-d.standard.pdf
+LAD,2026-07-27,6,Dirt,1540,1:25.27,85.27,live,170,85.51,0.9972,-0.31,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Louisiana Downs\lad-results-2026\20260727-usa-lad-a-d.standard.pdf
+LAD,2026-09-23,1,Turf,1100,57.75,57.75,live,172,57.705,1.0008,-0.02,False,,,Louisiana Downs\lad-results-2026\20260923-usa-lad-a-d.standard.pdf
+MNR,2021-05-18,7,Dirt,440,21.44,21.44,recovered,105,22.22,0.9649,-2.33,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2021\20210518-usa-mnr-a-d.standard.pdf
+MNR,2021-06-07,7,Dirt,440,21.56,21.56,recovered,105,22.22,0.9703,-1.96,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2021\20210607-usa-mnr-a-d.standard.pdf
+MNR,2021-06-21,7,Dirt,440,22.41,22.41,recovered,105,22.22,1.0086,0.68,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2021\20210621-usa-mnr-a-d.standard.pdf
+MNR,2021-06-22,7,Dirt,440,21.96,21.96,recovered,105,22.22,0.9883,-0.71,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2021\20210622-usa-mnr-a-d.standard.pdf
+MNR,2021-07-07,6,Dirt,440,22.05,22.05,recovered,105,22.22,0.9923,-0.44,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2021\20210707-usa-mnr-a-d.standard.pdf
+MNR,2021-07-11,7,Dirt,440,21.21,21.21,recovered,105,22.22,0.9545,-3.04,True,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2021\20210711-usa-mnr-a-d.standard.pdf
+MNR,2021-08-29,7,Dirt,440,21.77,21.77,recovered,105,22.22,0.9797,-1.3,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2021\20210829-usa-mnr-a-d.standard.pdf
+MNR,2021-08-30,7,Dirt,440,21.45,21.45,recovered,105,22.22,0.9653,-2.3,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2021\20210830-usa-mnr-a-d.standard.pdf
+MNR,2021-09-13,6,Dirt,1830,1:49.27,109.27000000000001,live,112,106.60499999999999,1.025,1.4,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2021\20210913-usa-mnr-a-d.standard.pdf
+MNR,2021-09-27,7,Dirt,440,21.30,21.3,recovered,105,22.22,0.9586,-2.76,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2021\20210927-usa-mnr-a-d.standard.pdf
+MNR,2021-10-20,7,Dirt,2860,2:53.74,173.74,recovered,1,173.74,1.0,,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2021\20211020-usa-mnr-a-d.standard.pdf
+MNR,2021-11-01,6,Dirt,440,22.40,22.4,recovered,105,22.22,1.0081,0.65,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2021\20211101-usa-mnr-a-d.standard.pdf
+MNR,2021-11-29,7,Dirt,440,21.93,21.93,recovered,105,22.22,0.9869,-0.81,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2021\20211129-usa-mnr-a-d.standard.pdf
+MNR,2021-12-07,1,Dirt,440,22.35,22.35,recovered,105,22.22,1.0059,0.5,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2021\20211207-usa-mnr-a-d.standard.pdf
+MNR,2021-12-08,5,Dirt,440,22.34,22.34,recovered,105,22.22,1.0054,0.46,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2021\20211208-usa-mnr-a-d.standard.pdf
+MNR,2022-05-23,6,Dirt,440,22.52,22.52,recovered,105,22.22,1.0135,1.02,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20220523-usa-mnr-a-d.standard.pdf
+MNR,2022-06-06,6,Dirt,440,21.95,21.95,recovered,105,22.22,0.9878,-0.75,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20220606-usa-mnr-a-d.standard.pdf
+MNR,2022-06-12,5,Dirt,440,22.11,22.11,recovered,105,22.22,0.995,-0.25,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20220612-usa-mnr-a-d.standard.pdf
+MNR,2022-07-10,6,Dirt,440,22.20,22.2,recovered,105,22.22,0.9991,0.03,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20220710-usa-mnr-a-d.standard.pdf
+MNR,2022-07-11,6,Dirt,440,22.03,22.03,recovered,105,22.22,0.9914,-0.5,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20220711-usa-mnr-a-d.standard.pdf
+MNR,2022-07-20,6,Dirt,440,22.55,22.55,recovered,105,22.22,1.0149,1.12,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20220720-usa-mnr-a-d.standard.pdf
+MNR,2022-08-02,6,Dirt,440,22.24,22.24,recovered,105,22.22,1.0009,0.15,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20220802-usa-mnr-a-d.standard.pdf
+MNR,2022-08-03,5,Dirt,440,22.32,22.32,recovered,105,22.22,1.0045,0.4,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20220803-usa-mnr-a-d.standard.pdf
+MNR,2022-08-14,6,Dirt,440,22.18,22.18,recovered,105,22.22,0.9982,-0.03,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20220814-usa-mnr-a-d.standard.pdf
+MNR,2022-08-22,6,Dirt,440,22.34,22.34,recovered,105,22.22,1.0054,0.46,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20220822-usa-mnr-a-d.standard.pdf
+MNR,2022-09-04,5,Dirt,440,22.66,22.66,recovered,105,22.22,1.0198,1.46,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20220904-usa-mnr-a-d.standard.pdf
+MNR,2022-09-18,6,Dirt,440,21.56,21.56,recovered,105,22.22,0.9703,-1.96,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20220918-usa-mnr-a-d.standard.pdf
+MNR,2022-09-19,6,Dirt,440,22.31,22.31,recovered,105,22.22,1.0041,0.37,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20220919-usa-mnr-a-d.standard.pdf
+MNR,2022-10-03,6,Dirt,440,22.24,22.24,recovered,105,22.22,1.0009,0.15,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20221003-usa-mnr-a-d.standard.pdf
+MNR,2022-10-17,5,Dirt,440,22.07,22.07,recovered,105,22.22,0.9932,-0.37,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20221017-usa-mnr-a-d.standard.pdf
+MNR,2022-10-26,5,Dirt,440,22.42,22.42,recovered,105,22.22,1.009,0.71,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20221026-usa-mnr-a-d.standard.pdf
+MNR,2022-11-09,5,Dirt,440,22.78,22.78,recovered,105,22.22,1.0252,1.83,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20221109-usa-mnr-a-d.standard.pdf
+MNR,2022-11-21,6,Dirt,440,22.58,22.58,recovered,105,22.22,1.0162,1.21,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20221121-usa-mnr-a-d.standard.pdf
+MNR,2022-11-22,6,Dirt,440,22.71,22.71,recovered,105,22.22,1.0221,1.61,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20221122-usa-mnr-a-d.standard.pdf
+MNR,2022-12-05,5,Dirt,1320,1:16.49,76.49,live,1550,72.87,1.0497,2.85,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20221205-usa-mnr-a-d.standard.pdf
+MNR,2022-12-05,6,Dirt,440,22.08,22.08,recovered,105,22.22,0.9937,-0.34,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20221205-usa-mnr-a-d.standard.pdf
+MNR,2022-12-14,4,Dirt,440,22.20,22.2,recovered,105,22.22,0.9991,0.03,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2022\20221214-usa-mnr-a-d.standard.pdf
+MNR,2023-05-14,5,Dirt,440,21.91,21.91,recovered,105,22.22,0.986,-0.87,False,21.91,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20230514-usa-mnr-a-d.standard.pdf
+MNR,2023-05-29,6,Dirt,440,22.41,22.41,recovered,105,22.22,1.0086,0.68,False,22.41,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20230529-usa-mnr-a-d.standard.pdf
+MNR,2023-06-13,4,Dirt,440,22.33,22.33,recovered,105,22.22,1.005,0.43,False,22.33,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20230613-usa-mnr-a-d.standard.pdf
+MNR,2023-07-11,6,Dirt,440,22.22,22.22,recovered,105,22.22,1.0,0.09,False,22.22,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20230711-usa-mnr-a-d.standard.pdf
+MNR,2023-07-12,7,Dirt,440,22.26,22.26,recovered,105,22.22,1.0018,0.22,False,22.26,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20230712-usa-mnr-a-d.standard.pdf
+MNR,2023-08-20,4,Dirt,440,22.24,22.24,recovered,105,22.22,1.0009,0.15,False,22.24,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20230820-usa-mnr-a-d.standard.pdf
+MNR,2023-08-20,7,Dirt,440,22.25,22.25,recovered,105,22.22,1.0014,0.19,False,22.25,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20230820-usa-mnr-a-d.standard.pdf
+MNR,2023-08-30,6,Dirt,440,22.09,22.09,recovered,105,22.22,0.9941,-0.31,False,22.09,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20230830-usa-mnr-a-d.standard.pdf
+MNR,2023-09-12,6,Dirt,440,21.99,21.99,recovered,105,22.22,0.9896,-0.62,False,21.99,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20230912-usa-mnr-a-d.standard.pdf
+MNR,2023-09-13,4,Dirt,440,21.88,21.88,recovered,105,22.22,0.9847,-0.96,False,21.88,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20230913-usa-mnr-a-d.standard.pdf
+MNR,2023-09-25,5,Dirt,440,22.07,22.07,recovered,105,22.22,0.9932,-0.37,False,22.07,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20230925-usa-mnr-a-d.standard.pdf
+MNR,2023-09-26,3,Dirt,440,22.11,22.11,recovered,105,22.22,0.995,-0.25,False,22.11,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20230926-usa-mnr-a-d.standard.pdf
+MNR,2023-10-08,6,Dirt,440,22.39,22.39,recovered,105,22.22,1.0077,0.62,False,22.39,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20231008-usa-mnr-a-d.standard.pdf
+MNR,2023-10-09,4,Dirt,440,22.20,22.2,recovered,105,22.22,0.9991,0.03,False,22.2,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20231009-usa-mnr-a-d.standard.pdf
+MNR,2023-10-18,5,Dirt,440,22.15,22.15,recovered,105,22.22,0.9968,-0.12,False,22.15,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20231018-usa-mnr-a-d.standard.pdf
+MNR,2023-10-22,5,Dirt,440,22.29,22.29,recovered,105,22.22,1.0032,0.31,False,22.29,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20231022-usa-mnr-a-d.standard.pdf
+MNR,2023-10-31,4,Dirt,440,22.14,22.14,recovered,105,22.22,0.9964,-0.16,False,22.14,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20231031-usa-mnr-a-d.standard.pdf
+MNR,2023-11-01,4,Dirt,440,22.04,22.04,recovered,105,22.22,0.9919,-0.47,False,22.04,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20231101-usa-mnr-a-d.standard.pdf
+MNR,2023-11-14,4,Dirt,440,22.15,22.15,recovered,105,22.22,0.9968,-0.12,False,22.15,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20231114-usa-mnr-a-d.standard.pdf
+MNR,2023-11-27,6,Dirt,440,22.55,22.55,recovered,105,22.22,1.0149,1.12,False,22.55,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20231127-usa-mnr-a-d.standard.pdf
+MNR,2023-12-06,4,Dirt,440,22.83,22.83,recovered,105,22.22,1.0275,1.98,False,22.83,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20231206-usa-mnr-a-d.standard.pdf
+MNR,2023-12-10,4,Dirt,440,22.12,22.12,recovered,105,22.22,0.9955,-0.22,False,22.12,True,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2023\20231210-usa-mnr-a-d.standard.pdf
+MNR,2024-05-21,5,Dirt,440,22.56,22.56,recovered,105,22.22,1.0153,1.15,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20240521-usa-mnr-a-d.standard.pdf
+MNR,2024-06-03,7,Dirt,440,22.20,22.2,recovered,105,22.22,0.9991,0.03,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20240603-usa-mnr-a-d.standard.pdf
+MNR,2024-06-04,7,Dirt,440,22.20,22.2,recovered,105,22.22,0.9991,0.03,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20240604-usa-mnr-a-d.standard.pdf
+MNR,2024-06-24,4,Dirt,440,22.46,22.46,recovered,105,22.22,1.0108,0.84,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20240624-usa-mnr-a-d.standard.pdf
+MNR,2024-06-24,5,Dirt,440,22.15,22.15,recovered,105,22.22,0.9968,-0.12,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20240624-usa-mnr-a-d.standard.pdf
+MNR,2024-07-01,4,Dirt,1210,1:06.87,66.87,live,1185,66.62,1.0038,0.2,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20240701-usa-mnr-a-d.standard.pdf
+MNR,2024-07-10,7,Dirt,440,21.94,21.94,recovered,105,22.22,0.9874,-0.78,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20240710-usa-mnr-a-d.standard.pdf
+MNR,2024-07-14,6,Dirt,440,22.10,22.1,recovered,105,22.22,0.9946,-0.28,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20240714-usa-mnr-a-d.standard.pdf
+MNR,2024-08-04,4,Dirt,440,21.73,21.73,recovered,105,22.22,0.9779,-1.43,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20240804-usa-mnr-a-d.standard.pdf
+MNR,2024-08-04,5,Dirt,440,21.84,21.84,recovered,105,22.22,0.9829,-1.09,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20240804-usa-mnr-a-d.standard.pdf
+MNR,2024-08-28,4,Dirt,440,21.97,21.97,recovered,105,22.22,0.9887,-0.68,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20240828-usa-mnr-a-d.standard.pdf
+MNR,2024-09-11,5,Dirt,440,21.76,21.76,recovered,105,22.22,0.9793,-1.33,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20240911-usa-mnr-a-d.standard.pdf
+MNR,2024-09-24,5,Dirt,440,22.23,22.23,recovered,105,22.22,1.0005,0.12,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20240924-usa-mnr-a-d.standard.pdf
+MNR,2024-10-15,4,Dirt,440,21.17,21.17,recovered,105,22.22,0.9527,-3.17,True,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20241015-usa-mnr-a-d.standard.pdf
+MNR,2024-10-16,6,Dirt,440,22.27,22.27,recovered,105,22.22,1.0023,0.25,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20241016-usa-mnr-a-d.standard.pdf
+MNR,2024-10-29,5,Dirt,440,22.31,22.31,recovered,105,22.22,1.0041,0.37,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20241029-usa-mnr-a-d.standard.pdf
+MNR,2024-11-11,6,Dirt,440,21.96,21.96,recovered,105,22.22,0.9883,-0.71,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20241111-usa-mnr-a-d.standard.pdf
+MNR,2024-11-24,5,Dirt,440,22.77,22.77,recovered,105,22.22,1.0248,1.8,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20241124-usa-mnr-a-d.standard.pdf
+MNR,2024-12-03,6,Dirt,440,23.01,23.01,recovered,105,22.22,1.0356,2.54,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20241203-usa-mnr-a-d.standard.pdf
+MNR,2024-12-10,6,Dirt,440,22.16,22.16,recovered,105,22.22,0.9973,-0.09,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20241210-usa-mnr-a-d.standard.pdf
+MNR,2025-05-04,5,Dirt,440,22.46,22.46,recovered,105,22.22,1.0108,0.84,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2025\20250504-usa-mnr-a-d.standard.pdf
+MNR,2025-06-02,6,Dirt,440,22.58,22.58,recovered,105,22.22,1.0162,1.21,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2025\20250602-usa-mnr-a-d.standard.pdf
+MNR,2025-07-08,4,Dirt,440,21.92,21.92,recovered,105,22.22,0.9865,-0.84,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2025\20250708-usa-mnr-a-d.standard.pdf
+MNR,2025-07-09,4,Dirt,440,22.38,22.38,recovered,105,22.22,1.0072,0.59,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2025\20250709-usa-mnr-a-d.standard.pdf
+MNR,2025-08-06,5,Dirt,440,22.49,22.49,recovered,105,22.22,1.0122,0.93,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2025\20250806-usa-mnr-a-d.standard.pdf
+MNR,2025-08-25,5,Dirt,440,22.41,22.41,recovered,105,22.22,1.0086,0.68,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2025\20250825-usa-mnr-a-d.standard.pdf
+MNR,2025-09-07,5,Dirt,440,22.39,22.39,recovered,105,22.22,1.0077,0.62,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2025\20250907-usa-mnr-a-d.standard.pdf
+MNR,2025-09-24,5,Dirt,440,22.13,22.13,recovered,105,22.22,0.9959,-0.19,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2025\20250924-usa-mnr-a-d.standard.pdf
+MNR,2025-10-14,8,Dirt,440,22.44,22.44,recovered,105,22.22,1.0099,0.77,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2025\20251014-usa-mnr-a-d.standard.pdf
+MNR,2025-10-15,1,Dirt,440,21.93,21.93,recovered,105,22.22,0.9869,-0.81,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2025\20251015-usa-mnr-a-d.standard.pdf
+MNR,2025-10-29,1,Dirt,440,22.02,22.02,recovered,105,22.22,0.991,-0.53,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2025\20251029-usa-mnr-a-d.standard.pdf
+MNR,2025-11-11,4,Dirt,440,22.39,22.39,recovered,105,22.22,1.0077,0.62,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2025\20251111-usa-mnr-a-d.standard.pdf
+MNR,2025-12-01,1,Dirt,440,22.53,22.53,recovered,105,22.22,1.014,1.05,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2025\20251201-usa-mnr-a-d.standard.pdf
+MNR,2025-12-01,4,Dirt,440,22.26,22.26,recovered,105,22.22,1.0018,0.22,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2025\20251201-usa-mnr-a-d.standard.pdf
+MNR,2026-04-19,4,Dirt,440,22.42,22.42,recovered,105,22.22,1.009,0.71,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2026\20260419-usa-mnr-a-d.standard.pdf
+MNR,2026-04-20,8,Dirt,440,22.31,22.31,recovered,105,22.22,1.0041,0.37,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2026\20260420-usa-mnr-a-d.standard.pdf
+MNR,2026-05-10,4,Dirt,440,21.92,21.92,recovered,105,22.22,0.9865,-0.84,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2026\20260510-usa-mnr-a-d.standard.pdf
+MNR,2026-05-11,5,Dirt,440,22.37,22.37,recovered,105,22.22,1.0068,0.56,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2026\20260511-usa-mnr-a-d.standard.pdf
+MNR,2026-05-31,6,Dirt,440,22.60,22.6,recovered,105,22.22,1.0171,1.27,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2026\20260531-usa-mnr-a-d.standard.pdf
+MNR,2026-06-01,7,Dirt,440,22.38,22.38,recovered,105,22.22,1.0072,0.59,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2026\20260601-usa-mnr-a-d.standard.pdf
+MNR,2026-07-01,6,Dirt,440,22.36,22.36,recovered,105,22.22,1.0063,0.53,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2026\20260701-usa-mnr-a-d.standard.pdf
+MNR,2026-07-12,6,Dirt,440,22.12,22.12,recovered,105,22.22,0.9955,-0.22,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2026\20260712-usa-mnr-a-d.standard.pdf
+MNR,2026-07-13,7,Dirt,440,22.27,22.27,recovered,105,22.22,1.0023,0.25,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2026\20260713-usa-mnr-a-d.standard.pdf
+MNR,2026-07-26,6,Dirt,440,22.28,22.28,recovered,105,22.22,1.0027,0.28,False,,,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2026\20260726-usa-mnr-a-d.standard.pdf
+MNR,2026-08-09,6,Dirt,,3:08.72,188.72,live,10,129.265,1.4599,3.03,True,,,Mountaineer\mnr-results-2026\20260809-usa-mnr-a-d.standard.pdf
+MNR,2026-08-12,2,Dirt,440,22.29,22.29,recovered,105,22.22,1.0032,0.31,False,,,Mountaineer\mnr-results-2026\20260812-usa-mnr-a-d.standard.pdf
+MNR,2026-08-25,5,Dirt,440,22.22,22.22,recovered,105,22.22,1.0,0.09,False,,,Mountaineer\mnr-results-2026\20260825-usa-mnr-a-d.standard.pdf
+MNR,2026-08-26,8,Dirt,440,22.33,22.33,recovered,105,22.22,1.005,0.43,False,,,Mountaineer\mnr-results-2026\20260826-usa-mnr-a-d.standard.pdf
+MNR,2026-09-08,4,Dirt,440,22.09,22.09,recovered,105,22.22,0.9941,-0.31,False,,,Mountaineer\mnr-results-2026\20260908-usa-mnr-a-d.standard.pdf
+MNR,2026-09-21,5,Dirt,440,21.85,21.85,recovered,105,22.22,0.9833,-1.06,False,,,Mountaineer\mnr-results-2026\20260921-usa-mnr-a-d.standard.pdf
+MNR,2026-10-26,6,Dirt,440,22.21,22.21,recovered,105,22.22,0.9995,0.06,False,,,Mountaineer\mnr-results-2026\20261026-usa-mnr-a-d.standard.pdf
