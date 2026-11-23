@@ -1,6 +1,6 @@
 """1.4: run scripts/db_loader.py with the CANDIDATE parser, on a scratch DB only.
 
-The candidate parser (equibase_pdf_parser_cand.py, 0.2.0-cand1.4) is installed as
+The candidate parser (equibase_pdf_parser_cand.py, 0.2.1-cand1.4) is installed as
 the module `equibase_pdf_parser` before db_loader is imported, so db_loader's
 own code is used unchanged. Refuses the live DB path.
 
@@ -27,14 +27,14 @@ if "--cache" in sys.argv:
     cache = Path(sys.argv[sys.argv.index("--cache") + 1])
     for f in list(cache.glob("*.json"))[:50] if cache.exists() else []:
         v = json.loads(f.read_text(encoding="utf-8")).get("parser_version")
-        if v != "0.2.0-cand1.4":
+        if v != "0.2.1-cand1.4":
             sys.exit(f"refused: cache {cache} holds parser_version {v!r} JSONs ({f.name}); use a new cache dir")
 
 spec = importlib.util.spec_from_file_location("equibase_pdf_parser", HERE / "equibase_pdf_parser_cand.py")
 mod = importlib.util.module_from_spec(spec)
 sys.modules["equibase_pdf_parser"] = mod
 spec.loader.exec_module(mod)
-assert mod.PARSER_VERSION == "0.2.0-cand1.4"
+assert mod.PARSER_VERSION == "0.2.1-cand1.4"
 sys.path.insert(0, str(ROOT / "scripts"))
 import db_loader  # noqa: E402  (imports the candidate via sys.modules)
 assert db_loader.parser is mod

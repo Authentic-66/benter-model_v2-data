@@ -654,3 +654,117 @@ runbook and nightly pipeline are unchanged.
 * Open for Doug: whether to fix the "Fourth"/"Thirteen" distance words in
   the candidate before pars (35 feeder + 36 live races; needs an identity
   rerun), and whether the 4 damaged charts are worth a re-download.
+
+### Step 3 and the distance-word fix, 2026-11-23
+
+**Doug, 11/23:** go-ahead for step 3; fix every distance text the parser
+can't convert, before the pars; give the 4 damaged charts' names and URLs.
+Scratch copy only.
+
+#### Distance words: candidate parser 0.2.1-cand1.4 (fix (d))
+
+* **Scan.** Every distance text on file: all races in the live DB plus every
+  race in the feeder parse cache, including the races the purge removed. 125
+  distinct texts. 106 converted correctly (every one checked against its
+  yards). **19 did not convert:**
+  * miles: "One And One Fourth Miles" (TB, CD/ELP/GP/MNR/DED/LAD/PRM/CBY),
+    "One And Three Fourth Miles" (OP, MNR), "One And Thirteen Sixteenth
+    Miles" (LS);
+  * Quarter Horse / Arabian yard counts: "One Hundred" up to "One Thousand"
+    Yards (13 forms; FG QH races in the live DB, and feeder QH/Arabian races).
+* **Separate class, not a distance-word problem:** 1,615 races with no
+  distance text at all (898 live, 717 feeder). **All are cancelled races**
+  (the page says "Cancelled" under the race header; checked on every chart
+  in the rerun).
+* **Fix:** "Fourth", numerators Thirteen to Fifteen and the tens added to the
+  word table; a cardinal-number path (Hundred/Thousand) that runs only when
+  one of those words is present. Version 0.2.1-cand1.4; the live parser is
+  untouched. After the fix all 125 texts convert, and the 106 that converted
+  before give the same yards.
+* **Identity reruns** (`reparse_identity.py`, new `--base`/`--out-name`
+  options and a cancelled-race check; `out/live_vs_cand021.csv`,
+  `out/feeder_cand020_vs_021.csv`):
+  * **Live DB charts, live parser vs 0.2.1:** 4,959 charts, 4,500 identical.
+    The differences are the 580 known final times and **185 distance gains**
+    (FG 149 QH races with no entries; TB: ELP 18, MNR 11, GP 5, DED 1,
+    LAD 1). **No other field changes.**
+  * **Feeder charts, 0.2.0 vs 0.2.1:** 2,867 charts (4 damaged), 1,718
+    identical; **2,939 distance gains** and nothing else. Most are QH /
+    Arabian races the purge removes; **35 are TB** (CD 27, OP 5, CBY 1,
+    LS 1, PRM 1).
+  * **TB races gaining a distance: 71** (35 feeder + 36 live).
+* **Scratch DB updated without a re-load** (`apply_distance_fix.py`):
+  distance_yards set from the stored distance text for the 220 races the
+  candidate now converts (71 TB with entries, 149 FG QH without). No TB
+  race with entries is left without a distance. Note: the durable
+  `cache_cand/` holds 0.2.0 JSONs; any re-load needs a new cache (the loader
+  refuses a mixed one).
+
+#### Step 3: data checks (`candidate_1_4/step3_checks.py`, outputs `out/step3_*`)
+
+* **A. Per track, TB races 2022+** (`step3_A_track_checks.csv`):
+  * field size = number of entries in **every** feeder race;
+  * no final time: 4 (IND 2023-05-31 R7–R9 cancelled-style header rows with
+    0 entries; CBY 2022-09-14 R4); no distance: 0 after the fix; no surface:
+    0; final odds missing: 1 entry (HOU);
+  * **win payout missing: PRM 123 of 2,748 races (4.5%)**, ARP 24, CBY 18,
+    IND 17, LS 11, CD 10, RP 8 (live tracks 1–32). Cause: a pre-existing
+    parser rule lines the W/P/S amounts up from the right. When a race's
+    mutuel table has only Win and Place columns and the winner shows one
+    amount, that amount is filed as the PLACE payout (PRM 2022-05-13 R6:
+    Rome $2.40 to win, stored as place). Final odds are present, so features
+    are unaffected; payout-based ROI tests are. Not fixed (parser change).
+  * DQs: races where the win payout went to a horse not first across the
+    line are counted separately (`win_paid_not_first`; PRM 2022-05-13 R4).
+  * **TB races loaded with 0 entries: 11 at the feeders** (ARP 4, IND 3,
+    RP 2, CD 1, CBY 1; live EVD 4). 3 are the IND cancelled rows. The rest
+    are mostly small non-wagering stakes: the horse table has no Odds column,
+    so its header is not found (ARP 2022-08-14 R9, Colorado Oaks, 3 runners).
+    Not fixed (parser change).
+* **B. Horse identity** (horses match by normalized name only; charts carry
+  no pedigree, so "same name, different pedigree" can't be tested directly):
+  * **Same horse id twice on one day: 1.** "Never Walk Alone" ran at EVD R9
+    and CD R2 on 2025-04-26: two different horses merged by name (the CD one
+    came from AQU). The clash is new: the CD race came in with the feeders
+    and was matched to the existing EVD/LAD/DED horse by name.
+  * **Chain check** (an entry's chart "last raced" race is in the DB but the
+    horse id is not in it): 105 of 343,247 entries since 2022 (0.03%). 58 of
+    them point at races that loaded with 0 entries (above). The other 47:
+    **17 involve a feeder track** (of 145,619 checked), 30 are live-only (of
+    197,628); same rate. Listed in `step3_B2_chain_breaks.csv`.
+* **C. Link check: DED TB starters since 2022 whose last race was at a
+  no-data track** (`step3_C_link_rates.csv`, per starter in
+  `step3_C_ded_shipper_links.csv`):
+
+  | DED starters | scope | starters | linked | rate |
+  |---|---|---|---|---|
+  | **2023+** | **last race at a top-10 feeder** | **923** | **896** | **97.1%** |
+  | 2023+ | any no-data track | 1,270 | 896 | 70.6% |
+  | 2022 | top-10 feeder | 251 | 181 | 72.1% (45 last raced in 2021) |
+  | all years | top-10, last race 2022+ | 1,127 | 1,077 | 95.6% |
+
+  * **Pass mark met: 97.1% ≥ 95% for 2023+.**
+  * Every last race that is in the DB has the horse in it under the same id.
+    The 27 misses (2023+) are charts not on disk (20; LS 19 of all years,
+    see supply), races missing from a loaded day (5) and 2 last raced in 2021.
+  * The 374 others (2023+) last ran at tracks outside the top 10.
+* **D. Current meet, scored cards** (`missing_last_race_tally.py --json`,
+  then re-checked on the scratch DB): 52 no-data-track starters; **all 30
+  whose last race was at a top-10 track now have it in the DB.** The other
+  22: SWF 5, KEE/EUR/BTP/DEL/HCN 2 each, ATO/BAQ/FON/DMR/MED/SAR/AQU 1 each.
+
+#### Where to resume (after step 3)
+
+* **Next: step 4, point-in-time pars (1.4 item 2)** on
+  `D:/Benter Model_v2 Data/scratch_1_4/feeder_cand_step2.db` (now with the
+  0.2.1 distances). Waits for Doug's go-ahead.
+* **Open for Doug:**
+  * the W/P/S right-alignment rule (win payout filed as place; PRM 4.5%):
+    fix in the candidate or leave (affects payout-based tests only);
+  * 0-entry non-wagering races (horse table without Odds; 8 feeder races
+    with runners, plus EVD 4 live): fix or leave;
+  * "Never Walk Alone": split the two horses or leave (one same-day clash);
+  * the 4 damaged charts: URLs in `chart_archive/known_gaps.csv`.
+* The scratch DB's live-track rows still carry the live parser's output
+  (the 580 final times are not in them); the control arm's re-parse with the
+  candidate is a later step.

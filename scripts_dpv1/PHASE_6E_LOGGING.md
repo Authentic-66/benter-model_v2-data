@@ -2161,6 +2161,16 @@ build log".
   have moved the LAD turf 1650-yd firm par by +0.005 s (coarse +0.015 s).
   Re-apply after any candidate re-load of LAD. Details: feeder_tracks_scoping.md,
   "Step 2".
+* **0.2.1-cand1.4, 2026-11-23 (Doug): distance words.** Still candidate only;
+  the live parser is unchanged. Every distance text on file now converts
+  ("Fourth", Thirteen-Fifteen, the tens, and Hundred/Thousand yard counts).
+  Identity rerun on the live DB's 4,959 charts: the only differences are the
+  580 final times above and 185 races gaining a distance (TB 36: ELP 18,
+  MNR 11, GP 5, DED 1, LAD 1; plus 149 FG QH races with no entries). **Known
+  gap in the live pipeline, independent of 1.4: those 36 live TB races
+  (1¼ and 1¾ miles) have no distance, so no par and no speed figure.** Not
+  changed live; same rule as the final times. Details:
+  feeder_tracks_scoping.md, "Step 3 and the distance-word fix".
 
 ### Follow-ups, not started
 

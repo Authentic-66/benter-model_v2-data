@@ -43,7 +43,7 @@ from typing import Any, Iterable
 
 import pdfplumber
 
-PARSER_VERSION = "0.2.0-cand1.4"
+PARSER_VERSION = "0.2.1-cand1.4"
 # 1.4 CANDIDATE COPY (scripts_dpv1/candidate_1_4). The live parser is
 # scripts/equibase_pdf_parser.py (0.1.0) and is NOT changed. Differences, each
 # marked "1.4 fix":
@@ -52,6 +52,12 @@ PARSER_VERSION = "0.2.0-cand1.4"
 #   (b) Fairmount 2022-24 race header "FanDuel Sportsbook and Horse Racing"
 #       (mixed case) accepted as a track name;
 #   (c) "Forty" in distance words ("One Mile And Forty Yards", TAM).
+#   (d) 0.2.1, 2026-11-23: every distance text on disk converts. "Fourth"
+#       (One And One/Three Fourth Miles), numerators Thirteen-Fifteen
+#       (One And Thirteen Sixteenth Miles), the tens, and Hundred/Thousand
+#       yard counts (QH/Arabian "Three Hundred And Fifty Yards"). The
+#       Hundred/Thousand path runs only when one of those words is present,
+#       so every text that converted before converts the same.
 # Requirement: identical output to 0.1.0 on every live-DB chart
 # (scripts_dpv1/candidate_1_4/reparse_identity.py).
 
@@ -204,7 +210,28 @@ _WORD_TO_NUM = {
     "Half": 0.5, "Quarter": 0.25, "Sixteenth": 1 / 16, "Eighth": 0.125,
     "Sixteen": 16, "Seventy": 70,
     "Forty": 40,  # 1.4 fix (c): "One Mile And Forty Yards"
+    # 1.4 fix (d), 0.2.1
+    "Fourth": 0.25, "Thirteen": 13, "Fourteen": 14, "Fifteen": 15,
+    "Twenty": 20, "Thirty": 30, "Fifty": 50, "Sixty": 60, "Eighty": 80, "Ninety": 90,
 }
+
+_CARDINAL_SMALL = {k: v for k, v in _WORD_TO_NUM.items() if isinstance(v, int)}
+
+
+def _cardinal(parts: list[str]) -> int | None:
+    """1.4 fix (d): 'Three Hundred Fifty' -> 350, 'One Thousand' -> 1000 ('And' already dropped)."""
+    total = cur = 0
+    for w in parts:
+        if w in _CARDINAL_SMALL:
+            cur += _CARDINAL_SMALL[w]
+        elif w == "Hundred":
+            cur = (cur or 1) * 100
+        elif w == "Thousand":
+            total += (cur or 1) * 1000
+            cur = 0
+        else:
+            return None
+    return (total + cur) or None
 
 # Yards per unit
 _UNIT_YARDS = {
@@ -226,6 +253,8 @@ def _words_to_number(words: list[str]) -> float | None:
     if not words:
         return None
     parts = [w for w in words if w not in ("And", "and")]
+    if "Hundred" in parts or "Thousand" in parts:  # 1.4 fix (d)
+        return _cardinal(parts)
     total = 0.0
     i = 0
     while i < len(parts):

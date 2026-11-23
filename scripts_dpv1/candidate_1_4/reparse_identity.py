@@ -9,8 +9,13 @@ Usage: python -I reparse_identity.py <out dir> [--workers N] [--limit N] [--pdf-
 Writes <out>/reparse_identity.csv (one row per chart) and prints a summary.
 With --pdf-list (one "TRK<TAB>path" per line) it runs on those PDFs instead and
 also writes <out>/reparse_changes.json with the per-race differences.
+
+--base FILE compares against another parser file instead of the live one (e.g. the
+previous candidate from git, for charts not in the live DB); --out-name names the CSV.
+Each row also counts the candidate's races with no distance text ("notext") and how
+many of those are cancelled races (the page says "Cancelled" under the race header).
 """
-import argparse, csv, importlib.util, json, sqlite3, sys, time
+import argparse, csv, importlib.util, json, re, sqlite3, sys, time
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -30,8 +35,8 @@ def _load(name, path):
 _P = {}
 
 
-def _init():
-    _P["live"] = _load("ep_live", LIVE_PATH)
+def _init(base=None):
+    _P["live"] = _load("ep_live", Path(base) if base else LIVE_PATH)
     _P["cand"] = _load("ep_cand", CAND_PATH)
     _P["read"] = _P["live"]._read_pdf_text  # the one real reader (same code in both)
     import logging
@@ -83,8 +88,17 @@ def work(item):
     except Exception as e:  # noqa: BLE001
         b = {"error": repr(e)[:200]}
     same = json.dumps(a, sort_keys=True, default=str) == json.dumps(b, sort_keys=True, default=str)
+    notext = [x.get("race_num") for x in b.get("races", []) if not x.get("distance_text")]
+    canc, notcanc = 0, []
+    for n in notext:
+        m = re.search(rf"-\s*Race\s*{n}\s*\n", text)
+        if m and "Cancelled" in text[m.end():m.end() + 120]:
+            canc += 1
+        else:
+            notcanc.append(n)
     r = dict(track=trk, pdf=src, status="identical" if same else "DIFFERENT",
              races_live=len(a.get("races", [])), races_cand=len(b.get("races", [])),
+             notext=len(notext), notext_cancelled=canc, notext_other=" ".join(map(str, notcanc)),
              sec=round(time.time() - t0, 2), detail="")
     if not same:
         top, races = _race_diffs(a, b)
@@ -98,6 +112,8 @@ def main():
     ap.add_argument("--workers", type=int, default=5)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--pdf-list")
+    ap.add_argument("--base", help="parser file to compare against (default: the live parser)")
+    ap.add_argument("--out-name", help="CSV base name (default reparse_identity / reparse_changes)")
     a = ap.parse_args()
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     if a.pdf_list:
@@ -109,16 +125,18 @@ def main():
                              ORDER BY t.code, rd.race_date""").fetchall()
         c.close()
         name = "reparse_identity"
+    if a.out_name:
+        name = a.out_name
     if a.limit:
         items = items[:a.limit]
     t0 = time.time(); rows = []
-    with ProcessPoolExecutor(a.workers, initializer=_init) as ex:
+    with ProcessPoolExecutor(a.workers, initializer=_init, initargs=(a.base,)) as ex:
         for i, r in enumerate(ex.map(work, items, chunksize=4), 1):
             rows.append(r)
             if i % 250 == 0:
                 print(f"{i}/{len(items)} {time.time() - t0:.0f}s different={sum(x['status'] != 'identical' for x in rows)}", flush=True)
     with open(out / f"{name}.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=["track", "pdf", "status", "races_live", "races_cand", "sec", "detail"])
+        w = csv.DictWriter(f, fieldnames=["track", "pdf", "status", "races_live", "races_cand", "notext", "notext_cancelled", "notext_other", "sec", "detail"])
         w.writeheader(); w.writerows(rows)
     from collections import Counter
     print("charts", len(rows), "seconds", round(time.time() - t0))
