@@ -523,3 +523,22 @@ load (about 1 hour of compute).
 * **Next: step 2.** Scratch copy of the DB, load the top 10's 2,871 charts
   with `load_with_candidate.py` (new cache directory), `purge_non_tb.py`,
   then count checks against `supply.csv`.
+
+#### Session end, 2026-11-22: where to resume
+
+* The step 1 report went to Doug on 11/22: the plausibility results and the
+  identity rerun above. **Step 2 has not started.** It waits for Doug's go-ahead.
+* **Open for Doug:** keep or drop LAD 2022-07-16 R3 (likely chart misprint).
+  It is kept until he decides.
+* **When step 2 starts:**
+  * copy `scripts/racing_full.db` to a scratch path whose name is not
+    `racing_full.db`;
+  * `python -I scripts_dpv1/candidate_1_4/load_with_candidate.py pipeline --db <scratch> --schema scripts/db_schema.sql --pdf-dir <top-10 chart dir> --cache <NEW empty dir>`;
+  * `purge_non_tb.py <scratch> RP PRM LS OP CBY HOU ARP CD GIL IND` (dry run
+    first, then `--execute`);
+  * count checks against `feeder_tracks_scoping/supply.csv`.
+* The load is about an hour of parsing. Run it on a night with no DED card
+  (the next card is Tue 11/24).
+* Unchanged: the live parser, DB, model, runbook and nightly pipeline. Nothing
+  is pushed. `DED_Picks.xlsx` and the `.bak.partial` file are Doug's and stay
+  untouched.
