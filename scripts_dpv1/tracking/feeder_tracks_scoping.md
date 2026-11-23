@@ -542,3 +542,115 @@ load (about 1 hour of compute).
 * Unchanged: the live parser, DB, model, runbook and nightly pipeline. Nothing
   is pushed. `DED_Picks.xlsx` and the `.bak.partial` file are Doug's and stay
   untouched.
+
+### Step 2: scratch load of the top 10, 2026-11-23
+
+**Doug's go-ahead, 11/23.** Scratch copy only; the live DB, parser, model,
+runbook and nightly pipeline are unchanged.
+
+* **Setup.**
+  * Charts: a fresh D: inventory (`inventory.py --include-downloads`,
+    16,001 good) gives **2,871 track-dates** for the top 10 in 2022–26, the
+    same as `supply.csv`, with exactly one file per date. They were copied
+    under their Equibase names (manifest: `candidate_1_4/out/step2_manifest.csv`).
+  * DB: `scripts/racing_full.db` copied with the SQLite backup API, opened
+    read-only (43,906 races, 326,828 entries before the load). The plan said
+    a byte copy; the backup API gives the same content without touching the
+    live file. Live DB sha256 `e909b393683db4bd7d09ecea5dbae9075235feaa448cb6a4cb0a564ca6eb6e0b`,
+    last modified 2026-11-21 20:54, unchanged by this step.
+  * `load_with_candidate.py pipeline` (0.2.0-cand1.4) with a new cache.
+    Durable copy of the result: `D:/Benter Model_v2 Data/scratch_1_4/feeder_cand_step2.db`
+    plus `cache_cand/` (outside the repo, 1.3 GB). Run time 65 min.
+* **A first run was thrown away.** I had copied the charts with a date prefix
+  on the file name. The parser takes the track code and date from the file
+  name, so the feeders loaded under the header's first two letters (RE, PR,
+  CH, OA, LO, SA, HO, AR, CA, GI) and the purge found nothing. The DB copy,
+  cache and copies were deleted and the load rerun with the original names.
+  `load_with_candidate.py` now refuses any PDF whose name gives no track
+  code or date (tested on a renamed copy).
+* **Load: 2,867 ok, 0 skipped, 4 failed.** 26,817 races, 179,034 entries,
+  137,683 exotics. The 4 failures are damaged PDFs, not parser errors
+  (`pdfminer` cannot decode them; added to `chart_archive/known_gaps.csv`):
+
+  | chart | problem |
+  |---|---|
+  | CD 2025-05-31 | page 4 of 6: bad Ascii85 stream |
+  | OP 2023-04-01 | does not open ("Unknown filter") |
+  | OP 2024-03-28 | page 1 of 3: bad Ascii85 stream |
+  | PRM 2024-05-18 | does not open |
+
+* **Purge (`purge_non_tb.py`, dry run then `--execute`):** 3,764 races and
+  976 entries.
+  * Before: TB 23,052 races / 178,051 entries; QH 2,887 / 0; Arabian 144 /
+    976; Mixed 16 / 0; NULL 718 / 7.
+  * Purged: all QH, Arabian and Mixed races, and the 717 empty NULL-breed
+    races (with 16,162 exotic rows). No derived rows existed yet.
+  * **Kept for review: HOU 2026-03-21 R8** (7 entries), the Texas
+    Thoroughbred Association Oaks. "Thoroughbred" wraps onto the next line,
+    the same pattern as the two GP stakes in the live DB, so its breed is
+    NULL. Left as it is, like those.
+  * After: the feeder tracks hold only TB races, plus that one race.
+* **LAD 2022-07-16 R3 dropped (Doug, 11/23).** Listed in
+  `candidate_1_4/excluded_races.csv` with the reason; `apply_exclusions.py`
+  removes it from a scratch DB (1 race, 8 entries, 5 exotics and its derived
+  rows; 16 `feature_input_hashes` rows still point at it, as purges leave
+  that table).
+  * **Misprint:** About 7½ f turf, firm, hand-timed, run-up 25 ft. The chart
+    prints FinalTime 1:39.91 and TimefromGate 1:31.10. A final time 8.81 s
+    slower than the gate time is impossible. The gate time matches the par.
+  * **Pars:** the live DB stores NULL for its final time (N/A fractions), so
+    live pars and the frozen pars are unaffected. Under the candidate parser
+    it would move the LAD turf 1650-yd firm par from 90.900 to 90.905 s
+    (n 185 → 186) and the coarse par from 90.965 to 90.980 s (n 198 → 199).
+    The real harm was to its own 8 starters' figures, about 9 s slow.
+  * **Re-apply after any re-load** of LAD with the candidate parser (e.g. the
+    control arm's re-parse).
+* **Counts against `supply.csv`** (`candidate_1_4/count_check.py`,
+  `out/step2_counts.csv`): **every track-year matches** except the 4 damaged
+  charts (PRM 2024, OP 2023, OP 2024, CD 2025 one short each).
+
+  | track | charts | days loaded | TB races | TB entries |
+  |---|---|---|---|---|
+  | RP | 309 | 309 | 2,774 | 21,500 |
+  | PRM | 399 | 398 | 2,748 | 17,574 |
+  | LS | 206 | 206 | 1,791 | 14,123 |
+  | OP | 331 | 329 | 3,040 | 27,446 |
+  | CBY | 275 | 275 | 2,030 | 13,843 |
+  | HOU | 201 | 201 | 1,618 | 12,696 |
+  | ARP | 157 | 157 | 882 | 5,437 |
+  | CD | 338 | 337 | 3,288 | 27,121 |
+  | GIL | 39 | 39 | 78 | 595 |
+  | IND | 616 | 616 | 4,803 | 37,716 |
+  | **total** | **2,871** | **2,867** | **23,052** | **178,051** |
+
+  Whole scratch DB after purge and exclusion: 66,958 races, 504,878 entries
+  (= before + loaded − purged − excluded). Integrity check ok, 0 foreign-key
+  violations.
+* **TB races at the feeders with gaps** (the 174-chart sample showed none):
+  * **No distance: 35** (CD 27, OP 5, CBY 1, LS 1, PRM 1). The distance words
+    "One And One Fourth Miles" (29, every Kentucky Derby and Oaks-day 1¼),
+    "One And Three Fourth Miles" (OP, 5 Arkansas Derby-day races) and "One
+    And Thirteen Sixteenth Miles" (1) do not parse: "Fourth" and "Thirteen"
+    are not in the word table. Times are present; they just get no par or
+    figure. **The live DB has the same gap: 36 TB races** (ELP 18, MNR 11,
+    GP 5, DED 1, LAD 1). A fix is a candidate parser change and needs its
+    own identity rerun; not done in this step.
+  * **No final time: 4.** IND 2023-05-31 R7–R9 have no horse table (0
+    entries; header-only TB rows, harmless). CBY 2022-09-14 R4 (9 entries):
+    the `FinalTime:` line is unparsed.
+
+#### Where to resume (after step 2)
+
+* **Step 2 pass mark** ("counts match; 0 non-TB entries"): counts match
+  except the 4 damaged charts; 0 QH/Arabian/Mixed entries; the only
+  non-"Thoroughbred" label left is the HOU 2026-03-21 R8 stakes (NULL breed,
+  really TB, 7 entries).
+* **Next: step 3, data checks**, on
+  `D:/Benter Model_v2 Data/scratch_1_4/feeder_cand_step2.db`: field size =
+  entries, time/distance/surface/odds/payouts per track; horse-name collision
+  audit; link check of DED no-data starters' last races (target >= 95% for
+  2023+); missing-last-race tally logic on the scratch copy. Then step 4,
+  point-in-time pars. Each waits for Doug's go-ahead.
+* Open for Doug: whether to fix the "Fourth"/"Thirteen" distance words in
+  the candidate before pars (35 feeder + 36 live races; needs an identity
+  rerun), and whether the 4 damaged charts are worth a re-download.

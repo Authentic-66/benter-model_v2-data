@@ -2152,6 +2152,15 @@ build log".
     figure either way.
 * **In the 1.4 comparison** the control arm uses the same candidate parser,
   so the feeder effect stays separate from this parser effect.
+* **Exclusion, 2026-11-23 (Doug): LAD 2022-07-16 R3 is dropped from the
+  candidate data** (whole race, 8 entries), listed in
+  `candidate_1_4/excluded_races.csv` and removed by `apply_exclusions.py`.
+  Misprint: FinalTime 1:39.91 against TimefromGate 1:31.10 on about 7½ f
+  turf (a final time cannot exceed the gate time). The live DB and frozen
+  pars are unaffected (live final time is NULL). Under the candidate it would
+  have moved the LAD turf 1650-yd firm par by +0.005 s (coarse +0.015 s).
+  Re-apply after any candidate re-load of LAD. Details: feeder_tracks_scoping.md,
+  "Step 2".
 
 ### Follow-ups, not started
 

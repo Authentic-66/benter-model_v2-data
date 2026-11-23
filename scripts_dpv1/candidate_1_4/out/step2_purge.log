@@ -1,0 +1,6 @@
+before: [('Arabian', 144, 976), ('Mixed', 16, 0), ('NULL', 718, 7), ('QuarterHorse', 2887, 0), ('Thoroughbred', 23052, 178051)]
+to purge: 3764 races, 976 entries; NULL-breed races with entries kept for review: 1
+   review: ('HOU', '2026-03-21', 8, 7)
+deleted: {'computed_speed_figures': 0, 'entry_features_v1': 0, 'entry_v10_flags': 0, 'entry_pp_features': 0, 'entry_features_dpv1_inc': 0, 'computed_speed_figures_dpv1': 0, 'entry_features_dpv1': 0, 'pp_entries_raw (links left)': 0, 'feature_input_hashes (links left)': 0, 'entries': 976, 'exotic_payouts': 16162, 'races': 3764}
+after: [('NULL', 1, 7), ('Thoroughbred', 23052, 178051)]
+non-TB / NULL-breed entries left at these tracks: 7

@@ -1,0 +1,7 @@
+2026-11-23 07:21:40,181 [INFO] found 2871 PDFs under C:\Users\bornr\AppData\Local\Temp\claude\4f22c0db0d78fb97\b15115a7-a445-4c00-9513-b47235421cf5\scratchpad\s2\pdfs
+2026-11-23 07:35:19,948 [ERROR] FAILED C:\Users\bornr\AppData\Local\Temp\claude\4f22c0db0d78fb97\b15115a7-a445-4c00-9513-b47235421cf5\scratchpad\s2\pdfs\CD\20250531-usa-cd-a-d.standard.pdf: Non-Ascii85 digit found: |
+2026-11-23 08:05:40,745 [ERROR] FAILED C:\Users\bornr\AppData\Local\Temp\claude\4f22c0db0d78fb97\b15115a7-a445-4c00-9513-b47235421cf5\scratchpad\s2\pdfs\OP\20230401-usa-op-a-d.standard.pdf: Unknown filter: param={}
+2026-11-23 08:07:23,898 [ERROR] FAILED C:\Users\bornr\AppData\Local\Temp\claude\4f22c0db0d78fb97\b15115a7-a445-4c00-9513-b47235421cf5\scratchpad\s2\pdfs\OP\20240328-usa-op-a-d.standard.pdf: Non-Ascii85 digit found: ð
+2026-11-23 08:15:05,833 [ERROR] FAILED C:\Users\bornr\AppData\Local\Temp\claude\4f22c0db0d78fb97\b15115a7-a445-4c00-9513-b47235421cf5\scratchpad\s2\pdfs\PRM\20240518-usa-prm-a-d.standard.pdf: 
+2026-11-23 08:26:46,060 [INFO] done: 2867 ok, 0 skipped (non-chart), 0 resumed, 4 err in 3905.9s (44.1 PDFs/min)
+  totals: 26817 races, 179034 entries, 137683 exotics

@@ -39,5 +39,13 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import db_loader  # noqa: E402  (imports the candidate via sys.modules)
 assert db_loader.parser is mod
 
+# The track code and date come from the FILE NAME; a renamed copy falls back to the
+# first two letters of the header (step 2, 11/23: "RE", "PR", "CH", ...). Refuse that.
+if "--pdf-dir" in sys.argv:
+    bad = [p.name for p in Path(sys.argv[sys.argv.index("--pdf-dir") + 1]).rglob("*.pdf")
+           if not (fi := mod.parse_filename(p)).track_code or not fi.date_iso]
+    if bad:
+        sys.exit(f"refused: {len(bad)} PDF names give no track code/date (e.g. {bad[:3]}); keep Equibase names")
+
 if __name__ == "__main__":
     sys.exit(db_loader.main(sys.argv[1:]))

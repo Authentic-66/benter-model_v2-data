@@ -1,0 +1,3 @@
+LAD 2022-07-16 R3 -> (40533, 8, None)
+to drop: 1 races, 8 entries
+deleted: {'entry_features_dpv1_inc': 8, 'computed_speed_figures_dpv1': 8, 'entry_features_dpv1': 8, 'feature_input_hashes (links left)': 16, 'entries': 8, 'exotic_payouts': 5, 'races': 1}
