@@ -14,6 +14,10 @@ also writes <out>/reparse_changes.json with the per-race differences.
 previous candidate from git, for charts not in the live DB); --out-name names the CSV.
 Each row also counts the candidate's races with no distance text ("notext") and how
 many of those are cancelled races (the page says "Cancelled" under the race header).
+Full per-chart differences, including per-entry field changes, go to
+<out>/<name>_detail.jsonl (the CSV detail column is cut at 20,000 characters).
+--export-entries FILE writes every candidate entry (track, date, race, pgm, horse name,
+country code, finish) to a CSV, for the horse-identity rekey (1.4, 11/23).
 """
 import argparse, csv, importlib.util, json, re, sqlite3, sys, time
 from concurrent.futures import ProcessPoolExecutor
@@ -61,8 +65,22 @@ def _race_diffs(a, b):
         f = {kk: [x.get(kk), y.get(kk)] for kk in set(x) | set(y)
              if json.dumps(x.get(kk), sort_keys=True, default=str) != json.dumps(y.get(kk), sort_keys=True, default=str)}
         if f:
-            out.append({"race": k, "fields": {kk: v for kk, v in f.items() if kk not in ("entries",)},
-                        "entries_differ": "entries" in f})
+            d = {"race": k, "fields": {kk: v for kk, v in f.items() if kk not in ("entries",)},
+                 "entries_differ": "entries" in f}
+            if "entries" in f:  # entry-level detail: (pgm, field, base, cand); pgm None = row only in one
+                ea = {e.get("program_num"): e for e in x.get("entries") or []}
+                eb = {e.get("program_num"): e for e in y.get("entries") or []}
+                d["entry_diffs"] = []
+                for p in sorted(set(ea) | set(eb), key=str):
+                    u, v = ea.get(p), eb.get(p)
+                    if u is None or v is None:
+                        d["entry_diffs"].append([p, "_row", "absent" if u is None else "present",
+                                                 "absent" if v is None else "present"])
+                        continue
+                    for kk in sorted(set(u) | set(v)):
+                        if json.dumps(u.get(kk), sort_keys=True, default=str) != json.dumps(v.get(kk), sort_keys=True, default=str):
+                            d["entry_diffs"].append([p, kk, u.get(kk), v.get(kk)])
+            out.append(d)
     top = {k: [a.get(k), b.get(k)] for k in set(a) | set(b) if k != "races" and a.get(k) != b.get(k)}
     return top, out
 
@@ -100,9 +118,14 @@ def work(item):
              races_live=len(a.get("races", [])), races_cand=len(b.get("races", [])),
              notext=len(notext), notext_cancelled=canc, notext_other=" ".join(map(str, notcanc)),
              sec=round(time.time() - t0, 2), detail="")
+    r["_ents"] = [(b.get("track_code"), b.get("race_date"), x.get("race_num"), e.get("program_num"),
+                   e.get("horse_name"), e.get("horse_country"), e.get("finish_pos"))
+                  for x in b.get("races", []) for e in (x.get("entries") or [])]
     if not same:
         top, races = _race_diffs(a, b)
-        r["detail"] = json.dumps({"top": top, "races": races}, default=str)[:20000]
+        full = json.dumps({"top": top, "races": races}, default=str)
+        r["detail"] = full[:20000]
+        r["_detail"] = full  # untruncated, written to <out>/<name>_detail.jsonl
     return r
 
 
@@ -114,6 +137,7 @@ def main():
     ap.add_argument("--pdf-list")
     ap.add_argument("--base", help="parser file to compare against (default: the live parser)")
     ap.add_argument("--out-name", help="CSV base name (default reparse_identity / reparse_changes)")
+    ap.add_argument("--export-entries", help="write every candidate entry to this CSV")
     a = ap.parse_args()
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     if a.pdf_list:
@@ -135,6 +159,15 @@ def main():
             rows.append(r)
             if i % 250 == 0:
                 print(f"{i}/{len(items)} {time.time() - t0:.0f}s different={sum(x['status'] != 'identical' for x in rows)}", flush=True)
+    ents = [e for r in rows for e in r.pop("_ents", [])]
+    if a.export_entries:
+        with open(a.export_entries, "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f); w.writerow(["track", "date", "race", "pgm", "horse_name", "country", "finish_pos"]); w.writerows(ents)
+    with open(out / f"{name}_detail.jsonl", "w", encoding="utf-8") as f:
+        for r in rows:
+            full = r.pop("_detail", None)
+            if full:
+                f.write(json.dumps({"track": r["track"], "pdf": r["pdf"], "detail": json.loads(full)}) + "\n")
     with open(out / f"{name}.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["track", "pdf", "status", "races_live", "races_cand", "notext", "notext_cancelled", "notext_other", "sec", "detail"])
         w.writeheader(); w.writerows(rows)

@@ -17,7 +17,10 @@ YEARS = ["2022", "2023", "2024", "2025", "2026"]
 sup = pd.read_csv(ROOT / "scripts_dpv1/tracking/feeder_tracks_scoping/supply.csv").set_index("track")
 c = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
 m = list(csv.DictReader(open(man, encoding="utf-8")))
-pf = {r[0]: (r[1], r[2]) for r in c.execute("SELECT source_pdf, success, error_message FROM parsed_files")}
+# keyed by file name: a chart may have been loaded from more than one copy folder
+pf = {}
+for src, ok, err in c.execute("SELECT source_pdf, success, error_message FROM parsed_files ORDER BY id"):
+    pf[Path(src.replace("\\", "/")).name] = (ok, err)
 days = Counter(); dset = set()
 for t, d in c.execute("""SELECT t.code, rd.race_date FROM race_days rd JOIN tracks t ON t.id=rd.track_id
                          WHERE t.code IN (%s)""" % ",".join("?" * len(T)), T):
@@ -27,7 +30,7 @@ for t in T:
     mine = [x for x in m if x["track"] == t]
     st = Counter()
     for x in mine:
-        s = pf.get(x["copy"].replace("/", "\\")) or pf.get(x["copy"])
+        s = pf.get(Path(x["src"].replace("\\", "/")).name)
         st["ok" if s and s[0] else ("skip" if s and (s[1] or "").startswith("skipped") else ("fail" if s else "no_record"))] += 1
         if (t, x["date"]) not in dset:
             notloaded.append((t, x["date"], s[1] if s else "no parsed_files row", x["src"]))

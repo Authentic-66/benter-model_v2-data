@@ -1,0 +1,53 @@
+date,rn,pgm,horse,last_trk,last_date,why,group,fin,odds,p_itm,p_win,in_scratch,top10
+2026-11-04,4,3,Time to Tell,PRM,2026-08-15,no data for track,no-data tracks,1.0,6.9,0.4555,0.1578,True,True
+2026-11-04,6,8,Midshakin,PRM,2026-09-04,no data for track,no-data tracks,3.0,5.9,0.2829,0.0928,True,True
+2026-11-04,8,10,Heats Hero,RP,2026-10-09,no data for track,no-data tracks,,4.3,0.3617,0.1209,True,True
+2026-11-05,2,6,Chatty Milligan,ARP,2026-08-14,no data for track,no-data tracks,5.0,32.3,0.2399,0.077,True,True
+2026-11-05,7,4,Gracie Baby,ARP,2026-07-10,no data for track,no-data tracks,6.0,39.0,0.1949,0.0596,True,True
+2026-11-05,7,7,I Forgot the Time,PRM,2026-09-26,no data for track,no-data tracks,5.0,3.8,0.3439,0.1127,True,True
+2026-11-05,7,8,Kason's Buckaroo,SWF,2026-09-12,no data for track,no-data tracks,4.0,15.7,0.3268,0.1039,False,False
+2026-11-06,4,4,Special Moment,GIL,2026-07-05,no data for track,no-data tracks,3.0,25.5,0.1536,0.0431,True,True
+2026-11-06,4,5,My Uncle Leon,ARP,2026-08-01,no data for track,no-data tracks,7.0,3.5,0.2555,0.0738,True,True
+2026-11-06,4,11,Jabran,ATO,2026-09-07,no data for track,no-data tracks,1.0,12.8,0.109,0.0337,False,False
+2026-11-06,5,5,Josh's Dream,LS,2026-06-27,no data for track,no-data tracks,2.0,8.4,0.2568,0.0809,True,True
+2026-11-06,5,9,Mud On My Boots,GIL,2026-08-29,no data for track,no-data tracks,6.0,12.8,0.1557,0.047,True,True
+2026-11-06,6,2,Brahms Boy,GIL,2026-08-30,no data for track,no-data tracks,2.0,2.3,0.3526,0.1204,True,True
+2026-11-06,8,2,Tennessee Moon,ARP,2026-08-08,no data for track,no-data tracks,6.0,16.0,0.3686,0.1213,True,True
+2026-11-06,8,6,Blushing Belle,LS,2026-07-11,no data for track,no-data tracks,9.0,67.1,0.1641,0.0479,True,True
+2026-11-06,8,8,D's a Rock,BAQ,2026-05-14,no data for track,no-data tracks,2.0,4.1,0.2766,0.091,False,False
+2026-11-07,1,10,Midnight Breeze,LS,2026-07-12,no data for track,no-data tracks,1.0,4.8,0.2122,0.0635,True,True
+2026-11-07,5,5,Fierce Cat,FON,2026-04-18,no data for track,no-data tracks,4.0,4.9,0.4648,0.1672,False,False
+2026-11-07,7,1,Our Last Chance,PRM,2026-09-20,no data for track,no-data tracks,3.0,9.1,0.3407,0.1016,True,True
+2026-11-07,7,2,Paynted Blue,SWF,2026-08-30,no data for track,no-data tracks,2.0,6.1,0.5332,0.1844,False,False
+2026-11-12,2,1,Papas Lady,BTP,2026-10-01,no data for track,no-data tracks,3.0,3.6,0.3647,0.11,False,False
+2026-11-12,2,2,Kingston Lady,EUR,2026-10-17,no data for track,no-data tracks,6.0,32.2,0.4726,0.1527,False,False
+2026-11-12,4,1,Scallywag,HCN,2026-08-21,no data for track,no-data tracks,8.0,17.0,0.3451,0.1113,False,False
+2026-11-12,5,7,H Q Wilson,DMR,2026-08-16,no data for track,no-data tracks,4.0,12.4,0.3412,0.1022,False,False
+2026-11-12,5,10,Carry the Flag,GIL,2026-08-16,no data for track,no-data tracks,5.0,18.4,0.2497,0.0791,True,True
+2026-11-13,1,3,Rosie Spoonbill,IND,2026-10-06,no data for track,no-data tracks,2.0,2.1,0.5028,0.1731,True,True
+2026-11-13,1,5,Nic Sweet Time,CBY,2026-08-09,no data for track,no-data tracks,5.0,10.0,0.3244,0.1049,True,True
+2026-11-13,6,6,Norma Jean Bling,RP,2026-10-22,no data for track,no-data tracks,7.0,27.4,0.2062,0.0572,True,True
+2026-11-13,7,3,Seasonal Love,MED,2026-10-02,no data for track,no-data tracks,3.0,4.8,0.4539,0.1503,False,False
+2026-11-13,7,7,El Rojo Vivo,PRM,2026-09-25,no data for track,no-data tracks,2.0,5.0,0.2286,0.0689,True,True
+2026-11-14,1,6,Jinxzi,KEE,2026-10-21,no data for track,no-data tracks,3.0,5.5,0.3364,0.1025,False,False
+2026-11-14,5,5,Ruiz Junior,ARP,2026-08-07,no data for track,no-data tracks,2.0,15.3,0.2362,0.0767,True,True
+2026-11-14,6,3,Hap Hot,OP,2026-02-19,no data for track,no-data tracks,2.0,6.0,0.5348,0.1828,True,True
+2026-11-14,6,6,Top of the Rock,SWF,2026-09-25,no data for track,no-data tracks,6.0,62.8,0.1714,0.0498,False,False
+2026-11-14,6,8,Double Edge Sword,DEL,2026-09-30,no data for track,no-data tracks,3.0,1.7,0.4776,0.1653,False,False
+2026-11-18,1,6,Born Flawless,OP,2026-02-26,no data for track,no-data tracks,6.0,63.5,0.1683,0.048,True,True
+2026-11-18,7,8,Mindful Keeper,CD,2026-04-25,no data for track,no-data tracks,2.0,8.7,0.1914,0.056,True,True
+2026-11-18,8,10,Irish Punch,LS,2026-06-21,no data for track,no-data tracks,10.0,2.4,0.425,0.1463,True,True
+2026-11-19,2,4,Liamster,AQU,2026-02-12,no data for track,no-data tracks,6.0,20.1,0.1556,0.0471,False,False
+2026-11-19,4,8,Powerful,EUR,2026-10-25,no data for track,no-data tracks,3.0,13.2,0.5249,0.1864,False,False
+2026-11-19,7,4,Ridgewood Runner,RP,2026-09-27,no data for track,no-data tracks,4.0,2.3,0.2739,0.0809,True,True
+2026-11-19,7,7,Otello,KEE,2026-10-10,no data for track,no-data tracks,6.0,12.2,0.2497,0.0758,False,False
+2026-11-20,2,4,Railey Jean,HCN,2026-08-08,no data for track,no-data tracks,4.0,76.2,0.1831,0.0552,False,False
+2026-11-20,6,1,My Golden M,GIL,2026-08-30,no data for track,no-data tracks,6.0,43.1,0.159,0.0403,True,True
+2026-11-20,6,4,Three Echoes,SWF,2026-09-19,no data for track,no-data tracks,4.0,13.5,0.5154,0.1721,False,False
+2026-11-20,6,7,Bettys Cash,SWF,2026-08-21,no data for track,no-data tracks,3.0,2.9,0.378,0.1161,False,False
+2026-11-20,8,4,Paintbrush,LS,2026-07-12,no data for track,no-data tracks,6.0,57.9,0.1019,0.0247,True,True
+2026-11-20,8,6,Lady Orient,SAR,2026-08-02,no data for track,no-data tracks,1.0,1.1,0.6139,0.196,False,False
+2026-11-21,1,3,Waittilnextyear,IND,2026-07-27,no data for track,no-data tracks,3.0,6.9,0.1867,0.0548,True,True
+2026-11-21,1,5,Perfect Saint,DEL,2026-10-02,no data for track,no-data tracks,5.0,2.1,0.4792,0.1767,False,False
+2026-11-21,4,10,Galene,BTP,2026-10-02,no data for track,no-data tracks,4.0,10.9,0.2197,0.0701,False,False
+2026-11-21,6,7,Misty Mood,ARP,2026-06-20,no data for track,no-data tracks,3.0,6.1,0.4821,0.1634,True,True

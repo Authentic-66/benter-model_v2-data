@@ -43,7 +43,7 @@ from typing import Any, Iterable
 
 import pdfplumber
 
-PARSER_VERSION = "0.2.1-cand1.4"
+PARSER_VERSION = "0.2.2-cand1.4"
 # 1.4 CANDIDATE COPY (scripts_dpv1/candidate_1_4). The live parser is
 # scripts/equibase_pdf_parser.py (0.1.0) and is NOT changed. Differences, each
 # marked "1.4 fix":
@@ -58,6 +58,16 @@ PARSER_VERSION = "0.2.1-cand1.4"
 #       yard counts (QH/Arabian "Three Hundred And Fifty Yards"). The
 #       Hundred/Thousand path runs only when one of those words is present,
 #       so every text that converted before converts the same.
+#   (e) 0.2.2, 2026-11-23: W/P/S amounts. The first payout row is the official
+#       winner; when it shows fewer amounts than there are money columns and no
+#       other row shows more, its amounts are read from the LEFT (Win first).
+#       Before, every row was read from the right, so a lone $2.40 under
+#       "Win Place" was filed as the place payout (PRM 2022-05-13 R6).
+#   (f) 0.2.2: horse-table header without an "Odds" column (non-wagering
+#       races, e.g. ARP 2022-08-14 R9) is accepted; its rows load as
+#       odds-missing rows. Before, the race loaded with no entries.
+#   Horse identity with the country-of-foaling suffix is NOT a parser change:
+#   see load_with_candidate.py (the parser already returns horse_country).
 # Requirement: identical output to 0.1.0 on every live-DB chart
 # (scripts_dpv1/candidate_1_4/reparse_identity.py).
 
@@ -244,6 +254,27 @@ _UNIT_YARDS = {
 }
 
 
+def _wps_target_cols(idx: int, amounts: list, wps_payouts: list, money_columns: list,
+                     top_ok: bool = False) -> list:
+    """1.4 fix (e): which money columns a payout row's amounts belong to.
+
+    Rows are read from the right (2nd = Place+Show, 3rd = Show), except the
+    official winner's row: when it has fewer amounts than columns and no other
+    row has more amounts, it is read from the left (Win first). It counts as the
+    winner's row only when top_ok: it is the first line of the payout table
+    (an earlier line that did not parse would make a lower row look first;
+    PRM 2025-05-19 R2) and its horse was not disqualified (a horse DQ'd from 1st
+    is printed first with its place amount; MNR 2025-10-20 R3)."""
+    if not amounts:
+        return []
+    if idx == 0 and top_ok and len(amounts) < len(money_columns):
+        others = [sum(1 for k in ("win_payout", "place_payout", "show_payout") if p.get(k) is not None)
+                  for p in wps_payouts[1:]]
+        if all(n <= len(amounts) for n in others):
+            return money_columns[:len(amounts)]
+    return money_columns[-len(amounts):]
+
+
 def _words_to_number(words: list[str]) -> float | None:
     """Convert ['One','And','One','Sixteenth'] → 1.0625 etc.
 
@@ -381,6 +412,12 @@ _EQUIPMENT_RE = re.compile(r"^(?:[A-Za-z]+|--)$")
 _CALL_HEADER_RE = re.compile(
     r"LastRaced\s+Pgm\s+HorseName\(Jockey\)\s+Wgt\s*M/E\s+PP\s+(?P<calls>.+?)\s+Odds\s+Comments?",
 )
+# 1.4 fix (f): a non-wagering race's table has no Odds column at all. Used only
+# when "Odds" is nowhere in the header (QH tables say "Fin Odds Ind.Time Sp.In.
+# Comments" and must still fail to match, as before).
+_CALL_HEADER_NO_ODDS_RE = re.compile(
+    r"LastRaced\s+Pgm\s+HorseName\(Jockey\)\s+Wgt\s*M/E\s+PP\s+(?P<calls>.+?)\s+Comments?",
+)
 
 
 @dataclass
@@ -388,6 +425,7 @@ class CallHeader:
     """Order of pace columns in this race's horse table, e.g. ['Start','1/4','3/8','Str','Fin']."""
 
     columns: list[str]
+    has_odds: bool = True  # 1.4 fix (f): False for a non-wagering race's table
 
     @property
     def n_calls(self) -> int:
@@ -396,11 +434,12 @@ class CallHeader:
 
 def parse_call_header(header_line: str) -> CallHeader | None:
     """Read 'Start 1/4 3/8 Str Fin' from inside the header line."""
-    m = _CALL_HEADER_RE.search(header_line)
+    has_odds = "Odds" in header_line
+    m = (_CALL_HEADER_RE if has_odds else _CALL_HEADER_NO_ODDS_RE).search(header_line)
     if not m:
         return None
     cols = m.group("calls").split()
-    return CallHeader(columns=cols)
+    return CallHeader(columns=cols, has_odds=has_odds)
 
 
 def split_horsename_jockey(token: str) -> tuple[str, str | None]:
@@ -1105,6 +1144,8 @@ def _parse_payouts_block(text: str) -> tuple[list[dict[str, Any]], list[dict[str
                     wps_entry["place_payout"] = to_float(money_tail[1])
                 if len(money_tail) >= 3:
                     wps_entry["show_payout"] = to_float(money_tail[2])
+                # 1.4 fix (e): non-empty lines above this one; popped in parse_race_block
+                wps_entry["_line"] = sum(1 for x in block_lines[:li] if x.strip())
                 wps.append(wps_entry)
 
         if right:
@@ -1309,6 +1350,10 @@ def parse_race_block(track_text: str, date_iso: str | None, race_num: int, body:
     scratched = _parse_scratched(body)
     total_wps_pool = _parse_total_wps_pool(body)
     wps_payouts, exotics, money_columns = _parse_payouts_block(body)
+    # 1.4 fix (e): is the first parsed payout row the first line of the table?
+    wps_top_line = bool(wps_payouts) and wps_payouts[0].get("_line") == 0
+    for _p in wps_payouts:
+        _p.pop("_line", None)
     trainers_by_pgm = _parse_trainers_list(body)
     owners_by_pgm = _parse_owners_list(body)
     claimed = _parse_claimed(body)
@@ -1381,6 +1426,8 @@ def parse_race_block(track_text: str, date_iso: str | None, race_num: int, body:
     claiming_price = _parse_claiming_price(conditions_text or body)
 
     horse_header, entries = _parse_horse_table(body, warnings)
+    _dq_pgms = {e["program_num"] for e in entries if e.get("disqualified")}
+    wps_top_ok = wps_top_line and bool(wps_payouts) and wps_payouts[0]["pgm"] not in _dq_pgms  # 1.4 fix (e)
     for e in entries:
         if e["disqualified"]:
             warnings.add(f"disqualified:pgm={e['program_num']}")
@@ -1389,8 +1436,15 @@ def parse_race_block(track_text: str, date_iso: str | None, race_num: int, body:
     # either -- bets refunded -- and is left out, as a scratch is.
     notes = re.sub(r"[^A-Z0-9]", "", (_parse_footnotes(body) or "").upper())
     kept = []
+    no_wagering = horse_header is not None and not horse_header.has_odds  # 1.4 fix (f)
+    if no_wagering:
+        warnings.add("no_odds_column")
     for e in entries:
-        if e["odds_missing"]:
+        if e["odds_missing"] and no_wagering:
+            # 1.4 fix (f): a race without wagering prints no Odds column at all;
+            # every row is a starter running for purse money only.
+            e["non_betting"] = 1
+        elif e["odds_missing"]:
             nm = re.sub(r"[^A-Z0-9]", "", e["horse_name"].upper())
             purse_only = any(f"{nm}{v}FORPURSEMONEYONLY" in notes for v in ("RAN", "RACED"))
             if not purse_only or re.search(rf"{nm}.{{0,40}}NONSTARTER", notes):
@@ -1450,14 +1504,14 @@ def parse_race_block(track_text: str, date_iso: str | None, race_num: int, body:
     # Show alone is 3rd.
     dead_heats = _parse_dead_heats(body, [e["program_num"] for e in entries])
     forced_positions: dict[str, int] = {}
-    for p in wps_payouts:
+    for p_idx, p in enumerate(wps_payouts):
         amounts = [
             p.get(k) for k in ("win_payout", "place_payout", "show_payout")
             if p.get(k) is not None
         ]
         if not amounts:
             continue
-        target_cols = [c.lower() for c in money_columns[-len(amounts):]]
+        target_cols = [c.lower() for c in _wps_target_cols(p_idx, amounts, wps_payouts, money_columns, wps_top_ok)]
         if "win" in target_cols:
             forced_positions[p["pgm"]] = 1
         elif target_cols == ["place", "show"]:
@@ -1559,14 +1613,14 @@ def parse_race_block(track_text: str, date_iso: str | None, race_num: int, body:
     #   columns=[Win,Place],      amounts=2 → W+P (winner in tiny field)
     #   columns=[Win,Place],      amounts=1 → P (2nd in tiny field)
     wps_by_pgm: dict[str, dict[str, Any]] = {}
-    for p in wps_payouts:
+    for p_idx, p in enumerate(wps_payouts):
         amounts = [
             p.get(k) for k in ("win_payout", "place_payout", "show_payout")
             if p.get(k) is not None
         ]
         assigned = {"win": None, "place": None, "show": None}
         if amounts:
-            target_cols = money_columns[-len(amounts):]
+            target_cols = _wps_target_cols(p_idx, amounts, wps_payouts, money_columns, wps_top_ok)
             for col, amt in zip(target_cols, amounts):
                 assigned[col.lower()] = amt
         wps_by_pgm[p["pgm"]] = assigned

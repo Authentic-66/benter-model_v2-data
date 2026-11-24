@@ -1,0 +1,148 @@
+A. TB races 2022+ (feeder = new; live = reference)
+      races  no_entries  fieldsize_ne_entries  no_time  no_dist  no_surface  no_cond  no_win_pay  win_paid_not_first  no_exotics  entries  odds_missing  finish_missing   group
+trk                                                                                                                                                                           
+IND   4803           3                     0        3        0           0        3           4                  25           4    37716             0             111  feeder
+CD    3288           0                     0        0        0           0        0           1                  16           3    27131            10             170  feeder
+OP    3040           0                     0        0        0           0        0           0                  18           0    27446             0             227  feeder
+RP    2774           0                     0        0        0           0        0           2                  13           5    21509             9             115  feeder
+PRM   2748           0                     0        0        0           0        0           2                  15           1    17574             0              65  feeder
+CBY   2030           0                     0        1        0           0        1           2                  14           1    13850             7              66  feeder
+LS    1791           0                     0        0        0           0        0           0                  21           3    14123             0              59  feeder
+HOU   1618           0                     0        0        0           0        0           0                   7           0    12696             1              51  feeder
+ARP    882           0                     0        0        0           0        0           5                   4          14     5452            15              27  feeder
+GIL     78           0                     0        0        0           0        0           0                   1           0      595             0               3  feeder
+GP    9060           0                     0       39        0           0        0          14                  54           2    69363             1             271    live
+CT    6286           0                     0        6        0           0        0           6                  50           0    46456             0             247    live
+MNR   4731           0                     0       95        0           0        0          32                  28           3    32547             0             214    live
+FG    3261           0                     0        6        0           0        0           2                  34           0    25837             0             126    live
+DED   3164           0                     0       26        0           0        0           1                  19           0    25775             0             312    live
+EVD   3082           4                     0       31        0           0        0           6                  26           5    23975             0             160    live
+LAD   2304           0                     0      109        0           0        0           8                  26           0    16468             0              92    live
+ELP   1229           0                     0        0        0           0        0           4                   3           0     9976             0              58    live
+
+feeder field_size != entries, sample:
+ Empty DataFrame
+Columns: [trk, date, rn, field_size, n_ent]
+Index: []
+
+B1. same horse id twice on one day: 0 horse-days (0 involve a feeder track)
+Empty DataFrame
+Columns: [hname, date, trk, rn, program_num, feeder_involved]
+Index: []
+
+B2. chain check, entries 2022+ whose 'last raced' race is in the DB: 343,274; horse id not in that race: 76 (0.02%)
+   feeder involved: 17 of 145,646 (0.01%); last race loaded with 0 entries: 0; near-identical name in that race: 0
+   live only: 59 of 197,628 (0.03%); last race loaded with 0 entries: 29; near-identical name in that race: 0
+   breaks where the last race HAS entries (identity candidates):
+             hname trk       date  rn last_raced_raw  feeder_involved
+          Esoteric  GP 2023-09-02   9    13Aug233GP6            False
+           Oxymore  GP 2025-02-01   1    22Dec246GP8            False
+         Someof It  GP 2025-04-06   5    24Jan256GP7            False
+    Lockdown Vanna  CT 2023-12-02   5     2Nov231CT6            False
+   Polyester Bride MNR 2023-10-24   6    3Oct237MNR6            False
+     After Sunrise MNR 2024-09-11   4   21Aug243MNR5            False
+ Islandinthestream MNR 2025-08-18   1   22Jul252MNR9            False
+             Alder ELP 2023-08-20   7  15Jul233ELP10            False
+      Storm Breach DED 2022-02-12   1   2Feb221DED10            False
+    Crooked Banker DED 2022-02-17   9   3Feb229DED10            False
+          Runtoday DED 2023-12-09   4    1Dec235DED5            False
+  Leprechaun Charm DED 2023-12-18   2   21Nov232DED7            False
+         Mo Classy DED 2024-02-21   8   29Dec238DED9            False
+      Justa Buster EVD 2022-04-29   7    17Mar229FG8            False
+  Younmehoneybunny EVD 2022-05-25   4    4May223EVD6            False
+            Toosie EVD 2022-06-09   2   11May225EVD7            False
+     Custom Maiden EVD 2022-06-11   4   11May225EVD4            False
+           Purring EVD 2024-07-06   6   27Apr246EVD5            False
+  Rose Hill Rocket EVD 2025-07-18   9    3Jul258EVD8            False
+Permanentdetention  FG 2022-03-27   4    17Mar229FG4            False
+       Big Merrill  FG 2022-03-27   4    17Mar229FG9            False
+      Bayou Bertie  FG 2024-01-13   2   18Nov233DED9            False
+    Real Deal Ryan  FG 2024-02-29   2   15Feb245DED8            False
+     Malaki Empire  FG 2024-03-22   4     3Feb245FG8            False
+ We Miss Arlington  FG 2026-03-22   3     1Mar266FG8            False
+       Big Success LAD 2023-06-11   5   6May2311OP14             True
+      Country Lady LAD 2023-09-10   7    4Aug238EVD5            False
+        Sacred Vow LAD 2025-07-16   4    3Jul258EVD4            False
+ My Lil Poker Face LAD 2026-06-08   5    16Jan261FG7            False
+       Sailor Mike EVD 2026-07-04   4   30May261EVD9            False
+      Alvarado Cat EVD 2026-08-22   9   31Jul266EVD7            False
+       She's Extra HOU 2026-01-24   1    21Dec251FG6             True
+           Drop It IND 2024-05-21   3   30Apr248IND2             True
+Crowned With Grace IND 2025-07-01   5   19May255IND9             True
+         Boys Code IND 2025-10-23   6    2Oct254IND9             True
+      Liz's Legacy IND 2026-07-30   1   10Jul262IND8             True
+         Gamma Ray  LS 2023-04-16   8  31Mar237HOU10             True
+   Chasing Coyotes  LS 2025-04-25   1    19Apr258LS2             True
+       Windcracker  OP 2023-03-10   4    17Feb236OP6             True
+        Camp Daddy  OP 2024-02-03   2     1Jan244FG2             True
+    Bandera Azteca  OP 2024-04-27   5    19Apr247OP9             True
+      Years Fly By PRM 2023-05-20   2   1Oct2212PRM7             True
+      American Sue PRM 2023-06-24   7    2Oct227PRM6             True
+   Justify's Magic PRM 2025-06-08   6   30May252PRM6             True
+          Mr Cline  RP 2022-11-22   1    27Oct223RP5             True
+      Swordof Gold  RP 2024-12-04   2    22Nov243RP7             True
+           E Money  RP 2025-11-20   4    30Oct251RP9             True
+
+C. DED TB starters 2022+ whose last race was at a no-data track
+                   scope ded_year  starters  linked  link_rate  race in DB, horse id not in it  day in DB, race missing  chart missing  last race before 2022  track not loaded
+     all no-data tracks     2022       316     181     0.5728                               0                        1             24                     45                65
+     all no-data tracks     2023       413     301     0.7288                               0                        1              5                      2               104
+     all no-data tracks     2024       310     208     0.6710                               0                        1             11                      0                90
+     all no-data tracks     2025       311     224     0.7203                               0                        3              4                      0                80
+     all no-data tracks     2026       236     163     0.6907                               0                        0              0                      0                73
+     all no-data tracks    2023+      1270     896     0.7055                               0                        5             20                      2               347
+     all no-data tracks      all      1586    1077     0.6791                               0                        6             44                     47               412
+         top-10 feeders     2022       251     181     0.7211                               0                        1             24                     45                 0
+         top-10 feeders     2023       309     301     0.9741                               0                        1              5                      2                 0
+         top-10 feeders     2024       220     208     0.9455                               0                        1             11                      0                 0
+         top-10 feeders     2025       231     224     0.9697                               0                        3              4                      0                 0
+         top-10 feeders     2026       163     163     1.0000                               0                        0              0                      0                 0
+         top-10 feeders    2023+       923     896     0.9707                               0                        5             20                      2                 0
+         top-10 feeders      all      1174    1077     0.9174                               0                        6             44                     47                 0
+top-10, last race 2022+     2022       206     181     0.8786                               0                        1             24                      0                 0
+top-10, last race 2022+     2023       307     301     0.9805                               0                        1              5                      0                 0
+top-10, last race 2022+     2024       220     208     0.9455                               0                        1             11                      0                 0
+top-10, last race 2022+     2025       231     224     0.9697                               0                        3              4                      0                 0
+top-10, last race 2022+     2026       163     163     1.0000                               0                        0              0                      0                 0
+top-10, last race 2022+    2023+       921     896     0.9729                               0                        5             20                      0                 0
+top-10, last race 2022+      all      1127    1077     0.9556                               0                        6             44                      0                 0
+
+not linked, top-10, by track and reason:
+ status  chart missing  day in DB, race missing  last race before 2022
+lr_trk                                                               
+ARP                 8                        2                      0
+CBY                 0                        0                      3
+CD                  2                        0                      7
+GIL                 4                        4                      0
+HOU                 5                        0                      0
+IND                 0                        0                      2
+LS                 19                        0                      6
+OP                  1                        0                      7
+PRM                 5                        0                      6
+RP                  0                        0                     16
+
+D. current meet, no-data-track starters (scored cards): 52; last race now in scratch DB: 30; of the 30 from top-10 tracks: 30
+          n  in_scratch
+last_trk               
+ARP       6           6
+GIL       5           5
+LS        5           5
+PRM       5           5
+SWF       5           0
+RP        3           3
+KEE       2           0
+OP        2           2
+IND       2           2
+EUR       2           0
+BTP       2           0
+DEL       2           0
+HCN       2           0
+AQU       1           0
+CBY       1           1
+BAQ       1           0
+ATO       1           0
+CD        1           1
+FON       1           0
+DMR       1           0
+MED       1           0
+SAR       1           0

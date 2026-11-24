@@ -2171,6 +2171,47 @@ build log".
   (1¼ and 1¾ miles) have no distance, so no par and no speed figure.** Not
   changed live; same rule as the final times. Details:
   feeder_tracks_scoping.md, "Step 3 and the distance-word fix".
+* **0.2.2-cand1.4 + candidate horse identity, 2026-11-23 (Doug).** Candidate
+  only; the live parser and loader are unchanged. Live-pipeline side of each,
+  **logged for later, not changed live:**
+  1. **W/P/S payouts filed in the wrong column.** The live parser reads every
+     payout row from the right, so a winner showing fewer amounts than there
+     are money columns (e.g. a lone $2.40 under "Win Place") gets its win
+     amount stored as place (or show). **Live DB: 81 races** (MNR 37, GP 20,
+     LAD 8, CT 7, ELP 4, EVD 2, FG 2, DED 1); their winner has no win payout.
+     Final odds are unaffected, so model features are not; payout-based ROI
+     work (overlay test, bet-type hits) is. The candidate reads the winner's
+     row from the left, only when that row is the first line of the payout
+     table and its horse was not disqualified (MNR 2025-10-20 R3: Landy, DQ'd
+     from 1st, prints first with a place amount; PRM 2025-05-19 R2: an
+     unparsed first line). All 277 re-filed amounts (81 live + 196 feeder) go
+     to the horse that finished first.
+  2. **Non-wagering races load with no horses.** Their horse table has no
+     Odds column, so the header is not found. **Live DB: EVD 2022-07-14
+     R5–R8, 4 races, 31 runners missing.** The candidate loads them as
+     non-betting rows (final odds NULL). QH tables ("Fin Odds Ind.Time Sp.In.
+     Comments") still do not match, as before.
+  3. **580 final times** (entry above) and **36 TB distances** (0.2.1 above)
+     are still missing live.
+  4. **Horse identity ignores the country-of-foaling suffix.** db_loader keys
+     horses on the name with "(BRZ)", "(IRE)", ... stripped, so a US horse and
+     a foreign-bred horse of the same name share one horse id. **Live DB
+     (read-only rekey report, `candidate_1_4/out/live_db_suffix_merges.csv`):
+     19 horse ids are two horses each, 46 entries on the wrong horse**; 14 of
+     the 19 carry a pedigree that may belong to either. Examples: Never Walk
+     Alone / Neverwalkalone (BRZ), Science / Science (IRE) x5, Kukulkan /
+     Kukulkan (MEX) x3, Gavea / Gavea (GER) x7. A further 1,104 foreign-bred
+     horses would only change key (suffix added). The candidate keys horses
+     on name + suffix (`candidate_1_4/horse_identity.py`, applied in
+     `load_with_candidate.py`; scratch DB re-keyed with `rekey_horses.py`).
+     Sires and dams still match without the suffix. **Follow-up for any live
+     change:** `pp_entries_raw.horse_norm` (Brisnet PP matching) uses the
+     suffix-free key.
+  Identity reruns 11/23 (`candidate_1_4/out/live_vs_cand022*`,
+  `feeder_cand021_vs_022*`): live 845 races differ = 580 final times + 185
+  distances + 81 payouts + 4 no-Odds races, nothing else; feeders 207 races =
+  196 payouts + 8 no-Odds races + 3 cancelled IND rows (header text only),
+  nothing else.
 
 ### Follow-ups, not started
 

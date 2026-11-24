@@ -768,3 +768,79 @@ Scratch copy only.
 * The scratch DB's live-track rows still carry the live parser's output
   (the 580 final times are not in them); the control arm's re-parse with the
   candidate is a later step.
+
+### Parser 0.2.2, horse identity and the rebuilt scratch DB, 2026-11-23 (evening)
+
+**Doug, 11/23:** fix the W/P/S filing, load the no-Odds races, split "Never
+Walk Alone" and any other same-day two-track horse; keep the country-of-
+foaling suffix in horse identity; one parser change, one identity rerun;
+log the live side in PHASE_6E; live parser unchanged.
+
+* **Changes (candidate only):**
+  * (e) W/P/S: the winner's payout row is read from the LEFT when it shows
+    fewer amounts than there are money columns, only when it is the first
+    line of the payout table and its horse was not disqualified. Both guards
+    were added after the first rerun showed two wrong results:
+    MNR 2025-10-20 R3 (Landy, DQ'd from 1st, prints first with a place
+    amount) and PRM 2025-05-19 R2 (the first line does not parse because
+    exotic text spills onto it, so the show horse looked first).
+  * (f) horse-table header without an Odds column (non-wagering races):
+    rows load as non-betting with no odds. Used only when "Odds" is nowhere
+    in the header; QH tables ("Fin Odds Ind.Time Sp.In. Comments") still do
+    not match, as before (an earlier version of the fix loaded them with
+    misread columns; caught in testing).
+  * Horse identity: key = normalized name + country suffix
+    (`horse_identity.py`), applied in `load_with_candidate.py` around
+    db_loader's own horse lookup. Sires/dams and the winner-pedigree match
+    are unchanged.
+* **Identity rerun** (3 workers; a first attempt was stopped by Claude Code
+  for low system memory and rerun with Doug's OK; full per-entry detail in
+  `out/*_022_detail.jsonl`, classified by `classify_reparse.py`):
+  * **live charts (live parser vs 0.2.2): 845 races** = 580 final times +
+    185 distances + **81 W/P/S re-files** + **4 no-Odds races** (EVD
+    2022-07-14 R5–R8, 31 runners). Nothing else.
+  * **feeder charts (0.2.1 vs 0.2.2): 207 races** = **196 W/P/S re-files**
+    (PRM 121, ARP 20, CBY 16, IND 13, LS 11, CD 9, RP 6) + **8 no-Odds
+    races** (41 runners; ARP 4, CBY, CD, RP 2) + IND 2023-05-31 R7–R9
+    (cancelled, header text only). Nothing else.
+  * All 277 re-filed win amounts go to the horse that finished first.
+  * One of the no-Odds races, **CD 2026-09-19 R2, was declared a
+    no-contest** (6 of 10 did not finish; value $0). It loads as charted.
+* **Horse identity, live DB (read-only):** all 326,828 entries match a chart
+  row. **19 horse ids are two horses** (46 entries), 14 of them with a
+  pedigree that may belong to either; 1,104 foreign-bred horses only change
+  key. List: `out/live_db_suffix_merges.csv`. Logged in PHASE_6E.
+* **Rebuilt scratch DB** `D:/Benter Model_v2 Data/scratch_1_4/feeder_cand_022.db`
+  (the step 2 DB is kept as `feeder_cand_step2.db`):
+  * fresh backup-API copy of the live DB; `rekey_horses.py --execute`
+    (1,104 renamed, 19 split, 46 entries moved); LAD 2022-07-16 R3 dropped;
+    185 distances; feeders loaded with 0.2.2 and a new cache
+    (`scratch_1_4/cache_022`); purge.
+  * **The scratchpad chart copies were partly deleted during the load**
+    (only 1,158 of 2,871 were left). The missing 1,714 were copied to
+    `scratch_1_4/pdfs_022` on D: and loaded into the same DB. Future copies
+    go on D:, not the scratchpad.
+  * Counts (`out/step3b_counts_022.csv`): every track-year matches
+    supply.csv except the 4 damaged charts; feeder TB 23,052 races,
+    **178,092 entries** (= 178,051 + the 41 no-Odds runners); purge 3,764
+    races / 976 entries, as in step 2. Whole DB 66,958 races, 504,919
+    entries; integrity ok, 0 foreign-key violations.
+  * **Same-day two-track horses: 0** (Never Walk Alone was the only one), so
+    no further split was needed.
+  * Step 3 rerun (`out/step3b/`): feeder races without a win payout PRM
+    123 → 2, ARP 24 → 5; feeder 0-entry races 11 → 3 (the cancelled IND
+    rows); chain breaks involving a feeder 46 → 17; link check unchanged
+    (97.1% for 2023+).
+  * **Still live-parser output in the scratch DB's live-track rows:** the
+    580 final times, 81 W/P/S re-files and the 4 EVD no-Odds races (horse
+    keys and distances are updated). The control arm's re-parse of the live
+    tracks with the candidate is a later step.
+
+#### Where to resume (after the 0.2.2 rebuild)
+
+* **Next: step 4, point-in-time pars**, on `feeder_cand_022.db`, after the
+  11/24 card build (nothing heavy before the 1:30 PM card).
+* Open for Doug: the 14 split horses whose pedigree may belong to the other
+  horse (`out/rekey_splits_feeder_cand_022.csv`); the 4 damaged charts (his
+  re-download); Brisnet PP matching (`pp_entries_raw.horse_norm`) still uses
+  the suffix-free key, to check before step 5.

@@ -1,0 +1,22 @@
+scope,ded_year,starters,linked,link_rate,"race in DB, horse id not in it","day in DB, race missing",chart missing,last race before 2022,track not loaded
+all no-data tracks,2022,316,181,0.5728,0,1,24,45,65
+all no-data tracks,2023,413,301,0.7288,0,1,5,2,104
+all no-data tracks,2024,310,208,0.671,0,1,11,0,90
+all no-data tracks,2025,311,224,0.7203,0,3,4,0,80
+all no-data tracks,2026,236,163,0.6907,0,0,0,0,73
+all no-data tracks,2023+,1270,896,0.7055,0,5,20,2,347
+all no-data tracks,all,1586,1077,0.6791,0,6,44,47,412
+top-10 feeders,2022,251,181,0.7211,0,1,24,45,0
+top-10 feeders,2023,309,301,0.9741,0,1,5,2,0
+top-10 feeders,2024,220,208,0.9455,0,1,11,0,0
+top-10 feeders,2025,231,224,0.9697,0,3,4,0,0
+top-10 feeders,2026,163,163,1.0,0,0,0,0,0
+top-10 feeders,2023+,923,896,0.9707,0,5,20,2,0
+top-10 feeders,all,1174,1077,0.9174,0,6,44,47,0
+"top-10, last race 2022+",2022,206,181,0.8786,0,1,24,0,0
+"top-10, last race 2022+",2023,307,301,0.9805,0,1,5,0,0
+"top-10, last race 2022+",2024,220,208,0.9455,0,1,11,0,0
+"top-10, last race 2022+",2025,231,224,0.9697,0,3,4,0,0
+"top-10, last race 2022+",2026,163,163,1.0,0,0,0,0,0
+"top-10, last race 2022+",2023+,921,896,0.9729,0,5,20,0,0
+"top-10, last race 2022+",all,1127,1077,0.9556,0,6,44,0,0

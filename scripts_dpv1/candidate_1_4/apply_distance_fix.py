@@ -20,7 +20,7 @@ if db == (ROOT / "scripts" / "racing_full.db").resolve() or db.name == "racing_f
     sys.exit(f"refused: {db} is the live DB (or named like it)")
 spec = importlib.util.spec_from_file_location("pcand", HERE / "equibase_pdf_parser_cand.py")
 m = importlib.util.module_from_spec(spec); sys.modules["pcand"] = m; spec.loader.exec_module(m)
-assert m.PARSER_VERSION == "0.2.1-cand1.4"
+assert m.PARSER_VERSION.startswith("0.2.") and m.PARSER_VERSION >= "0.2.1"
 c = sqlite3.connect(db)
 rows = c.execute("""SELECT r.id, t.code, COALESCE(r.breed,'NULL'), r.distance_text,
                     (SELECT COUNT(*) FROM entries e WHERE e.race_id=r.id)
