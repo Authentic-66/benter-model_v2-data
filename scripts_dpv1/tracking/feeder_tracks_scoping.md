@@ -921,3 +921,100 @@ log the live side in PHASE_6E; live parser unchanged.
   (elp0823y), Sod Siren (gpx0509y). That's 4 of 23 foreign-bred appearances
   on these cards. Decide with Doug before step 5 (e.g. a flagged fallback:
   bare key not found and exactly one "Name (CC)" in the DB -> use it and log).
+
+### Step 4: point-in-time pars (1.4 item 2), 2026-11-24 morning
+
+Script: `candidate_1_4/pit_pars.py` (candidate only; imports
+`speed_figures_dpv1` unchanged; opens the live DB read-only and `build`
+refuses it). Outputs and logs: `candidate_1_4/out/step4_pit_pars/`.
+
+**Rule (PIT, "ON").** Each race's par is the median final time of timed races
+at the same track in the same cell on **strictly earlier dates** (same-day
+races excluded). Same cells, thresholds and fallback as the frozen pars: fine
+(track, surface, distance, condition) if n >= 20 earlier races, else coarse
+(track, surface, distance) if n >= 10, else no par and no figure. The track is
+never pooled. The figure formula is unchanged. **OFF** = the live frozen path
+(`load_frozen_stats` + `frozen_par_times` + `compute_entry_speed_figures`
+under `pars-v1-20261108`).
+
+**Proofs (live DB, read-only):**
+* `prove-off`: OFF recomputed in memory vs the live
+  `computed_speed_figures_dpv1` (built this morning): 326,893 / 326,893 rows,
+  **0 differing rows in every column**. OFF reproduces the frozen figures
+  exactly.
+* `check-asof`: the as-of machinery queried as of the day after the freeze's
+  last race (2026-11-07) gives **all 354 frozen fine cells with identical n and
+  median** (0 missing, 0 extra). So PIT, with a cutoff at the freeze date,
+  is the frozen pars.
+
+**Build (scratch `feeder_cand_022.db`):** new tables
+`computed_speed_figures_dpv1_pit` and `computed_speed_figures_dpv1_frozen`
+(the reference); `computed_speed_figures_dpv1` is untouched. 504,892 entries:
+OFF 55.0% with a figure (the feeders have no frozen pars), PIT 82.6%. About
+30 s. Harmless warning: the live `resolve_par` casts a NaN coarse n to int for
+feeder cells with no frozen coarse cell (`_frozen` reference table only, rows
+are `insufficient` anyway; the live DB never has such a cell).
+
+**PIT vs frozen, 8 existing tracks, 2025-26** (`pit_vs_frozen_2025_26.csv`;
+entries with both figures):
+
+| track | entries | frozen % | PIT % | mean diff | sd diff | abs diff p95 | > 5 pts | Pearson |
+|---|---|---|---|---|---|---|---|---|
+| CT | 16,759 | 85.6 | 85.6 | +0.28 | 0.44 | 1.00 | 0.1% | 0.9985 |
+| DED | 9,365 | 84.7 | 84.7 | +0.47 | 0.42 | 1.05 | 0.0% | 0.9980 |
+| ELP | 3,768 | 86.5 | 87.2 | +0.13 | 0.88 | 1.95 | 0.0% | 0.9948 |
+| EVD | 10,296 | 86.7 | 86.5 | +0.33 | 0.44 | 1.15 | 0.0% | 0.9986 |
+| FG | 8,990 | 86.8 | 86.6 | +1.23 | 1.58 | 4.85 | 4.0% | 0.9869 |
+| GP | 25,134 | 86.1 | 86.1 | +0.17 | 0.35 | 0.75 | 0.0% | 0.9991 |
+| LAD | 5,383 | 84.1 | 84.1 | +0.28 | 0.66 | 2.10 | 0.0% | 0.9971 |
+| MNR | 12,183 | 83.2 | 83.0 | -0.66 | 0.64 | 1.60 | 0.0% | 0.9964 |
+| all 8 | 91,878 | 85.5 | 85.5 | +0.24 | 0.82 | 1.45 | 0.4% | 0.9951 |
+
+* Coverage is unchanged in 2025-26 (85.5% both). Tiers: 98.9% same; 696
+  entries go fine -> coarse (a cell that reached 20 races only later), 72
+  coarse -> none, 32 none -> coarse. Distributions in
+  `figure_quantiles_2025_26.csv` (sd 8.05 frozen vs 8.21 PIT).
+* **FG is the one real mover, and it is FG turf:** 2025-26 dirt +0.43 (sd
+  0.41), turf **+2.87 (sd 1.79)** on 2,562 entries
+  (`fg_2025_26_by_surface.csv`). FG turf times got faster than the earlier
+  years they are now compared with; the frozen pars took in those later
+  races.
+* **By year (`diff_track_year.csv`):** PIT minus frozen is larger in earlier
+  years and shrinks toward 0 in 2026 at every track (e.g. GP 2019 +2.22 ->
+  2026 0.00; DED 2022 +2.37 -> 2026 +0.17; MNR 2021 +2.73, then negative
+  2023-26). That is the look-ahead in the frozen pars made visible: a
+  whole-period median compares old races with times run years later. PIT
+  removes it by construction.
+
+**Coverage by track x year, PIT** (`coverage_track_year.csv`; frozen for the 8
+existing tracks alongside). From 2023 every track is at 81-88% except GIL
+(29.5 / 45.8 / 70.3 / 82.0 in 2023-26; 78 races in all). Lower in each
+track's first year: feeders 2022 49-79% (ARP 49.0, LAD 53.1, LS 54.1, HOU
+54.1); existing tracks' first year: ELP 2021 51.5 (frozen 83.7), FG 2021 45.7
+(84.8), MNR 2021 71.8 (83.1), DED 2021 77.7 (86.3), EVD 2022 66.4 (81.9), LAD
+2022 53.1 (68.9), GP 2019 78.5 (85.0).
+
+**Burn-in** (`burn_in.csv`, `coverage_track_month.csv`): first PIT figure
+within 1-3 weeks of a track's first race (GIL a year). Monthly coverage first
+reaches 80%: in 1-4 months at most tracks (CT, DED, FG, GP, HOU, IND, OP, PRM,
+RP, EVD, CBY, CD, LAD), 6 months at MNR, ~11-14 months at ARP, LS, ELP;
+GIL not until 2026-07.
+
+**What this means for the plan.** The pre-registered test window (2025+ with
+2022-24 as history) is fully past the burn-in at every track but GIL. The
+burn-in cost falls in training years: 2022 figures are thinner under PIT at
+EVD, LAD and the feeders, and 2021 at ELP/FG. Feature build + retrain on PIT
+pars is step 5; nothing here touches the live DB, model or pipeline.
+
+#### Where to resume (after step 4)
+
+1. Report step 4 to Doug (this section). Questions for him: (a) is the FG
+   turf shift (+2.9 pts in 2025-26) acceptable as the honest PIT answer or
+   does he want it looked at (rail settings / course change) first; (b)
+   training window start given the burn-in (2022 thin at EVD/LAD/feeders).
+2. Still open from before: PP suffix fallback (4 LOST horses) before step 5;
+   `out/split_pedigree_review.csv` (14 pairs); the 4 damaged charts.
+3. Step 5 (feature build on the scratch DB with the PIT figures) waits for
+   his go-ahead. The candidate table is `computed_speed_figures_dpv1_pit`;
+   the feature build reads `computed_speed_figures_dpv1`, so step 5 must
+   point it at the PIT table in the scratch copy (never the live one).

@@ -1,0 +1,12 @@
+db scripts/racing_full.db
+par version pars-v1-20261108, 0 timed cells not in it
+rows: table 326893, OFF 326893, only table 0, only OFF 0
+  race_id         differing rows 0
+  track_id        differing rows 0
+  horse_time_sec  differing rows 0
+  par_time_sec    differing rows 0
+  raw_diff        differing rows 0
+  speed_figure    differing rows 0
+  par_cell_used   differing rows 0
+  n_cell          differing rows 0
+RESULT: OFF reproduces the frozen figures EXACTLY

@@ -1,0 +1,6 @@
+D:\Benter Model_v2 Data\benter-model_v2-data\scripts_dpv1\speed_figures_dpv1.py:145: RuntimeWarning: invalid value encountered in cast
+  par["n_cell"] = np.where(use_fine, par["fine_n"], par["coarse_n"]).astype(int)
+OFF: version pars-v1-20261108, 420 timed cells not in it
+OFF: 504892 entries, 277547 with a figure (55.0%)
+PIT: 504892 entries, 417283 with a figure (82.6%)
+wrote computed_speed_figures_dpv1_frozen + computed_speed_figures_dpv1_pit to D:/Benter Model_v2 Data/scratch_1_4/feeder_cand_022.db (computed_speed_figures_dpv1 untouched)
