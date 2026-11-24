@@ -1018,3 +1018,8 @@ pars is step 5; nothing here touches the live DB, model or pipeline.
    his go-ahead. The candidate table is `computed_speed_figures_dpv1_pit`;
    the feature build reads `computed_speed_figures_dpv1`, so step 5 must
    point it at the PIT table in the scratch copy (never the live one).
+
+**HOLD (Doug, 2026-11-24 ~8:30 AM):** weekly usage at 94%. No 1.4 work until
+Thursday 2026-11-26; only the 11/24 scoring and the 11/25 card + scoring run
+before then. Resume here on Thursday with the step-4 questions above (FG turf,
+training-window start, PP suffix fallback), then step 5 on Doug's go-ahead.
