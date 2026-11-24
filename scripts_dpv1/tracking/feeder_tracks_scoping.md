@@ -905,3 +905,19 @@ log the live side in PHASE_6E; live parser unchanged.
    and LAD R3 already excluded).
 4. Waiting on Doug: `out/split_pedigree_review.csv` (14 pairs), the 4 damaged
    charts.
+
+#### PP check results (finished 11/23 night)
+
+* **DED, all 24 cards: PASS.** 1,963 horses; outputs identical except 3
+  suffix horses (Holy Stick (CHI), Bombacha Veloz (CHI), Simplexity (IRE)),
+  and **every card horse resolves to the same horse id as the live load**
+  (1,963/1,963). So the change affects no DED card load except where a
+  suffix applies, and even there the horse is the same.
+* **13 GP/CT/ELP cards with known foreign-breds:** 1,034 horses, 0 other
+  differences, 19 suffixes found. 1,024 resolve to the same horse; 5 are new
+  both ways; **1 gained** (Dee Snook (IRE) now finds its feeder-track
+  history); **4 LOST** because a suffix was missed (the breeder line is cut
+  off): Emerging Leader (gpx0508y), Es Aristocratico (gpx0621y), Restore
+  (elp0823y), Sod Siren (gpx0509y). That's 4 of 23 foreign-bred appearances
+  on these cards. Decide with Doug before step 5 (e.g. a flagged fallback:
+  bare key not found and exactly one "Name (CC)" in the DB -> use it and log).
