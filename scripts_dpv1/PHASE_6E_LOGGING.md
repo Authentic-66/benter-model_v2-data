@@ -2212,6 +2212,28 @@ build log".
   distances + 81 payouts + 4 no-Odds races, nothing else; feeders 207 races =
   196 payouts + 8 no-Odds races + 3 cancelled IND rows (header text only),
   nothing else.
+* **No-contest races, 2026-11-23 (Doug).** A race the stewards declare a no
+  contest is dropped from the candidate data entirely: no finish positions,
+  no speed figures, not a start for any of its runners
+  (`candidate_1_4/excluded_races.csv`, applied by `apply_exclusions.py`).
+  Scan of every loaded chart, live and feeder (66,958 races in the scratch
+  DB: footnotes, start notes and trip comments for "no contest" wording, Value
+  of Race $0, races with odds but no payouts) found **3**:
+  * **CD 2026-09-19 R2:** six-horse spill, voided by the stewards, straight
+    wagers refunded (Doug confirmed with FOX19 and Horse Racing Nation; links
+    in the CSV).
+  * **CBY 2022-09-14 R4:** Mickey Dobbs dislodged his rider leaving the
+    chute, and the outriders pulled up the field; "subsequently declared a no
+    contest by the stewards".
+  * **RP 2025-08-30 R1:** "Race declared no contest due to technical issues".
+    The chart still prints a running order and a 59.36 final time.
+  "No contest" in a trip note meaning "no match" (CT 2022-01-27 R2, FG
+  2023-03-25 R3, LAD 2023-05-30 R3, LAD 2023-08-07 R2, CBY 2023-08-12 R1) is
+  not a voided race; those are kept. **Live DB: none of the 3 is there** (two
+  are feeder tracks; CD isn't live), and no live-track chart has a
+  no-contest race. Live unchanged. **For any live-parser change:** the live
+  parser has no no-contest rule. A voided race at a live track would load
+  with finish positions and count as a start.
 
 ### Follow-ups, not started
 

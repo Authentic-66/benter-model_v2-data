@@ -844,3 +844,64 @@ log the live side in PHASE_6E; live parser unchanged.
   horse (`out/rekey_splits_feeder_cand_022.csv`); the 4 damaged charts (his
   re-download); Brisnet PP matching (`pp_entries_raw.horse_norm`) still uses
   the suffix-free key, to check before step 5.
+
+### Doug's answers on 1489f50, 2026-11-23 (late)
+
+* **Pedigree review list:** `candidate_1_4/out/split_pedigree_review.csv`
+  (28 rows = the 14 pairs). Each row shows the name with its suffix, the
+  horse id, every start (track, date, race, finish), the sire, dam,
+  dam-sire and foaling details now attached, and which row holds them, plus
+  blank `correct_*`, `equibase_refno` and `doug_note` columns for Doug.
+  Nothing has been changed; apply after his answers.
+* **No-contest races (Doug confirmed CD 2026-09-19 R2):** dropped from the
+  candidate data entirely, along with the 2 others the chart scan found:
+  CBY 2022-09-14 R4 (rider dislodged leaving the chute, field pulled up) and
+  RP 2025-08-30 R1 ("technical issues"). Logged in `excluded_races.csv`
+  (with Doug's sources) and in PHASE_6E. The scratch DB
+  (`feeder_cand_022.db`) lost 3 races, 27 entries and 3 exotic rows.
+  CD chart summary: `out/cd_20260919_r2_no_contest.md`. Live: none of the
+  three are in it, and no live-track chart has one.
+  * Scan method: footnotes, start notes and trip comments in the scratch DB
+    (every loaded chart, live and feeder) for no-contest wording, plus Value
+    of Race $0 and races with odds but no payouts. Five trip notes that say
+    "no contest" in the sense of "no match" were checked and kept.
+  * Re-apply `apply_exclusions.py` after any candidate re-load.
+* **PP name matching, suffix-aware (candidate):**
+  `candidate_1_4/brisnet_pp_parser_cand.py`. The live Brisnet parser read
+  the "(Ire)"/"(GB)" after the horse name and threw it away. The candidate
+  keeps it as `horse_country` and as part of the name ("Name (IRE)"), the
+  same form as the candidate chart DB, so every name-based key downstream
+  (card horse lookup, `pp_entries_raw.horse_norm`, the bridge index,
+  card_picks' ML map) includes it. Check: `pp_identity_check.py` on every
+  DED PP file (see below).
+  * The candidate Brisnet parser reads the country from the name line
+    ("(Ire)") or, failing that, the breeder line ("Brdr: Yano Bokujo (JPN)";
+    US state and Canadian province codes ignored, matching the charts, which
+    give Canada-breds no suffix). Foreign-breds usually show it only on
+    the breeder line.
+  * **Known miss:** when the breeder name is long, the left-column text cuts
+    it off before the code, and the full-width line is garbled (Restore (FR),
+    elp0823y). In the candidate DB that horse is "Restore (FR)", so a missed
+    suffix would load it as a NEW horse with no history. The check now
+    compares every card horse's resolved horse id (live parser + live DB vs
+    candidate + scratch DB) to count these.
+  * First DED run (11/23 ~21:00) was INVALID: a bug fed every file the
+    first card's text. It was fixed and rerun; the empty output was deleted.
+  * Running at session end: `out/pp_check_ded/` (24 DED cards) and
+    `out/pp_check_foreign/` (13 GP/CT/ELP cards with known foreign-breds).
+    Read each `pp_identity_check.log`: "other differences" must be 0, and the
+    card-load line shows same horse / LOST / DIFFERENT counts.
+
+#### Where to resume (11/24)
+
+1. **Morning: the 11/24 card build + side-by-side first** (1:30 PM card;
+   nothing heavy before it).
+2. Read the two pp_check logs (above). If any LOST rows: decide with Doug how
+   to handle a missed suffix (e.g. a fallback when the bare key finds no
+   horse but exactly one "Name (CC)" exists, flagged, not silent). The
+   suffix-aware PP path is candidate only and isn't wired into any loader yet
+   (step 5).
+3. Then **step 4, point-in-time pars**, on `feeder_cand_022.db` (no-contests
+   and LAD R3 already excluded).
+4. Waiting on Doug: `out/split_pedigree_review.csv` (14 pairs), the 4 damaged
+   charts.
