@@ -8,6 +8,8 @@ gains " (CC)" and the new horse_country field is set (None everywhere else). Any
 difference fails the check. For EVERY horse it compares the horse id a card load would
 resolve (live parser + live DB vs candidate parser + scratch DB; read-only), and for the
 suffix horses it reports which row each key finds in each DB.
+Since 2026-11-27 the candidate side resolves through horse_resolve_cand.resolve() (exact key,
+then the flagged suffix fallback); every fallback decision goes to <out>/suffix_fallback.jsonl.
 Writes <out>/pp_identity_check.csv (one row per suffix horse) and prints a summary.
 """
 import csv, importlib.util, json, sqlite3, sys
@@ -31,6 +33,8 @@ def _load(name, path):
 live = _load("bpp_live", DPV1 / "brisnet_pp_parser.py")
 cand = _load("bpp_cand", HERE / "brisnet_pp_parser_cand.py")
 from equibase_pdf_parser import normalize_name  # noqa: E402  (the corpus key)
+sys.path.insert(0, str(HERE))
+from horse_resolve_cand import resolve  # noqa: E402
 READ = live.extract_text  # the real reader, kept before each file patches both parsers
 
 out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
@@ -49,6 +53,7 @@ def lookup(db, key):
 
 from collections import Counter  # noqa: E402
 rows, bad, n_h, n_files, ident, lost = [], [], 0, 0, Counter(), []
+fb_log = open(out / "suffix_fallback.jsonl", "w", encoding="utf-8"); methods = Counter()
 for f in files:
     text = READ(f, None)
     live.extract_text = cand.extract_text = lambda *_a, _t=text, **_k: _t
@@ -76,7 +81,12 @@ for f in files:
             # live DB) vs the one the candidate resolves (candidate parser, scratch DB;
             # horse ids carry over from the live copy)
             lid = lookup("live", normalize_name(ha["horse_name"]))[0]
-            cid = lookup("scratch", normalize_name(hb["horse_name"]))[0]
+            cid, meth, rec = resolve(dbs["scratch"], hb["horse_name"], hb.get("horse_country"), hb.get("sire"))
+            cid = "" if cid is None else cid
+            methods[meth] += 1
+            if rec:
+                rec.update(file=f.name, race=ra["race_num"], pgm=ha["program_num"], live_id=lid)
+                fb_log.write(json.dumps(rec, default=str) + chr(10))
             kind = ("same horse" if lid == cid and lid != "" else "new horse both ways" if lid == cid
                     else "LOST: live finds a horse, candidate none" if cid == "" else
                     "candidate finds, live none" if lid == "" else "DIFFERENT horse")
@@ -98,6 +108,10 @@ with open(out / "pp_identity_check.csv", "w", newline="", encoding="utf-8") as f
         w = csv.DictWriter(fh, list(rows[0])); w.writeheader(); w.writerows(rows)
 print(f"PP files {n_files}, horses {n_h}, with a country suffix {len(rows)}, other differences {len(bad)}")
 print("card-load horse resolution, live vs candidate:", dict(ident))
+print("candidate resolve methods:", dict(methods))
+fb_log.close()
+for l in open(out / "suffix_fallback.jsonl", encoding="utf-8"):
+    print("  FALLBACK", l.strip())
 for x in lost:
     print("  ", x)
 for x in bad[:20]:

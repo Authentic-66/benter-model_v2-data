@@ -67,7 +67,7 @@ Same checks as for 11/14:
   * **Post-scratch: R2 #6 Shirley Our Joy too.** Doug's #1 #3 Wewela was a
     vet scratch, so his post-scratch #1 is #6, the same as the model's and
     Don's. Added at scoring under the written rule (11/05), the same case as
-    11/06 R2. **Doug to confirm it counts.**
+    11/06 R2. **Doug confirmed 11/27: it counts.**
 * **Scratches (from the chart), 6:**
   * R2 #3 Wewela and #7 She'salonelysailor (vet). Wewela was Doug's #1, Don's
     2nd and the model's 3rd.
@@ -217,8 +217,8 @@ over 4-1 either. All four were ITM.
 | 2 | #6 Shirley Our Joy | **post-scratch** (Doug's #1 scratched) | 0.3 (fav) | **1st** | $2.60 / $2.10 / $2.10 |
 | 3 | #6 Alajuela | pre-race | 1.0 (fav) | **1st** | $4.00 / $2.40 / $2.40 |
 
-File: **31 graded, 11 W, 22 ITM** (with 11/24's two and the R2 row pending
-Doug's OK). Doug's bets on them: not known yet.
+File: **31 graded, 11 W, 22 ITM** (with 11/24's two and the R2 row, confirmed by
+Doug 11/27). Doug's bets on them: not known yet.
 
 ## Name matching ON: 11/05–11/25 vs the earlier 1.3.2 cards
 
@@ -389,7 +389,7 @@ Meet tally after 11/25 (`watch_people_tally.csv`; logged record runs only):
 ## Things that look off
 
 1. **A post-scratch consensus (R2) that nobody logged pre-race.** It fits the
-   written rule, like 11/06 R2. Doug to confirm.
+   written rule, like 11/06 R2. Doug confirmed 11/27 that it counts.
 2. **Two high-confidence 3rds paid nothing to place** (R1 Madoria at 0.9-1,
    R6 Party At Jays). Test 1's place line fell from +8.8% to +3.0% on a night
    all four qualifiers hit the board.

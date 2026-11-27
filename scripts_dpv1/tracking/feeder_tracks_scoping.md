@@ -1038,9 +1038,12 @@ pars is step 5; nothing here touches the live DB, model or pipeline.
    * Folds: with no 2022 training rows, the 2023 fold has nothing to train on.
      Both arms are compared on the **2024, 2025 and 2026 folds** (same OOS
      races). The pre-registered 2025+ test window is unchanged.
+   * **Confirmed by Doug 2026-11-27 (later):** control retrain on 2023+,
+     scratch copy only, compared on the 2024–26 folds; live 1.3.2 untouched.
    * Optional, reported but not deciding: the 1.3.2-as-shipped (2022 start)
      OOS on the same races, to show what the window alone does.
-3. **PP suffix fallback: recommendation (Doug to approve).** A flagged
+3. **PP suffix fallback: APPROVED by Doug 2026-11-27 as written below;
+   coded and tested on the scratch copy (results after this list).** A flagged
    fallback, never silent:
    * Only when the suffix-aware key finds **no** horse, and the bare name
      finds **no** suffix-free horse, and **exactly one** "Name (CC)" horse
@@ -1061,6 +1064,36 @@ pars is step 5; nothing here touches the live DB, model or pipeline.
      PDF text itself (the full-width line is garbled), so a better regex
      cannot recover it on every card. The fallback covers that case and the
      log shows each use.
+
+**Suffix fallback, coded 2026-11-27 (candidate only, not in any loader):**
+`candidate_1_4/horse_resolve_cand.py` `resolve(db, name, country, pp_sire)`
+returns (id, method, log record). Methods: `exact`, `new`, `suffix_fallback`
+(used; "sire unchecked" when either sire is unknown) and
+`suffix_fallback_refused` (two or more twins, or a sire mismatch).
+`pp_identity_check.py` now resolves the candidate side through it and writes
+every fallback decision to `<out>/suffix_fallback.jsonl`.
+**Acceptance: PASSED 2026-11-27.**
+* 13 foreign-bred cards (`out/pp_check_foreign_fallback.log`): 1,034 horses,
+  0 other differences, 0 DIFFERENT. All 4 LOST now resolve to the live horse
+  via `suffix_fallback`. Emerging Leader (ARG), Restore (FR) and Sod Siren
+  (FR) were used with the sire matching. Es Aristocratico (ARG) was used with
+  the sire unchecked (the DB has no sire for it; the PP says Angiolo).
+  Methods: exact 1,025, new 5, fallback 4, refused 0.
+* 24 DED cards, the same set as the 1,963 baseline (`out/pp_check_ded_fallback.log`):
+  1,963/1,963 same horse, all exact, 0 fallback decisions.
+* Unit checks: a sire mismatch is refused, two suffixed twins are refused
+  (in-memory DB), and a read suffix never falls back.
+* For step 5: the 3 DED cards added since (11/24, 11/25, 11/27; 208 horses)
+  give 14 mismatches, none from the fallback. 10 are debut or new horses that
+  the live DB created after the scratch copy (24 Nov 08:15). 4 are shippers
+  that live loaded as new horses (ids 50406/50409/50415/50416) but the
+  scratch DB finds with feeder history: K Dog (PRM), Faire Plaisir (CD),
+  Lucy Pearl (LS) and Ambrose (PRM). The PP sire matches for 3; Lucy Pearl
+  has no sire in the scratch DB. This is the intended feeder gain. Step 5
+  has to re-key these live ids when it rebuilds from the live DB.
+Next: step 5 on Doug's go-ahead (after the weekend of 11/28–29). Step 5 wires
+`resolve()` into the candidate load path and logs fallback uses to
+`logs/name_matches.jsonl`.
 
 **HOLD (Doug, 2026-11-24 ~8:30 AM):** weekly usage at 94%. No 1.4 work until
 Thursday 2026-11-26; only the 11/24 scoring and the 11/25 card + scoring run

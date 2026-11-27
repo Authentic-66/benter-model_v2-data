@@ -7396,9 +7396,14 @@ when it is built, and an OFF switch that reproduces 1.3.2's logged runs.
        not touched. With no 2022 training rows, the first fold that can
        validate is 2024, so the same-OOS-races rule uses **2024+ folds only**
        (the pre-registered 2025+ test window is unaffected).
+     * **CONFIRMED by Doug 2026-11-27 (later):** the 1.3.2 control retrain on
+       the 2023+ window, scratch copy only, compared on the 2024–26 folds; live
+       1.3.2 untouched.
      * **PP suffix fallback** (4 LOST horses on the foreign-bred check):
-       recommendation in `tracking/feeder_tracks_scoping.md` ("Decisions
-       2026-11-27"); Doug to approve before it is coded.
+       **approved by Doug 2026-11-27** as recommended in
+       `tracking/feeder_tracks_scoping.md` ("Decisions 2026-11-27"); coded and
+       tested on the scratch copy (`candidate_1_4/horse_resolve_cand.py`).
+     * **Step 5 waits for Doug's go-ahead after the weekend.**
 5. **Same-day features as of start of day** (added 2026-11-09, Doug). Compute
    `days_since_jockey_last_win` and `days_since_trainer_last_win` from wins
    on dates **strictly before** the race date, the rule every other

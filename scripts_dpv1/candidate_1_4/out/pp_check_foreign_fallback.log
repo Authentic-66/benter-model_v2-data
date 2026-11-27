@@ -1,0 +1,27 @@
+PP files 13, horses 1034, with a country suffix 19, other differences 0
+card-load horse resolution, live vs candidate: {'same horse': 1028, 'new horse both ways': 5, 'candidate finds, live none': 1}
+candidate resolve methods: {'exact': 1025, 'new': 5, 'suffix_fallback': 4}
+  FALLBACK {"method": "suffix_fallback", "pp_name": "Emerging Leader", "bare_key": "emergingleader", "pp_sire": "Il Campione", "candidates": ["21659 Emerging Leader (ARG)"], "decision": "used", "matched_id": 21659, "matched_name": "Emerging Leader (ARG)", "db_sire": "ilcampione", "file": "gpx0508y.pdf", "race": 3, "pgm": 2, "live_id": 21659}
+  FALLBACK {"method": "suffix_fallback", "pp_name": "Es Aristocratico", "bare_key": "esaristocratico", "pp_sire": "Angiolo", "candidates": ["22060 Es Aristocratico (ARG)"], "decision": "used (sire unchecked: not known on both sides)", "matched_id": 22060, "matched_name": "Es Aristocratico (ARG)", "db_sire": null, "file": "gpx0621y.pdf", "race": 8, "pgm": 2, "live_id": 22060}
+  FALLBACK {"method": "suffix_fallback", "pp_name": "Restore", "bare_key": "restore", "pp_sire": "Uncle Mo", "candidates": ["37848 Restore (FR)"], "decision": "used", "matched_id": 37848, "matched_name": "Restore (FR)", "db_sire": "unclemo", "file": "elp0823y.pdf", "race": 1, "pgm": 6, "live_id": 37848}
+  FALLBACK {"method": "suffix_fallback", "pp_name": "Sod Siren", "bare_key": "sodsiren", "pp_sire": "Pinatubo", "candidates": ["20047 Sod Siren (FR)"], "decision": "used", "matched_id": 20047, "matched_name": "Sod Siren (FR)", "db_sire": "pinatubo", "file": "gpx0509y.pdf", "race": 2, "pgm": 6, "live_id": 20047}
+   ('gpx0509y.pdf', 8, 3, 'Dee Snook (IRE)', 'candidate finds, live none', '', 53570)
+  ctx0606y.pdf R1 #6 Skip Forward (JPN): live DB old->20689 Skip Forward (9) | scratch old->- (0) new->20689 Skip Forward (JPN) (9)
+  ctx0619y.pdf R9 #1 Impetus Echo (GB): live DB old->18204 Impetus Echo (20) | scratch old->- (0) new->18204 Impetus Echo (GB) (20)
+  gpx0522y.pdf R6 #2 Ace Ventura (CHI): live DB old->20208 Ace Ventura (11) | scratch old->- (0) new->20208 Ace Ventura (CHI) (11)
+  gpx0531y.pdf R4 #6 Holy Stick (CHI): live DB old->19992 Holy Stick (17) | scratch old->- (0) new->19992 Holy Stick (CHI) (17)
+  gpx0531y.pdf R6 #5 Capitan Danny (CHI): live DB old->19429 Capitan Danny (6) | scratch old->- (0) new->19429 Capitan Danny (CHI) (6)
+  gpx0606y.pdf R1 #12 Iron (FR): live DB old->21866 Iron (5) | scratch old->- (0) new->21866 Iron (FR) (5)
+  gpx0606y.pdf R5 #8 Del Mar Sunrise (IRE): live DB old->21121 Del Mar Sunrise (9) | scratch old->- (0) new->21121 Del Mar Sunrise (IRE) (9)
+  gpx0606y.pdf R6 #4 Malcolm X (PER): live DB old->19695 Malcolm X (9) | scratch old->- (0) new->19695 Malcolm X (PER) (10)
+  gpx0607y.pdf R8 #5 Heart Beats True (IRE): live DB old->22017 Heart Beats True (4) | scratch old->- (0) new->22017 Heart Beats True (IRE) (4)
+  gpx0613y.pdf R8 #4 Ace Ventura (CHI): live DB old->20208 Ace Ventura (11) | scratch old->- (0) new->20208 Ace Ventura (CHI) (11)
+  gpx0613y.pdf R8 #7 Holy Stick (CHI): live DB old->19992 Holy Stick (17) | scratch old->- (0) new->19992 Holy Stick (CHI) (17)
+  elp0823y.pdf R8 #6 Lush Lips (GB): live DB old->18236 Lush Lips (4) | scratch old->- (0) new->18236 Lush Lips (GB) (6)
+  elp0823y.pdf R8 #10 Icona (IRE): live DB old->21256 Icona (4) | scratch old->- (0) new->21256 Icona (IRE) (5)
+  elp0823y.pdf R8 #11 Devassa (BRZ): live DB old->38198 Devassa (1) | scratch old->- (0) new->38198 Devassa (BRZ) (3)
+  elp0822y.pdf R8 #12 La Cantera (IRE): live DB old->17623 La Cantera (18) | scratch old->- (0) new->17623 La Cantera (IRE) (20)
+  gpx0509y.pdf R8 #3 Dee Snook (IRE): live DB old->- (0) | scratch old->- (0) new->53570 Dee Snook (IRE) (1)
+  gpx0509y.pdf R10 #5 Restock (JPN): live DB old->21899 Restock (4) | scratch old->- (0) new->21899 Restock (JPN) (4)
+  gpx0509y.pdf R10 #11 Del Mar Sunrise (IRE): live DB old->21121 Del Mar Sunrise (9) | scratch old->- (0) new->21121 Del Mar Sunrise (IRE) (9)
+  gpx0904y.pdf R7 #3 Restock (JPN): live DB old->21899 Restock (4) | scratch old->- (0) new->21899 Restock (JPN) (4)
