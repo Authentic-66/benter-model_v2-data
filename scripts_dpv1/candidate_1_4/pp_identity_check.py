@@ -8,6 +8,9 @@ gains " (CC)" and the new horse_country field is set (None everywhere else). Any
 difference fails the check. For EVERY horse it compares the horse id a card load would
 resolve (live parser + live DB vs candidate parser + scratch DB; read-only), and for the
 suffix horses it reports which row each key finds in each DB.
+The default (every DED PP file) grows with each card. The 1,963/1,963 acceptance set is
+the 24 cards through ded1121y.pdf: pass those paths explicitly. Cards loaded after the
+scratch copy (24 Nov 08:15) show live-only new horses as LOST/DIFFERENT, not as errors.
 Since 2026-11-27 the candidate side resolves through horse_resolve_cand.resolve() (exact key,
 then the flagged suffix fallback); every fallback decision goes to <out>/suffix_fallback.jsonl.
 Writes <out>/pp_identity_check.csv (one row per suffix horse) and prints a summary.

@@ -159,6 +159,19 @@ equal True`, `picks: N rows, 0 diffs`, and `result: clean; streak K of 14`.
 * `result: DIFF` (exit 1) resets the count to 0. **Report it to Doug** with
   the `detail` column, and don't reseed until it is understood. After the
   fix, use `run ... --reseed`.
+* **If Doug built the card himself and did not run C** (added 2026-11-27):
+  run it next session **before any chart load**. It compares against the
+  current full build, and a chart load followed by a rebuild replaces that
+  build, so the night can no longer be checked (11/25 was run this way on
+  11/27: clean).
+* **Card built before the previous chart was loaded** (as on 11/25): the
+  card's horses are not affected unless they ran on the missing date, but the
+  jockey and trainer stats are one card behind. That card's pre-race mounts
+  count as starts with no wins. To measure the effect, compare
+  that card's `entry_features_dpv1` rows in its `pre-...res.bak` (taken just
+  before its own chart load, so it still holds the pre-race build) with the
+  next full build, matched on race and program number. Don't use the next
+  night's `-run.bak`: by then the chart has replaced those entries.
 * **Pass:** 14 clean nights in a row. Doug then decides whether incremental
   becomes the build of record.
 * **Weekly full-rebuild check:** every run compares against that night's
