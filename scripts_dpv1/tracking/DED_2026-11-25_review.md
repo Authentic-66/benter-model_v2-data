@@ -32,7 +32,26 @@ Same checks as for 11/14:
   * **No 11/25 horse ran on 11/24**, so no horse's own record was missing.
   * The people features were one card short: 61 of 67 starters had a jockey,
     and 29 a trainer, who had 11/24 mounts or starters.
-  * <<NOCHART>> (measured from the 11/27 full build: see below once filled)
+  * **Measured 11/27** (read-only): the 11/25 build's feature rows (in
+    `pre-ded1125res.bak`) against the 11/27 full build, which had the 11/24
+    chart. The 11/24 results changed the **jockey stats for 23 of the 61
+    starters** and the **trainer stats for 3**. The 11/24 card had been in
+    the DB as a pre-race card with no finishes, so its mounts counted as
+    starts with no wins.
+    * Jockey win rates rose: 30-day shrunk rate +0.014 on average (max
+      +0.029, against a mean of 0.117); 90-day +0.009; 365-day, track,
+      surface and distance +0.004 to +0.005. `days_since_jockey_last_win`
+      fell by 4.1 days on average on 15 starters.
+    * By rider: Roman, Harry Hernandez and Fusilier 4 starters each, Julio
+      Ramirez Jr. and Jose Rodriguez 3, Spann and Fernando Del Cid 2, Rosier
+      1. Most won on 11/24 (Harry Hernandez won three).
+    * Trainers: 30-day rate +0.022 on 3 starters.
+    * The race-level columns (odds, weights, field size, race type, pace in
+      the race) also differ, but only because the chart replaced the PP card.
+      That is not the 11/24 effect.
+    * Not re-scored. The changes are small and all one way (11/24 winners'
+      riders were slightly underrated). Harry Hernandez's mounts (R1 #3,
+      R4 #1, R6 #1, R7 #4) were on the low side, and he won three of four.
 
 ## Pre-race
 
