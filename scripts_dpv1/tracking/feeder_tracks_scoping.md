@@ -1019,6 +1019,49 @@ pars is step 5; nothing here touches the live DB, model or pipeline.
    the feature build reads `computed_speed_figures_dpv1`, so step 5 must
    point it at the PIT table in the scratch copy (never the live one).
 
+### Decisions 2026-11-27 (Doug), after step 4 — recorded only, step 5 not started
+
+1. **FG turf +2.9 accepted** as the honest point-in-time result. Open for
+   later (not blocking): check FG turf rail settings / course changes in
+   2024–26 against the shift (charts carry the rail distance in the race
+   header; a course renovation would show as a step change by month).
+2. **Training window: from 2023; 2022 is history only.**
+   * 1.3.2 trains from **2022-01-01** (`prepare_training_dpv1.TRAIN_DATE_MIN`),
+     with rolling yearly folds validating 2023, 2024, 2025, 2026.
+   * **So 1.3.2 needs a control retrain on the same window for a fair
+     comparison: yes.** Otherwise the candidate differs from 1.3.2 in three
+     ways at once (feeders, PIT pars, window), and a 2022 row still carries
+     about a third of a 2026 row's weight at the 2.5-year half-life. The
+     control = 1.3.2's config and frozen pars, no feeders, training rows
+     2023+, 2022 as history, the candidate parser (option 1), same grid and
+     folds. Scratch copy only; the live model is untouched.
+   * Folds: with no 2022 training rows, the 2023 fold has nothing to train on.
+     Both arms are compared on the **2024, 2025 and 2026 folds** (same OOS
+     races). The pre-registered 2025+ test window is unchanged.
+   * Optional, reported but not deciding: the 1.3.2-as-shipped (2022 start)
+     OOS on the same races, to show what the window alone does.
+3. **PP suffix fallback: recommendation (Doug to approve).** A flagged
+   fallback, never silent:
+   * Only when the suffix-aware key finds **no** horse, and the bare name
+     finds **no** suffix-free horse, and **exactly one** "Name (CC)" horse
+     exists in the DB.
+   * Then also require the PP's sire to match that horse's sire where both
+     are known (Brisnet prints the sire); a mismatch means new horse + flag.
+   * Every use is logged (method `suffix_fallback`, PP name, matched id and
+     name, file, race, program) in the same log as the other name matches,
+     and counted on the card_picks header line like alias matches.
+   * Two or more "Name (CC)" candidates: no guess; load as new and flag for
+     Doug.
+   * **Acceptance:** rerun `pp_identity_check.py`. The 13 foreign-bred cards
+     must show the 4 LOST (Emerging Leader, Es Aristocratico, Restore, Sod
+     Siren) as same horse, with 0 DIFFERENT and 0 other differences, and the
+     24 DED cards must stay 1,963/1,963 same horse. Candidate only until
+     step 5 wires it in.
+   * Why not fix the breeder-line read alone: the code is cut off in the
+     PDF text itself (the full-width line is garbled), so a better regex
+     cannot recover it on every card. The fallback covers that case and the
+     log shows each use.
+
 **HOLD (Doug, 2026-11-24 ~8:30 AM):** weekly usage at 94%. No 1.4 work until
 Thursday 2026-11-26; only the 11/24 scoring and the 11/25 card + scoring run
 before then. Resume here on Thursday with the step-4 questions above (FG turf,

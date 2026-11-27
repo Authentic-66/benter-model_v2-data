@@ -7379,6 +7379,26 @@ when it is built, and an OFF switch that reproduces 1.3.2's logged runs.
        entry and its own live load step (scoping plan step 8).
      * Progress: see "Feeder tracks: build log" in
        `tracking/feeder_tracks_scoping.md`.
+   * **DECISIONS 2026-11-27 (Doug; after step 4, before step 5).** Recorded
+     only; step 5 not started.
+     * **FG turf +2.9 (PIT vs frozen, 2025-26): accepted** as the honest
+       point-in-time result (the frozen pars' look-ahead). The rail-setting /
+       course-change question is noted to look into later; it does not block
+       step 5.
+     * **Training window: train from 2023, with 2022 as history only** (2022
+       races feed the features as past performance; no 2022 training rows).
+       This is because PIT figures are thin in 2022 at EVD, LAD and the
+       feeders. 1.3.2 trains from 2022-01-01 (`TRAIN_DATE_MIN`), so the
+       comparison needs a **1.3.2 control retrained on the same window, in
+       the scratch copy only** (1.3.2 config, frozen pars, no feeders, the
+       candidate parser as already decided). Otherwise a difference could
+       come from the window, not the feeders or PIT pars. The live 1.3.2 is
+       not touched. With no 2022 training rows, the first fold that can
+       validate is 2024, so the same-OOS-races rule uses **2024+ folds only**
+       (the pre-registered 2025+ test window is unaffected).
+     * **PP suffix fallback** (4 LOST horses on the foreign-bred check):
+       recommendation in `tracking/feeder_tracks_scoping.md` ("Decisions
+       2026-11-27"); Doug to approve before it is coded.
 5. **Same-day features as of start of day** (added 2026-11-09, Doug). Compute
    `days_since_jockey_last_win` and `days_since_trainer_last_win` from wins
    on dates **strictly before** the race date, the rule every other
