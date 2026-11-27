@@ -7,3 +7,4 @@ run_at,night,track,step,side_mode,reason,seeds_new,seeds_changed,seeds_removed,a
 2026-11-20T12:42:09+00:00,2026-11-20,DED,card,incremental,ok,143,0,69,4,143,81628,47.4,326761,326761,0,0,0,0,True,79,0,clean,5,
 2026-11-21T13:47:33+00:00,2026-11-21,DED,card,incremental,ok,160,0,79,19,160,81862,47.9,326842,326842,0,0,0,0,True,87,0,clean,6,
 2026-11-24T13:45:00+00:00,2026-11-24,DED,card,incremental,ok,138,0,87,13,138,80193,57.8,326893,326893,0,0,0,0,True,65,0,clean,7,
+2026-11-27T15:06:09+00:00,2026-11-25,DED,card,incremental,ok,67,0,0,0,67,77644,46.9,326960,326960,0,0,0,0,True,67,0,clean,8,
