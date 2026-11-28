@@ -197,9 +197,30 @@ None. All nine post-scratch #1s had their last race in the DB (PP days off =
 DB days, 9–79; R4 Kingscote's last race was LAD 9/09) and jockey and trainer
 history.
 
-## Missing-last-race horses (`missing_last_race_tally.py`)
+## Missing-last-race horses (`missing_last_race_tally.py`, run after scoring)
 
-MLR_PLACEHOLDER
+Two flagged starters, **both from no-data tracks**; no data-track gaps.
+The run's `cards:` line includes 11-27 (started after scoring).
+
+| R | horse | last race | model rank | P(ITM) | finished | odds |
+|---|---|---|---|---|---|---|
+| 4 | #8 Holiday Fantasy | EUR 11/01 | 4 of 8 | 35.4 | 7th | 8.8 |
+| 5 | #2 Fifth Prince | KD 9/06 | 3 of 7 | 35.6 | 4th | 32.1 |
+
+Tonight: **no-data tracks 2 starters, ITM 0 vs 0.7 expected, W 0 vs 0.2**;
+data tracks 0. Third card running with the no-data group at or below
+expectation (2 vs 2.2, 0 vs 1.4, 0 vs 0.7).
+
+| group (11/04–11/27) | starters | ITM | exp ITM | W | exp W |
+|---|---|---|---|---|---|
+| data tracks | 21 | 7 | 6.5 | 1 | 2.1 |
+| no-data tracks | 65 | **26** | **20.7** | 4 | 6.7 |
+| both | 86 | 33 | 27.2 | 5 | 8.8 |
+| all other starters | 946 | 351 | 327.9 | 123 | 109.8 |
+
+The no-data group is still above its P(ITM) over the stretch (26 vs 20.7;
+the gap narrows again, from +6.0 to +5.3). The data-track group is
+unchanged.
 
 ## First-time starters
 
