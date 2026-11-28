@@ -1,0 +1,18 @@
+{
+ "track": "DED",
+ "card_date": "2026-11-28",
+ "backup": "racing_full.db.ded1128-run.bak",
+ "created_utc": "2026-11-28T14:46:03+00:00",
+ "sha256": "08fbb84e1956859c7daaa122b5577e8b4724fe97dca6e33093d61c9e67a9d1ed",
+ "integrity": "ok",
+ "card_rows_in_backup": {
+  "entries": 0,
+  "pp_entries_raw": 0
+ },
+ "previous_backup": "racing_full.db.ded1127-run.bak",
+ "previous_sha256": "83e02810cbfff14c483707ae9a565244c309a00894bf140da81fa0d536ec971e",
+ "previous_card": {
+  "date": "2026-11-27",
+  "results_loaded": true
+ }
+}
