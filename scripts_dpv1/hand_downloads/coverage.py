@@ -38,16 +38,28 @@ CA = REPO / "scripts_dpv1/tracking/chart_archive"
 MEET_START = "2026-10-09"
 WEIGHT = {1: 3, 2: 2, 3: 1}
 MEET_X = 2
+# Starters before 2023 are history only in the 1.4 plan (train from 2023, 2022 as history; Doug 11/27),
+# so their previous races count half (Doug 11/29: "make sure the first 100 rows are the best ones").
+PRE2023_X = 0.5
+# Not US/Canada Thoroughbred tracks (Equibase static charts are US/Canada only): never listed.
+OUT_OF_SCOPE = {"MEY", "HCH", "ASC", "HIP"}
+# Codes Equibase itself prints in DED charts' Last Raced field, but whose archive URL has never been
+# tried (no request since the downloader was retired): the link is shown as unverified.
+UNVERIFIED_LINK = {"HCN": "Equibase code from its own DED charts' Last Raced field (2024-26), PP 'Hcn'; link never tried",
+                   "EUR": "Equibase code from its own DED charts' Last Raced field (Oct-Nov 2026), PP 'Eur'; link never tried",
+                   "GPW": "Gulfstream Park West (closed); link never tried",
+                   "AP": "Arlington Park (closed 2021); link never tried"}
 DB8 = {"CT", "DED", "ELP", "EVD", "FG", "GP", "LAD", "MNR"}   # tracks with charts in the live DB
 LR_RE = re.compile(r"^(\d{1,2})([A-Za-z]{3})(\d{2})(\d{0,2}?)([A-Za-z]+)(\d{0,2})$")
 MON = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 def _known_gaps():
     """Open rows of tracking/chart_archive/known_gaps.csv: always listed, wherever they rank."""
     with open(CA / "known_gaps.csv", encoding="utf-8") as fh:
-        return [(r["track"], r["date"]) for r in csv.DictReader(fh) if r.get("status", "open") == "open"]
+        return [(r["track"], r["date"], r.get("status", "open")) for r in csv.DictReader(fh)]
 
 
-KNOWN_GAPS = _known_gaps()
+KNOWN_GAPS = [(t, d) for t, d, st in _known_gaps() if st == "open"]
+PERMANENT_GAPS = {(t, d) for t, d, st in _known_gaps() if st == "permanent"}
 
 
 def parse_last_raced(raw):
@@ -192,9 +204,9 @@ def missing_rank(st, ch: Charts):
     score, starts, lastrace, meet = Counter(), Counter(), Counter(), Counter()
     for s in st:
         for k, key in enumerate(s["prev"], 1):
-            if ch.held(key) or key in ch.none:
+            if ch.held(key) or key in ch.none or key in PERMANENT_GAPS or key[0] in OUT_OF_SCOPE:
                 continue
-            w = WEIGHT[k] * (MEET_X if s["date"] >= MEET_START else 1)
+            w = WEIGHT[k] * (MEET_X if s["date"] >= MEET_START else 1) * (PRE2023_X if s["date"] < "2023-01-01" else 1)
             score[key] += w; starts[key] += 1
             lastrace[key] += k == 1; meet[key] += s["date"] >= MEET_START
     for g in KNOWN_GAPS:   # always listed
@@ -224,7 +236,7 @@ def build(db, arch_cache, pp_lines):
 
 HAND_DIR = Path("D:/Benter Model_v2 Data/hand_downloads")
 LIST_FIELDS = ["rank", "set", "track", "date", "starts", "as_last_race", "meet_starts", "score", "known_gap",
-               "url", "status"]
+               "url", "link_note", "status"]
 
 
 def write_hand_list(rows, summary_lines, outdir=HAND_DIR):
@@ -249,7 +261,7 @@ def write_hand_list(rows, summary_lines, outdir=HAND_DIR):
              "table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}",
              "th,td{text-align:left;padding:.3rem .5rem;border-bottom:1px solid var(--line)}th{font-weight:600;font-size:.85rem;color:var(--muted)}",
              "td.n{text-align:right}a{color:var(--accent)}tr.done td{color:var(--done);text-decoration:line-through}",
-             "tr.done td.st{text-decoration:none}nav a{margin-right:.6rem}</style></head><body>",
+             "tr.done td.st{text-decoration:none}.warn{color:#b26b00;font-size:.85em}nav a{margin-right:.6rem}</style></head><body>",
              "<h1>DED chart hand-download list</h1>",
              f"<p>{len(rows)} charts, {done} done. Download one set at a time into "
              "<code>D:/Benter Model_v2 Data/hand_downloads/inbox/</code>, then ask Claude to run the inbox script. "
@@ -266,9 +278,11 @@ def write_hand_list(rows, summary_lines, outdir=HAND_DIR):
         for r in rs:
             gap = " (known gap)" if str(r.get("known_gap")) in ("True", "1") else ""
             cls = " class='done'" if r.get("status") else ""
+            note = r.get("link_note") or ""
+            link = f"<a href='{e(r['url'])}'>chart PDF</a>" + (f" <span class='warn' title='{e(note)}'>unverified</span>" if note else "")
             parts.append(f"<tr{cls}><td class='n'>{r['rank']}</td><td>{e(r['track'])}{gap}</td><td>{r['date']}</td>"
                          f"<td class='n'>{r['starts']}</td><td class='n'>{r['as_last_race']}</td>"
-                         f"<td class='n'>{r['meet_starts']}</td><td><a href='{e(r['url'])}'>chart PDF</a></td>"
+                         f"<td class='n'>{r['meet_starts']}</td><td>{link}</td>"
                          f"<td class='st'>{e(r.get('status') or '')}</td></tr>")
         parts.append("</tbody></table>")
     parts.append("</body></html>")
@@ -319,11 +333,12 @@ def main():
     dim = []
     for n in steps:
         add = {(x["track"], x["date"]) for x in ranked[:n]}
-        t = coverage_table(st, lambda k: ch.held(k) or k in add)["all"]
-        dim.append((n, t[0], t[1], t[2]))
-    print("Diminishing returns (DB + archive + top N):")
-    for n, tot, a1, a3 in dim:
-        print(f"  top {n:>5}: last race {a1 / tot:6.1%}   last 3 {a3 / tot:6.1%}")
+        tab = coverage_table(st, lambda k: ch.held(k) or k in add); t = tab["all"]
+        y = [sum(tab[g][i] for g in ("2023", "2024", "2025", "2026") if g in tab) for i in range(3)]
+        dim.append((n, t[0], t[1], t[2], y[0], y[1], y[2]))
+    print("Diminishing returns (DB + archive + top N):        all starters          2023+ starters")
+    for n, tot, a1, a3, yt, y1, y3 in dim:
+        print(f"  top {n:>5}: last race {a1 / tot:6.1%}   last 3 {a3 / tot:6.1%}   |   {y1 / yt:6.1%}   {y3 / yt:6.1%}")
     json.dump({"live": live, "with_archive": witharch, "dim": dim, "n_missing": len(ranked),
                "generated": datetime.now().isoformat(timespec="seconds")},
               open(out / "coverage_summary.json", "w"), indent=1)
@@ -335,16 +350,21 @@ def main():
                         s["prev"][0] in ch.in_db, ch.held(s["prev"][0])])
     print(f"claimed-in starters (claimed in a previous race at another track, known from a chart we hold): {len(claimed)}")
     if a.write_list:
-        rows = [dict(x, set=(x["rank"] - 1) // 25 + 1, url=archive_url(x["track"], x["date"], tr), status="")
+        rows = [dict(x, set=(x["rank"] - 1) // 25 + 1, url=archive_url(x["track"], x["date"], tr),
+                     link_note=UNVERIFIED_LINK.get(x["track"], ""), status="")
                 for x in ranked]
         n, a1, a3 = witharch["all"]
         summ = [f"Built {datetime.now():%Y-%m-%d %H:%M} from {Path(a.db).name}"
                 + (" + the archive charts" if a.arch_cache else "") + ".",
                 f"DED starters 2022+ whose previous race was at another track: {n}. Now covered: last race "
                 f"{a1 / n:.1%}, last 3 {a3 / n:.1%}."]
-        summ += [f"After the top {d[0]}: last race {d[2] / d[1]:.1%}, last 3 {d[3] / d[1]:.1%}." for d in dim[1:-1]]
-        summ.append("Codes not in tracks.csv (country assumed usa, link may not work): "
-                    + ", ".join(sorted({x['track'] for x in ranked if x['track'] not in tr})))
+        summ += [f"After the top {d[0]}: last race {d[2] / d[1]:.1%}, last 3 {d[3] / d[1]:.1%} "
+                 f"(2023+ starters: {d[5] / d[4]:.1%}, {d[6] / d[4]:.1%})." for d in dim[1:-1]]
+        summ.append("Starters before 2023 count half (history only in the 1.4 plan). Left out: permanent gaps "
+                    + ", ".join(f"{t} {d}" for t, d in sorted(PERMANENT_GAPS)) + "; non-US/Canada codes "
+                    + ", ".join(sorted(OUT_OF_SCOPE)) + ".")
+        summ.append("Links marked 'unverified' (hover for why): "
+                    + ", ".join(sorted({x['track'] for x in ranked if x['track'] in UNVERIFIED_LINK})) + ".")
         write_hand_list(rows, summ)
         print("hand list written:", HAND_DIR / "hand_list.html")
 

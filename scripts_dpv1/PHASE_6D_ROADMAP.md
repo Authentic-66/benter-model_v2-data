@@ -7376,13 +7376,31 @@ picks change, load nothing and report. Scripts are in
     a `--reseed`, which doesn't count.
   * Either way the 14-night count restarts after a load. It needs a
     PHASE_6E input-change entry like any other.
-* **Open for Doug:**
-  1. Rerun the archive build when the PC has free memory (close other
-     programs; about 8+ GB needed), or measure on a smaller cut (for
-     example the 10 feeder tracks only).
-  2. Whether the live load waits for 1.4 (trained with this history,
-     point-in-time pars that give the new tracks figures), which is the
-     roadmap's existing route.
+* **DECISIONS 2026-11-29 (Doug, on the report above).**
+  1. **The six-card comparison is not rerun.** The code check settles the
+     rule's question. With the archive, 1.3.2 would see thousands of extra
+     past races with no speed figures at the new tracks, and its "looks
+     unraced" (`*__missing`) inputs would switch off for those shippers. 1.3.2
+     was never trained on that, and 52 races could not settle it either way.
+  2. **The live load waits for 1.4.** When 1.4 goes live, ALL archive charts
+     and every hand-downloaded chart go into the live DB at the same time,
+     with one PHASE_6E input-change entry and one side-by-side streak
+     restart. Until then the live DB stays as it is, and the side-by-side
+     streak carries on from 10 of 14.
+  3. **The inbox stays pointed at scratch `archive.db`.** That includes the
+     DED 2022 gap charts (hand list ranks 1–4, 10, 11, 19, …). Those charts
+     are not on disk anywhere on D:. They load into scratch as Doug downloads
+     them, and live at 1.4 go-live.
+  4. **Hand list:**
+     * EVD 2023-08-10 is a permanent gap (image-only) and is removed from the
+       list.
+     * HCN/EUR are confirmed as Equibase codes from its own DED charts' Last
+       Raced field, but their links are never tried, so they're shown as
+       "unverified".
+     * Ordered so that the first 100 rows are the best.
+  5. **Build wide, test narrow** (replaces the 1.4-history / 1.5 questions):
+     scoping in `tracking/build_wide_test_narrow_scoping.md`. Nothing built.
+     The 1.4 test and pass mark are unchanged.
 
 ### 1.4 candidate (bundled 2026-11-08, not started)
 

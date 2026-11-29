@@ -861,6 +861,27 @@ model that can handle any track's PP file.
   history at the new tracks, so its picks would change. Doug decides the next
   step.
 
+**Decisions (Doug, 11/29, after the impact report):**
+* **The live load waits for 1.4.** When 1.4 goes live, all archive charts and
+  every hand chart go into the live DB together, with one PHASE_6E
+  input-change entry and one side-by-side streak restart.
+* Until then the live DB is unchanged and the streak carries on from 10/14.
+* The six-card measurement is not rerun (the code check settles it; see the
+  roadmap).
+* **Inbox target stays the scratch `archive.db`**, including the DED 2022 gap
+  days (2022-10-05..08 and late Feb–Mar 2022). Those days are not on disk;
+  Doug downloads them by hand from set 1.
+* **Hand list:**
+  * EVD 2023-08-10 is removed (permanent, image-only; `known_gaps.csv`
+    status `permanent`).
+  * Non-US/Canada codes (MEY, HCH, ASC, HIP) are left out.
+  * HCN, EUR, GPW and AP links are marked "unverified". HCN and EUR are
+    Equibase's own codes (its DED charts print them in Last Raced), but no
+    link of theirs has been tried.
+  * Starters before 2023 count half, since 2022 is history only in the 1.4
+    plan. This keeps the first 100 rows on the starts that matter most.
+  * Doug works one set of 25 per sitting, from set 1.
+
 **Archive load (scratch, 11/29):**
 * 10,786 of 10,798 archive charts loaded with `load_chart.py`'s checks
   (`archive_impact/load_archive.py`), 24 new tracks created, integrity OK.
