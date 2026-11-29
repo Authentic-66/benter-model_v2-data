@@ -1,0 +1,5 @@
+timestamp,track,date,status,detail
+2026-11-29T14:37:15,RP,2026-11-18,error,"not a PDF"
+2026-11-29T14:37:27,RP,2026-11-19,error,"not a PDF"
+2026-11-29T14:37:41,RP,2026-11-20,error,"not a PDF"
+2026-11-29T14:37:41,,,stop,"3 not-a-PDF responses in a row (likely the bot-check page)"

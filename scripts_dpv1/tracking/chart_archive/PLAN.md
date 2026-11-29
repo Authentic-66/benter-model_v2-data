@@ -758,6 +758,53 @@ everything day1 logged as ok or 404, so a 404 day is never asked twice.
 On or after 11/30, the LS retry (`retry_ls_after_20261130.csv`, 2 requests)
 can go in the same run.
 
+## 19. Resume test run (Doug, 2026-11-29 14:37): STOPPED, read as the block
+
+Log: `chart_download_log_20261129.csv`. Transcript:
+`chart_download_transcript_20261129_143713.txt`. Settings: 10–15 s delays,
+cap 10.
+
+**Result: 3 requests, 3 × `not a PDF`, then the downloader's STOP.**
+RP 2026-11-18, 11-19 and 11-20 came back 14:37:15–14:37:41. Nothing was
+downloaded. The investigation afterwards sent no requests:
+
+* **No response body was kept.** `Get-Chart` deletes a non-PDF response as
+  soon as it reads the first 4 bytes, and the transcript only prints
+  "not a PDF". So the page itself can't be shown. The downloader is
+  unchanged.
+* **The archive delay is not the cause:**
+  * The same long-name URL served charts **1–3 days after the race**: CT
+    2026-11-14 on 11/15; RP 11-13/11-14 on 11/16; GP, WO and CD 11-14 on
+    11/16.
+  * 137 ok responses came for race dates 21 days old or less (lag 1–21),
+    alongside 160 404s.
+  * Before the 11/18 block, **no date under 3 weeks old ever returned
+    `not a PDF`.** Every earlier single not-a-PDF was for a date 185+ days
+    old (LS, WO, BTP, CD, KEE, AQU). The 11/18–11/21 block rows were dates
+    about 220 days old (TUP, LA).
+  * Today's three, 9–11 days old, are the only recent-date errors in any log.
+* **The hand-saved DED charts don't tell us anything about the archive URL.**
+  * The DED charts Doug saves from his browser are short-named:
+    `DED112726USA.pdf` (saved 11/28 08:29) and `DED112826USA.pdf` (11/29
+    11:45), both valid PDF-1.3. All 30 DED 2026 files from 10/09 on are
+    named this way.
+  * The 30 long-name files (`2026MMDD-usa-ded-a-d.standard.pdf`) are the
+    Jan–Feb 2026 charts, saved 9/18.
+  * The short name is the name the browser gives the file. It doesn't show
+    that the archive URL lags.
+* **The pattern matches the block:**
+  * Like 11/18 09:46, 11/18 14:32, 11/19 09:12 and 11/21 08:24, the first
+    requests of the run all failed in a row.
+  * They were on known race days (RP races Wed–Sat), where a missing chart
+    would be a 404, not an HTTP 200 page.
+* **Reading: (a), a block**, on everything the logs show. The one thing not
+  confirmed is the page itself.
+
+**Archive STOPPED (section 16 rule).** Doug decides about contacting
+Equibase. `resume_20261129_test.csv` and `_day1.csv` are **not to be run**
+until then. Nothing new was built, and no request or downloader change was
+made.
+
 ## Not done / open
 
 * GPW 2022, Stockton, Les Bois, Atlantic City, Retama TB: no codes or dates, so
@@ -771,6 +818,10 @@ can go in the same run.
 
 ## Where things stand (2026-11-29)
 
+* **UPDATE 14:37: the test run STOPPED on 3 not-a-PDF responses (section
+  19). Read as the block. The archive is stopped and Doug decides about
+  contacting Equibase. Do not run the resume files.** What follows is the
+  morning's prep, kept for reference.
 * **The pause has ended** (to 11/28). Resume files are prepared but not run
   (section 18):
   * `resume_20261129_test.csv` (10 requests) first.
