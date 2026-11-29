@@ -7290,6 +7290,9 @@ the logged 1.3.2 record run reproduced row for row on every card. In short:
     the model goes on hold, and HOLD_STATUS is written then") has not been
     acted on. No HOLD_STATUS file was written and the live model and pipeline
     are unchanged (Doug, 11/29: no live-model changes this session).
+  * **HOLD 2026-11-29 (Doug):** `HOLD_STATUS.md` written. The hold is a
+    status only: no real-money bets on model signals. The live model, the
+    DB, the runbook, the pipeline and the card builds are unchanged.
 * **Inputs inside the window.** Name matching is ON for all of it (from
   11/05). The starter-allowance loader fix (`bb5b1a5`) changes race-type
   input from DED 11/07, the first card loaded after it (11/07 has no
