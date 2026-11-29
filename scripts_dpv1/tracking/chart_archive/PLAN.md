@@ -805,6 +805,74 @@ Equibase. `resume_20261129_test.csv` and `_day1.csv` are **not to be run**
 until then. Nothing new was built, and no request or downloader change was
 made.
 
+## 20. Downloader RETIRED; hand downloads; all chart data to the live DB (Doug, 2026-11-29)
+
+**The downloader is retired.** Equibase blocked scripted requests on 11/18
+(batch_13), 11/18 14:32, 11/19, 11/21 and again on 11/29 (section 19). Doug is
+not contacting Equibase.
+* `tools/chart_downloader.ps1` is not to be run again.
+* No more batch files are built for it. The `batches/` files and the
+  `resume_20261129_*` files are kept as a record only.
+* Nothing may be automated (a script, a browser or anything else) to get past
+  the bot check.
+
+**Hand downloads (from 11/29).**
+* Doug downloads charts himself, in his own browser and at his own pace.
+* The work list is `D:/Benter Model_v2 Data/hand_downloads/hand_list.html`,
+  with the same rows in `hand_list.csv`. It comes in sets of 25: rank,
+  track, date, the DED starts each chart fills, and the Equibase archive
+  link.
+* Built by `scripts_dpv1/hand_downloads/coverage.py report ... --write-list`.
+  * It ranks every missing chart by the DED starts it fills: a horse's last
+    race counts 3, its 2nd race back 2, its 3rd 1.
+  * Starters on the current meet's cards (from 2026-10-09) count double.
+  * It leaves out charts already in the DB or the archive, and dates the old
+    downloader logged `none`.
+  * Every open row of `known_gaps.csv` is always listed.
+* Doug saves PDFs into `D:/Benter Model_v2 Data/hand_downloads/inbox/`.
+  `scripts_dpv1/hand_downloads/process_inbox.py` is run **only when Doug
+  says so**. It is a dry run by default; `--execute` does the work:
+  1. Checks the file is a valid PDF.
+  2. Reads the track and date from the chart header (never from the file
+     name).
+  3. Skips duplicates into `inbox/duplicates/`.
+  4. Renames the file to the archive format and moves it to
+     `<track folder>/<trk>-results-<year>/`.
+  5. Loads it into the target DB in `hand_downloads/config.json`.
+  6. Ticks the chart off the list and prints coverage before and after.
+  * Anything it can't identify stays in the inbox, with a line in
+    `inbox/_notes.txt`.
+  * `header_names.json` holds the chart-header names that `tracks.csv`
+    doesn't spell the same way (SWF, ATO, CT, MNR …).
+* **Target DB: the scratch copy with the archive loaded**,
+  `D:/Benter Model_v2 Data/scratch_archive_impact/archive.db`, because Part 2
+  (the live load) did not run. It changes to the live DB only on Doug's word.
+  With the live DB as target, the script calls `load_chart.py` unchanged,
+  with its backup and its refusals, including the new-track refusal.
+
+**Decision (Doug, 11/29): all chart data goes to the LIVE DB eventually**:
+the archive's 10,800 charts and every hand download, giving one DB and a
+model that can handle any track's PP file.
+* The condition: check first what it does to the live 1.3.2 model.
+* The impact check is in `scripts_dpv1/archive_impact/` (scratch DBs in
+  `D:/Benter Model_v2 Data/scratch_archive_impact/`). The result is in the
+  "Archive impact check" entry in PHASE_6D_ROADMAP.
+* **The live DB was not loaded:** 1.3.2's features change for horses with
+  history at the new tracks, so its picks would change. Doug decides the next
+  step.
+
+**Archive load (scratch, 11/29):**
+* 10,786 of 10,798 archive charts loaded with `load_chart.py`'s checks
+  (`archive_impact/load_archive.py`), 24 new tracks created, integrity OK.
+* 12 charts did not load. They are added to `known_gaps.csv` for hand
+  re-download:
+  * 10 damaged PDFs (bad Ascii85 streams or a password-locked file):
+    PRX 2023-01-10, PEN 2023-07-05, FL 2023-08-30, WO 2024-07-13,
+    LRL 2025-06-21, DEL 2025-07-16, PEN 2025-09-03, BAQ 2025-10-25,
+    LRL 2025-11-07, TAM 2025-11-19.
+  * 2 that the live parser doesn't read as charts: FAN 2022-08-06 and
+    FL 2023-08-15.
+
 ## Not done / open
 
 * GPW 2022, Stockton, Les Bois, Atlantic City, Retama TB: no codes or dates, so
@@ -816,7 +884,15 @@ made.
 * GG's closing date and the PM/NP dates are from memory, not checked against a
   source (TwinSpires only says "closed").
 
-## Where things stand (2026-11-29)
+## Where things stand (2026-11-29, evening)
+
+* **Downloader RETIRED.** From now on charts come only from Doug's hand
+  downloads, worked from `hand_list.html` through the inbox script
+  (section 20).
+* The archive (10,786 charts) is loaded **only in the scratch copy**. Nothing
+  was loaded into the live DB.
+
+## Where things stood (2026-11-29, afternoon)
 
 * **UPDATE 14:37: the test run STOPPED on 3 not-a-PDF responses (section
   19). Read as the block. The archive is stopped and Doug decides about

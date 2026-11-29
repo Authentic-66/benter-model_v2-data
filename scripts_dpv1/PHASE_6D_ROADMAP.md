@@ -7300,6 +7300,90 @@ the logged 1.3.2 record run reproduced row for row on every card. In short:
   was done by hand before the run. Any model or reranker change ends the
   window; report the parts separately.
 
+### Archive impact check: all charts into the live DB? (2026-11-29, Doug's decision; NOT loaded)
+
+Doug, 11/29: every chart (the ~10,800 archive charts and all later hand
+downloads) should end up in the LIVE DB, but first check what it does to the
+live 1.3.2 model. The rule: if 1.3.2 ignores the extra tracks, load live; if
+picks change, load nothing and report. Scripts are in
+`scripts_dpv1/archive_impact/`; the scratch DBs are in
+`D:/Benter Model_v2 Data/scratch_archive_impact/`.
+
+* **The scratch load:** the archive went into a verified copy of the live DB
+  (`archive.db`); `control.db` is an untouched copy.
+  * 10,786 of 10,798 charts loaded, through `load_chart.py`'s own
+    preflight, the same loader and the same count checks.
+  * The one difference: a track not in the DB was created (24 of them),
+    where `load_chart.py` would refuse.
+  * The integrity check is OK. 12 charts failed and are in `known_gaps.csv`.
+* **How 1.3.2 treats races at other tracks (from the code): it USES them as
+  history. It does not skip them.**
+  * **Speed figures** (`speed_figures_dpv1.py`, frozen pars
+    `pars-v1-20261108`):
+    * The par key includes the track.
+    * A cell that isn't in the frozen version falls back to the frozen
+      coarse cell for that track and surface, and there is none for a new
+      track. So it is "insufficient" and the entry gets **no figure (NULL)**.
+    * On the scratch copy: 1,110 timed cells not in the frozen pars, all
+      insufficient, so **0 of the 653,918 entries at the new tracks have a
+      speed figure.**
+  * **Features** (`feature_builder_dpv1.load_raw` reads every entry at every
+    track):
+    * The other-track races become each horse's previous races, feeding
+      `prev_*`, days since the last race, `career_*` counts and the
+      win/ITM shares.
+    * The trainer and jockey rates (30/90/365 days, at distance and surface,
+      at other tracks, home track), the `field_*` career-start features and
+      `horse_shipping_starts` all count them too.
+    * The `track_code` one-hot is all zeros for an unknown track, so a race
+      AT a new track scores with no track coefficient. That only matters for
+      predicting there, not for DED cards.
+    * The previous-race speed figure is NULL when the last race was at a
+      new track.
+  * **The PP bridge** fills only NULL slots ("the database always wins"):
+    * Today a shipper's `career_starts`, `days_since_last_race`, last-race
+      beaten lengths and so on come from the PP file.
+    * With the archive they come from the DB, and only the NULL speed
+      figure is still bridged.
+    * The non-bridgeable `*__missing` indicators that fire today for a
+      shipper ("looks unraced") switch off.
+  * **The PP reranker** reads only `pp_entries_raw` (PP career starts, days
+    off, races in 60 days, style, best speed) plus the base P(ITM). So it
+    changes only through the base model.
+  * **Name matching:** candidates are people with a charted start. The
+    archive adds thousands of jockeys and trainers, so the PP-name
+    resolution at future card loads can change ("ambiguous" goes up, and so
+    does "core").
+  * **The shipper flag** in `card_picks` counts prior starts at
+    `TRAINING_TRACKS` only, so it does not change.
+* **Rebuild of the last 6 DED cards (11/20–11/28) on the copies:**
+  * The control copy (no archive) is done. It already differs from the
+    saved live picks because of the post-scratch fields and a newer build:
+    5 of 52 #1s, mean |ΔP(ITM)| 0.026. So the archive effect has to be
+    measured against the control.
+  * **The archive copy's feature build did not finish.** The session
+    stopped it because the PC was critically low on memory (11.9 GB RAM; the
+    copy has 982,111 entries, against 327,084 live). Not rerun.
+* **Verdict: picks WOULD change; not loaded live (Part 2 not run).** From
+  the code alone, the archive changes inputs for every DED horse with history
+  at a new track, and the trainer, jockey and field features for many
+  others. So 1.3.2 does not "ignore the extra tracks". The rule says load
+  nothing.
+* **The side-by-side streak (part C, 10 of 14):**
+  * A live load would be an input change for most current horses.
+  * The next full build would differ from the incremental side table on
+    every affected entry, so the run would be a DIFF (streak reset to 0) or
+    a `--reseed`, which doesn't count.
+  * Either way the 14-night count restarts after a load. It needs a
+    PHASE_6E input-change entry like any other.
+* **Open for Doug:**
+  1. Rerun the archive build when the PC has free memory (close other
+     programs; about 8+ GB needed), or measure on a smaller cut (for
+     example the 10 feeder tracks only).
+  2. Whether the live load waits for 1.4 (trained with this history,
+     point-in-time pars that give the new tracks figures), which is the
+     roadmap's existing route.
+
 ### 1.4 candidate (bundled 2026-11-08, not started)
 
 Doug, 2026-11-08: the input changes below (four on 11/08, item 5 added
