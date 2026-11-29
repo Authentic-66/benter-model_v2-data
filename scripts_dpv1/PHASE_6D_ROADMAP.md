@@ -7270,6 +7270,26 @@ the logged 1.3.2 record run reproduced row for row on every card. In short:
   * The "If Test 1 fails … HOLD_STATUS" item still applies as written for
     Test 1. Test 1 completing is still a condition for anything going live
     (see the 1.4 pass mark below).
+* **RESULT 2026-11-29: Test 1 FAILED** (graded at the 11/28 scoring,
+  `tracking/high_conf_top1.csv`). The last two were 11/28 R1 #6 Takethe Hint
+  (#39, 2nd, $2.80 to place) and R2 #1 Play On Player (#40, 7th, $0).
+  * **$2 place: $79.50 back on $80 over 40 bets, ROI −0.6%.** The pass mark
+    was above 0%.
+  * Reported, not judged: 15 W, 30 ITM (26.96 expected from the logged
+    P(ITM)), 25 in the first two; $2 win $70.00 on $80 (−12.5%). Over-4-1
+    on final odds: 4 bets, $6.40 place back on $8.
+  * **Consistent with the out-of-sample −17.1% over 625 bets** (above). The
+    model is roughly calibrated on these horses, but they are short-priced,
+    so the place payouts don't cover the misses.
+  * **Conclusion: there is no edge in betting the model's high-confidence #1
+    to place. No more high-confidence place tests are planned.**
+  * The five later qualifiers (11/28 R3, R4, R5, R7, R8) are graded in
+    `tracking/high_conf_post_test.csv` only, for the record (3 W, 4 ITM;
+    $10.20 place on $10). They are not part of Test 1 and change nothing.
+  * **Open for Doug:** the pre-registered outcome above ("If Test 1 fails …
+    the model goes on hold, and HOLD_STATUS is written then") has not been
+    acted on. No HOLD_STATUS file was written and the live model and pipeline
+    are unchanged (Doug, 11/29: no live-model changes this session).
 * **Inputs inside the window.** Name matching is ON for all of it (from
   11/05). The starter-allowance loader fix (`bb5b1a5`) changes race-type
   input from DED 11/07, the first card loaded after it (11/07 has no

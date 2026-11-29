@@ -1,4 +1,4 @@
-# DED meet ticket replay — model, Don, Doug (through 2026-11-27)
+# DED meet ticket replay — model, Don, Doug (through 2026-11-28)
 
 > **⚠ Read this before choosing a bet from these tables.** Every number
 > here is in-sample: the results were known when the bets were compared.
@@ -57,8 +57,11 @@ rows added (34 per card: model 12, Don 11, Doug 11), all 737 earlier rows
 unchanged.** Every source sent picks before post on both cards. Re-run
 2026-11-28 with the 11/27 card: **34 rows added (model 12, Don 11, Doug 11),
 all 805 earlier rows unchanged.** Doug's 11/27 picks were sent at 2:56 PM,
-before the 4:43 PM first post: all 9 races graded. Sample now: 27 cards /
-231 races for the model, 26 / 222 for Don, 21 / 173 for Doug. (Don's 11/04
+before the 4:43 PM first post: all 9 races graded. Re-run 2026-11-29 with
+the 11/28 card: **34 rows added (model 12, Don 11, Doug 11), all 839 earlier
+rows unchanged.** Doug's 11/28 picks were sent at 4:23 PM (R1–R2) and 4:41 PM
+(R3–R9), before the 4:43 PM first post: all 9 races graded. Sample now: 28
+cards / 240 races for the model, 27 / 231 for Don, 22 / 182 for Doug. (Don's 11/04
 picks arrived after R1 had run; R1 is graded for him anyway.)
 
 **Re-run 2026-11-21 (late night): Pick tickets now follow the track's
@@ -123,14 +126,14 @@ from R3 on; Pick 4 and Pick 5 ending in R5 and the last race).
 
 ## Caveats
 
-* **Small samples.** 231 races for the model, 222 for Don, 173 for Doug. One
+* **Small samples.** 240 races for the model, 231 for Don, 182 for Doug. One
   ticket moves the ROI by tens of points: Don's Pick 4 (b) and Pick 5 (b)
   return is eight tickets ($141.00 on 10/23, $178.60 on 11/11; on 11/12 both
   Pick 4s, $27.15 + $15.45, and both Pick 5s, $51.90 + $68.10; on 11/21 the
   late Pick 4 $61.30 and Pick 5 $207.00, each two combinations). His 10/22
   Pick 4 ($205.15) and Pick 5 ($328.80) hits were move-ups past a scratch and
   no longer count under the track rule. Without those two lines Don's total
-  is $3,025.62 back on $3,515.40 (−13.9%).
+  is $3,108.62 back on $3,655.70 (−15.0%).
   (Don's own LP4 ticket hit on 10/29 for $150.15, and both his 11/19 Pick 4s hit, EP4 $39.30 and LP4 $104.00, his 11/20 LP4 for $75.60 and his 11/21 LP4 for $61.30, two combinations; his real tickets are graded
   in the card reviews, not here.)
 * **Not like for like on timing.** Doug picks on race day with scratches and
@@ -138,7 +141,7 @@ from R3 on; Pick 4 and Pick 5 ending in R5 and the last race).
   re-rank here then gives them the benefit of knowing the scratches too.
 * **Model record runs:** 10/10 and 10/14 were logged before the 10/15 PP
   fixes; 10/14 R1–R4 were logged after post. 1.3.0 ran 10/10–10/17, 1.3.1
-  10/21, 1.3.2 10/22–11/27 (name matching ON from 11/05).
+  10/21, 1.3.2 10/22–11/28 (name matching ON from 11/05).
 * Rankings are by P(ITM), not P(win): the win bet is the P(ITM) #1. Since
   2026-10-23 the model also has a **Win (top P(win))** line (see below). It is
   an alternative to the Win line, not an extra bet, so it is left out of the
@@ -150,62 +153,62 @@ from R3 on; Pick 4 and Pick 5 ending in R5 and the last race).
 
 ## By source (each over its own cards)
 
-### Model (27 cards: 10/10, 10/14, 10/15, 10/16, 10/17, 10/21, 10/22, 10/23, 10/24, 10/28, 10/29, 10/30, 11/4, 11/5, 11/6, 11/7, 11/11, 11/12, 11/13, 11/14, 11/18, 11/19, 11/20, 11/21, 11/24, 11/25, 11/27)
+### Model (28 cards: 10/10, 10/14, 10/15, 10/16, 10/17, 10/21, 10/22, 10/23, 10/24, 10/28, 10/29, 10/30, 11/4, 11/5, 11/6, 11/7, 11/11, 11/12, 11/13, 11/14, 11/18, 11/19, 11/20, 11/21, 11/24, 11/25, 11/27, 11/28)
 
 | bet | tickets | hits | cost | return | ROI |
 |---|---|---|---|---|---|
-| Win | 231 | 68 | $462.00 | $381.20 | -17.5% |
-| Win (top P(win)) *alt* | 231 | 68 | $462.00 | $377.80 | -18.2% |
-| Exacta box 2 | 231 | 24 | $462.00 | $220.60 | -52.3% |
-| Trifecta box 3 | 231 | 22 | $693.00 | $355.10 | -48.8% |
-| Superfecta box 4 | 231 | 21 | $554.40 | $302.30 | -45.5% |
-| Super wheel 3/3/3/ALL | 231 | 22 | $735.60 | $282.05 | -61.7% |
-| Pick 3 (a) top 1 | 175 | 4 | $87.50 | $38.00 | -56.6% |
-| Pick 3 (b) top 2 | 175 | 21 | $700.00 | $618.25 | -11.7% |
+| Win | 240 | 71 | $480.00 | $400.40 | -16.6% |
+| Win (top P(win)) *alt* | 240 | 71 | $480.00 | $397.00 | -17.3% |
+| Exacta box 2 | 240 | 26 | $480.00 | $231.30 | -51.8% |
+| Trifecta box 3 | 240 | 22 | $720.00 | $355.10 | -50.7% |
+| Superfecta box 4 | 240 | 23 | $576.00 | $327.80 | -43.1% |
+| Super wheel 3/3/3/ALL | 240 | 22 | $757.80 | $282.05 | -62.8% |
+| Pick 3 (a) top 1 | 182 | 4 | $91.00 | $38.00 | -58.2% |
+| Pick 3 (b) top 2 | 182 | 22 | $728.00 | $642.60 | -11.7% |
+| Pick 4 (a) top 1 | 55 | 0 | $27.50 | $0.00 | -100.0% |
+| Pick 4 (b) top 2 | 55 | 2 | $440.00 | $135.25 | -69.3% |
+| Pick 5 (a) top 1 | 55 | 0 | $27.50 | $0.00 | -100.0% |
+| Pick 5 (b) top 2 | 55 | 2 | $880.00 | $267.75 | -69.6% |
+| **all** | 1784 | 194 | $5,207.80 | $2,680.25 | -48.5% |
+
+### Don (27 cards: 10/14, 10/15, 10/16, 10/17, 10/21, 10/22, 10/23, 10/24, 10/28, 10/29, 10/30, 11/4, 11/5, 11/6, 11/7, 11/11, 11/12, 11/13, 11/14, 11/18, 11/19, 11/20, 11/21, 11/24, 11/25, 11/27, 11/28)
+
+| bet | tickets | hits | cost | return | ROI |
+|---|---|---|---|---|---|
+| Win | 231 | 76 | $462.00 | $429.60 | -7.0% |
+| Exacta box 2 | 231 | 45 | $462.00 | $495.20 | **+7.2%** |
+| Trifecta box 3 | 229 | 27 | $687.00 | $544.90 | -20.7% |
+| Superfecta box 4 | 200 | 23 | $480.00 | $414.55 | -13.6% |
+| Super wheel 3/3/3/ALL | 229 | 27 | $724.20 | $643.47 | -11.1% |
+| Pick 3 (a) top 1 | 175 | 5 | $87.50 | $51.80 | -40.8% |
+| Pick 3 (b) top 2 | 175 | 23 | $700.00 | $529.10 | -24.4% |
 | Pick 4 (a) top 1 | 53 | 0 | $26.50 | $0.00 | -100.0% |
-| Pick 4 (b) top 2 | 53 | 2 | $424.00 | $135.25 | -68.1% |
+| Pick 4 (b) top 2 | 53 | 5 | $424.00 | $423.50 | -0.1% |
 | Pick 5 (a) top 1 | 53 | 0 | $26.50 | $0.00 | -100.0% |
-| Pick 5 (b) top 2 | 53 | 2 | $848.00 | $267.75 | -68.4% |
-| **all** | 1717 | 186 | $5,019.50 | $2,600.50 | -48.2% |
+| Pick 5 (b) top 2 | 53 | 3 | $848.00 | $327.00 | -61.4% |
+| **all** | 1682 | 234 | $4,927.70 | $3,859.12 | -21.7% |
 
-### Don (26 cards: 10/14, 10/15, 10/16, 10/17, 10/21, 10/22, 10/23, 10/24, 10/28, 10/29, 10/30, 11/4, 11/5, 11/6, 11/7, 11/11, 11/12, 11/13, 11/14, 11/18, 11/19, 11/20, 11/21, 11/24, 11/25, 11/27)
-
-| bet | tickets | hits | cost | return | ROI |
-|---|---|---|---|---|---|
-| Win | 222 | 73 | $444.00 | $414.60 | -6.6% |
-| Exacta box 2 | 222 | 42 | $444.00 | $467.60 | **+5.3%** |
-| Trifecta box 3 | 220 | 26 | $660.00 | $530.00 | -19.7% |
-| Superfecta box 4 | 191 | 22 | $458.40 | $402.30 | -12.2% |
-| Super wheel 3/3/3/ALL | 220 | 26 | $702.00 | $630.22 | -10.2% |
-| Pick 3 (a) top 1 | 168 | 5 | $84.00 | $51.80 | -38.3% |
-| Pick 3 (b) top 2 | 168 | 23 | $672.00 | $529.10 | -21.3% |
-| Pick 4 (a) top 1 | 51 | 0 | $25.50 | $0.00 | -100.0% |
-| Pick 4 (b) top 2 | 51 | 5 | $408.00 | $423.50 | **+3.8%** |
-| Pick 5 (a) top 1 | 51 | 0 | $25.50 | $0.00 | -100.0% |
-| Pick 5 (b) top 2 | 51 | 3 | $816.00 | $327.00 | -59.9% |
-| **all** | 1615 | 225 | $4,739.40 | $3,776.12 | -20.3% |
-
-### Doug (21 cards: 10/21, 10/22, 10/23, 10/24, 10/28, 10/29, 10/30, 11/4, 11/5, 11/6, 11/7, 11/11, 11/12, 11/13, 11/14, 11/19, 11/20, 11/21, 11/24, 11/25, 11/27)
+### Doug (22 cards: 10/21, 10/22, 10/23, 10/24, 10/28, 10/29, 10/30, 11/4, 11/5, 11/6, 11/7, 11/11, 11/12, 11/13, 11/14, 11/19, 11/20, 11/21, 11/24, 11/25, 11/27, 11/28)
 
 | bet | tickets | hits | cost | return | ROI |
 |---|---|---|---|---|---|
-| Win | 173 | 51 | $346.00 | $285.00 | -17.6% |
-| Exacta box 2 | 172 | 27 | $344.00 | $328.90 | -4.4% |
-| Trifecta box 3 | 168 | 13 | $504.00 | $260.45 | -48.3% |
-| Superfecta box 4 | 141 | 13 | $338.40 | $266.02 | -21.4% |
-| Super wheel 3/3/3/ALL | 168 | 13 | $528.00 | $217.95 | -58.7% |
-| Pick 3 (a) top 1 | 128 | 3 | $64.00 | $25.90 | -59.5% |
-| Pick 3 (b) top 2 | 128 | 14 | $512.00 | $387.05 | -24.4% |
-| Pick 4 (a) top 1 | 40 | 0 | $20.00 | $0.00 | -100.0% |
-| Pick 4 (b) top 2 | 40 | 1 | $320.00 | $30.65 | -90.4% |
-| Pick 5 (a) top 1 | 38 | 0 | $19.00 | $0.00 | -100.0% |
-| Pick 5 (b) top 2 | 38 | 0 | $608.00 | $0.00 | -100.0% |
-| **all** | 1234 | 135 | $3,603.40 | $1,801.92 | -50.0% |
+| Win | 182 | 53 | $364.00 | $294.40 | -19.1% |
+| Exacta box 2 | 181 | 29 | $362.00 | $339.60 | -6.2% |
+| Trifecta box 3 | 177 | 14 | $531.00 | $277.65 | -47.7% |
+| Superfecta box 4 | 150 | 15 | $360.00 | $291.52 | -19.0% |
+| Super wheel 3/3/3/ALL | 177 | 14 | $550.20 | $230.20 | -58.2% |
+| Pick 3 (a) top 1 | 135 | 3 | $67.50 | $25.90 | -61.6% |
+| Pick 3 (b) top 2 | 135 | 15 | $540.00 | $411.40 | -23.8% |
+| Pick 4 (a) top 1 | 42 | 0 | $21.00 | $0.00 | -100.0% |
+| Pick 4 (b) top 2 | 42 | 1 | $336.00 | $30.65 | -90.9% |
+| Pick 5 (a) top 1 | 40 | 0 | $20.00 | $0.00 | -100.0% |
+| Pick 5 (b) top 2 | 40 | 0 | $640.00 | $0.00 | -100.0% |
+| **all** | 1301 | 144 | $3,791.70 | $1,901.32 | -49.9% |
 
 ## Win bet: top P(ITM) vs top P(win) (model, added 2026-10-23)
 
-The model's top P(win) horse was the same as its top P(ITM) horse in **226 of
-231 races** (11/24, 11/25 and 11/27: all 25 the same). The five differences:
+The model's top P(win) horse was the same as its top P(ITM) horse in **234 of
+240 races** (11/24, 11/25 and 11/27: all 25 the same; 11/28: 8 of 9). The six differences:
 
 * 10/15 R4: #3 Piastri P(ITM) 45.5% / P(win) 15.8% vs #6 Easy Like Breezy
   45.2% / 15.9%. Easy Like Breezy won ($6.00), Piastri ran 2nd.
@@ -220,10 +223,12 @@ The model's top P(win) horse was the same as its top P(ITM) horse in **226 of
 * 11/21 R5 (after #11 Louisiana Native, the top P(win), was scratched): #3
   Ole Mister P(ITM) 44.5% / P(win) 15.0% vs #2 That's Apriority 43.2% /
   15.4%. **Ole Mister won ($9.40)**, That's Apriority ran 4th.
+* 11/28 R6: #3 Ahooga P(ITM) 55.2% / P(win) 19.2% vs #7 He's Readyto Win
+  54.3% / 19.3%. Ahooga ran 4th, He's Readyto Win 7th; neither won.
 
-The two lines are now 68 hits each: top P(win) gains 10/15 R4 (+$6.00) and
-loses 11/21 R5 (−$9.40). $2 win: top P(ITM) $381.20 vs top P(win) $377.80
-on $462 (−17.5% vs −18.2%).
+The two lines are now 71 hits each: top P(win) gains 10/15 R4 (+$6.00) and
+loses 11/21 R5 (−$9.40). $2 win: top P(ITM) $400.40 vs top P(win) $397.00
+on $480 (−16.6% vs −17.3%).
 
 So the replay does **not** show that betting the most likely winner beats
 betting the top P(ITM): the two are nearly always the same horse, because
@@ -232,39 +237,39 @@ race separated by 0.1–0.4pp of P(win) is a coin flip, not evidence.
 
 ## Head to head on the same cards
 
-### Model vs Don, 10/14–11/27 (26 cards)
+### Model vs Don, 10/14–11/28 (27 cards)
 
 | bet | Model hits | Model ROI | Don hits | Don ROI |
 |---|---|---|---|---|
-| Win | 64/222 | -18.6% | 73/222 | -6.6% |
-| Exacta box 2 | 22/222 | -57.8% | 42/222 | **+5.3%** |
-| Trifecta box 3 | 22/222 | -46.7% | 26/220 | -19.7% |
-| Superfecta box 4 | 20/222 | -45.0% | 22/191 | -12.2% |
-| Super wheel 3/3/3/ALL | 22/222 | -60.1% | 26/220 | -10.2% |
-| Pick 3 (a) top 1 | 4/168 | -54.8% | 5/168 | -38.3% |
-| Pick 3 (b) top 2 | 21/168 | -8.0% | 23/168 | -21.3% |
-| Pick 4 (a) top 1 | 0/51 | -100.0% | 0/51 | -100.0% |
-| Pick 4 (b) top 2 | 2/51 | -66.9% | 5/51 | **+3.8%** |
-| Pick 5 (a) top 1 | 0/51 | -100.0% | 0/51 | -100.0% |
-| Pick 5 (b) top 2 | 2/51 | -67.2% | 3/51 | -59.9% |
-| **all** | $4,824 → $2,538 | -47.4% | $4,739 → $3,776 | -20.3% |
+| Win | 67/231 | -17.6% | 76/231 | -7.0% |
+| Exacta box 2 | 24/231 | -57.1% | 45/231 | **+7.2%** |
+| Trifecta box 3 | 22/231 | -48.8% | 27/229 | -20.7% |
+| Superfecta box 4 | 22/231 | -42.6% | 23/200 | -13.6% |
+| Super wheel 3/3/3/ALL | 22/231 | -61.3% | 27/229 | -11.1% |
+| Pick 3 (a) top 1 | 4/175 | -56.6% | 5/175 | -40.8% |
+| Pick 3 (b) top 2 | 22/175 | -8.2% | 23/175 | -24.4% |
+| Pick 4 (a) top 1 | 0/53 | -100.0% | 0/53 | -100.0% |
+| Pick 4 (b) top 2 | 2/53 | -68.1% | 5/53 | -0.1% |
+| Pick 5 (a) top 1 | 0/53 | -100.0% | 0/53 | -100.0% |
+| Pick 5 (b) top 2 | 2/53 | -68.4% | 3/53 | -61.4% |
+| **all** | $5,012 → $2,618 | -47.8% | $4,928 → $3,859 | -21.7% |
 
-### All three, 10/21–11/27 (21 cards)
+### All three, 10/21–11/28 (22 cards)
 
 | bet | Model hits | Model ROI | Don hits | Don ROI | Doug hits | Doug ROI |
 |---|---|---|---|---|---|---|
-| Win | 52/180 | -23.3% | 59/180 | -5.9% | 51/173 | -17.6% |
-| Exacta box 2 | 18/180 | -59.2% | 34/180 | **+3.2%** | 27/172 | -4.4% |
-| Trifecta box 3 | 21/180 | -37.8% | 24/178 | -5.2% | 13/168 | -48.3% |
-| Superfecta box 4 | 18/180 | -33.6% | 20/152 | **+6.9%** | 13/141 | -21.4% |
-| Super wheel 3/3/3/ALL | 21/180 | -51.3% | 24/178 | **+11.1%** | 13/168 | -58.7% |
-| Pick 3 (a) top 1 | 4/138 | -44.9% | 4/138 | -34.1% | 3/128 | -59.5% |
-| Pick 3 (b) top 2 | 18/138 | -11.5% | 22/138 | -5.3% | 14/128 | -24.4% |
-| Pick 4 (a) top 1 | 0/42 | -100.0% | 0/42 | -100.0% | 0/40 | -100.0% |
-| Pick 4 (b) top 2 | 2/42 | -59.7% | 5/42 | **+26.0%** | 1/40 | -90.4% |
-| Pick 5 (a) top 1 | 0/42 | -100.0% | 0/42 | -100.0% | 0/38 | -100.0% |
-| Pick 5 (b) top 2 | 2/42 | -60.2% | 3/42 | -51.3% | 0/38 | -100.0% |
-| **all** | $3,922 → $2,247 | -42.7% | $3,844 → $3,542 | -7.9% | $3,603 → $1,802 | -50.0% |
+| Win | 55/189 | -21.9% | 62/189 | -6.5% | 53/182 | -19.1% |
+| Exacta box 2 | 20/189 | -58.3% | 37/189 | **+5.6%** | 29/181 | -6.2% |
+| Trifecta box 3 | 21/189 | -40.8% | 25/187 | -7.1% | 14/177 | -47.7% |
+| Superfecta box 4 | 20/189 | -31.2% | 21/161 | **+4.1%** | 15/150 | -19.0% |
+| Super wheel 3/3/3/ALL | 21/189 | -53.1% | 25/187 | **+9.2%** | 14/177 | -58.2% |
+| Pick 3 (a) top 1 | 4/145 | -47.6% | 4/145 | -37.3% | 3/135 | -61.6% |
+| Pick 3 (b) top 2 | 19/145 | -11.6% | 22/145 | -9.9% | 15/135 | -23.8% |
+| Pick 4 (a) top 1 | 0/44 | -100.0% | 0/44 | -100.0% | 0/42 | -100.0% |
+| Pick 4 (b) top 2 | 2/44 | -61.6% | 5/44 | **+20.3%** | 1/42 | -90.9% |
+| Pick 5 (a) top 1 | 0/44 | -100.0% | 0/44 | -100.0% | 0/40 | -100.0% |
+| Pick 5 (b) top 2 | 2/44 | -62.0% | 3/44 | -53.6% | 0/40 | -100.0% |
+| **all** | $4,110 → $2,327 | -43.4% | $4,032 → $3,625 | -10.1% | $3,792 → $1,901 | -49.9% |
 
 ## Pick scratch rule: changed tickets (re-graded 2026-11-21)
 
@@ -1081,3 +1086,32 @@ in a leg after a scratch, and now both count).
 * Don's #1 won 4 ($25.60 on $18, +42.2%); his top four hit the R7 and R8
   superfecta boxes ($6.24, $31.61). Doug's top three hit the R5 and R8
   trifectas ($11.60, $50.40) and wheels.
+
+### 2026-11-28
+
+| bet | Model hits | Model ROI | Don hits | Don ROI | Doug hits | Doug ROI |
+|---|---|---|---|---|---|---|
+| Win | 3/9 | **+6.7%** | 3/9 | -16.7% | 2/9 | -47.8% |
+| Exacta box 2 | 2/9 | -40.6% | 3/9 | **+53.3%** | 2/9 | -40.6% |
+| Trifecta box 3 | 0/9 | -100.0% | 1/9 | -44.8% | 1/9 | -36.3% |
+| Superfecta box 4 | 2/9 | **+18.1%** | 1/9 | -43.3% | 2/9 | **+18.1%** |
+| Super wheel 3/3/3/ALL | 0/9 | -100.0% | 1/9 | -40.3% | 1/9 | -44.8% |
+| Pick 3 (a) top 1 | 0/7 | -100.0% | 0/7 | -100.0% | 0/7 | -100.0% |
+| Pick 3 (b) top 2 | 1/7 | -13.0% | 0/7 | -100.0% | 1/7 | -13.0% |
+| Pick 4 (a) top 1 | 0/2 | -100.0% | 0/2 | -100.0% | 0/2 | -100.0% |
+| Pick 4 (b) top 2 | 0/2 | -100.0% | 0/2 | -100.0% | 0/2 | -100.0% |
+| Pick 5 (a) top 1 | 0/2 | -100.0% | 0/2 | -100.0% | 0/2 | -100.0% |
+| Pick 5 (b) top 2 | 0/2 | -100.0% | 0/2 | -100.0% | 0/2 | -100.0% |
+| **all** | $188 → $80 | -57.6% | $188 → $83 | -55.9% | $188 → $99 | -47.2% |
+
+* Fifteenth card with name matching ON. All three sources sent picks before
+  post (Don morning, Doug 4:23 / 4:41 PM; model run 08:50). Two scratches,
+  both R9 (vet): #1 Lucky Bead Lady (the model's 5th) and #8 Glistening Gal
+  (the model's 7th); on no other list.
+* The model's #1 won 3 (R3, R7, R8: $19.20 on $18, +6.7%) and was ITM in 6
+  of 9. Its top two hit the R8 and R9 exactas ($4.80, $5.90) and the R7–R9
+  Pick 3 ($24.35); its top four the R1 and R5 superfecta boxes ($13.25,
+  $12.25). Reranker R3 (won), R4 (base #1 won,
+  reranked #1 5th) and R6 (both lost).
+* Four consensus races (R1, R2, R4, R8): 1 W (R8), 2 ITM. Don's top three hit
+  the R1 trifecta ($14.90) and wheel; Doug's the R5 trifecta ($17.20).
