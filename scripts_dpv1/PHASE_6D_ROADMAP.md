@@ -7529,6 +7529,25 @@ when it is built, and an OFF switch that reproduces 1.3.2's logged runs.
        `tracking/feeder_tracks_scoping.md` ("Decisions 2026-11-27"); coded and
        tested on the scratch copy (`candidate_1_4/horse_resolve_cand.py`).
      * **Step 5 waits for Doug's go-ahead after the weekend.**
+   * **THIRD ARM REGISTERED 2026-11-29 (Doug), registered before any 1.4
+     result exists.** No 1.4 feature build, retrain or comparison had been run
+     when this was written (feeder step 5 not started; only the scoping in
+     `tracking/build_wide_test_narrow_scoping.md`).
+     * **Arms** (all on the same 2023+ training window, 2022 as history,
+       compared on the same 2024–26 fold OOS races):
+       * **(A) control:** 1.3.2's config and frozen pars retrained on the
+         2023+ window, no feeder history (as confirmed 11/27).
+       * **(B) 1.4 with feeder-track history, exactly as already registered:**
+         the 10 feeder tracks (RP, PRM, LS, OP, CBY, HOU, ARP, CD, GIL, IND),
+         history only, PIT pars.
+       * **(C) 1.4 with all-track history** from the wide scratch DB (every
+         archive chart and every hand chart, parser 0.2.2, the non-TB purge,
+         the exclusions and the suffix re-key), history only, PIT pars.
+     * **The DECIDING comparison is B against A,** with the pass mark word for
+       word as registered on 2026-11-22 (the four conditions above).
+     * **Arm C is reported for information only, to guide 1.5.** It cannot
+       make 1.4 pass or fail. A C-vs-A or C-vs-B result does not promote,
+       hold or reject 1.4.
 5. **Same-day features as of start of day** (added 2026-11-09, Doug). Compute
    `days_since_jockey_last_win` and `days_since_trainer_last_win` from wins
    on dates **strictly before** the race date, the rule every other

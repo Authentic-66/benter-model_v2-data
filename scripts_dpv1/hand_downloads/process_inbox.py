@@ -170,7 +170,7 @@ def main():
         ok, hname, d, note = read_header(p)
         if not ok or not hname:
             notes.append((p.name, note)); continue
-        codes = hm.get(hname, set())
+        codes = set(hm.get(re.sub(r"[^A-Z]", "", hname.upper()), set()))   # a copy: pop() below must not empty the shared map
         if codes >= {"FAN", "FP"} or codes == {"FAN"} or codes == {"FP"}:
             codes = {"FAN" if d < "2025-01-01" else "FP"}
         if len(codes) != 1:

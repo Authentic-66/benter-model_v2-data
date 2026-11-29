@@ -45,10 +45,9 @@ PRE2023_X = 0.5
 OUT_OF_SCOPE = {"MEY", "HCH", "ASC", "HIP"}
 # Codes Equibase itself prints in DED charts' Last Raced field, but whose archive URL has never been
 # tried (no request since the downloader was retired): the link is shown as unverified.
-UNVERIFIED_LINK = {"HCN": "Equibase code from its own DED charts' Last Raced field (2024-26), PP 'Hcn'; link never tried",
-                   "EUR": "Equibase code from its own DED charts' Last Raced field (Oct-Nov 2026), PP 'Eur'; link never tried",
-                   "GPW": "Gulfstream Park West (closed); link never tried",
+UNVERIFIED_LINK = {"GPW": "Gulfstream Park West (closed); link never tried",
                    "AP": "Arlington Park (closed 2021); link never tried"}
+# HCN and EUR: links confirmed 2026-11-29 (Doug's hand set 1 came from them).
 DB8 = {"CT", "DED", "ELP", "EVD", "FG", "GP", "LAD", "MNR"}   # tracks with charts in the live DB
 LR_RE = re.compile(r"^(\d{1,2})([A-Za-z]{3})(\d{2})(\d{0,2}?)([A-Za-z]+)(\d{0,2})$")
 MON = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
