@@ -670,6 +670,94 @@ others).
 * Action (Doug): the archive stays paused to 11/28, with no test runs
   before then (section 16).
 
+## 18. Resume after the pause (prepared 2026-11-29; NOT RUN yet)
+
+Prepared by Claude, no requests (the downloader `-DryRun` only, which returns
+before any web request). Doug runs both files himself.
+
+**Status (from every `chart_download_log_*.csv`, the batch files and a fresh
+read-only `inventory.py --include-downloads` scan of D:):**
+
+* Logs 11/05–11/21: 10,912 ok, 7,321 × 404, 171 errors, 3 stops.
+* **Archive downloads: 10,806 charts** (2022 2,333, 2023 2,289, 2024 2,227,
+  2025 2,097, 2026 1,860), all still on disk. D: has 16,004 distinct good
+  charts (track + date) in all, and 10 bad or non-PDF files.
+* **Still to ask: 9,828 jobs.** That is 9,797 open jobs in the batch files
+  (never asked, or only ever errored), plus the 31 new dates below. Known gaps
+  are left out. By year: 2022 2,214, 2023 1,075, 2024 2,042, 2025 1,994,
+  2026 2,003, after today's 500. At the 50–60% hit rate so far, that should
+  give roughly 5,000–6,000 charts.
+
+**Priority (Doug, 11/29).** The full list is in
+`build/resume_20261129/priority_all.csv` (n, group, track, country, folder,
+date, why), built by `build_resume.py`. `status.py` builds that script's
+inputs, `status.json` and `inv_all.json`, in its own folder; the JSON is not
+committed.
+
+* **a. The 10 feeder tracks for 1.4** (RP PRM LS OP CBY HOU ARP CD GIL IND),
+  2022–2026: **32 jobs.**
+  * 2 open jobs: ARP 2022-09-26 (from `mopup_01`) and CD 2023-05-12 (one
+    `not a PDF` in batch_06).
+  * 30 dates after the plan's END (11/14), up to 11/28. These follow the
+    2023 window rule, cut to the weekdays each track raced in Oct–Nov 2026:
+    * RP: 8 (Wed–Sat)
+    * CD: 10 (Wed–Sun)
+    * IND: 12 (Mon–Sat). IND's 2024 and 2025 meets ended by 11/14, so most
+      may 404.
+  * OP and the others had no racing in that span. OP opens in December
+    (2024: 12/06, 2025: 12/12), so it goes in a later top-up.
+  * No other feeder track-year has an open job. Every PP-known feeder race
+    date is on disk.
+  * Left out: the LS 2022-04-29 and 2026-04-24 retries (after 11/30) and the
+    4 damaged charts Doug re-downloads by hand (CD 2025-05-31, OP 2023-04-01,
+    OP 2024-03-28, PRM 2024-05-18).
+* **b. DED: 1 job.** The DB's DED race days (444) and the DED chart files
+  (444) match one for one, 2022–2026, and every 2026 PP card date has a
+  chart. The one gap is **2022-10-05**: a DED running-line date in the PP
+  files that was never asked. The DB's 2022 meet starts 10/12.
+  `retrain_pipeline` HOLDs it if it downloads, because `resume_*.csv` is in
+  `batches/`.
+* **c. Everything else: 9,795 open jobs.** Ordered by DED last-race shippers
+  (`tracks.csv`), then by DED PP running lines at the track (`lastrace.json`,
+  20 cards to 11/14; FPK lines counted for FAN/FP), then the plan's rank.
+  Within a track, oldest date first.
+  * The order starts WO, KEE, BTP (the single errors), then TP (48 lines),
+    EDR, HPO, HAW, WRD, FMT, AQU, FE, TUP, SAR, MTH, LRC, FAN, FP, PID, WYO.
+  * Then the tracks with no DED line in the plan's order (LA, EMD, ASD, HST,
+    BEL …), with the steeplechase meets last.
+  * This list replaces the order of batch_13_rest–batch_20. Those files are
+    kept as they are.
+  * The non-feeder 2026 dates still stop at 11/14. Their top-up is not built.
+
+**Job files** (4-column format: track, country, folder, date):
+
+| file | rows | contents |
+|---|---|---|
+| `batches/resume_20261129_test.csv` | 10 | RP 2026-11-18…11-28 (8), ARP 2022-09-26, CD 2023-05-12 |
+| `batches/resume_20261129_day1.csv` | 490 | CD 2026-11-15…28 (10), IND 2026-11-16…28 (12), DED 2022-10-05, WO 2023-11-17, KEE 2025-10-04, BTP 2026-05-15, TP 2022-01-01…2026-04-09 (464) |
+
+**Dry runs (11/29, no requests):**
+* test: 10 would-fetch, 0 already on disk.
+* day1: 490 would-fetch, 0 already on disk.
+* Index at the time of the dry runs: 16,004 charts.
+
+**Settings** (the section 16 rules):
+* 10–15 s random delay between requests.
+* Cap: 10 requests on the test, 490 on day1 (500 total).
+* The downloader's stop rules are unchanged: 3 HTTP 403s in total, or 3
+  not-a-PDF responses in a row.
+* A transcript is written on every real run.
+
+**Expected time:** about 12.9 s per request (the 12.5 s mean delay plus
+0.4 s), so the test takes about 2 minutes and day1 about **1 h 45 min**,
+plus a minute to build the index.
+
+**Next batch: day 2, no sooner than 2026-11-30.** After day1's log is in,
+rebuild with `build_resume.py` against a fresh `status.py`. That drops
+everything day1 logged as ok or 404, so a 404 day is never asked twice.
+On or after 11/30, the LS retry (`retry_ls_after_20261130.csv`, 2 requests)
+can go in the same run.
+
 ## Not done / open
 
 * GPW 2022, Stockton, Les Bois, Atlantic City, Retama TB: no codes or dates, so
@@ -681,7 +769,24 @@ others).
 * GG's closing date and the PM/NP dates are from memory, not checked against a
   source (TwinSpires only says "closed").
 
-## Where things stand (2026-11-19)
+## Where things stand (2026-11-29)
+
+* **The pause has ended** (to 11/28). Resume files are prepared but not run
+  (section 18):
+  * `resume_20261129_test.csv` (10 requests) first.
+  * Then, if the test is clean, `resume_20261129_day1.csv` (490 requests).
+  * Settings: 10–15 s delays, 500 requests a day, one batch a day.
+* **If the test comes back as not-a-PDF or HTTP 403, the archive STOPS** and
+  Doug decides whether to contact Equibase. No change to the request.
+* **Still to ask:** 9,828 jobs (9,328 after today). The 10,806 archive charts
+  so far are all on disk.
+* **Known gaps, all open:**
+  * MNR 2026-10-05: by hand, live track.
+  * LS 2022-04-29 and LS 2026-04-24: retry on or after 11/30.
+  * The 4 damaged charts: Doug, by hand.
+* Held, not loaded: 6 GP and 4 MNR Nov 2026 charts (as below).
+
+## Where things stood (2026-11-19)
 
 * **Done:** test batch, batch_01–12, feeder follow-up, ARP probes 01–03;
   batch_13 to job 1,068. **10,806 new charts** from 17,888 requests. Logs
