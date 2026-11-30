@@ -1,0 +1,38 @@
+{
+ "history_tracks": [
+  "CT",
+  "DED",
+  "ELP",
+  "EVD",
+  "FG",
+  "GP",
+  "LAD",
+  "MNR"
+ ],
+ "par_table": "computed_speed_figures_dpv1_frozen",
+ "deleted": {
+  "exotic_payouts": 481801,
+  "computed_speed_figures_dpv1_frozen": 653910,
+  "computed_speed_figures_dpv1_pit": 653910,
+  "entries": 653910,
+  "races": 88245,
+  "race_days": 10784
+ },
+ "races": 44187,
+ "entries": 328932,
+ "computed_speed_figures_dpv1": 328932,
+ "with_figure": 279341,
+ "tracks_with_races": [
+  "CT",
+  "DED",
+  "ELP",
+  "EVD",
+  "FG",
+  "GP",
+  "LAD",
+  "MNR"
+ ],
+ "integrity": "ok",
+ "fk_violations": 0,
+ "finished_at": "2026-11-29 21:54:50"
+}

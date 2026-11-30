@@ -11,8 +11,9 @@ Per arm, from the single snapshot scratch_wide/wide.db:
             (A: _frozen = 1.3.2's frozen pars; B, C, D: _pit); integrity + FK check.
   features  feature_builder_targets.py --years 2023,2024,2025,2026 (the year split, proved
             identical to the full build) for the 5 model tracks -> entry_features_dpv1 in arm.db.
-  train     train_dpv1's own fold code (add_interaction_features, split_feature_columns,
-            run_fold) with 1.3.2's fixed hyperparameters (half-life 913.125 d, l2 0.001,
+  train     train_dpv1's own fold code (add_interaction_features, run_fold) on 1.3.2's PINNED
+            96 features (registered/fund_cols_1_3_2.json = live dpv1.pkl fund_cols, in order;
+            as _stretch/train_arm.py trained it) with 1.3.2's fixed hyperparameters (half-life 913.125 d, l2 0.001,
             max_iter 400, no interaction terms); rows from 2023-01-01 restricted to the live DB's
             own frame entry ids; folds validating 2024, 2025, 2026 -> fold_preds.csv.
             The validation rows must equal the registered scored-start set exactly.
@@ -167,11 +168,13 @@ def stage_train(arm):
     keep = live_frame_ids()
     df = df[df["entry_id"].isin(keep)].reset_index(drop=True)
     log.info("[%s] frame %d rows; %d after restricting to the live DB's own rows", arm, n0, len(df))
-    fund_cols, _ = split_feature_columns(df.columns)
-    fund_cols = [c for c in fund_cols if c not in INTERACTION_FEATURES]
-    ref = json.loads((REG / "fund_cols_1_3_2.json").read_text()) if (REG / "fund_cols_1_3_2.json").exists() else None
-    if ref is not None and fund_cols != ref:
-        raise SystemExit(f"[{arm}] feature columns differ from 1.3.2's: {set(fund_cols) ^ set(ref)}")
+    # 1.3.2 was trained on a PINNED list (live dpv1.pkl fund_cols, in its order: the 94 of
+    # 1.3.1 + the two stretch columns; _stretch/train_arm.py), not on every table column.
+    fund_cols = json.loads((REG / "fund_cols_1_3_2.json").read_text())
+    avail, _ = split_feature_columns(df.columns)
+    missing = sorted(set(fund_cols) - set(avail))
+    if len(fund_cols) != 96 or missing:
+        raise SystemExit(f"[{arm}] 1.3.2's pinned features: {len(fund_cols)}, absent from the frame: {missing}")
     frames, infos = [], []
     for name, tr, vl in YearFoldSplitter(val_years=VAL_YEARS).split(df):
         preds, info = T.run_fold(df.iloc[tr], df.iloc[vl], fund_cols, HALF_LIFE_DAYS, L2, max_iter=MAX_ITER)

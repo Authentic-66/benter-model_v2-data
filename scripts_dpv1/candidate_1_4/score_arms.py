@@ -45,6 +45,7 @@ REG = HERE / "registered"
 RES = HERE / "results"
 REG_HASH = "3a6ca6ca738e64059242edbcc56a94fdb77d24dfb2a3bff8ab410633addcb82c"
 NB, SEED = 2000, 20261129
+NAN_EXPECTED = [99546, 99547, 99548, 99549, 99550, 99551, 99552, 99553, 354854]
 EPS = 1e-15
 
 
@@ -73,9 +74,15 @@ def load_scored():
 def arm_frame(arm, scored):
     fp = pd.read_csv(ARMS_DIR / arm / "fold_preds.csv")
     df = scored.merge(fp, on="entry_id", how="left", validate="one_to_one")
-    if df["y_pred"].isna().any():
-        raise SystemExit(f"{arm}: {int(df.y_pred.isna().sum())} scored starts without a prediction")
-    return df
+    if df["race_id"].isna().any():
+        raise SystemExit(f"{arm}: {int(df.race_id.isna().sum())} scored starts without a fold row")
+    # The registered pipeline leaves y_pred undefined where the race's market P(ITM) is undefined
+    # (a runner with no tote odds): GP 2025-03-30, race id 12588, 9 starts; live 1.3.2's own fold
+    # predictions have the same 9. Dropped identically from every arm (checked in compare).
+    nan = df["y_pred"].isna()
+    if sorted(df.loc[nan, "entry_id"]) != NAN_EXPECTED:
+        raise SystemExit(f"{arm}: undefined y_pred on unexpected starts: {sorted(df.loc[nan, 'entry_id'])[:20]}")
+    return df[~nan].reset_index(drop=True)
 
 
 GROUPS = {"overall": None, "shipper": ["no_data_shipper"], "rest": ["data_track", "first_time"],
