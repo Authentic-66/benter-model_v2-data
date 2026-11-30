@@ -1198,3 +1198,26 @@ on/after it (`proof/pit_diff.csv`):
 #### Where to resume
 Step 4 (train A/B/C) waits for Doug's go and his answer on item 5. Steps 5–6
 (PP parser track from header; 1.5 scoping) after 1.4's result.
+
+### Step 4 (train A/B/C/D as registered), 2026-11-29 night — STOPPED at arm C (out of memory)
+
+Registration 0ca509e (before any result). Checkpoints, each committed locally:
+1. **Year split** (`feature_builder_targets.py --years`): IDENTICAL to the full build on
+   live-size control.db (145,551 rows, 0 diffs, 132 columns; peak 1,145 MB). b81de8e.
+2. **Arm DBs** (`run_arms.py <ARM> --stage db`, `scratch_wide/arms/<ARM>/arm.db`): all four
+   built, integrity ok, 0 FK. A/D 328,932 entries (live 8), B 507,067, C 982,842.
+3. **Arm A** trained + scored, 997895f. **Arm B** trained + scored (feature peak 2,133 MB), 4fcf424.
+   Training uses 1.3.2's PINNED 96 features (`registered/fund_cols_1_3_2.json`, as
+   `_stretch/train_arm.py`); every arm's validation rows = the 105,453 registered starts
+   (checked). 9 starts (GP 2025-03-30, race id 12588: one runner without tote odds, so no
+   blended P(ITM)) are dropped identically from every arm, as in live 1.3.2's own folds.
+4. **Arm C: killed for low memory** (Claude Code stopped it, ~6.6 GB free at start) in its
+   first year (2023) at "Building career counts" / cross_track (`s_t{t}`/`w_t{t}`, one pair
+   of columns per track over every entry: 49 tracks x 982,842 rows) — the same step that
+   killed the archive build. The year split does not reduce this (each year still computes
+   over all history). Per Doug: stopped and reported, not retried, no workaround.
+   `C/features.done` was not written, so a restart redoes C's features from the start
+   (the first year replaces the table). **Arm D not run** (waits behind C).
+**Resume:** Doug decides on C (e.g. close other programs and rerun as is, or another
+approach he approves). Then `PYTHONHASHSEED=0 python run_arms.py C|D` + `score_arms.py arm C|D`,
+then `score_arms.py compare` (the B vs A pass mark is only computed there).
