@@ -1,0 +1,7 @@
+pre-fix cards rows 4631 printed figure found 4294
+   stored equals printed: 2138 | current parser equals printed: 2283 | stored > printed (impossible if printed is the lifetime best): 779 | current > printed: 1055
+   where they differ: 1039 stored right 255 current right 400
+   current >= 105: 65 of which > printed 65
+post-fix cards (stored) rows 2070 printed figure found 1917
+   stored equals printed: 983 | current parser equals printed: 983 | stored > printed (impossible if printed is the lifetime best): 481 | current > printed: 481
+   current >= 105: 39 of which > printed 39

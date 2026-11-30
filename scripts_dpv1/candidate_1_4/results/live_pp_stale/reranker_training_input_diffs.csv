@@ -1,0 +1,456 @@
+ppid,pdf,track,date,race,pgm,horse,field,stored,current,prefix,fix_changes_it
+72,ctx0509y.pdf,CT,2026-05-09,1,1,Knocking Luck,pp_best_speed,63.0,111.0,111.0,False
+77,ctx0509y.pdf,CT,2026-05-09,1,6,Scar Nose,pp_best_speed,69.0,80.0,80.0,False
+82,ctx0509y.pdf,CT,2026-05-09,2,4,Tio Lino,pp_best_speed,74.0,63.0,63.0,False
+93,ctx0509y.pdf,CT,2026-05-09,4,1,Arden'sluckytobe,pp_best_speed,78.0,88.0,88.0,False
+96,ctx0509y.pdf,CT,2026-05-09,4,4,Moonlit Notion,pp_best_speed,83.0,85.0,85.0,False
+100,ctx0509y.pdf,CT,2026-05-09,4,8,Hey Boots,pp_best_speed,85.0,86.0,86.0,False
+102,ctx0509y.pdf,CT,2026-05-09,5,2,Stella's Candy,pp_best_speed,66.0,72.0,72.0,False
+107,ctx0509y.pdf,CT,2026-05-09,5,7,I'd Rather Not,pp_best_speed,60.0,66.0,66.0,False
+112,ctx0509y.pdf,CT,2026-05-09,6,4,Good Intentions,pp_best_speed,76.0,69.0,69.0,False
+113,ctx0509y.pdf,CT,2026-05-09,6,5,Blameitonmyroots,pp_best_speed,65.0,70.0,70.0,False
+115,ctx0509y.pdf,CT,2026-05-09,6,7,Arie Ferrari,pp_best_speed,45.0,70.0,70.0,False
+143,ctx0515y.pdf,CT,2026-05-15,2,1,Hardly Ever Better,pp_best_speed,67.0,73.0,73.0,False
+144,ctx0515y.pdf,CT,2026-05-15,2,2,I'm Not Catty,pp_best_speed,72.0,77.0,77.0,False
+147,ctx0515y.pdf,CT,2026-05-15,2,5,Dadsnumbronehelpr,pp_best_speed,78.0,75.0,75.0,False
+148,ctx0515y.pdf,CT,2026-05-15,2,6,Cedar Runs Fiber,pp_best_speed,68.0,70.0,70.0,False
+150,ctx0515y.pdf,CT,2026-05-15,3,1,Near Dark,pp_best_speed,55.0,57.0,57.0,False
+155,ctx0515y.pdf,CT,2026-05-15,3,6,Out of Mind,pp_best_speed,70.0,55.0,55.0,False
+158,ctx0515y.pdf,CT,2026-05-15,4,1,Ridiculous,pp_best_speed,75.0,84.0,84.0,False
+161,ctx0515y.pdf,CT,2026-05-15,4,4,Macron,pp_best_speed,84.0,86.0,86.0,False
+166,ctx0515y.pdf,CT,2026-05-15,5,1,Limit Up,pp_best_speed,76.0,86.0,86.0,False
+173,ctx0515y.pdf,CT,2026-05-15,5,8,Take Your Time,pp_best_speed,65.0,75.0,75.0,False
+176,ctx0515y.pdf,CT,2026-05-15,6,1,Mr. Dumbledore,pp_best_speed,77.0,78.0,78.0,False
+182,ctx0515y.pdf,CT,2026-05-15,6,7,Caffeinennicotine,pp_best_speed,78.0,81.0,81.0,False
+183,ctx0515y.pdf,CT,2026-05-15,6,8,Zachamundo,pp_best_speed,83.0,85.0,85.0,False
+184,ctx0515y.pdf,CT,2026-05-15,6,9,Manny Too,pp_best_speed,78.0,79.0,79.0,False
+197,ctx0515y.pdf,CT,2026-05-15,8,3,Magic Moon Spell,pp_best_speed,68.0,77.0,77.0,False
+198,ctx0515y.pdf,CT,2026-05-15,8,4,Forever Hustlin,pp_best_speed,69.0,68.0,68.0,False
+199,ctx0515y.pdf,CT,2026-05-15,8,5,Bella Italia,pp_best_speed,68.0,72.0,72.0,False
+202,ctx0515y.pdf,CT,2026-05-15,8,8,Langleyswaterfall,pp_best_speed,63.0,72.0,72.0,False
+205,ctx0515y.pdf,CT,2026-05-15,8,11,Gold Dart,pp_best_speed,64.0,69.0,69.0,False
+206,ctx0515y.pdf,CT,2026-05-15,9,1,Ghost of Alcina,pp_best_speed,58.0,69.0,69.0,False
+296,ctx0529y.pdf,CT,2026-05-29,1,3,True Indy,pp_best_speed,64.0,73.0,73.0,False
+300,ctx0529y.pdf,CT,2026-05-29,1,7,Cherokee Castle,pp_best_speed,76.0,79.0,79.0,False
+301,ctx0529y.pdf,CT,2026-05-29,2,1,Hardly Ever Better,pp_best_speed,67.0,73.0,73.0,False
+305,ctx0529y.pdf,CT,2026-05-29,2,5,Happyflyer,pp_best_speed,82.0,111.0,111.0,False
+306,ctx0529y.pdf,CT,2026-05-29,2,6,Fiber Strong,pp_best_speed,72.0,78.0,78.0,False
+308,ctx0529y.pdf,CT,2026-05-29,2,8,Big Mo Gee,pp_best_speed,71.0,72.0,72.0,False
+310,ctx0529y.pdf,CT,2026-05-29,3,1,Smooth Rico,pp_best_speed,67.0,68.0,68.0,False
+311,ctx0529y.pdf,CT,2026-05-29,3,2,Ridiculous,pp_best_speed,72.0,84.0,84.0,False
+313,ctx0529y.pdf,CT,2026-05-29,3,4,High Strike,pp_best_speed,82.0,84.0,84.0,False
+315,ctx0529y.pdf,CT,2026-05-29,3,6,Cayenne Creek,pp_best_speed,67.0,81.0,81.0,False
+316,ctx0529y.pdf,CT,2026-05-29,3,7,Noballstwostrikes,pp_best_speed,67.0,82.0,82.0,False
+325,ctx0529y.pdf,CT,2026-05-29,4,7,Conspiracy Fact,pp_best_speed,90.0,82.0,82.0,False
+331,ctx0529y.pdf,CT,2026-05-29,5,5,Malibu Miss,pp_best_speed,40.0,54.0,54.0,False
+332,ctx0529y.pdf,CT,2026-05-29,5,6,Ekati Indian,pp_best_speed,44.0,48.0,48.0,False
+333,ctx0529y.pdf,CT,2026-05-29,5,7,Amama,pp_best_speed,75.0,110.0,110.0,False
+334,ctx0529y.pdf,CT,2026-05-29,5,8,Unusual Bay,pp_best_speed,52.0,54.0,110.0,True
+336,ctx0529y.pdf,CT,2026-05-29,5,10,I'd Rather Not,pp_best_speed,60.0,66.0,66.0,False
+339,ctx0529y.pdf,CT,2026-05-29,6,1,Out of Mind,pp_best_speed,68.0,77.0,77.0,False
+340,ctx0529y.pdf,CT,2026-05-29,6,2,Peaceful Union,pp_best_speed,67.0,74.0,74.0,False
+342,ctx0529y.pdf,CT,2026-05-29,6,4,Lil Jersey Girl,pp_best_speed,61.0,75.0,75.0,False
+344,ctx0529y.pdf,CT,2026-05-29,6,6,Mamawasagogogirl,pp_best_speed,69.0,70.0,70.0,False
+346,ctx0529y.pdf,CT,2026-05-29,6,8,Avalanche Is Comin,pp_best_speed,58.0,75.0,75.0,False
+347,ctx0529y.pdf,CT,2026-05-29,6,9,Gogo's Mojo,pp_best_speed,62.0,77.0,77.0,False
+350,ctx0529y.pdf,CT,2026-05-29,7,2,Charlienite,pp_best_speed,77.0,84.0,84.0,False
+356,ctx0529y.pdf,CT,2026-05-29,7,8,Shook Me All Night,pp_best_speed,57.0,75.0,75.0,False
+362,ctx0529y.pdf,CT,2026-05-29,8,3,Lona Lee,pp_best_speed,77.0,78.0,78.0,False
+363,ctx0529y.pdf,CT,2026-05-29,8,4,Oscor,pp_best_speed,74.0,75.0,75.0,False
+367,ctx0529y.pdf,CT,2026-05-29,9,1,Rare Ruby,pp_best_speed,74.0,78.0,78.0,False
+369,ctx0529y.pdf,CT,2026-05-29,9,3,Shoopthereitis,pp_best_speed,71.0,83.0,83.0,False
+373,ctx0529y.pdf,CT,2026-05-29,9,7,Slanderous,pp_best_speed,65.0,72.0,72.0,False
+374,ctx0529y.pdf,CT,2026-05-29,9,8,Judith's Cross,pp_best_speed,63.0,70.0,70.0,False
+384,ctx0530y.pdf,CT,2026-05-30,1,4,Count the Flowers,pp_best_speed,61.0,64.0,64.0,False
+385,ctx0530y.pdf,CT,2026-05-30,1,5,Far More,pp_best_speed,68.0,65.0,65.0,False
+388,ctx0530y.pdf,CT,2026-05-30,2,1,Dixie Yodeler,pp_best_speed,70.0,76.0,76.0,False
+396,ctx0530y.pdf,CT,2026-05-30,3,2,Brand New Dance,pp_best_speed,61.0,62.0,62.0,False
+397,ctx0530y.pdf,CT,2026-05-30,3,3,Super Wicked,pp_best_speed,49.0,54.0,54.0,False
+398,ctx0530y.pdf,CT,2026-05-30,3,4,Sylvette,pp_best_speed,,50.0,50.0,False
+399,ctx0530y.pdf,CT,2026-05-30,3,5,Whinny Miss Lynny,pp_best_speed,,55.0,55.0,False
+400,ctx0530y.pdf,CT,2026-05-30,3,6,Beverly Crusher,pp_best_speed,48.0,74.0,74.0,False
+403,ctx0530y.pdf,CT,2026-05-30,4,2,Gimmethatsugar,pp_best_speed,87.0,81.0,81.0,False
+408,ctx0530y.pdf,CT,2026-05-30,4,7,Swift Waters,pp_best_speed,70.0,79.0,79.0,False
+409,ctx0530y.pdf,CT,2026-05-30,4,8,Barsoom,pp_best_speed,71.0,76.0,76.0,False
+412,ctx0530y.pdf,CT,2026-05-30,5,3,Bold Desert,pp_best_speed,71.0,75.0,75.0,False
+417,ctx0530y.pdf,CT,2026-05-30,5,8,Hurricane Alert,pp_best_speed,77.0,90.0,90.0,False
+419,ctx0530y.pdf,CT,2026-05-30,6,1,Fiber Proof,pp_best_speed,72.0,80.0,80.0,False
+422,ctx0530y.pdf,CT,2026-05-30,6,4,Mayorofgreencounty,pp_best_speed,71.0,73.0,73.0,False
+423,ctx0530y.pdf,CT,2026-05-30,6,5,Musical Standard,pp_best_speed,68.0,73.0,73.0,False
+425,ctx0530y.pdf,CT,2026-05-30,6,7,Gurney Halleck,pp_best_speed,79.0,80.0,80.0,False
+426,ctx0530y.pdf,CT,2026-05-30,6,8,Blameitonmyroots,pp_best_speed,65.0,70.0,70.0,False
+427,ctx0530y.pdf,CT,2026-05-30,7,1,Stella's Candy,pp_best_speed,66.0,72.0,72.0,False
+434,ctx0530y.pdf,CT,2026-05-30,7,8,Great Fiber,pp_best_speed,,70.0,70.0,False
+436,ctx0530y.pdf,CT,2026-05-30,7,10,Lookingforahandout,pp_best_speed,66.0,56.0,56.0,False
+438,ctx0530y.pdf,CT,2026-05-30,8,1,Overnight Pow Wow,pp_best_speed,82.0,86.0,86.0,False
+441,ctx0530y.pdf,CT,2026-05-30,8,4,Skie's Music,pp_best_speed,83.0,88.0,88.0,False
+444,ctx0530y.pdf,CT,2026-05-30,8,7,Petty Perfect,pp_best_speed,81.0,83.0,83.0,False
+450,ctx0530y.pdf,CT,2026-05-30,9,1,No Time to Boogie,pp_best_speed,74.0,75.0,75.0,False
+451,ctx0530y.pdf,CT,2026-05-30,9,2,Neverpopthecork,pp_best_speed,78.0,85.0,85.0,False
+453,ctx0530y.pdf,CT,2026-05-30,9,4,Irish Jubalee,pp_best_speed,80.0,83.0,83.0,False
+458,ctx0530y.pdf,CT,2026-05-30,9,9,Katmandu,pp_best_speed,83.0,87.0,87.0,False
+466,ctx0606y.pdf,CT,2026-06-06,1,6,Skip Forward,pp_best_speed,75.0,77.0,77.0,False
+468,ctx0606y.pdf,CT,2026-06-06,2,1,Miracle Lad,pp_best_speed,55.0,62.0,62.0,False
+474,ctx0606y.pdf,CT,2026-06-06,3,1,Kvellion,pp_best_speed,66.0,68.0,68.0,False
+475,ctx0606y.pdf,CT,2026-06-06,3,2,Red Dawn Coming,pp_best_speed,68.0,71.0,71.0,False
+478,ctx0606y.pdf,CT,2026-06-06,3,5,Legendary Sky,pp_best_speed,65.0,69.0,69.0,False
+487,ctx0606y.pdf,CT,2026-06-06,4,6,Person of Interest,pp_best_speed,39.0,110.0,110.0,False
+498,ctx0606y.pdf,CT,2026-06-06,5,10,Gabriel Seven,pp_best_speed,70.0,82.0,82.0,False
+500,ctx0606y.pdf,CT,2026-06-06,6,2,I'm Not Catty,pp_best_speed,73.0,77.0,77.0,False
+503,ctx0606y.pdf,CT,2026-06-06,6,5,Randy Said So,pp_best_speed,63.0,69.0,69.0,False
+507,ctx0606y.pdf,CT,2026-06-06,7,2,Noble Ruling,pp_best_speed,83.0,82.0,82.0,False
+508,ctx0606y.pdf,CT,2026-06-06,7,3,Life Is Daily,pp_best_speed,85.0,87.0,87.0,False
+511,ctx0606y.pdf,CT,2026-06-06,7,6,Mr. Dumbledore,pp_best_speed,74.0,78.0,78.0,False
+512,ctx0606y.pdf,CT,2026-06-06,7,7,This Juice B Loose,pp_best_speed,74.0,78.0,78.0,False
+514,ctx0606y.pdf,CT,2026-06-06,8,1,Ekati Indian,pp_best_speed,45.0,48.0,48.0,False
+518,ctx0606y.pdf,CT,2026-06-06,8,5,Unusual Bay,pp_best_speed,67.0,55.0,55.0,False
+521,ctx0606y.pdf,CT,2026-06-06,8,8,Amama,pp_best_speed,75.0,110.0,110.0,False
+595,ctx0612y.pdf,CT,2026-06-12,1,1,Twister City,pp_best_speed,46.0,57.0,57.0,False
+597,ctx0612y.pdf,CT,2026-06-12,1,3,Juba'sdiamond,pp_best_speed,70.0,67.0,67.0,False
+600,ctx0612y.pdf,CT,2026-06-12,1,6,Shook Me All Night,pp_best_speed,57.0,75.0,75.0,False
+606,ctx0612y.pdf,CT,2026-06-12,2,3,Crafty Candygram,pp_best_speed,71.0,76.0,76.0,False
+608,ctx0612y.pdf,CT,2026-06-12,2,5,Stars Over Juba,pp_best_speed,85.0,76.0,76.0,False
+613,ctx0612y.pdf,CT,2026-06-12,3,3,Smoked Peach,pp_best_speed,68.0,110.0,110.0,False
+618,ctx0612y.pdf,CT,2026-06-12,3,8,Peaceful Union,pp_best_speed,67.0,74.0,74.0,False
+621,ctx0612y.pdf,CT,2026-06-12,4,2,Belle Cause,pp_best_speed,66.0,70.0,70.0,False
+626,ctx0612y.pdf,CT,2026-06-12,4,7,Utopian Haze,pp_best_speed,,61.0,61.0,False
+627,ctx0612y.pdf,CT,2026-06-12,4,8,Duchess Dee Anna,pp_best_speed,,51.0,61.0,True
+629,ctx0612y.pdf,CT,2026-06-12,4,10,Right Ride,pp_best_speed,43.0,52.0,52.0,False
+630,ctx0612y.pdf,CT,2026-06-12,5,1,C R's Uncle Lino,pp_best_speed,74.0,80.0,80.0,False
+634,ctx0612y.pdf,CT,2026-06-12,5,5,Prospective Love,pp_best_speed,79.0,82.0,82.0,False
+638,ctx0612y.pdf,CT,2026-06-12,6,1,Laugh Out Loud,pp_best_speed,60.0,69.0,69.0,False
+642,ctx0612y.pdf,CT,2026-06-12,6,5,Super Mountaineers,pp_best_speed,63.0,71.0,71.0,False
+644,ctx0612y.pdf,CT,2026-06-12,6,7,Foolish Rabbit,pp_best_speed,61.0,63.0,63.0,False
+646,ctx0612y.pdf,CT,2026-06-12,6,9,Knight Sage,pp_best_speed,,61.0,61.0,False
+662,ctx0612y.pdf,CT,2026-06-12,9,2,Cherokee Castle,pp_best_speed,76.0,79.0,79.0,False
+663,ctx0612y.pdf,CT,2026-06-12,9,3,Collegeville Queen,pp_best_speed,72.0,71.0,71.0,False
+672,ctx0618y.pdf,CT,2026-06-18,1,1,Count the Flowers,pp_best_speed,57.0,64.0,64.0,False
+673,ctx0618y.pdf,CT,2026-06-18,1,2,Modest Kay,pp_best_speed,73.0,66.0,66.0,False
+677,ctx0618y.pdf,CT,2026-06-18,1,6,Preshow Hype,pp_best_speed,70.0,75.0,75.0,False
+682,ctx0618y.pdf,CT,2026-06-18,2,4,Hurricane Alert,pp_best_speed,77.0,90.0,90.0,False
+683,ctx0618y.pdf,CT,2026-06-18,2,5,Logstradamus,pp_best_speed,74.0,78.0,78.0,False
+684,ctx0618y.pdf,CT,2026-06-18,2,6,C R's Mandate,pp_best_speed,79.0,80.0,80.0,False
+689,ctx0618y.pdf,CT,2026-06-18,3,4,Rare Ruby,pp_best_speed,74.0,78.0,78.0,False
+690,ctx0618y.pdf,CT,2026-06-18,3,5,Entitled Defense,pp_best_speed,68.0,69.0,69.0,False
+693,ctx0618y.pdf,CT,2026-06-18,4,1,Bella Italia,pp_best_speed,71.0,72.0,72.0,False
+694,ctx0618y.pdf,CT,2026-06-18,4,2,Lona Lee,pp_best_speed,77.0,78.0,78.0,False
+695,ctx0618y.pdf,CT,2026-06-18,4,3,Wynsome Cat,pp_best_speed,82.0,90.0,90.0,False
+700,ctx0618y.pdf,CT,2026-06-18,5,1,Coronation Time,pp_best_speed,102.0,84.0,84.0,False
+701,ctx0618y.pdf,CT,2026-06-18,5,2,Espresso,pp_best_speed,78.0,79.0,79.0,False
+704,ctx0618y.pdf,CT,2026-06-18,5,5,Bad Lineage,pp_best_speed,75.0,91.0,91.0,False
+709,ctx0618y.pdf,CT,2026-06-18,6,1,Drama,pp_best_speed,81.0,78.0,78.0,False
+710,ctx0618y.pdf,CT,2026-06-18,6,2,Battleshipper,pp_best_speed,83.0,79.0,79.0,False
+713,ctx0618y.pdf,CT,2026-06-18,6,5,Talented Lord,pp_best_speed,85.0,74.0,74.0,False
+718,ctx0618y.pdf,CT,2026-06-18,7,2,At a Premium,pp_best_speed,,86.0,86.0,False
+721,ctx0618y.pdf,CT,2026-06-18,7,5,Lil Knockout,pp_best_speed,82.0,76.0,76.0,False
+725,ctx0618y.pdf,CT,2026-06-18,8,1,Another Fine Juba,pp_best_speed,64.0,68.0,68.0,False
+731,ctx0618y.pdf,CT,2026-06-18,8,7,Arditamente,pp_best_speed,66.0,69.0,69.0,False
+732,ctx0618y.pdf,CT,2026-06-18,8,8,Remy's Hotshot,pp_best_speed,68.0,75.0,75.0,False
+736,ctx0619y.pdf,CT,2026-06-19,1,4,Head Lad,pp_best_speed,80.0,83.0,83.0,False
+741,ctx0619y.pdf,CT,2026-06-19,2,3,Unusual Bay,pp_best_speed,54.0,55.0,55.0,False
+744,ctx0619y.pdf,CT,2026-06-19,2,6,Sola Vino,pp_best_speed,40.0,56.0,57.0,True
+745,ctx0619y.pdf,CT,2026-06-19,2,7,Malibu Miss,pp_best_speed,51.0,54.0,54.0,False
+748,ctx0619y.pdf,CT,2026-06-19,3,3,Slanderous,pp_best_speed,67.0,72.0,72.0,False
+749,ctx0619y.pdf,CT,2026-06-19,3,4,Oscor,pp_best_speed,74.0,75.0,75.0,False
+750,ctx0619y.pdf,CT,2026-06-19,3,5,Marilyn Moonroe,pp_best_speed,76.0,78.0,78.0,False
+752,ctx0619y.pdf,CT,2026-06-19,4,1,Gurney Halleck,pp_best_speed,78.0,80.0,80.0,False
+759,ctx0619y.pdf,CT,2026-06-19,5,1,Tap the Arches,pp_best_speed,61.0,63.0,63.0,False
+762,ctx0619y.pdf,CT,2026-06-19,5,4,Monkey Wrench,pp_best_speed,54.0,60.0,60.0,False
+764,ctx0619y.pdf,CT,2026-06-19,5,6,Legendary Sky,pp_best_speed,64.0,69.0,69.0,False
+769,ctx0619y.pdf,CT,2026-06-19,6,4,Flag Officer,pp_best_speed,89.0,82.0,82.0,False
+773,ctx0619y.pdf,CT,2026-06-19,6,8,Fabelman,pp_best_speed,73.0,80.0,80.0,False
+779,ctx0619y.pdf,CT,2026-06-19,7,5,B Thirsty,pp_best_speed,,58.0,58.0,False
+781,ctx0619y.pdf,CT,2026-06-19,7,7,Final Offer,pp_best_speed,63.0,73.0,73.0,False
+784,ctx0619y.pdf,CT,2026-06-19,8,2,Cappuccino Crunch,pp_best_speed,65.0,72.0,72.0,False
+785,ctx0619y.pdf,CT,2026-06-19,8,3,Chanterelle,pp_best_speed,71.0,67.0,67.0,False
+788,ctx0619y.pdf,CT,2026-06-19,8,6,My Girl Bridgit,pp_best_speed,62.0,79.0,79.0,False
+789,ctx0619y.pdf,CT,2026-06-19,8,7,Ain't No Angel,pp_best_speed,,73.0,73.0,False
+790,ctx0619y.pdf,CT,2026-06-19,9,1,Impetus Echo,pp_best_speed,67.0,70.0,70.0,False
+793,ctx0619y.pdf,CT,2026-06-19,9,4,Centimorgan,pp_best_speed,63.0,66.0,66.0,False
+796,ctx0619y.pdf,CT,2026-06-19,9,7,Authentic Appeal,pp_best_speed,73.0,72.0,72.0,False
+860,ctx0625y.pdf,CT,2026-06-25,1,2,Miracle Lad,pp_best_speed,55.0,62.0,62.0,False
+864,ctx0625y.pdf,CT,2026-06-25,1,6,Pay Da Baby,pp_best_speed,40.0,42.0,49.0,True
+868,ctx0625y.pdf,CT,2026-06-25,2,4,Palpitations,pp_best_speed,59.0,65.0,65.0,False
+870,ctx0625y.pdf,CT,2026-06-25,2,6,Makaan,pp_best_speed,50.0,53.0,53.0,False
+879,ctx0625y.pdf,CT,2026-06-25,4,3,Flying to Neptune,pp_best_speed,70.0,71.0,71.0,False
+885,ctx0625y.pdf,CT,2026-06-25,5,2,Culminate,pp_best_speed,65.0,76.0,76.0,False
+886,ctx0625y.pdf,CT,2026-06-25,5,3,Vitement,pp_best_speed,86.0,83.0,83.0,False
+887,ctx0625y.pdf,CT,2026-06-25,5,4,Big Mo Gee,pp_best_speed,70.0,72.0,72.0,False
+888,ctx0625y.pdf,CT,2026-06-25,5,5,Excitable Boy,pp_best_speed,88.0,87.0,87.0,False
+894,ctx0625y.pdf,CT,2026-06-25,6,4,Punxadonny,pp_best_speed,76.0,67.0,67.0,False
+895,ctx0625y.pdf,CT,2026-06-25,6,5,Cedar Runs Fiber,pp_best_speed,68.0,70.0,70.0,False
+898,ctx0625y.pdf,CT,2026-06-25,7,1,Colonial Dancer,pp_best_speed,64.0,69.0,69.0,False
+899,ctx0625y.pdf,CT,2026-06-25,7,2,Kass N Kiki,pp_best_speed,66.0,77.0,77.0,False
+902,ctx0625y.pdf,CT,2026-06-25,7,5,Elite Miss,pp_best_speed,67.0,73.0,73.0,False
+911,ctx0625y.pdf,CT,2026-06-25,8,8,Bid On Blue,pp_best_speed,69.0,70.0,70.0,False
+915,gpx0508y.pdf,GP,2026-05-08,1,4,Risk,pp_best_speed,73.0,76.0,76.0,False
+918,gpx0508y.pdf,GP,2026-05-08,1,7,Chemical Romance,pp_best_speed,71.0,82.0,82.0,False
+924,gpx0508y.pdf,GP,2026-05-08,2,6,La Scatta,pp_best_speed,82.0,110.0,110.0,False
+927,gpx0508y.pdf,GP,2026-05-08,3,3,Western Shaft,pp_best_speed,68.0,72.0,72.0,False
+941,gpx0508y.pdf,GP,2026-05-08,5,4,Drama,pp_best_speed,81.0,78.0,78.0,False
+946,gpx0508y.pdf,GP,2026-05-08,5,9,Calypso Moon,pp_best_speed,81.0,78.0,78.0,False
+955,gpx0508y.pdf,GP,2026-05-08,7,1,Early Delivery,pp_best_speed,75.0,80.0,80.0,False
+965,gpx0508y.pdf,GP,2026-05-08,8,4,Jonny Quist,pp_best_speed,84.0,86.0,86.0,False
+970,gpx0508y.pdf,GP,2026-05-08,9,2,Noble Sky,pp_best_speed,84.0,91.0,91.0,False
+976,gpx0508y.pdf,GP,2026-05-08,9,8,Sir Guinness,pp_best_speed,72.0,73.0,73.0,False
+1407,gpx0515y.pdf,GP,2026-05-15,1,6,Smooth an Easy,pp_best_speed,76.0,78.0,78.0,False
+1418,gpx0515y.pdf,GP,2026-05-15,3,2,The Beaster Bunny,pp_best_speed,59.0,69.0,69.0,False
+1422,gpx0515y.pdf,GP,2026-05-15,3,6,Chispuda,pp_best_speed,79.0,76.0,76.0,False
+1423,gpx0515y.pdf,GP,2026-05-15,3,7,Lady Chance,pp_best_speed,74.0,76.0,76.0,False
+1442,gpx0515y.pdf,GP,2026-05-15,5,11,Motown Diva,pp_best_speed,82.0,79.0,79.0,False
+1449,gpx0515y.pdf,GP,2026-05-15,6,6,Coqueta Blue,pp_best_speed,71.0,76.0,76.0,False
+1453,gpx0515y.pdf,GP,2026-05-15,7,4,Rogue Runner,pp_best_speed,79.0,88.0,88.0,False
+1468,gpx0515y.pdf,GP,2026-05-15,9,1,Tee At One,pp_best_speed,87.0,94.0,94.0,False
+1479,gpx0517y.pdf,GP,2026-05-17,1,1,Miss Jenna,pp_best_speed,50.0,62.0,62.0,False
+1482,gpx0517y.pdf,GP,2026-05-17,1,4,Kissed by Karma,pp_best_speed,74.0,77.0,77.0,False
+1488,gpx0517y.pdf,GP,2026-05-17,1,10,Vanessa's Wish,pp_best_speed,67.0,70.0,70.0,False
+1499,gpx0517y.pdf,GP,2026-05-17,3,2,Last Shall B First,pp_best_speed,51.0,75.0,75.0,False
+1500,gpx0517y.pdf,GP,2026-05-17,3,3,Noble Prince,pp_best_speed,76.0,80.0,80.0,False
+1502,gpx0517y.pdf,GP,2026-05-17,3,5,Taparino,pp_best_speed,76.0,89.0,89.0,False
+1503,gpx0517y.pdf,GP,2026-05-17,3,6,Other Level,pp_best_speed,73.0,79.0,79.0,False
+1520,gpx0517y.pdf,GP,2026-05-17,6,1,Great Actress,pp_best_speed,76.0,78.0,78.0,False
+1525,gpx0517y.pdf,GP,2026-05-17,6,6,Imperia Blue,pp_best_speed,72.0,79.0,79.0,False
+1532,gpx0517y.pdf,GP,2026-05-17,6,13,Second Chance,pp_best_speed,70.0,73.0,73.0,False
+1535,gpx0517y.pdf,GP,2026-05-17,7,2,Complexed,pp_best_speed,66.0,81.0,81.0,False
+1536,gpx0517y.pdf,GP,2026-05-17,7,3,Refined Honor,pp_best_speed,77.0,82.0,82.0,False
+1541,gpx0517y.pdf,GP,2026-05-17,8,1,Zevi's Zone,pp_best_speed,88.0,84.0,84.0,False
+1548,gpx0517y.pdf,GP,2026-05-17,9,1,Icelander,pp_best_speed,88.0,92.0,92.0,False
+1557,gpx0517y.pdf,GP,2026-05-17,9,10,Awesome Train,pp_best_speed,94.0,96.0,96.0,False
+1563,gpx0517y.pdf,GP,2026-05-17,10,6,Mischievous Han,pp_best_speed,80.0,86.0,86.0,False
+1566,gpx0517y.pdf,GP,2026-05-17,10,9,Acquisitive,pp_best_speed,76.0,79.0,79.0,False
+1585,gpx0522y.pdf,GP,2026-05-22,3,2,Ruse,pp_best_speed,94.0,96.0,96.0,False
+1589,gpx0522y.pdf,GP,2026-05-22,3,6,Smart Striker,pp_best_speed,89.0,111.0,111.0,False
+1594,gpx0522y.pdf,GP,2026-05-22,4,4,Sara's Rose,pp_best_speed,76.0,75.0,75.0,False
+1601,gpx0522y.pdf,GP,2026-05-22,5,4,Jessica's Dream,pp_best_speed,62.0,66.0,66.0,False
+1606,gpx0522y.pdf,GP,2026-05-22,5,9,Starship Spectacle,pp_best_speed,59.0,81.0,81.0,False
+1607,gpx0522y.pdf,GP,2026-05-22,5,10,Camm's Girl,pp_best_speed,79.0,110.0,110.0,False
+1609,gpx0522y.pdf,GP,2026-05-22,6,2,Ace Ventura,pp_best_speed,82.0,89.0,89.0,False
+1620,gpx0522y.pdf,GP,2026-05-22,7,6,Mamuka,pp_best_speed,76.0,84.0,84.0,False
+1628,gpx0522y.pdf,GP,2026-05-22,8,5,Freaky Neeks,pp_best_speed,68.0,79.0,79.0,False
+1638,gpx0522y.pdf,GP,2026-05-22,9,9,Viking Sun,pp_best_speed,88.0,83.0,83.0,False
+1642,gpx0530y.pdf,GP,2026-05-30,1,4,Rudi,pp_best_speed,73.0,81.0,81.0,False
+1643,gpx0530y.pdf,GP,2026-05-30,1,5,Numinous,pp_best_speed,76.0,77.0,77.0,False
+1649,gpx0530y.pdf,GP,2026-05-30,2,2,O'Hearn,pp_best_speed,,65.0,65.0,False
+1661,gpx0530y.pdf,GP,2026-05-30,3,6,Warrior Sophie,pp_best_speed,73.0,81.0,81.0,False
+1662,gpx0530y.pdf,GP,2026-05-30,3,7,Bodacious Queen,pp_best_speed,75.0,80.0,80.0,False
+1679,gpx0530y.pdf,GP,2026-05-30,6,3,Three Zero,pp_best_speed,86.0,92.0,92.0,False
+1681,gpx0530y.pdf,GP,2026-05-30,6,5,Maitre D,pp_best_speed,87.0,85.0,85.0,False
+1685,gpx0530y.pdf,GP,2026-05-30,7,2,O Captain,pp_best_speed,89.0,83.0,83.0,False
+1694,gpx0530y.pdf,GP,2026-05-30,8,3,Zevi's Zone,pp_best_speed,82.0,84.0,84.0,False
+1715,gpx0530y.pdf,GP,2026-05-30,10,6,And Uwish,pp_best_speed,94.0,98.0,98.0,False
+1721,gpx0530y.pdf,GP,2026-05-30,11,5,Hottakejake,pp_best_speed,80.0,83.0,83.0,False
+1724,gpx0530y.pdf,GP,2026-05-30,11,8,Corta Fuego,pp_best_speed,87.0,86.0,86.0,False
+1726,gpx0530y.pdf,GP,2026-05-30,11,10,Rock the Stars,pp_best_speed,79.0,87.0,87.0,False
+1728,gpx0531y.pdf,GP,2026-05-31,1,1,Sophistry,pp_best_speed,79.0,82.0,82.0,False
+1747,gpx0531y.pdf,GP,2026-05-31,3,6,Trelawny,pp_best_speed,82.0,85.0,85.0,False
+1753,gpx0531y.pdf,GP,2026-05-31,4,5,Tshiebwe,pp_best_speed,85.0,82.0,82.0,False
+1761,gpx0531y.pdf,GP,2026-05-31,5,6,Street Belle,pp_best_speed,72.0,75.0,75.0,False
+1763,gpx0531y.pdf,GP,2026-05-31,5,8,Our Perfect Amanda,pp_best_speed,64.0,76.0,76.0,False
+1767,gpx0531y.pdf,GP,2026-05-31,6,2,Awesome Train,pp_best_speed,94.0,96.0,96.0,False
+1768,gpx0531y.pdf,GP,2026-05-31,6,3,Racing Driver,pp_best_speed,92.0,93.0,93.0,False
+1778,gpx0531y.pdf,GP,2026-05-31,7,7,Musical Design,pp_best_speed,90.0,86.0,86.0,False
+1785,gpx0531y.pdf,GP,2026-05-31,8,6,Flowko,pp_best_speed,88.0,80.0,80.0,False
+1795,gpx0531y.pdf,GP,2026-05-31,9,8,Vanessa's Wish,pp_best_speed,67.0,68.0,68.0,False
+1796,gpx0531y.pdf,GP,2026-05-31,9,9,Miskita,pp_best_speed,69.0,72.0,72.0,False
+1802,gpx0606y.pdf,GP,2026-06-06,1,5,Sir Gar d'Lyon,pp_best_speed,69.0,82.0,82.0,False
+1803,gpx0606y.pdf,GP,2026-06-06,1,6,Friday Night Light,pp_best_speed,64.0,67.0,67.0,False
+1806,gpx0606y.pdf,GP,2026-06-06,1,9,Kissintheladies,pp_best_speed,54.0,66.0,66.0,False
+1826,gpx0606y.pdf,GP,2026-06-06,3,8,Mamuka,pp_best_speed,76.0,84.0,84.0,False
+1827,gpx0606y.pdf,GP,2026-06-06,4,1,Loud Applause,pp_best_speed,67.0,74.0,74.0,False
+1828,gpx0606y.pdf,GP,2026-06-06,4,2,Grand Joker,pp_best_speed,75.0,79.0,79.0,False
+1836,gpx0606y.pdf,GP,2026-06-06,5,2,Mo Town       Soul,pp_best_speed,,58.0,58.0,False
+1860,gpx0606y.pdf,GP,2026-06-06,8,2,Mia Familia,pp_best_speed,82.0,94.0,94.0,False
+1876,gpx0606y.pdf,GP,2026-06-06,9,10,Readier,pp_best_speed,89.0,87.0,87.0,False
+1881,gpx0606y.pdf,GP,2026-06-06,10,3,To the Eastside,pp_best_speed,90.0,87.0,87.0,False
+1883,gpx0606y.pdf,GP,2026-06-06,10,5,Back Em Up,pp_best_speed,97.0,96.0,96.0,False
+1887,gpx0606y.pdf,GP,2026-06-06,11,2,Timshel,pp_best_speed,74.0,87.0,87.0,False
+1898,gpx0607y.pdf,GP,2026-06-07,1,3,She's Wicked Hot,pp_best_speed,64.0,110.0,110.0,False
+1904,gpx0607y.pdf,GP,2026-06-07,1,9,Baby Gun,pp_best_speed,47.0,64.0,64.0,False
+1919,gpx0607y.pdf,GP,2026-06-07,3,3,Early Delivery,pp_best_speed,74.0,80.0,80.0,False
+1922,gpx0607y.pdf,GP,2026-06-07,3,6,Reading Time,pp_best_speed,90.0,82.0,82.0,False
+1923,gpx0607y.pdf,GP,2026-06-07,4,1,Workinclasskid,pp_best_speed,68.0,81.0,81.0,False
+1929,gpx0607y.pdf,GP,2026-06-07,4,7,Risk,pp_best_speed,73.0,76.0,76.0,False
+1940,gpx0607y.pdf,GP,2026-06-07,6,1,Senor Roberto,pp_best_speed,75.0,82.0,82.0,False
+1943,gpx0607y.pdf,GP,2026-06-07,6,4,Municipal,pp_best_speed,78.0,80.0,80.0,False
+1955,gpx0607y.pdf,GP,2026-06-07,8,3,Spinelli,pp_best_speed,79.0,86.0,86.0,False
+1961,gpx0607y.pdf,GP,2026-06-07,8,9,Denver's Alley,pp_best_speed,83.0,85.0,85.0,False
+1962,gpx0607y.pdf,GP,2026-06-07,8,10,Cooey,pp_best_speed,99.0,91.0,91.0,False
+1964,gpx0607y.pdf,GP,2026-06-07,9,2,Virginia City,pp_best_speed,93.0,87.0,87.0,False
+1966,gpx0607y.pdf,GP,2026-06-07,9,4,Swashbuckle,pp_best_speed,86.0,93.0,93.0,False
+1969,gpx0607y.pdf,GP,2026-06-07,9,7,Fiveeyesonskystars,pp_best_speed,89.0,95.0,95.0,False
+1972,gpx0607y.pdf,GP,2026-06-07,10,3,D Rembrandt,pp_best_speed,63.0,75.0,75.0,False
+1975,gpx0607y.pdf,GP,2026-06-07,10,6,Grand Liam,pp_best_speed,76.0,88.0,88.0,False
+1976,gpx0607y.pdf,GP,2026-06-07,10,7,Asymbolus,pp_best_speed,,78.0,78.0,False
+1980,gpx0612y.pdf,GP,2026-06-12,1,3,Shoo In,pp_best_speed,57.0,110.0,110.0,False
+1984,gpx0612y.pdf,GP,2026-06-12,1,7,Mannerism,pp_best_speed,60.0,65.0,65.0,False
+1995,gpx0612y.pdf,GP,2026-06-12,3,3,Lioness Lillian,pp_best_speed,59.0,68.0,68.0,False
+2001,gpx0612y.pdf,GP,2026-06-12,4,2,War Warrior,pp_best_speed,80.0,82.0,82.0,False
+2002,gpx0612y.pdf,GP,2026-06-12,4,3,Noahs Pride,pp_best_speed,73.0,72.0,72.0,False
+2006,gpx0612y.pdf,GP,2026-06-12,5,1,Nina's Last Gift,pp_best_speed,82.0,83.0,83.0,False
+2016,gpx0612y.pdf,GP,2026-06-12,6,1,Hello Poochy Lou,pp_best_speed,,73.0,73.0,False
+2018,gpx0612y.pdf,GP,2026-06-12,6,3,Bodacious Queen,pp_best_speed,75.0,80.0,80.0,False
+2025,gpx0612y.pdf,GP,2026-06-12,7,3,O Captain,pp_best_speed,89.0,83.0,83.0,False
+2034,gpx0612y.pdf,GP,2026-06-12,8,3,Indecisiveness,pp_best_speed,91.0,89.0,89.0,False
+2037,gpx0612y.pdf,GP,2026-06-12,8,6,Papa Golf,pp_best_speed,80.0,88.0,88.0,False
+2054,gpx0613y.pdf,GP,2026-06-13,1,6,Give It Time,pp_best_speed,,46.0,46.0,False
+2055,gpx0613y.pdf,GP,2026-06-13,1,7,Numinous,pp_best_speed,76.0,77.0,77.0,False
+2093,gpx0613y.pdf,GP,2026-06-13,6,4,Valen Time,pp_best_speed,64.0,76.0,76.0,False
+2096,gpx0613y.pdf,GP,2026-06-13,6,7,Big Beautiful Bill,pp_best_speed,71.0,76.0,76.0,False
+2099,gpx0613y.pdf,GP,2026-06-13,7,3,Melody Factor,pp_best_speed,64.0,71.0,71.0,False
+2101,gpx0613y.pdf,GP,2026-06-13,7,5,Mischief Motion,pp_best_speed,73.0,85.0,85.0,False
+2106,gpx0613y.pdf,GP,2026-06-13,8,2,Speight'spercomete,pp_best_speed,77.0,83.0,83.0,False
+2108,gpx0613y.pdf,GP,2026-06-13,8,4,Ace Ventura,pp_best_speed,82.0,89.0,89.0,False
+2111,gpx0613y.pdf,GP,2026-06-13,8,7,Holy Stick,pp_best_speed,84.0,87.0,87.0,False
+2120,gpx0613y.pdf,GP,2026-06-13,9,9,Antonino,pp_best_speed,71.0,87.0,87.0,False
+2125,gpx0613y.pdf,GP,2026-06-13,10,1,Swaggish,pp_best_speed,88.0,111.0,111.0,False
+2129,gpx0613y.pdf,GP,2026-06-13,10,5,Smart Striker,pp_best_speed,89.0,111.0,111.0,False
+2135,gpx0613y.pdf,GP,2026-06-13,11,4,Four Courts,pp_best_speed,76.0,75.0,75.0,False
+2142,gpx0614y.pdf,GP,2026-06-14,1,3,Cheri Cheri Lady,pp_best_speed,67.0,69.0,69.0,False
+2144,gpx0614y.pdf,GP,2026-06-14,1,5,Orquidea Real,pp_best_speed,82.0,110.0,110.0,False
+2151,gpx0614y.pdf,GP,2026-06-14,2,3,Melody Queen,pp_best_speed,,75.0,67.0,True
+2162,gpx0614y.pdf,GP,2026-06-14,3,7,Do I Look Worried,pp_best_speed,66.0,68.0,68.0,False
+2163,gpx0614y.pdf,GP,2026-06-14,3,8,Vanessa's Wish,pp_best_speed,67.0,68.0,68.0,False
+2165,gpx0614y.pdf,GP,2026-06-14,4,2,Freaky Neeks,pp_best_speed,64.0,79.0,79.0,False
+2168,gpx0614y.pdf,GP,2026-06-14,4,5,Hard Talk,pp_best_speed,77.0,82.0,82.0,False
+2181,gpx0614y.pdf,GP,2026-06-14,6,4,Lord Eddard Stark,pp_best_speed,99.0,93.0,93.0,False
+2186,gpx0614y.pdf,GP,2026-06-14,7,1,Gallant Runner,pp_best_speed,,69.0,69.0,False
+2188,gpx0614y.pdf,GP,2026-06-14,7,3,Brown Diamond,pp_best_speed,72.0,82.0,82.0,False
+2190,gpx0614y.pdf,GP,2026-06-14,7,5,Sovereign Gold,pp_best_speed,71.0,85.0,85.0,False
+2199,gpx0614y.pdf,GP,2026-06-14,8,7,Great Venezuela,pp_best_speed,98.0,92.0,92.0,False
+2205,gpx0614y.pdf,GP,2026-06-14,9,4,Storm the Pointe,pp_best_speed,,80.0,80.0,False
+2215,gpx0619y.pdf,GP,2026-06-19,1,5,Mario's Sweet Girl,pp_best_speed,70.0,74.0,74.0,False
+2223,gpx0619y.pdf,GP,2026-06-19,2,5,Queen Kwaina,pp_best_speed,57.0,66.0,66.0,False
+2225,gpx0619y.pdf,GP,2026-06-19,2,7,My Girl Nina,pp_best_speed,78.0,79.0,79.0,False
+2231,gpx0619y.pdf,GP,2026-06-19,3,5,Venezuelan Hope,pp_best_speed,84.0,90.0,90.0,False
+2236,gpx0619y.pdf,GP,2026-06-19,4,4,Winrooski,pp_best_speed,84.0,81.0,81.0,False
+2237,gpx0619y.pdf,GP,2026-06-19,4,5,Schnittker,pp_best_speed,82.0,83.0,83.0,False
+2245,gpx0619y.pdf,GP,2026-06-19,5,5,Antillean,pp_best_speed,86.0,112.0,112.0,False
+2251,gpx0619y.pdf,GP,2026-06-19,6,3,Olivia Valentina,pp_best_speed,85.0,94.0,94.0,False
+2252,gpx0619y.pdf,GP,2026-06-19,6,4,Bojaca Blessing,pp_best_speed,88.0,84.0,84.0,False
+2254,gpx0619y.pdf,GP,2026-06-19,6,6,Classy Lass,pp_best_speed,81.0,80.0,80.0,False
+2259,gpx0619y.pdf,GP,2026-06-19,7,5,David Pepperman,pp_best_speed,72.0,75.0,75.0,False
+2261,gpx0619y.pdf,GP,2026-06-19,7,7,Rawayana,pp_best_speed,76.0,81.0,81.0,False
+2263,gpx0619y.pdf,GP,2026-06-19,8,2,Khopesh,pp_best_speed,88.0,90.0,90.0,False
+2377,gpx0621y.pdf,GP,2026-06-21,3,2,Nasti Z,pp_best_speed,96.0,84.0,84.0,False
+2378,gpx0621y.pdf,GP,2026-06-21,3,3,Questnbled'cisions,pp_best_speed,73.0,82.0,82.0,False
+2381,gpx0621y.pdf,GP,2026-06-21,3,6,Dakota's Lil Auror,pp_best_speed,88.0,79.0,79.0,False
+2382,gpx0621y.pdf,GP,2026-06-21,4,1,Taparino,pp_best_speed,76.0,89.0,89.0,False
+2383,gpx0621y.pdf,GP,2026-06-21,4,2,Noble Prince,pp_best_speed,76.0,80.0,80.0,False
+2384,gpx0621y.pdf,GP,2026-06-21,4,3,Last Shall B First,pp_best_speed,86.0,75.0,75.0,False
+2386,gpx0621y.pdf,GP,2026-06-21,4,5,Spirit of the Law,pp_best_speed,88.0,91.0,91.0,False
+2391,gpx0621y.pdf,GP,2026-06-21,5,2,Full Exchange,pp_best_speed,61.0,72.0,72.0,False
+2392,gpx0621y.pdf,GP,2026-06-21,5,3,Rip N Beth,pp_best_speed,62.0,71.0,71.0,False
+2397,gpx0621y.pdf,GP,2026-06-21,5,8,Starlight Luna,pp_best_speed,71.0,82.0,82.0,False
+2402,gpx0621y.pdf,GP,2026-06-21,6,4,Urban Legend,pp_best_speed,94.0,88.0,88.0,False
+2404,gpx0621y.pdf,GP,2026-06-21,6,6,Three Zero,pp_best_speed,86.0,92.0,92.0,False
+2420,gpx0621y.pdf,GP,2026-06-21,8,5,Latch the Hatch,pp_best_speed,95.0,91.0,91.0,False
+2422,gpx0621y.pdf,GP,2026-06-21,8,7,Practically Dark,pp_best_speed,84.0,91.0,91.0,False
+2423,gpx0621y.pdf,GP,2026-06-21,9,1,Sanyj,pp_best_speed,62.0,64.0,64.0,False
+2425,gpx0621y.pdf,GP,2026-06-21,9,3,Baby Gun,pp_best_speed,59.0,64.0,64.0,False
+2432,gpx0621y.pdf,GP,2026-06-21,9,10,Smart Lisa,pp_best_speed,35.0,66.0,66.0,False
+2434,gpx0626y.pdf,GP,2026-06-26,1,2,Cadenced,pp_best_speed,70.0,73.0,73.0,False
+2435,gpx0626y.pdf,GP,2026-06-26,1,3,Action Delight,pp_best_speed,67.0,74.0,74.0,False
+2450,gpx0626y.pdf,GP,2026-06-26,3,5,Cossatot,pp_best_speed,,53.0,53.0,False
+2454,gpx0626y.pdf,GP,2026-06-26,4,2,Coach Kain,pp_best_speed,78.0,84.0,84.0,False
+2462,gpx0626y.pdf,GP,2026-06-26,5,4,Street Sue,pp_best_speed,76.0,77.0,77.0,False
+2485,gpx0626y.pdf,GP,2026-06-26,8,5,Wootun,pp_best_speed,86.0,85.0,85.0,False
+4218,elp0823y.pdf,ELP,2026-08-23,1,1,Culture War,pp_best_speed,81.0,111.0,111.0,False
+4219,elp0823y.pdf,ELP,2026-08-23,1,2,Fight the Power,pp_best_speed,56.0,75.0,75.0,False
+4236,elp0823y.pdf,ELP,2026-08-23,3,1,Blakely's Boy,pp_best_speed,61.0,84.0,84.0,False
+4238,elp0823y.pdf,ELP,2026-08-23,3,3,Can't Stop Willis,pp_best_speed,80.0,83.0,83.0,False
+4240,elp0823y.pdf,ELP,2026-08-23,3,5,Nyttime Story,pp_best_speed,77.0,83.0,83.0,False
+4242,elp0823y.pdf,ELP,2026-08-23,3,7,Al Amjaad,pp_best_speed,75.0,84.0,84.0,False
+4244,elp0823y.pdf,ELP,2026-08-23,3,9,Crude Intentions,pp_best_speed,60.0,66.0,66.0,False
+4245,elp0823y.pdf,ELP,2026-08-23,4,1,Added Touch,pp_best_speed,72.0,82.0,82.0,False
+4252,elp0823y.pdf,ELP,2026-08-23,4,8,Mo Biscuit,pp_best_speed,66.0,111.0,111.0,False
+4259,elp0823y.pdf,ELP,2026-08-23,5,5,Prompt Response,pp_best_speed,,53.0,53.0,False
+4260,elp0823y.pdf,ELP,2026-08-23,5,6,Seismic Shift,pp_best_speed,,55.0,55.0,False
+4261,elp0823y.pdf,ELP,2026-08-23,5,7,That's the Girl,pp_best_speed,,68.0,68.0,False
+4265,elp0823y.pdf,ELP,2026-08-23,5,11,Miss McCloud,pp_best_speed,,65.0,65.0,False
+4266,elp0823y.pdf,ELP,2026-08-23,5,12,Jerri Jo,pp_best_speed,,69.0,69.0,False
+4273,elp0823y.pdf,ELP,2026-08-23,6,7,Livehappy,pp_best_speed,85.0,82.0,82.0,False
+4277,elp0823y.pdf,ELP,2026-08-23,7,1,Ali's Glory,pp_best_speed,,75.0,75.0,False
+4279,elp0823y.pdf,ELP,2026-08-23,7,3,See You Soon,pp_best_speed,,69.0,69.0,False
+4282,elp0823y.pdf,ELP,2026-08-23,7,6,Hickory,pp_best_speed,,73.0,73.0,False
+4287,elp0823y.pdf,ELP,2026-08-23,7,11,Chrome,pp_best_speed,,59.0,59.0,False
+4293,elp0823y.pdf,ELP,2026-08-23,8,1,Sanctify,pp_best_speed,93.0,85.0,85.0,False
+4295,elp0823y.pdf,ELP,2026-08-23,8,3,Totally Justified,pp_best_speed,96.0,88.0,88.0,False
+4298,elp0823y.pdf,ELP,2026-08-23,8,6,Lush Lips,pp_best_speed,96.0,95.0,95.0,False
+4306,elp0823y.pdf,ELP,2026-08-23,9,3,Ciarlatano,pp_best_speed,,56.0,56.0,False
+4397,ctx0829y.pdf,CT,2026-08-29,1,8,York Tavern,pp_best_speed,74.0,75.0,75.0,False
+4406,ctx0829y.pdf,CT,2026-08-29,3,2,Reportittourlawyer,pp_best_speed,,52.0,52.0,False
+4407,ctx0829y.pdf,CT,2026-08-29,3,3,Stettie Hayesen,pp_best_speed,,71.0,71.0,False
+4409,ctx0829y.pdf,CT,2026-08-29,3,5,Conejo Dorado,pp_best_speed,,58.0,58.0,False
+4410,ctx0829y.pdf,CT,2026-08-29,3,6,Pedro's Fancy Man,pp_best_speed,,64.0,64.0,False
+4412,ctx0829y.pdf,CT,2026-08-29,4,1,Wynsome Cat,pp_best_speed,80.0,90.0,90.0,False
+4422,ctx0829y.pdf,CT,2026-08-29,5,3,Revision,pp_best_speed,,52.0,52.0,False
+4423,ctx0829y.pdf,CT,2026-08-29,5,4,Juba Jack,pp_best_speed,,41.0,41.0,False
+4426,ctx0829y.pdf,CT,2026-08-29,5,7,Goldeck,pp_best_speed,,56.0,56.0,False
+4430,ctx0829y.pdf,CT,2026-08-29,5,11,Twister City,pp_best_speed,46.0,57.0,57.0,False
+4437,ctx0829y.pdf,CT,2026-08-29,6,6,Improbable Dream,pp_best_speed,57.0,66.0,66.0,False
+4442,ctx0829y.pdf,CT,2026-08-29,7,1,Direct Appeal,pp_best_speed,80.0,85.0,85.0,False
+4445,ctx0829y.pdf,CT,2026-08-29,7,4,W V Lad,pp_best_speed,78.0,81.0,81.0,False
+4447,ctx0829y.pdf,CT,2026-08-29,7,6,Tricks R for Juba,pp_best_speed,81.0,84.0,84.0,False
+4448,ctx0829y.pdf,CT,2026-08-29,7,7,Life Is Daily,pp_best_speed,84.0,87.0,87.0,False
+4471,ctx0828y.pdf,CT,2026-08-28,2,3,Belle Cause,pp_best_speed,66.0,70.0,70.0,False
+4472,ctx0828y.pdf,CT,2026-08-28,2,4,Changes,pp_best_speed,67.0,110.0,110.0,False
+4473,ctx0828y.pdf,CT,2026-08-28,2,5,Sunset House,pp_best_speed,67.0,76.0,76.0,False
+4474,ctx0828y.pdf,CT,2026-08-28,2,6,Jumping Jada,pp_best_speed,70.0,71.0,71.0,False
+4476,ctx0828y.pdf,CT,2026-08-28,2,8,Lolita,pp_best_speed,62.0,65.0,65.0,False
+4477,ctx0828y.pdf,CT,2026-08-28,2,9,Box Top,pp_best_speed,70.0,73.0,73.0,False
+4483,ctx0828y.pdf,CT,2026-08-28,3,6,My Yoke,pp_best_speed,66.0,71.0,71.0,False
+4489,ctx0828y.pdf,CT,2026-08-28,4,4,Faster Gator,pp_best_speed,99.0,94.0,94.0,False
+4492,ctx0828y.pdf,CT,2026-08-28,4,7,Pork Chop Pete,pp_best_speed,81.0,89.0,89.0,False
+4495,ctx0828y.pdf,CT,2026-08-28,5,3,John's Notion,pp_best_speed,66.0,76.0,76.0,False
+4496,ctx0828y.pdf,CT,2026-08-28,5,4,Coach Siggy,pp_best_speed,75.0,80.0,80.0,False
+4501,ctx0828y.pdf,CT,2026-08-28,5,9,Gimmethatsugar,pp_best_speed,78.0,79.0,79.0,False
+4503,ctx0828y.pdf,CT,2026-08-28,6,2,Party Time for Me,pp_best_speed,82.0,110.0,110.0,False
+4510,ctx0828y.pdf,CT,2026-08-28,7,1,Pleasenthanku,pp_best_speed,83.0,84.0,84.0,False
+4515,ctx0828y.pdf,CT,2026-08-28,7,6,K. Bee,pp_best_speed,78.0,82.0,82.0,False
+4519,ctx0828y.pdf,CT,2026-08-28,8,1,Icona Mama,pp_best_speed,93.0,92.0,92.0,False
+4526,ctx0828y.pdf,CT,2026-08-28,8,8,Foie Gras,pp_best_speed,99.0,95.0,95.0,False
+4528,ctx0828y.pdf,CT,2026-08-28,9,2,Bravaro,pp_best_speed,92.0,89.0,89.0,False
+4530,ctx0828y.pdf,CT,2026-08-28,9,4,Langvad,pp_best_speed,93.0,83.0,83.0,False
+4533,ctx0828y.pdf,CT,2026-08-28,9,7,Tab At Zanzibar,pp_best_speed,98.0,87.0,87.0,False
+4537,ctx0828y.pdf,CT,2026-08-28,10,3,Niche,pp_best_speed,90.0,86.0,86.0,False
+4540,ctx0828y.pdf,CT,2026-08-28,10,6,Pearl of Pearl,pp_best_speed,82.0,110.0,110.0,False
+4542,ctx0828y.pdf,CT,2026-08-28,10,8,Now Or Nevermore,pp_best_speed,89.0,,,False
+4544,ctx0828y.pdf,CT,2026-08-28,11,1,Gigante,pp_best_speed,98.0,99.0,99.0,False
+4545,ctx0828y.pdf,CT,2026-08-28,11,2,Willy D's,pp_best_speed,108.0,97.0,97.0,False
+4547,ctx0828y.pdf,CT,2026-08-28,11,4,Full Screen,pp_best_speed,100.0,98.0,98.0,False
+4548,ctx0828y.pdf,CT,2026-08-28,11,5,Prince of Power,pp_best_speed,97.0,91.0,91.0,False
+4549,ctx0828y.pdf,CT,2026-08-28,11,6,Bullard,pp_best_speed,99.0,98.0,98.0,False
+4550,ctx0828y.pdf,CT,2026-08-28,11,7,Dragoon Guard,pp_best_speed,99.0,97.0,97.0,False
+4553,ctx0828y.pdf,CT,2026-08-28,11,10,Skippylongstocking,pp_best_speed,108.0,98.0,98.0,False
+4555,ctx0828y.pdf,CT,2026-08-28,12,2,Ray of Sunshine,pp_best_speed,82.0,87.0,87.0,False
+4558,ctx0828y.pdf,CT,2026-08-28,12,5,Spotafreeone,pp_best_speed,87.0,88.0,88.0,False
+4560,ctx0828y.pdf,CT,2026-08-28,12,7,Jubawithatwist,pp_best_speed,91.0,92.0,92.0,False
+4565,ctx0828y.pdf,CT,2026-08-28,13,4,Skie's Music,pp_best_speed,84.0,88.0,88.0,False
+4566,ctx0828y.pdf,CT,2026-08-28,13,5,Zip Start,pp_best_speed,81.0,87.0,87.0,False
+4567,ctx0828y.pdf,CT,2026-08-28,13,6,Shewonttalktome,pp_best_speed,78.0,79.0,79.0,False
+4569,ctx0828y.pdf,CT,2026-08-28,13,8,Overnight Pow Wow,pp_best_speed,85.0,86.0,86.0,False
+4573,elp0822y.pdf,ELP,2026-08-22,1,1,Silver   Sniper,pp_best_speed,84.0,83.0,83.0,False
+4575,elp0822y.pdf,ELP,2026-08-22,1,3,Maximum Honor,pp_best_speed,66.0,110.0,110.0,False
+4578,elp0822y.pdf,ELP,2026-08-22,1,6,Mizzou,pp_best_speed,97.0,84.0,84.0,False
+4589,elp0822y.pdf,ELP,2026-08-22,2,4,B D Valeski,pp_best_speed,86.0,87.0,87.0,False
+4590,elp0822y.pdf,ELP,2026-08-22,2,5,Curly Larry and Mo,pp_best_speed,90.0,88.0,88.0,False
+4592,elp0822y.pdf,ELP,2026-08-22,2,7,Golden Ale,pp_best_speed,96.0,93.0,93.0,False
+4607,elp0822y.pdf,ELP,2026-08-22,4,3,Zat's the One,pp_best_speed,100.0,90.0,90.0,False
+4632,elp0822y.pdf,ELP,2026-08-22,6,5,Sweet Venture,pp_best_speed,,80.0,80.0,False
+4633,elp0822y.pdf,ELP,2026-08-22,6,6,Elewene,pp_best_speed,,84.0,84.0,False
+4657,elp0822y.pdf,ELP,2026-08-22,8,6,Shared Vision,pp_best_speed,85.0,91.0,91.0,False
+4658,elp0822y.pdf,ELP,2026-08-22,8,7,Easter Promise,pp_best_speed,82.0,74.0,74.0,False
+4661,elp0822y.pdf,ELP,2026-08-22,8,10,Stunning Sapphire,pp_best_speed,71.0,87.0,87.0,False
+4666,elp0822y.pdf,ELP,2026-08-22,9,3,Hey Miss Olivia,pp_best_speed,89.0,74.0,74.0,False
+4668,elp0822y.pdf,ELP,2026-08-22,9,5,Paradise Street,pp_best_speed,86.0,87.0,87.0,False
+4672,elp0822y.pdf,ELP,2026-08-22,9,9,Lolly Poppin,pp_best_speed,73.0,83.0,83.0,False
+4673,elp0822y.pdf,ELP,2026-08-22,9,10,Sugar Doll,pp_best_speed,81.0,73.0,73.0,False
+4681,gpx0509y.pdf,GP,2026-05-09,1,4,Sir Gar d'Lyon,pp_best_speed,69.0,82.0,82.0,False
+4694,gpx0509y.pdf,GP,2026-05-09,3,2,Beau Black,pp_best_speed,66.0,69.0,69.0,False
+4700,gpx0509y.pdf,GP,2026-05-09,3,8,Senor Resplandor,pp_best_speed,75.0,69.0,69.0,False
+4721,gpx0509y.pdf,GP,2026-05-09,6,7,Automatic Press,pp_best_speed,,61.0,61.0,False
+4734,gpx0509y.pdf,GP,2026-05-09,7,11,Vino for the Queen,pp_best_speed,74.0,87.0,87.0,False
+4748,gpx0509y.pdf,GP,2026-05-09,9,5,Light Fury,pp_best_speed,88.0,86.0,86.0,False
+4751,gpx0509y.pdf,GP,2026-05-09,9,8,Steelin Bases,pp_best_speed,89.0,80.0,80.0,False
+4753,gpx0509y.pdf,GP,2026-05-09,10,2,Chanceofalifetime,pp_best_speed,75.0,79.0,79.0,False
+4758,gpx0509y.pdf,GP,2026-05-09,10,7,On My Time,pp_best_speed,80.0,79.0,79.0,False

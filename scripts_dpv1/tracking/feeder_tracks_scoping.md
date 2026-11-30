@@ -1313,3 +1313,7 @@ stage restarts from 2023 and replaces the table), `score_arms.py arm B`, then D 
 * Odds-only (46bbe6a): overall 0.55444 vs A 0.55416 (model adds 0.00029); raw Harville 0.55898, Platt on train 0.55453; top-1 ITM: raw Harville 0.7528, A 0.7488.
 * **Arm C:** db done (132,432 races); features killed by Claude Code in year 2024 (2023 written; peak 3,079 MB loading 982,842 entries; not restarted). It restarts from features.
 * **NOT run yet:** the live-DB PP side check (`candidate_1_4/live_pp_stale_check.py` written, pre-fix cards = the rows with no `pp_text_reader`).
+
+### 2026-11-30: live PP side check DONE (read-only, live DB hash unchanged)
+
+* 62 pre-fix cards, 4,631 rows, all differ somewhere; cause = old reader (pdftotext), not mainly 87ee6fa. Reranker training: only `pp_best_speed` differs among its inputs (455 of 1,910 rows). The current parser itself misreads best speed (481 of 1,917 post-fix DED rows above the PP's printed lifetime best). PHASE_6E entry logged; nothing changed. Arm C still not restarted.

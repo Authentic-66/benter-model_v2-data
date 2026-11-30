@@ -1,0 +1,238 @@
+{'pdf': 'ctx0507y.pdf', 'track': 'CT', 'date': '2026-05-07', 'stored': 71, 'reread': 71, 'differ': 71, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'ctx0509y.pdf', 'track': 'CT', 'date': '2026-05-09', 'stored': 65, 'reread': 65, 'differ': 65, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'ctx0515y.pdf', 'track': 'CT', 'date': '2026-05-15', 'stored': 79, 'reread': 79, 'differ': 79, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'ctx0521y.pdf', 'track': 'CT', 'date': '2026-05-21', 'stored': 78, 'reread': 78, 'differ': 78, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'ctx0529y.pdf', 'track': 'CT', 'date': '2026-05-29', 'stored': 87, 'reread': 87, 'differ': 87, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'ctx0530y.pdf', 'track': 'CT', 'date': '2026-05-30', 'stored': 80, 'reread': 80, 'differ': 80, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'ctx0606y.pdf', 'track': 'CT', 'date': '2026-06-06', 'stored': 62, 'reread': 62, 'differ': 62, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'ctx0611y.pdf', 'track': 'CT', 'date': '2026-06-11', 'stored': 72, 'reread': 72, 'differ': 72, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'ctx0612y.pdf', 'track': 'CT', 'date': '2026-06-12', 'stored': 77, 'reread': 77, 'differ': 77, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'ctx0618y.pdf', 'track': 'CT', 'date': '2026-06-18', 'stored': 61, 'reread': 61, 'differ': 61, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'ctx0619y.pdf', 'track': 'CT', 'date': '2026-06-19', 'stored': 67, 'reread': 67, 'differ': 67, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'ctx0620y.pdf', 'track': 'CT', 'date': '2026-06-20', 'stored': 59, 'reread': 59, 'differ': 59, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'ctx0625y.pdf', 'track': 'CT', 'date': '2026-06-25', 'stored': 53, 'reread': 53, 'differ': 53, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'gpx0508y.pdf', 'track': 'GP', 'date': '2026-05-08', 'stored': 65, 'reread': 65, 'differ': 65, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'gpx0515y.pdf', 'track': 'GP', 'date': '2026-05-15', 'stored': 77, 'reread': 77, 'differ': 77, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'gpx0517y.pdf', 'track': 'GP', 'date': '2026-05-17', 'stored': 88, 'reread': 88, 'differ': 88, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'gpx0522y.pdf', 'track': 'GP', 'date': '2026-05-22', 'stored': 72, 'reread': 72, 'differ': 72, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'gpx0530y.pdf', 'track': 'GP', 'date': '2026-05-30', 'stored': 89, 'reread': 90, 'differ': 89, 'not_in_reread': 0, 'new_in_reread': 1, 'note': ''}
+{'pdf': 'gpx0531y.pdf', 'track': 'GP', 'date': '2026-05-31', 'stored': 70, 'reread': 70, 'differ': 70, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'gpx0606y.pdf', 'track': 'GP', 'date': '2026-06-06', 'stored': 98, 'reread': 98, 'differ': 98, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'gpx0607y.pdf', 'track': 'GP', 'date': '2026-06-07', 'stored': 82, 'reread': 82, 'differ': 82, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'gpx0612y.pdf', 'track': 'GP', 'date': '2026-06-12', 'stored': 71, 'reread': 71, 'differ': 71, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'gpx0613y.pdf', 'track': 'GP', 'date': '2026-06-13', 'stored': 91, 'reread': 91, 'differ': 91, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'gpx0614y.pdf', 'track': 'GP', 'date': '2026-06-14', 'stored': 71, 'reread': 71, 'differ': 71, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'gpx0619y.pdf', 'track': 'GP', 'date': '2026-06-19', 'stored': 67, 'reread': 67, 'differ': 67, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'gpx0620y.pdf', 'track': 'GP', 'date': '2026-06-20', 'stored': 83, 'reread': 84, 'differ': 83, 'not_in_reread': 0, 'new_in_reread': 1, 'note': ''}
+{'pdf': 'gpx0621y.pdf', 'track': 'GP', 'date': '2026-06-21', 'stored': 72, 'reread': 72, 'differ': 72, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'gpx0626y.pdf', 'track': 'GP', 'date': '2026-06-26', 'stored': 55, 'reread': 56, 'differ': 55, 'not_in_reread': 0, 'new_in_reread': 1, 'note': ''}
+{'pdf': 'fpk0505y.pdf', 'track': 'FP', 'date': '2026-05-05', 'stored': 65, 'reread': 65, 'differ': 65, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'fpk0509y.pdf', 'track': 'FP', 'date': '2026-05-09', 'stored': 62, 'reread': 62, 'differ': 62, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'fpk0512y.pdf', 'track': 'FP', 'date': '2026-05-12', 'stored': 55, 'reread': 55, 'differ': 55, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'fpk0519y.pdf', 'track': 'FP', 'date': '2026-05-19', 'stored': 51, 'reread': 51, 'differ': 51, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'fpk0526y.pdf', 'track': 'FP', 'date': '2026-05-26', 'stored': 67, 'reread': 67, 'differ': 67, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'fpk0530y.pdf', 'track': 'FP', 'date': '2026-05-30', 'stored': 77, 'reread': 77, 'differ': 77, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'fpk0602y.pdf', 'track': 'FP', 'date': '2026-06-02', 'stored': 67, 'reread': 67, 'differ': 67, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'fpk0606y.pdf', 'track': 'FP', 'date': '2026-06-06', 'stored': 53, 'reread': 53, 'differ': 53, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'fpk0609y.pdf', 'track': 'FP', 'date': '2026-06-09', 'stored': 49, 'reread': 49, 'differ': 49, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'fpk0616y.pdf', 'track': 'FP', 'date': '2026-06-16', 'stored': 63, 'reread': 63, 'differ': 63, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'fpk0620y.pdf', 'track': 'FP', 'date': '2026-06-20', 'stored': 68, 'reread': 68, 'differ': 68, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'fpk0623y.pdf', 'track': 'FP', 'date': '2026-06-23', 'stored': 67, 'reread': 67, 'differ': 67, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'evd0509y.pdf', 'track': 'EVD', 'date': '2026-05-09', 'stored': 76, 'reread': 76, 'differ': 76, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'evd0514y.pdf', 'track': 'EVD', 'date': '2026-05-14', 'stored': 84, 'reread': 84, 'differ': 84, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'evd0515y.pdf', 'track': 'EVD', 'date': '2026-05-15', 'stored': 95, 'reread': 95, 'differ': 95, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'evd0521y.pdf', 'track': 'EVD', 'date': '2026-05-21', 'stored': 70, 'reread': 70, 'differ': 70, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'evd0522y.pdf', 'track': 'EVD', 'date': '2026-05-22', 'stored': 82, 'reread': 82, 'differ': 82, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'evd0529y.pdf', 'track': 'EVD', 'date': '2026-05-29', 'stored': 82, 'reread': 82, 'differ': 82, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'evd0530y.pdf', 'track': 'EVD', 'date': '2026-05-30', 'stored': 95, 'reread': 95, 'differ': 95, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'evd0611y.pdf', 'track': 'EVD', 'date': '2026-06-11', 'stored': 72, 'reread': 72, 'differ': 72, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'evd0618y.pdf', 'track': 'EVD', 'date': '2026-06-18', 'stored': 75, 'reread': 75, 'differ': 75, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'evd0620y.pdf', 'track': 'EVD', 'date': '2026-06-20', 'stored': 95, 'reread': 95, 'differ': 95, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'evd0625y.pdf', 'track': 'EVD', 'date': '2026-06-25', 'stored': 73, 'reread': 73, 'differ': 73, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'mnr0803y.pdf', 'track': 'MNR', 'date': '2026-08-03', 'stored': 87, 'reread': 87, 'differ': 87, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'elp0823y.pdf', 'track': 'ELP', 'date': '2026-08-23', 'stored': 101, 'reread': 101, 'differ': 101, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'ctx0829y.pdf', 'track': 'CT', 'date': '2026-08-29', 'stored': 71, 'reread': 71, 'differ': 71, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'ctx0828y.pdf', 'track': 'CT', 'date': '2026-08-28', 'stored': 112, 'reread': 112, 'differ': 112, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'elp0822y.pdf', 'track': 'ELP', 'date': '2026-08-22', 'stored': 105, 'reread': 105, 'differ': 105, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'gpx0509y.pdf', 'track': 'GP', 'date': '2026-05-09', 'stored': 85, 'reread': 85, 'differ': 85, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'gpx0904y.pdf', 'track': 'GP', 'date': '2026-09-04', 'stored': 64, 'reread': 64, 'differ': 64, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'ctx1001y.pdf', 'track': 'CT', 'date': '2026-10-01', 'stored': 66, 'reread': 66, 'differ': 66, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'gpx1002y.pdf', 'track': 'GP', 'date': '2026-10-02', 'stored': 68, 'reread': 68, 'differ': 68, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'ded1010y.pdf', 'track': 'DED', 'date': '2026-10-10', 'stored': 87, 'reread': 87, 'differ': 87, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+{'pdf': 'ded1014y.pdf', 'track': 'DED', 'date': '2026-10-14', 'stored': 80, 'reread': 80, 'differ': 80, 'not_in_reread': 0, 'new_in_reread': 0, 'note': ''}
+
+cards 62 stored rows 4631 | rows differing: 4631 | of which the pre-fix parser (same reader) also differs from current on a differing field: 3871
+stored rows not in re-read: 0 [] | re-read rows not stored: 3 [('gpx0530y.pdf', 9, 'chapita'), ('gpx0620y.pdf', 5, 'loudapplause'), ('gpx0626y.pdf', 3, 'brickcity')]
+track
+CT     1160
+DED     167
+ELP     206
+EVD     899
+FP      744
+GP     1368
+MNR      87
+                             rows   fix
+field                                  
+pp_conditions                4595     0
+pp_neg_angle_count           3859  1097
+pp_jky_angle_starts          3835     0
+pp_jockey_change             3701     0
+pp_beaten_lengths_slope      3673    75
+pp_has_strong_trainer_angle  3577     0
+pp_positive_trainer_angles   3577     0
+pp_trainer_angle_starts      3577     0
+pp_trainer_angle_winpct      3577     0
+pp_jky_angle_winpct          3489     0
+pp_beaten_len_last           2769    12
+pp_combo_starts              2628     0
+pp_weight_change             2439  2346
+pp_class_delta               2175     8
+pp_jockey_first_time         1810     0
+pp_last_dist                 1801     4
+pp_workout_avg_pace          1738  1270
+pp_class_drop_count          1540    28
+pp_speed_fig_slope           1474    46
+pp_equipment_change          1450     0
+pp_distance_delta            1377     4
+pp_last_class                1311     8
+pp_dist_wins                 1221  1210
+pp_avg_speed_last3           1081    33
+pp_best_speed                1050    14
+pp_workout_count_60d         1000   706
+pp_figure_high_recent         987    10
+pp_best_e2                    957     6
+pp_best_e1                    869     3
+pp_positive_jky_angles        780     0
+pp_surface_starts             768   711
+pp_best_speed_turf            751     1
+pp_combo_wins                 717     0
+pp_best_late                  712    11
+pp_surface_winpct             635   537
+pp_dist_starts                628   617
+pp_surface_wins               606   549
+pp_surface                    570     0
+pp_last_speed                 519     5
+pp_jt_winpct                  449     0
+pp_hot_jt_combo               449     0
+pp_days_since_last_workout    354   311
+pp_has_strong_jky_angle       255     0
+pp_bullet_count_60d           213   125
+pp_speed_improving            198     2
+pp_jt_zero                    146     0
+pp_prime_power                122     6
+pp_prime_power_rank           122     6
+pp_ml_decimal                 114     0
+pp_ml_text                    114     0
+pp_sire                        67     2
+pp_has_recent_bullet           58    50
+horse_name                      8     0
+pp_career_starts                8     8
+pp_pos_angle_count              3     3
+pp_days_off                     2     2
+pp_trainer                      2     0
+pp_races_in_60d                 1     1
+
+reranker rows reproduced today: 1910 races 259 (trained on 1,910 / 259)
+training rows on pre-fix cards: 1910
+training rows with any differing field: 1910 races 259
+training rows whose RERANKER INPUTS differ: 455 races 206
+               rows  fix
+field                   
+pp_best_speed   455    5
+      ppid           pdf track        date  race pgm               horse          field stored current prefix  fix_changes_it
+1269    72  ctx0509y.pdf    CT  2026-05-09     1   1       Knocking Luck  pp_best_speed   63.0   111.0  111.0           False
+1324    77  ctx0509y.pdf    CT  2026-05-09     1   6           Scar Nose  pp_best_speed   69.0    80.0   80.0           False
+1412    82  ctx0509y.pdf    CT  2026-05-09     2   4            Tio Lino  pp_best_speed   74.0    63.0   63.0           False
+1595    93  ctx0509y.pdf    CT  2026-05-09     4   1    Arden'sluckytobe  pp_best_speed   78.0    88.0   88.0           False
+1655    96  ctx0509y.pdf    CT  2026-05-09     4   4      Moonlit Notion  pp_best_speed   83.0    85.0   85.0           False
+1730   100  ctx0509y.pdf    CT  2026-05-09     4   8           Hey Boots  pp_best_speed   85.0    86.0   86.0           False
+1766   102  ctx0509y.pdf    CT  2026-05-09     5   2      Stella's Candy  pp_best_speed   66.0    72.0   72.0           False
+1832   107  ctx0509y.pdf    CT  2026-05-09     5   7      I'd Rather Not  pp_best_speed   60.0    66.0   66.0           False
+1924   112  ctx0509y.pdf    CT  2026-05-09     6   4     Good Intentions  pp_best_speed   76.0    69.0   69.0           False
+1946   113  ctx0509y.pdf    CT  2026-05-09     6   5    Blameitonmyroots  pp_best_speed   65.0    70.0   70.0           False
+1988   115  ctx0509y.pdf    CT  2026-05-09     6   7        Arie Ferrari  pp_best_speed   45.0    70.0   70.0           False
+2468   143  ctx0515y.pdf    CT  2026-05-15     2   1  Hardly Ever Better  pp_best_speed   67.0    73.0   73.0           False
+2488   144  ctx0515y.pdf    CT  2026-05-15     2   2       I'm Not Catty  pp_best_speed   72.0    77.0   77.0           False
+2549   147  ctx0515y.pdf    CT  2026-05-15     2   5   Dadsnumbronehelpr  pp_best_speed   78.0    75.0   75.0           False
+2563   148  ctx0515y.pdf    CT  2026-05-15     2   6    Cedar Runs Fiber  pp_best_speed   68.0    70.0   70.0           False
+2594   150  ctx0515y.pdf    CT  2026-05-15     3   1           Near Dark  pp_best_speed   55.0    57.0   57.0           False
+2688   155  ctx0515y.pdf    CT  2026-05-15     3   6         Out of Mind  pp_best_speed   70.0    55.0   55.0           False
+2743   158  ctx0515y.pdf    CT  2026-05-15     4   1          Ridiculous  pp_best_speed   75.0    84.0   84.0           False
+2805   161  ctx0515y.pdf    CT  2026-05-15     4   4              Macron  pp_best_speed   84.0    86.0   86.0           False
+2886   166  ctx0515y.pdf    CT  2026-05-15     5   1            Limit Up  pp_best_speed   76.0    86.0   86.0           False
+2994   173  ctx0515y.pdf    CT  2026-05-15     5   8      Take Your Time  pp_best_speed   65.0    75.0   75.0           False
+3043   176  ctx0515y.pdf    CT  2026-05-15     6   1      Mr. Dumbledore  pp_best_speed   77.0    78.0   78.0           False
+3149   182  ctx0515y.pdf    CT  2026-05-15     6   7   Caffeinennicotine  pp_best_speed   78.0    81.0   81.0           False
+3167   183  ctx0515y.pdf    CT  2026-05-15     6   8          Zachamundo  pp_best_speed   83.0    85.0   85.0           False
+3186   184  ctx0515y.pdf    CT  2026-05-15     6   9           Manny Too  pp_best_speed   78.0    79.0   79.0           False
+3360   197  ctx0515y.pdf    CT  2026-05-15     8   3    Magic Moon Spell  pp_best_speed   68.0    77.0   77.0           False
+3385   198  ctx0515y.pdf    CT  2026-05-15     8   4     Forever Hustlin  pp_best_speed   69.0    68.0   68.0           False
+3404   199  ctx0515y.pdf    CT  2026-05-15     8   5        Bella Italia  pp_best_speed   68.0    72.0   72.0           False
+3451   202  ctx0515y.pdf    CT  2026-05-15     8   8   Langleyswaterfall  pp_best_speed   63.0    72.0   72.0           False
+3501   205  ctx0515y.pdf    CT  2026-05-15     8  11           Gold Dart  pp_best_speed   64.0    69.0   69.0           False
+3526   206  ctx0515y.pdf    CT  2026-05-15     9   1     Ghost of Alcina  pp_best_speed   58.0    69.0   69.0           False
+5208   296  ctx0529y.pdf    CT  2026-05-29     1   3           True Indy  pp_best_speed   64.0    73.0   73.0           False
+5277   300  ctx0529y.pdf    CT  2026-05-29     1   7     Cherokee Castle  pp_best_speed   76.0    79.0   79.0           False
+5301   301  ctx0529y.pdf    CT  2026-05-29     2   1  Hardly Ever Better  pp_best_speed   67.0    73.0   73.0           False
+5386   305  ctx0529y.pdf    CT  2026-05-29     2   5          Happyflyer  pp_best_speed   82.0   111.0  111.0           False
+5399   306  ctx0529y.pdf    CT  2026-05-29     2   6        Fiber Strong  pp_best_speed   72.0    78.0   78.0           False
+5437   308  ctx0529y.pdf    CT  2026-05-29     2   8          Big Mo Gee  pp_best_speed   71.0    72.0   72.0           False
+5468   310  ctx0529y.pdf    CT  2026-05-29     3   1         Smooth Rico  pp_best_speed   67.0    68.0   68.0           False
+5491   311  ctx0529y.pdf    CT  2026-05-29     3   2          Ridiculous  pp_best_speed   72.0    84.0   84.0           False
+5528   313  ctx0529y.pdf    CT  2026-05-29     3   4         High Strike  pp_best_speed   82.0    84.0   84.0           False
+other differing fields in those training rows:
+ field
+pp_conditions                  1888
+pp_neg_angle_count             1638
+pp_jockey_change               1593
+pp_beaten_lengths_slope        1572
+pp_jky_angle_starts            1553
+pp_has_strong_trainer_angle    1532
+pp_trainer_angle_winpct        1532
+pp_positive_trainer_angles     1532
+pp_trainer_angle_starts        1532
+pp_jky_angle_winpct            1387
+pp_beaten_len_last             1245
+pp_weight_change               1034
+pp_last_dist                    981
+pp_combo_starts                 942
+pp_class_delta                  885
+pp_jockey_first_time            751
+pp_class_drop_count             723
+pp_distance_delta               654
+pp_equipment_change             648
+pp_workout_avg_pace             645
+pp_speed_fig_slope              639
+pp_last_class                   615
+pp_avg_speed_last3              482
+pp_workout_count_60d            460
+pp_best_e2                      457
+pp_best_speed                   455
+pp_figure_high_recent           415
+pp_best_e1                      410
+pp_best_speed_turf              392
+pp_dist_wins                    387
+pp_positive_jky_angles          384
+pp_best_late                    302
+pp_combo_wins                   264
+pp_last_speed                   248
+pp_jt_winpct                    214
+pp_hot_jt_combo                 214
+pp_surface                      203
+pp_dist_starts                  189
+pp_surface_starts               186
+pp_surface_winpct               141
+pp_has_strong_jky_angle         131
+pp_days_since_last_workout      105
+pp_bullet_count_60d              96
+pp_surface_wins                  91
+pp_speed_improving               89
+pp_jt_zero                       66
+pp_prime_power                   59
+pp_prime_power_rank              59
+pp_ml_decimal                    59
+pp_ml_text                       59
+pp_has_recent_bullet             17
+pp_sire                           8
+horse_name                        5
+pp_trainer                        1

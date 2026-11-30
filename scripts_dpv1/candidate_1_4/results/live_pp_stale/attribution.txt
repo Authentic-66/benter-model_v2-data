@@ -1,0 +1,84 @@
+CONTROL post-fix cards (current parser vs stored):
+   ded1015y.pdf 88 rows; differing on any feature: 0 {}
+   ded1017y.pdf 101 rows; differing on any feature: 0 {}
+   ded1104y.pdf 77 rows; differing on any feature: 0 {}
+   ded1118y.pdf 77 rows; differing on any feature: 0 {}
+   ded1128y.pdf 66 rows; differing on any feature: 0 {}
+{'pdf': 'ctx0507y.pdf', 'track': 'CT', 'date': '2026-05-07', 'rows': 71, 'cur_plumber': 71, 'cur_plumber_rr': 25, 'prefix_plumber': 71, 'prefix_plumber_rr': 29, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'ctx0509y.pdf', 'track': 'CT', 'date': '2026-05-09', 'rows': 65, 'cur_plumber': 65, 'cur_plumber_rr': 14, 'prefix_plumber': 65, 'prefix_plumber_rr': 20, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'ctx0515y.pdf', 'track': 'CT', 'date': '2026-05-15', 'rows': 79, 'cur_plumber': 79, 'cur_plumber_rr': 21, 'prefix_plumber': 79, 'prefix_plumber_rr': 21, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'ctx0521y.pdf', 'track': 'CT', 'date': '2026-05-21', 'rows': 78, 'cur_plumber': 78, 'cur_plumber_rr': 26, 'prefix_plumber': 78, 'prefix_plumber_rr': 32, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'ctx0529y.pdf', 'track': 'CT', 'date': '2026-05-29', 'rows': 87, 'cur_plumber': 87, 'cur_plumber_rr': 32, 'prefix_plumber': 87, 'prefix_plumber_rr': 37, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'ctx0530y.pdf', 'track': 'CT', 'date': '2026-05-30', 'rows': 80, 'cur_plumber': 80, 'cur_plumber_rr': 28, 'prefix_plumber': 80, 'prefix_plumber_rr': 29, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'ctx0606y.pdf', 'track': 'CT', 'date': '2026-06-06', 'rows': 62, 'cur_plumber': 62, 'cur_plumber_rr': 16, 'prefix_plumber': 62, 'prefix_plumber_rr': 20, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'ctx0611y.pdf', 'track': 'CT', 'date': '2026-06-11', 'rows': 72, 'cur_plumber': 72, 'cur_plumber_rr': 27, 'prefix_plumber': 72, 'prefix_plumber_rr': 29, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'ctx0612y.pdf', 'track': 'CT', 'date': '2026-06-12', 'rows': 77, 'cur_plumber': 77, 'cur_plumber_rr': 21, 'prefix_plumber': 77, 'prefix_plumber_rr': 28, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'ctx0618y.pdf', 'track': 'CT', 'date': '2026-06-18', 'rows': 61, 'cur_plumber': 61, 'cur_plumber_rr': 23, 'prefix_plumber': 61, 'prefix_plumber_rr': 24, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'ctx0619y.pdf', 'track': 'CT', 'date': '2026-06-19', 'rows': 67, 'cur_plumber': 67, 'cur_plumber_rr': 23, 'prefix_plumber': 67, 'prefix_plumber_rr': 26, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'ctx0620y.pdf', 'track': 'CT', 'date': '2026-06-20', 'rows': 59, 'cur_plumber': 59, 'cur_plumber_rr': 18, 'prefix_plumber': 59, 'prefix_plumber_rr': 20, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'ctx0625y.pdf', 'track': 'CT', 'date': '2026-06-25', 'rows': 53, 'cur_plumber': 53, 'cur_plumber_rr': 15, 'prefix_plumber': 53, 'prefix_plumber_rr': 16, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'gpx0508y.pdf', 'track': 'GP', 'date': '2026-05-08', 'rows': 65, 'cur_plumber': 65, 'cur_plumber_rr': 11, 'prefix_plumber': 65, 'prefix_plumber_rr': 11, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'gpx0515y.pdf', 'track': 'GP', 'date': '2026-05-15', 'rows': 77, 'cur_plumber': 77, 'cur_plumber_rr': 10, 'prefix_plumber': 77, 'prefix_plumber_rr': 11, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'gpx0517y.pdf', 'track': 'GP', 'date': '2026-05-17', 'rows': 88, 'cur_plumber': 88, 'cur_plumber_rr': 21, 'prefix_plumber': 88, 'prefix_plumber_rr': 21, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'gpx0522y.pdf', 'track': 'GP', 'date': '2026-05-22', 'rows': 72, 'cur_plumber': 72, 'cur_plumber_rr': 12, 'prefix_plumber': 72, 'prefix_plumber_rr': 14, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'gpx0530y.pdf', 'track': 'GP', 'date': '2026-05-30', 'rows': 89, 'cur_plumber': 89, 'cur_plumber_rr': 16, 'prefix_plumber': 89, 'prefix_plumber_rr': 16, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'gpx0531y.pdf', 'track': 'GP', 'date': '2026-05-31', 'rows': 70, 'cur_plumber': 70, 'cur_plumber_rr': 12, 'prefix_plumber': 70, 'prefix_plumber_rr': 12, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'gpx0606y.pdf', 'track': 'GP', 'date': '2026-06-06', 'rows': 98, 'cur_plumber': 98, 'cur_plumber_rr': 14, 'prefix_plumber': 98, 'prefix_plumber_rr': 17, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'gpx0607y.pdf', 'track': 'GP', 'date': '2026-06-07', 'rows': 82, 'cur_plumber': 82, 'cur_plumber_rr': 20, 'prefix_plumber': 82, 'prefix_plumber_rr': 22, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'gpx0612y.pdf', 'track': 'GP', 'date': '2026-06-12', 'rows': 71, 'cur_plumber': 71, 'cur_plumber_rr': 11, 'prefix_plumber': 71, 'prefix_plumber_rr': 12, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'gpx0613y.pdf', 'track': 'GP', 'date': '2026-06-13', 'rows': 91, 'cur_plumber': 91, 'cur_plumber_rr': 17, 'prefix_plumber': 91, 'prefix_plumber_rr': 20, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'gpx0614y.pdf', 'track': 'GP', 'date': '2026-06-14', 'rows': 71, 'cur_plumber': 71, 'cur_plumber_rr': 13, 'prefix_plumber': 71, 'prefix_plumber_rr': 16, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'gpx0619y.pdf', 'track': 'GP', 'date': '2026-06-19', 'rows': 67, 'cur_plumber': 67, 'cur_plumber_rr': 16, 'prefix_plumber': 67, 'prefix_plumber_rr': 16, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'gpx0620y.pdf', 'track': 'GP', 'date': '2026-06-20', 'rows': 83, 'cur_plumber': 83, 'cur_plumber_rr': 15, 'prefix_plumber': 83, 'prefix_plumber_rr': 17, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'gpx0621y.pdf', 'track': 'GP', 'date': '2026-06-21', 'rows': 72, 'cur_plumber': 72, 'cur_plumber_rr': 21, 'prefix_plumber': 72, 'prefix_plumber_rr': 21, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'gpx0626y.pdf', 'track': 'GP', 'date': '2026-06-26', 'rows': 55, 'cur_plumber': 55, 'cur_plumber_rr': 7, 'prefix_plumber': 55, 'prefix_plumber_rr': 8, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'fpk0505y.pdf', 'track': 'FP', 'date': '2026-05-05', 'rows': 65, 'cur_plumber': 65, 'cur_plumber_rr': 16, 'prefix_plumber': 65, 'prefix_plumber_rr': 16, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'fpk0509y.pdf', 'track': 'FP', 'date': '2026-05-09', 'rows': 62, 'cur_plumber': 62, 'cur_plumber_rr': 18, 'prefix_plumber': 62, 'prefix_plumber_rr': 19, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'fpk0512y.pdf', 'track': 'FP', 'date': '2026-05-12', 'rows': 55, 'cur_plumber': 55, 'cur_plumber_rr': 13, 'prefix_plumber': 55, 'prefix_plumber_rr': 13, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'fpk0519y.pdf', 'track': 'FP', 'date': '2026-05-19', 'rows': 51, 'cur_plumber': 51, 'cur_plumber_rr': 13, 'prefix_plumber': 51, 'prefix_plumber_rr': 13, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'fpk0526y.pdf', 'track': 'FP', 'date': '2026-05-26', 'rows': 67, 'cur_plumber': 67, 'cur_plumber_rr': 14, 'prefix_plumber': 67, 'prefix_plumber_rr': 14, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'fpk0530y.pdf', 'track': 'FP', 'date': '2026-05-30', 'rows': 77, 'cur_plumber': 77, 'cur_plumber_rr': 15, 'prefix_plumber': 77, 'prefix_plumber_rr': 16, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'fpk0602y.pdf', 'track': 'FP', 'date': '2026-06-02', 'rows': 67, 'cur_plumber': 67, 'cur_plumber_rr': 14, 'prefix_plumber': 67, 'prefix_plumber_rr': 14, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'fpk0606y.pdf', 'track': 'FP', 'date': '2026-06-06', 'rows': 53, 'cur_plumber': 53, 'cur_plumber_rr': 13, 'prefix_plumber': 53, 'prefix_plumber_rr': 13, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'fpk0609y.pdf', 'track': 'FP', 'date': '2026-06-09', 'rows': 49, 'cur_plumber': 49, 'cur_plumber_rr': 10, 'prefix_plumber': 49, 'prefix_plumber_rr': 13, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'fpk0616y.pdf', 'track': 'FP', 'date': '2026-06-16', 'rows': 63, 'cur_plumber': 63, 'cur_plumber_rr': 18, 'prefix_plumber': 63, 'prefix_plumber_rr': 19, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'fpk0620y.pdf', 'track': 'FP', 'date': '2026-06-20', 'rows': 68, 'cur_plumber': 68, 'cur_plumber_rr': 18, 'prefix_plumber': 68, 'prefix_plumber_rr': 19, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'fpk0623y.pdf', 'track': 'FP', 'date': '2026-06-23', 'rows': 67, 'cur_plumber': 67, 'cur_plumber_rr': 18, 'prefix_plumber': 67, 'prefix_plumber_rr': 18, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'evd0509y.pdf', 'track': 'EVD', 'date': '2026-05-09', 'rows': 76, 'cur_plumber': 76, 'cur_plumber_rr': 13, 'prefix_plumber': 76, 'prefix_plumber_rr': 17, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'evd0514y.pdf', 'track': 'EVD', 'date': '2026-05-14', 'rows': 84, 'cur_plumber': 84, 'cur_plumber_rr': 22, 'prefix_plumber': 84, 'prefix_plumber_rr': 25, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'evd0515y.pdf', 'track': 'EVD', 'date': '2026-05-15', 'rows': 95, 'cur_plumber': 95, 'cur_plumber_rr': 28, 'prefix_plumber': 95, 'prefix_plumber_rr': 36, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'evd0521y.pdf', 'track': 'EVD', 'date': '2026-05-21', 'rows': 70, 'cur_plumber': 70, 'cur_plumber_rr': 20, 'prefix_plumber': 70, 'prefix_plumber_rr': 23, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'evd0522y.pdf', 'track': 'EVD', 'date': '2026-05-22', 'rows': 82, 'cur_plumber': 82, 'cur_plumber_rr': 18, 'prefix_plumber': 82, 'prefix_plumber_rr': 22, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'evd0529y.pdf', 'track': 'EVD', 'date': '2026-05-29', 'rows': 82, 'cur_plumber': 82, 'cur_plumber_rr': 19, 'prefix_plumber': 82, 'prefix_plumber_rr': 23, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'evd0530y.pdf', 'track': 'EVD', 'date': '2026-05-30', 'rows': 95, 'cur_plumber': 95, 'cur_plumber_rr': 21, 'prefix_plumber': 95, 'prefix_plumber_rr': 26, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'evd0611y.pdf', 'track': 'EVD', 'date': '2026-06-11', 'rows': 72, 'cur_plumber': 72, 'cur_plumber_rr': 20, 'prefix_plumber': 72, 'prefix_plumber_rr': 20, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'evd0618y.pdf', 'track': 'EVD', 'date': '2026-06-18', 'rows': 75, 'cur_plumber': 75, 'cur_plumber_rr': 16, 'prefix_plumber': 75, 'prefix_plumber_rr': 22, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'evd0620y.pdf', 'track': 'EVD', 'date': '2026-06-20', 'rows': 95, 'cur_plumber': 95, 'cur_plumber_rr': 26, 'prefix_plumber': 95, 'prefix_plumber_rr': 34, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'evd0625y.pdf', 'track': 'EVD', 'date': '2026-06-25', 'rows': 73, 'cur_plumber': 73, 'cur_plumber_rr': 11, 'prefix_plumber': 73, 'prefix_plumber_rr': 13, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'mnr0803y.pdf', 'track': 'MNR', 'date': '2026-08-03', 'rows': 87, 'cur_plumber': 87, 'cur_plumber_rr': 16, 'prefix_plumber': 87, 'prefix_plumber_rr': 22, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'elp0823y.pdf', 'track': 'ELP', 'date': '2026-08-23', 'rows': 101, 'cur_plumber': 101, 'cur_plumber_rr': 26, 'prefix_plumber': 101, 'prefix_plumber_rr': 27, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'ctx0829y.pdf', 'track': 'CT', 'date': '2026-08-29', 'rows': 71, 'cur_plumber': 71, 'cur_plumber_rr': 17, 'prefix_plumber': 71, 'prefix_plumber_rr': 20, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'ctx0828y.pdf', 'track': 'CT', 'date': '2026-08-28', 'rows': 112, 'cur_plumber': 112, 'cur_plumber_rr': 39, 'prefix_plumber': 112, 'prefix_plumber_rr': 41, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'elp0822y.pdf', 'track': 'ELP', 'date': '2026-08-22', 'rows': 105, 'cur_plumber': 105, 'cur_plumber_rr': 19, 'prefix_plumber': 105, 'prefix_plumber_rr': 19, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'gpx0509y.pdf', 'track': 'GP', 'date': '2026-05-09', 'rows': 85, 'cur_plumber': 85, 'cur_plumber_rr': 12, 'prefix_plumber': 85, 'prefix_plumber_rr': 17, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'gpx0904y.pdf', 'track': 'GP', 'date': '2026-09-04', 'rows': 64, 'cur_plumber': 64, 'cur_plumber_rr': 0, 'prefix_plumber': 8, 'prefix_plumber_rr': 0, 'prefix_pdftotext': 64, 'prefix_pdftotext_rr': 8}
+{'pdf': 'ctx1001y.pdf', 'track': 'CT', 'date': '2026-10-01', 'rows': 66, 'cur_plumber': 66, 'cur_plumber_rr': 0, 'prefix_plumber': 0, 'prefix_plumber_rr': 0, 'prefix_pdftotext': 66, 'prefix_pdftotext_rr': 17}
+{'pdf': 'gpx1002y.pdf', 'track': 'GP', 'date': '2026-10-02', 'rows': 68, 'cur_plumber': 68, 'cur_plumber_rr': 0, 'prefix_plumber': 0, 'prefix_plumber_rr': 0, 'prefix_pdftotext': 68, 'prefix_pdftotext_rr': 17}
+{'pdf': 'ded1010y.pdf', 'track': 'DED', 'date': '2026-10-10', 'rows': 87, 'cur_plumber': 87, 'cur_plumber_rr': 19, 'prefix_plumber': 87, 'prefix_plumber_rr': 22, 'prefix_pdftotext': 0, 'prefix_pdftotext_rr': 0}
+{'pdf': 'ded1014y.pdf', 'track': 'DED', 'date': '2026-10-14', 'rows': 80, 'cur_plumber': 80, 'cur_plumber_rr': 8, 'prefix_plumber': 0, 'prefix_plumber_rr': 0, 'prefix_pdftotext': 80, 'prefix_pdftotext_rr': 24}
+       rows  cur_plumber  cur_plumber_rr  prefix_plumber  prefix_plumber_rr  prefix_pdftotext  prefix_pdftotext_rr
+track                                                                                                             
+CT     1160         1160             345            1094                392                66                   17
+DED     167          167              27              87                 22                80                   24
+ELP     206          206              45             206                 46                 0                    0
+EVD     899          899             214             899                261                 0                    0
+FP      744          744             180             744                187                 0                    0
+GP     1368         1368             228            1244                251               132                   25
+MNR      87           87              16              87                 22                 0                    0
+rows                   4631
+cur_plumber            4631
+cur_plumber_rr         1055
+prefix_plumber         4361
+prefix_plumber_rr      1181
+prefix_pdftotext        278
+prefix_pdftotext_rr      66

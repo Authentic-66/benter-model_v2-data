@@ -3576,3 +3576,50 @@ simulated, so `2.0-4track` probabilities moved by up to 2.8pp and one top pick
 (R2) flipped on a 0.05pp margin. That is Monte Carlo noise, not attribution.
 It also shows the live R2 reranker swap on this card sat inside simulation
 noise.
+
+### Live-side data issue (found 2026-11-30, NOTHING CHANGED): PP cards stored before parser fix 87ee6fa
+
+Read-only check (Doug 2026-11-30; `candidate_1_4/live_pp_stale_*.py`,
+`live_pp_best_speed_check.py`, outputs in `candidate_1_4/results/live_pp_stale/`).
+Live DB hash the same before and after. The pre-fix cards are the 62 in
+`pp_entries_raw` with no `pp_text_reader` (4,631 rows: CT 1,160, GP 1,368, EVD 899,
+FP 744, ELP 206, DED 167 = 10/10 and 10/14, MNR 87; list in `cards.csv`).
+
+* **Every one of the 4,631 stored rows differs from a re-read with the current
+  parser on at least one field** (control: 5 post-fix DED cards, 409 rows, 0
+  feature differences). Nearly all from the **text reader, not 87ee6fa**: the
+  pre-fix parser on the old reader (pdftotext) reproduces 58 cards (4,353 rows)
+  exactly; the other 4 (GP 9/04, CT 10/01, GP 10/02, DED 10/14) were read with
+  pdfplumber, and the pre-fix parser with pdfplumber reproduces 3 of them exactly
+  (GP 9/04 differs on 8 rows). Today's fields most affected: conditions text,
+  negative angles, trainer/jockey angles, beaten-lengths slope, last distance
+  and class. Days off differs on 2 rows, career starts on 8, races in 60 days
+  on 1, best speed on 1,050. 3 horses are in the re-read and not stored (GP
+  5/30 R9 Chapita, GP 6/20 R5 Loud Applause, GP 6/26 R3 Brick City).
+* **Reranker (pp-reranker-1.0):** all 1,910 training rows (259 races) are on
+  pre-fix cards, and all have at least one differing field. Of the reranker's
+  own inputs only **`pp_best_speed`** differs: **455 rows, 206 races** (CT 236,
+  GP 180, ELP 39). Career starts, days off, races in 60 days and running style
+  are identical on all 1,910.
+* **The re-read is not simply better: the CURRENT parser misreads best speed
+  too.** `extract_speed_figures` takes the late-pace column, or glued post and
+  start digits ("1 10" read as 110), as a speed figure. Against the lifetime
+  best printed in the PP's own Life box (a best shown speed cannot exceed it):
+  * pre-fix cards (4,294 rows with the printed figure): stored too high on 779,
+    current parser too high on 1,055. Where they differ (1,039): stored equals
+    the printed figure on 255, current on 400.
+  * **post-fix live DED cards (1,917 rows): stored too high on 481 (25%)**,
+    123 of them by 3 or less and 134 by more than 10. All 39 values of 105 or
+    more are too high. 10 of 10 random cases checked by hand on the PP are
+    misreads (e.g. One Sure Hit 11/21: stored 110, printed 68).
+  * The reranker's `pp_best_speed` weight is +0.0127 logit a point, so a 42-point
+    misread adds about +0.53 logit. Effect on logged cards not measured.
+* **Proposed fix, to be applied with the rest of the live load at 1.4 go-live
+  (or whenever Doug sets it, 1.4 having failed its pass mark), not now:**
+  1. first fix `extract_speed_figures` (own PHASE_6E entry, off/on proof, hand
+     check), because reloading with today's parser raises the misreads (779 to 1,055);
+  2. then re-load the 62 pre-fix cards with that parser (card-level replace,
+     backup first), and DED post-fix cards too if their stored best speed should
+     be corrected;
+  3. the reranker keeps its pickle; its training rows would then differ from the
+     stored rows, so note that in any later retrain.
