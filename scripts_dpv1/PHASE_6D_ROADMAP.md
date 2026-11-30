@@ -7669,6 +7669,24 @@ when it is built, and an OFF switch that reproduces 1.3.2's logged runs.
          isolates feeder history and C vs B isolates all-track history. A is
          the unchanged 1.3.2 control (frozen pars, own margins, same-day
          connection rule, no PP-date fix).
+       * **KNOWN BIAS, no change to this test (Doug 2026-11-30):** in 1.3.2's
+         fold code (`train_dpv1.run_fold`) the final model-plus-odds blend (3
+         parameters) is fitted on each validation year itself. It is applied
+         equally in every arm, so the comparison between arms is fair, but
+         absolute log loss is slightly optimistic. **For 1.5's pre-registered
+         test, fit that step on earlier years only.**
+       * **Memory fix (Doug 2026-11-30): for all remaining arms (B, D, C),**
+         `candidate_1_4/lowmem.py`, used only after identical-output proofs.
+       * **ITEM 1, OPEN before any full-bundle result (found 2026-11-30; B not
+         trained).** (i) Bug in the first build, fixed: 159 rows with
+         `pp_days_off` = 0 (debut in the PP) were given 0 days off; a PP with no
+         earlier race now changes nothing, as the live bridge (> 0). (ii) The
+         first build matched PP rows by `pp_entries_raw.entry_id` only. That
+         column is empty for DED (card not yet charted when parsed), so item 1
+         missed **1,919 scored DED starts (153 would change)** and 181 at
+         CT/GP/MNR (57). The statement that no other scored row has a PP line
+         was wrong. Whether to match by track, date, race and name as well is
+         Doug's decision.
        * Each item is built on scratch only, with an OFF switch that
          reproduces 1.3.2 and its own PHASE_6E entry. Order: item 1, item 3,
          item 5 (with proofs), then B and D rebuilt and retrained, the B vs A

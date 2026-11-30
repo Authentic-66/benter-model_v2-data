@@ -1,0 +1,14 @@
+build off_low exit 0 peak working set 1625 MB
+prove off exit 0: IDENTICAL
+build on_old exit 0 peak working set 1633 MB
+build on_low exit 0 peak working set 1632 MB
+prove on_135 exit 0: IDENTICAL
+build item1_low exit 0 peak working set 1630 MB
+prove item1_vs_off exit 1: NOT IDENTICAL
+build spotB23 exit 0 peak working set 1636 MB
+prove wide_B_2023 exit 0: IDENTICAL
+subset exit 0 entries 299923 tracks 46
+build sub_old exit 0 peak working set 1953 MB
+build sub_low exit 0 peak working set 1029 MB
+prove wide_49tracks_2023 exit 0: IDENTICAL
+ALLDONE

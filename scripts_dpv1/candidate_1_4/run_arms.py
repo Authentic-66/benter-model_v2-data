@@ -142,7 +142,7 @@ def stage_features(arm):
     logf = ARMS_DIR / arm / "features.log"
     cmd = [sys.executable, str(HERE / "feature_builder_targets.py"), "build", "--db", str(db),
            "--targets", ",".join(MODEL_TRACKS), "--years", "2023,2024,2025,2026",
-           "--table", "entry_features_dpv1", "--allow-main-table", "--bundle", BUNDLE[arm]]
+           "--table", "entry_features_dpv1", "--allow-main-table", "--bundle", BUNDLE[arm], "--lowmem"]
     with open(logf, "w", encoding="utf-8") as fh:
         r = subprocess.run(cmd, stdout=fh, stderr=subprocess.STDOUT)
     tail = logf.read_text(encoding="utf-8", errors="replace").splitlines()[-3:]
@@ -151,7 +151,7 @@ def stage_features(arm):
     c = sqlite3.connect(f"file:{db.as_posix()}?mode=ro", uri=True)
     n = c.execute("SELECT COUNT(*) FROM entry_features_dpv1").fetchone()[0]
     peak = [l for l in tail if "peak working set" in l]
-    done(arm, "features", {"rows": n, "bundle": BUNDLE[arm], "log_tail": peak[-1] if peak else tail[-1]})
+    done(arm, "features", {"rows": n, "bundle": BUNDLE[arm], "lowmem": True, "log_tail": peak[-1] if peak else tail[-1]})
 
 
 def live_frame_ids():

@@ -42,6 +42,8 @@ sys.path.insert(0, str(HERE.parent)); sys.path.insert(0, str(HERE.parent / "new_
 import feature_builder_dpv1 as fb  # noqa: E402
 sys.path.insert(0, str(HERE))
 import bundle_items as bi  # noqa: E402
+import lowmem  # noqa: E402
+from contextlib import nullcontext  # noqa: E402
 
 log = logging.getLogger("feature_builder_targets")
 LIVE_DB = (HERE.parents[1] / "scripts" / "racing_full.db").resolve()
@@ -62,7 +64,12 @@ def peak_mb() -> float:
     return c.PeakWorkingSetSize / 2**20
 
 
-def build_features_targets(conn, cfg, targets, year=None, bundle=frozenset()):
+def build_features_targets(conn, cfg, targets, year=None, bundle=frozenset(), low=False):
+    with (lowmem.patched() if low else nullcontext()):
+        return _build_switched(conn, cfg, targets, year, bundle)
+
+
+def _build_switched(conn, cfg, targets, year, bundle):
     """bundle: the 1.4 items switched ON (bundle_items.py); empty = OFF = the live code path."""
     if "5" in bundle:
         with bi.item5_patched():
@@ -89,7 +96,9 @@ def _build(conn, cfg, targets, year, bundle):
     def cut(f):
         return f[f["entry_id"].isin(tids)].copy() if len(f) else f
 
+    log.info("  before context: peak %.0f MB", peak_mb())
     ctx = fb.build_context(raw)
+    log.info("  after context (incl. career counts): peak %.0f MB", peak_mb())
     frames = [cut(raw[["entry_id", "race_id", "horse_id", "trainer_id", "jockey_id", "race_date", "track_id"]])]
     for name, fn in fb.DPV1_MODULES:
         t0 = time.perf_counter()
@@ -154,7 +163,7 @@ def cmd_build(a):
     conn = sqlite3.connect(a.db)
     t0 = time.perf_counter()
     if not a.years:
-        df = build_features_targets(conn, cfg, _targets(a.targets), bundle=bi.parse_items(a.bundle))
+        df = build_features_targets(conn, cfg, _targets(a.targets), bundle=bi.parse_items(a.bundle), low=a.lowmem)
         fb.write_table(conn, df, a.table)
         log.info("done - %d rows to %s in %.1fs; peak working set %.0f MB", len(df), a.table,
                  time.perf_counter() - t0, peak_mb())
@@ -165,7 +174,7 @@ def cmd_build(a):
     schema = json.loads(fb.FEATURE_SCHEMA.read_text(encoding="utf-8"))["columns"]
     cols, n = None, 0
     for i, y in enumerate(int(x) for x in a.years.split(",")):
-        df = build_features_targets(conn, cfg, _targets(a.targets), year=y, bundle=bi.parse_items(a.bundle))
+        df = build_features_targets(conn, cfg, _targets(a.targets), year=y, bundle=bi.parse_items(a.bundle), low=a.lowmem)
         if i == 0:
             fb.write_table(conn, df, a.table); cols = list(df.columns)
         else:
@@ -241,6 +250,7 @@ def _cli():
     b.add_argument("--config", default=str(fb.DEFAULT_CONFIG))
     b.add_argument("--allow-main-table", action="store_true")
     b.add_argument("--years", default=None, help="year split, e.g. 2023,2024,2025,2026")
+    b.add_argument("--lowmem", action="store_true", help="memory fix (lowmem.py), identical output")
     b.add_argument("--bundle", default="off", help="1.4 items ON, e.g. 1,3,5 (default off = live path)")
     b.set_defaults(func=cmd_build)
     v = sub.add_parser("prove")

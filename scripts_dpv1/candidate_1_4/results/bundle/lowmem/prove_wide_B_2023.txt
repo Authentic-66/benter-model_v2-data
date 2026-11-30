@@ -1,0 +1,3 @@
+target entries in the full build: 40034; rows in the subset table: 40034; subset rows not targets: 0
+rows in full-not-subset: 0; rows in subset-not-full: 0  (all 132 columns, values and stored types)
+IDENTICAL

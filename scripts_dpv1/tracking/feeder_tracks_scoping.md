@@ -1264,3 +1264,20 @@ PASS/FAIL; report what is missing and wait. Finding (PHASE_6D_ROADMAP 1.4):
 **Resume:** on Doug's word, `PYTHONHASHSEED=0 python run_arms.py B` (db stage is skipped; the features
 stage restarts from 2023 and replaces the table), `score_arms.py arm B`, then D the same way, then
 `score_arms.py compare`, then `odds_baseline.py`.
+
+### 2026-11-30 (later): memory fix PROVED; item 1 problems found; arm B NOT started
+
+* **Memory fix** `candidate_1_4/lowmem.py` (`--lowmem`; run_arms passes it): career counts and the
+  per-track step. IDENTICAL, every column and stored type (132): control.db switches off (259,260
+  rows); control.db items 1,3,5 on, old code vs new (259,260); wide.db year 2023, arm B's 18 tracks,
+  vs the rows the old code wrote 11/30 morning (40,034); wide.db 2022-07..2023-12, 46 tracks, year
+  2023 (40,034; peak 1,953 -> 1,029 MB). Arm B 2023 peak 2,151 -> 1,636 MB. Unit check 30 seeds, 0
+  mismatches. Results: `candidate_1_4/results/bundle/lowmem/`.
+* **Corrections to what was reported earlier on 11/30.** (1) "No other training or scored row has a PP
+  line" was WRONG: only entry-id matches had been counted. 1,919 scored DED starts (153 would change) and
+  181 at CT/GP/MNR (57) match by track/date/race/name. (2) Item 1 gave 159 debut starters 0 days off
+  (503 rows changed, should be 344): fixed, re-proved. Neither was visible in the "only intended columns
+  change" proof. Arm B had not been trained, so no result used it.
+* The preview B's scratch log arms/B_run.log (11/29) was overwritten by the 11/30 run; its .done files,
+  predictions and scores are intact (arms/B_preview, results/B_preview).
+**Resume:** Doug decides item 1's matching; then `PYTHONHASHSEED=0 python run_arms.py B` (db stage is done).

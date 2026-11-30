@@ -2251,10 +2251,13 @@ and stored types). Proof files: `candidate_1_4/results/bundle/`.
 * **Item 1, PP-date recency.** Where the PP (`pp_entries_raw`, matched by
   entry id) shows a last race newer than the DB's (`pp_days_off` < the DB's
   days off, or the DB has none), `days_since_last_race` and
-  `last_race_days_ago` take `pp_days_off`. ON vs OFF: **only those 2 columns
-  change, on 503 rows**; the other 130 are identical. Only 1,965 rows in the
-  DB have a matched PP line (GP/CT/ELP 2026-05-08 to 09-04), all in the
-  registered scored set.
+  `last_race_days_ago` take `pp_days_off`. **Corrected 2026-11-30:** the
+  first build changed 503 rows, of which 159 were debut starters
+  (`pp_days_off` 0) wrongly given 0 days off. Fixed (`pp_days_off` > 0, as
+  the live bridge): ON vs OFF **only those 2 columns change, on 344 rows**.
+  **OPEN (Doug):** matched by entry id only (1,965 rows, GP/CT/ELP). The
+  entry id is empty for DED, so 1,919 scored DED starts (153 would change)
+  and 181 at CT/GP/MNR (57) are missed.
 * **Item 3, total lengths behind the winner.** `entries.beaten_lengths` is
   each horse's margin over the next horse to cross. Rules (Doug 11/30):
   summed in **crossing order** (`finish_pos`) from the horse that crossed

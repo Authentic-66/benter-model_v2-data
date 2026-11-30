@@ -190,7 +190,8 @@ def apply_item1(conn, out: pd.DataFrame) -> tuple[pd.DataFrame, int]:
         if c not in out.columns:
             continue
         db = out[c].to_numpy(float)
-        newer = ~np.isnan(s) & (np.isnan(db) | (s < db))
+        # pp_days_off 0 = no earlier race in the PP (debut): not a last race, as pp_feature_bridge (> 0)
+        newer = (s > 0) & (np.isnan(db) | (s < db))
         out[c] = np.where(newer, s, db)
         changed = max(changed, int(newer.sum()))
     return out, changed
