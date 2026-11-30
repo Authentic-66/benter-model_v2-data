@@ -113,8 +113,10 @@ for k in new_keys:
     target[k] = cur.lastrowid
 upd = [(target[k], eid) for eid, (hid, k) in ent_key.items() if target[k] != hid]
 cur.executemany("UPDATE entries SET horse_id=? WHERE id=?", upd)
-tabs = [t for (t,) in cur.execute("SELECT name FROM sqlite_master WHERE type='table'")
-        if t != "entries" and {"entry_id", "horse_id"} <= {r[1] for r in cur.execute(f'PRAGMA table_info("{t}")')}]
+# fetchall() first: a PRAGMA on the same cursor inside the loop ended it after the first table
+# (the 11/23 and 11/29 runs updated no derived table; fixed 11/29, derived tables are rebuilt anyway)
+tabs = [t for (t,) in cur.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall()
+        if t != "entries" and {"entry_id", "horse_id"} <= {r[1] for r in c.execute(f'PRAGMA table_info("{t}")')}]
 for t in tabs:
     cur.executemany(f'UPDATE "{t}" SET horse_id=? WHERE entry_id=?', upd)
 c.commit()

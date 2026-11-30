@@ -1099,3 +1099,102 @@ Next: step 5 on Doug's go-ahead (after the weekend of 11/28–29). Step 5 wires
 Thursday 2026-11-26; only the 11/24 scoring and the 11/25 card + scoring run
 before then. Resume here on Thursday with the step-4 questions above (FG turf,
 training-window start, PP suffix fallback), then step 5 on Doug's go-ahead.
+
+### Step 5, steps 1–3 (build wide, test narrow), 2026-11-29 (GO from Doug for steps 1–3 only)
+
+Everything below is scratch only. The live model, live DB, runbook and pipeline
+are unchanged. Step 4 (training 1.4) waits for Doug's go.
+
+#### Step 1: memory-saving feature build (`candidate_1_4/feature_builder_targets.py`)
+Every module still computes over every entry (all of history, the live
+builder's code imported unchanged); each module's output is cut to the target
+entries straight away, so the frames and the merge hold only target rows.
+Proof on `scratch_archive_impact/control.db` (live-size, 327,084 entries),
+`out` in `scratch_archive_impact/step1_proof.txt`:
+* targets CT,DED,ELP,GP,MNR: 259,260 rows, **IDENTICAL** to the full build
+  (0 / 0 rows differ on all 132 columns, values and stored types); 156 s;
+  peak working set 1,625 MB.
+* targets all: 327,084 rows, **IDENTICAL**; peak 2,036 MB.
+* the live builder on the same DB: peak 2,337 MB (`peak_live.py`).
+Split by year not built. The wide DB is ~3x live (982,842 entries); the
+projected peak is ~4.5–5 GB against ~4–5.5 GB free, so a split may still be
+needed at step 4 (decided then, and stopped and reported if it runs out).
+
+#### Step 2: the wide scratch DB (`candidate_1_4/build_wide.py`, `D:/Benter Model_v2 Data/scratch_wide/wide.db`)
+Recipe (same as feeder_cand_022, every track):
+1. `copy`: backup-API copy of the live DB (read-only), 29 Nov; integrity ok,
+   26 tables, 0 count mismatches, 327,084 entries, DED through 2026-11-28.
+2. `rekey_horses.py --execute`: 1,104 renamed, 19 split, 46 moved (same as
+   11/23). **Bug fixed in rekey_horses.py:** its derived-table discovery reused
+   the cursor it was iterating, so no derived table was updated on either the
+   11/23 or the 11/29 run. On wide.db the derived rows were updated by hand
+   (entry_features_v1 23, feature_input_hashes 92, entry_features_dpv1_inc 46,
+   entry_features_dpv1 46, entry_pp_features 0) and the script fixed.
+   feeder_cand_022.db carries the same stale derived rows; all of them are
+   tables 1.4 rebuilds, so nothing it measured used them.
+3. `apply_distance_fix.py`: 185 updated.
+4. `links`: 10,823 chart PDFs (archive list + the 25 hand set-1 charts) hard-linked
+   under `scratch_wide/pdfs/<TRK>/`, 0 missing. `seedcache`: 2,867 0.2.2 JSONs from cache_022.
+5. `parse` (0.2.2-cand1.4, 3 workers, 3,533 s): 7,946 parsed, 10 errors = the 10
+   damaged charts already in known_gaps.csv (PRX 2023-01-10 password; BAQ, DEL,
+   FL 2023-08-30, LRL x2, PEN x2, TAM, WO Ascii85).
+6. `load` (load_with_candidate.py, unchanged, 1,233 s): 10,812 ok, 1 skipped as
+   not a chart (FL 2023-08-15, a known gap), 10 errors (same 10). FAN 2022-08-06,
+   unreadable by live 0.1.0, reads under 0.2.2 (8 races, 47 entries).
+7. `nocontest` over every chart: the 4 known (LAD R3 is a misprint, listed
+   separately) plus **one new: PRX 2025-02-05 R3** ("Due to a spill on the first
+   turn involving two horses this race was declared a no contest"; 0 runners
+   parsed). Added to `excluded_races.csv` under Doug's 11/29 "exclusions widened
+   to all tracks". PRX is not a feeder, so feeder_cand_022 is unaffected.
+   `apply_exclusions.py --execute`: 5 races, 35 entries.
+8. `purge_non_tb.py --execute` on all 41 non-live tracks: 7,980 races, 987
+   entries (Arabian 146 races / 987 entries, QH 4,808 races / 0 entries, Mixed 17,
+   NULL-breed header-only 3,009). Kept for review, both TB stakes whose breed
+   word wrapped: HOU 2026-03-21 R8 (also kept in 022) and LRL 2026-05-16 R6.
+   Live-8 tracks not purged, as in 022.
+9. Integrity ok, 0 FK violations. 132,432 races, 982,842 entries, 98,008 horses; 1.34 GB.
+
+**Proofs (`compare_wide.py`, outputs in `scratch_wide/proof/`):**
+* `feeders`: races 23,050 identical / 0 changed / 0 only-old; entries 178,072
+  identical / 0 changed / 0 only-old; exotics 0 differing in old. **Only in wide:
+  the 2 feeder days hand set 1 added, GIL 2024-08-23 (8 races, 5 entries: 7 QH
+  races) and PRM 2024-09-26** (10 races, 63 entries, 58 exotics in all).
+  Horse attributes (reported, not counted): 3,845 feeder horses differ, 3,658
+  of them blank -> filled (sex, colour, foaled, sire, dam from a non-feeder
+  winner's chart), 187 sex label only (Filly/Mare, Colt/Horse etc., from a chart
+  of a different age). No race or entry row differs.
+* `shippers`: K Dog 50406, Faire Plaisir 50409, Lucy Pearl 50415, Ambrose 50416:
+  each one horse row, live id kept, feeder + DED starts (K Dog and Ambrose also
+  gain their set-1 EUR starts). PASS.
+* Suffix fallback (`pp_identity_check.py`, `PP_SCRATCH_DB=wide.db`, all 28 DED
+  PP files): 2,237/2,237 same horse as live, all exact, 0 other differences;
+  the 3 suffix horses (Holy Stick (CHI), Bombacha Veloz (CHI), Simplexity (IRE))
+  land on their live ids. `scratch_wide/proof/pp_identity/`.
+
+Live-track days in wide but not in the live DB (28; matter for step 4, see
+"Item 5" below): DED 2022-02-25, 03-02, 03-05, 10-05..10-08; EVD 2021-09-04,
+09-09, 09-15; CT 2026-11-04..07, 11-11..14; GP 2026-11-01, 06, 07, 08, 13, 14;
+MNR 2026-11-08..11.
+
+#### Step 3: PIT pars on wide.db (`pit_pars.py build`)
+OFF figures: 279,341 of 982,842 entries (28.4%; the frozen pars cover the live
+tracks only). PIT: 792,075 (80.6%). No memory problem (peak not recorded: the
+wrapper's import failed after the build had finished and written its tables).
+`compare_wide.py pit` on the 18 feeder_cand_022 tracks: **identical on ARP,
+CBY, CD, ELP, FG, HOU, IND, LAD, LS, OP, RP** (and CT, GP, MNR apart from new
+rows on their added days). Changes only at tracks with an added day, and only
+on/after it (`proof/pit_diff.csv`):
+
+| track | first added day | changed | new rows on added days | median abs change | p95 | max | figure gained |
+|---|---|---|---|---|---|---|---|
+| DED | 2022-02-25 | 22,890 | 801 | 0.05 | 0.30 | 5.0 | 3,280 |
+| EVD | 2021-09-04 | 18,900 | 202 | 0.025 | 0.575 | 2.4 | 3,473 |
+| PRM | 2024-09-26 | 5,819 | 58 | 0.025 | 0.10 | 0.3 | 937 |
+| GIL | 2024-08-23 | 126 | 5 | 0.05 | 0.25 | 0.25 | 17 |
+| CT / GP / MNR | 2026-11-01..08 | 0 | 423 / 438 / 248 | – | – | – | – |
+
+(DED's new rows include the live cards after 11/21.) No figure was lost.
+
+#### Where to resume
+Step 4 (train A/B/C) waits for Doug's go and his answer on item 5. Steps 5–6
+(PP parser track from header; 1.5 scoping) after 1.4's result.

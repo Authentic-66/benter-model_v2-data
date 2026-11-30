@@ -7548,6 +7548,16 @@ when it is built, and an OFF switch that reproduces 1.3.2's logged runs.
      * **Arm C is reported for information only, to guide 1.5.** It cannot
        make 1.4 pass or fail. A C-vs-A or C-vs-B result does not promote,
        hold or reject 1.4.
+   * **Step 5, steps 1–3 DONE 2026-11-29 (Doug's GO for 1–3 only), scratch
+     only.** Target-subset feature builder IDENTICAL to the full build on
+     live-size data; wide scratch DB built (0.2.2, exclusions at all tracks
+     incl. new PRX 2025-02-05 R3, non-TB purge, re-key); feeder rows identical
+     to feeder_cand_022 apart from set 1's GIL 2024-08-23 / PRM 2024-09-26;
+     4 live shippers re-keyed; PIT figures identical on the 18 tracks apart
+     from rows after added days. Details: "Step 5, steps 1–3" in
+     `tracking/feeder_tracks_scoping.md`. **Step 4 (training) waits for Doug's
+     go** and his answer on whether the added live-track days are registered
+     (not yet written here).
 5. **Same-day features as of start of day** (added 2026-11-09, Doug). Compute
    `days_since_jockey_last_win` and `days_since_trainer_last_win` from wins
    on dates **strictly before** the race date, the rule every other

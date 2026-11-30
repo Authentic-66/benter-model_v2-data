@@ -15,7 +15,7 @@ Since 2026-11-27 the candidate side resolves through horse_resolve_cand.resolve(
 then the flagged suffix fallback); every fallback decision goes to <out>/suffix_fallback.jsonl.
 Writes <out>/pp_identity_check.csv (one row per suffix horse) and prints a summary.
 """
-import csv, importlib.util, json, sqlite3, sys
+import csv, importlib.util, json, os, sqlite3, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -24,7 +24,7 @@ ROOT = DPV1.parent
 sys.path.insert(0, str(DPV1)); sys.path.insert(0, str(ROOT / "scripts"))
 sys.stdout.reconfigure(encoding="utf-8")
 LIVE_DB = ROOT / "scripts" / "racing_full.db"
-SCRATCH_DB = Path("D:/Benter Model_v2 Data/scratch_1_4/feeder_cand_022.db")
+SCRATCH_DB = Path(os.environ.get("PP_SCRATCH_DB", "D:/Benter Model_v2 Data/scratch_1_4/feeder_cand_022.db"))  # override: the wide DB (step 5)
 
 
 def _load(name, path):
