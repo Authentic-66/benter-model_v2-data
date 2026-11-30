@@ -1305,3 +1305,11 @@ stage restarts from 2023 and replaces the table), `score_arms.py arm B`, then D 
 
 * 1 overall LL lower: yes (-0.0000197; 95% CI spans 0). 2 shipper LL lower: **NO** (+0.000124). 3 shipper gap smaller: **NO** (0.01387 vs 0.01305). 4 rest not significantly worse: yes (-0.000046).
 * Arm D, odds-only and arm C still run in the set order, information only (`results/B`, `results/comparison.json`).
+
+### 2026-11-30: arm D and odds-only DONE; arm C killed for low memory (features year 2024), STOPPED
+
+* D (0f56eb4): overall 0.55414, shipper 0.55915, rest 0.55322. D - A: overall -0.000017, shipper +0.000032; B - D: overall -0.0000025, shipper +0.000092. All 95% CIs span 0 except first-time starters D - A (+0.000069, worse, 0.000013..0.000128). Information only.
+* Overlay, all arms lose (rule A show / rule B win ROI): A -31.7% / -24.7%, B -31.1% / -24.4%, D -30.8% / -24.5%.
+* Odds-only (46bbe6a): overall 0.55444 vs A 0.55416 (model adds 0.00029); raw Harville 0.55898, Platt on train 0.55453; top-1 ITM: raw Harville 0.7528, A 0.7488.
+* **Arm C:** db done (132,432 races); features killed by Claude Code in year 2024 (2023 written; peak 3,079 MB loading 982,842 entries; not restarted). It restarts from features.
+* **NOT run yet:** the live-DB PP side check (`candidate_1_4/live_pp_stale_check.py` written, pre-fix cards = the rows with no `pp_text_reader`).
