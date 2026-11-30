@@ -1281,3 +1281,17 @@ stage restarts from 2023 and replaces the table), `score_arms.py arm B`, then D 
 * The preview B's scratch log arms/B_run.log (11/29) was overwritten by the 11/30 run; its .done files,
   predictions and scores are intact (arms/B_preview, results/B_preview).
 **Resume:** Doug decides item 1's matching; then `PYTHONHASHSEED=0 python run_arms.py B` (db stage is done).
+
+### 2026-11-30 (later still): item 1 value-level proof FAILED on 2 rows; stopped before arm B
+
+* Matching rule registered 5cee239, coded (`bundle_items.match_item1`); proof `item1_value_proof.py` on control.db.
+  Matched 4,873 of 6,701 PP rows (DED 1,983, GP 1,131, CT 790, MNR 56, ELP 169, EVD 744); ambiguous 0; suffix
+  fallback used 0; the 1,965 filled entry ids all reproduced. 558 rows change (GP 179, CT 160, DED 157, ELP 53, MNR 9).
+  All checks pass except the two value checks against the source.
+* **FAIL, 2 rows, DED 2026-10-14 R5** (ded1014y.pdf): #4 Olympiad's Choice stored 102 days, PP re-read and chart =
+  debut (must not change); #3 Here Comes Hellcat stored 55, PP re-read and chart (16Aug26 ARP) = 59. Cause: that card was
+  stored before PP parser fix 87ee6fa (2026-10-15, block ran into the neighbouring horse). Every one of the 4,873 matched
+  rows was re-read (`item1_reread_all.py`): these are the only 2 that differ.
+* Hand check, 20 changed DED starts (19 shippers + Wave Maker): 20/20 (`results/bundle/item1/handcheck_pp_text.txt`).
+* The registered set has no DED 2026-11-28 starts (no live feature rows when it was built); 4 of the DED 157 are that day.
+**Resume:** Doug decides the 2 rows, then re-prove item 1, then arm B.

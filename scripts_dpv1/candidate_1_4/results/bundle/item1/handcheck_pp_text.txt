@@ -1,0 +1,59 @@
+== 2026-10-16 R8 #10 Magnolia Avenue | old 238.0 new 118.0 | DB last [('2026-02-20', 'DED')] | chart 20Jun267LS1 | blocks 1
+   PP: 20Jun26LS® š1m ft :23ª :47©1:13 1:40©¦¨§°™C25000n3L ¨¨ª84 77/ 76 +12 +8 73 6 6­ 6
+   PP: 31May26LS° à1m fm :23¨ :47 1:10© 1:35 ¦¨¨©™A33500b ¨¨¨75 76/ 79 0 +7 74 8 9¬ƒ 9
+== 2026-10-17 R1 #7 Breaker Wave | old nan new 22.0 | DB last [] | chart 25Sep262SWF3 | blocks 1
+   PP: 25Sep26Swf© 5½ft 1:11 ¦¨§©™C4000n2L ¨§«76 77/ 70 +2 0 56 7 4 5
+   PP: 13Sep26Swf° 5½wf 1:07¨¦¨§¬™A20500n2L ¨§¬81 84/ 78 +3 -4 70 4 6 7
+== 2026-10-17 R1 #10 Rhythm Ready | old 159.0 new 31.0 | DB last [('2026-05-11', 'LAD')] | chart 16Sep262CBY3 | blocks 1
+   PP: 16Sep26Cby© 6f ft :22« :45« :58 1:11©¦¨§­™C7500b ¨§­74 72/ 84 -9 -11 67 3 6 5
+   PP: 05Sep26Cby¨ 7f ft :24¨ :47ª1:12© 1:25¨¦¨§­™‘A30500n2L¨§­78 75/ 73 -13 -18 65 3 6 3
+== 2026-10-17 R8 #12 Wedding Gift | old 267.0 new 20.0 | DB last [('2026-01-23', 'DED')] | chart 27Sep2610SWF5 | blocks 1
+   PP: 27Sep26Swf¨§ 1ˆft 1:49¨¦¨¨¨HstaLVista 40k¨¨©78 76/ 81 +1 +1 78 8 8¬ƒ 5
+   PP: 13Sep26Swf¨§ 6½wf 1:19¨¦¨¨¨Exacta 39k ¨¨ª84 88/ 88 -2 -2 84 4 7 7
+== 2026-10-22 R2 #1 Perfect Deal | old 267.0 new 111.0 | DB last [('2026-01-28', 'DED')] | chart 3Jul262ARP3 | blocks 1
+   PP: 03Jly26Arp© 7f ft :23 :45ª1:10© 1:24 ¦¨§¬™C4000b ¨§¬68 60/ 84 -8 -12 63 1 3 4
+   PP: 30May26Edr° 6½ft 1:23 ¦¨§­™A14500n3L ¨§®73 75/ 68 +3 +4 59 3 6 4
+== 2026-10-23 R9 #4 Funtimegirl | old 304.0 new 48.0 | DB last [('2025-12-23', 'DED')] | chart 5Sep262ATO2 | blocks 1
+   PP: 05Sep26Ato© 6f ft 1:17©¦¨§¬™C2500n1y ¨§®84 84/ 65 +2 +3 61 7 3 3
+   PP: 23Aug26Hcn© 6f fts :23 :46 :58ª 1:11©¦¨§­™C2500n1y ¨§®82 76/ 70 -5 -3 58 4 2 3
+== 2026-10-24 R4 #7 Milliganmikeandme | old nan new 62.0 | DB last [] | chart 23Aug262HCN1 | blocks 1
+   PP: 23Aug26Hcn© 6f fts :23 :46 :58ª 1:11©¦¨§­™C2500n1y ¨§°83 80/ 74 -5 -3 65 1 5 1
+   PP: 07Aug26Arp® 6f ft :22¨ :45¨ :57ª 1:10ª¦¨§­™C5000b ¨§­79 79/ 71 -3 -6 61 2 9 6
+== 2026-10-29 R8 #6 Time to Jive | old nan new 34.0 | DB last [] | chart 25Sep2610PRM3 | blocks 1
+   PP: 25Sep26Prm¨§ 1m mys:24 :48 1:13¨ 1:40«¦¨§ªMC10000 ¨§©74 65/ 56 +4 +7 54 1 2² 3
+   PP: 12Sep26Prm¬ 6f ft :22« :46ª :59© 1:12©¦¨§©‘MC10000 ¨§ª91 84/ 64 +2 -2 60 1 1 1
+== 2026-10-29 R8 #11 Cinco Blake | old nan new 88.0 | DB last [] | chart 2Aug267ARP6 | blocks 1
+   PP: 02Aug26Arp® 7f ft :22ª :45¨1:10 1:23© ¨§­Alw20000nc ¨§ª79 75/ 69 -6 -11 62 5 3 4
+   PP: 18Jly26Gil® 5½ft 1:09ª¦¨§ªGCFAMdnClc 29k¨§ª89 77/ 66 +3 -1 52 7 2 1
+== 2026-10-30 R1 #7 Nayakim | old nan new 62.0 | DB last [] | chart 29Aug265GIL7 | blocks 1
+   PP: 29Aug26Gil¬ 4f ft :46©¦¨§¨‘MC4000 °° 78/ 57 33 6 5 6
+   PP: 15Aug26Gilª 4f ft :46 ¦¨§§MC4000 ¨§§ 77/ 63 38 4 4 4
+== 2026-10-30 R4 #8 Stroller Boy | old 328.0 new 36.0 | DB last [('2025-12-06', 'DED')] | chart 24Sep263PRM1 | blocks 1
+   PP: 24Sep26Prmª 6f ft :22¨ :45 :58 1:11©¦¨§®Clm5000b ¨¨¨84 90/ 77 +6 +8 75 4 9 6
+   PP: 12Sep26Prm­ 6f ft :22« :46© :59 1:11«¦¨§®‘C6250b ¨§¬76 73/ 71 0 -4 56 3 7 7
+== 2026-11-05 R7 #2 Wave Maker | old nan new 31.0 | DB last [] | chart 5Oct264MNR1 | blocks 1
+   PP: 05Oct26Mnr« 5f ft :25 :48 1:00ª ¨§«Mdn 19k ¨§¯ 61/ 100 70 7 7 7
+== 2026-11-07 R5 #5 Fierce Cat | old 274.0 new 203.0 | DB last [('2026-02-06', 'DED')] | chart 18Apr261FON2 | blocks 1
+   PP: 18Apr26Fon¨ 4f ft :22ª :34ª :46¨¦¨§«Clm5000n2L ¨§¬ 88/ 74 66 5 3 3
+   PP: 27Mar26Fon¨ 4f ft :23 :46©¦¨§«Clm5000n2L ¨§ª 77/ 73 51 2 6 6
+== 2026-11-12 R2 #2 Kingston Lady | old 44.0 new 26.0 | DB last [('2026-09-29', 'LAD')] | chart 17Oct262EUR1 | blocks 1
+   PP: 17Oct26Eur© 6f ft 1:21¨¦¨§­™C15000n2L ¨§­84 87/ 70 +2 +5 67 6 5 5
+   PP: 29Sep26Lad­ à7½fm :23« :46©1:10« 1:29¨¦¨¨¨™OC15k/n1x-N¨¨©87 93/ 58 -3 +4 70 3 2 2
+== 2026-11-12 R4 #1 Scallywag | old 145.0 new 83.0 | DB last [('2026-06-20', 'EVD')] | chart 21Aug261HCN1 | blocks 1
+   PP: 21Aug26Hcn¨ 5f ft :21« :45 :57ª¦¨§¯Clm5000n1y ¨§° 79/ 81 69 4 3 4
+   PP: 16Aug26Hcn« 6f ft :23¨ :46© :58« 1:11©¦¨§¯Clm3500 ¨¨¨84 81/ 70 -2 0 62 5 4 4
+== 2026-11-13 R1 #5 Nic Sweet Time | old nan new 96.0 | DB last [] | chart 9Aug266CBY6 | blocks 1
+   PP: 09Aug26Cby­ 5f ft :22¨ :46© :59« ¨§«™Mdn 23k ¨§¨ 85/ 35 31 2 5 4
+   PP: 22Jly26Cby­ 4½ft :22ª :46© :53 ¨§«™Mdn 23k ¨§ª 79/ 56 40 6 8 4
+== 2026-11-19 R7 #7 Otello | old 1020.0 new 40.0 | DB last [('2024-02-03', 'GP')] | chart 10Oct264KEE6 | blocks 1
+   PP: 10Oct26Kee« 1ˆft :23« :47«1:12« 1:45ª¦¨¨«Clm62500-c ¨¨¨89 88/ 66 +4 +5 75 3 4ª 4
+   PP: 05Sep26Sar­ 1m ft :24© :47«1:12¨ 1:37 ¡¨¨­OC110k/b ¨¨«85 84/ 74 -4 -6 76 8 1¨ 1
+== 2026-11-21 R1 #3 Waittilnextyear | old nan new 117.0 | DB last [] | chart 27Jul266IND3 | blocks 1
+   PP: 27Jly26Ind­ à1m fm :22« :46ª1:10ª 1:34«¦¨§¬MC20000 ¨§®67 62/ 83 +2 +2 691210® 9
+   PP: 26Jun26CD« 6f sys :22¨ :45¨ :57ª 1:11ª¦¨§®MC12500 ¨§¯75 76/ 82 +3 +6 69 4 6 6
+== 2026-11-25 R7 #5 Baby Kristen | old 64.0 new 39.0 | DB last [('2026-09-22', 'LAD')] | chart 17Oct268EUR1 | blocks 1
+   PP: 17Oct26Eur¯ 4f ft :46ª¦¨§¯™A5000s ¨§¯ 86/ 79 70 3 1 2
+   PP: 22Sep26Lad¨ à5f fm :22¨ :45 :56«¦¨§¯™C7500 ¨¨© 94/ 75 78 5 5 2
+== 2026-11-27 R5 #2 Fifth Prince | old 104.0 new 82.0 | DB last [('2026-08-15', 'EVD')] | chart 6Sep261KD7 | blocks 1
+   PP: 06Sep26KD¨ à1m fm :23© :46ª1:10« 1:37 ¨§®Mdn 170k ¨§¬73 58/ 42 +6 +6 41 2 7¬ 7
+   PP: 15Aug26Evdª 5½ft :23¨ :46« :59© 1:05« ¨§­Mdn 32k ¨§ª78 66/ 70 -6 -7 47 6 2 4

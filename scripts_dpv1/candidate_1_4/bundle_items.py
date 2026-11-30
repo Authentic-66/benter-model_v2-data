@@ -6,7 +6,7 @@ OFF reproduces 1.3.2. Nothing in the live pipeline is edited; the candidate buil
 (feature_builder_targets.py --bundle) and pit_pars.py (build-cum) call these functions.
 
 Item 1  PP-date recency (PHASE_6D 1.4 item 1). Where a starter's PP (pp_entries_raw, matched
-        by entry_id) shows a last race NEWER than its last race in the DB, i.e.
+        by track, date, race and resolved horse: match_item1) shows a last race NEWER than its last race in the DB, i.e.
         pp_days_off < the DB's days since last race (or the DB has none), the two days-off
         features (days_since_last_race, last_race_days_ago) take pp_days_off. Every other
         last-race feature is unchanged.
@@ -178,13 +178,44 @@ def item5_patched():
 ITEM1_COLS = ("days_since_last_race", "last_race_days_ago")
 
 
+def match_item1(conn) -> pd.DataFrame:
+    """One row per pp_entries_raw row: status (matched / no_race / no_horse / horse_not_in_race /
+    ambiguous) and matched eid. Rule registered 2026-11-30 (PHASE_6D_ROADMAP 1.4, item 1)."""
+    from horse_resolve_cand import resolve
+    pp = pd.read_sql_query("SELECT id AS ppid, source_pdf, track, race_date, race_num, program_num, horse_name, "
+                           "pp_sire, entry_id AS old_eid, pp_days_off FROM pp_entries_raw ORDER BY id", conn)
+    e = pd.read_sql_query(
+        "SELECT e.id AS eid, e.horse_id, t.code AS track, rd.race_date, r.race_num FROM entries e "
+        "JOIN races r ON r.id=e.race_id JOIN race_days rd ON rd.id=r.race_day_id JOIN tracks t ON t.id=rd.track_id "
+        "WHERE rd.race_date >= ?", conn, params=(pp.race_date.min(),))
+    races, by_horse = set(), {}
+    for r in e.itertuples():
+        k = (r.track, r.race_date, int(r.race_num))
+        races.add(k)
+        if pd.notna(r.horse_id):
+            by_horse.setdefault(k + (int(r.horse_id),), []).append(int(r.eid))
+    st, eid, how = [], [], []
+    for p in pp.itertuples():
+        k = (p.track, p.race_date, int(p.race_num))
+        hid, meth, _ = resolve(conn, p.horse_name, None, p.pp_sire)
+        hits = by_horse.get(k + (hid,), []) if hid is not None else []
+        st.append("no_race" if k not in races else "no_horse" if hid is None else "horse_not_in_race" if not hits
+                  else "ambiguous" if len(hits) > 1 else "matched")
+        eid.append(hits[0] if len(hits) == 1 else None); how.append(meth)
+    pp["status"], pp["eid"], pp["method"] = st, pd.array(eid, dtype="Int64"), how
+    dup = pp["eid"].notna() & pp["eid"].duplicated(keep=False)
+    pp.loc[dup, "status"] = "ambiguous"
+    pp.loc[pp.status != "matched", "eid"] = pd.NA
+    bad = pp[pp.old_eid.notna() & pp.eid.notna() & (pp.old_eid != pp.eid)]
+    if len(bad):
+        raise RuntimeError(f"item 1: {len(bad)} PP rows match a different entry than pp_entries_raw.entry_id")
+    return pp
+
+
 def apply_item1(conn, out: pd.DataFrame) -> tuple[pd.DataFrame, int]:
-    pp = pd.read_sql_query(
-        "SELECT entry_id, pp_days_off FROM pp_entries_raw "
-        "WHERE entry_id IS NOT NULL AND pp_days_off IS NOT NULL", conn)
-    if pp["entry_id"].duplicated().any():
-        raise RuntimeError("item 1: an entry_id has two PP rows")
-    s = out[["entry_id"]].merge(pp, on="entry_id", how="left")["pp_days_off"].to_numpy(float)
+    pp = match_item1(conn)
+    m = pp[pp.status == "matched"].set_index("eid")["pp_days_off"]
+    s = out["entry_id"].map(m).to_numpy(float)
     changed = 0
     for c in ITEM1_COLS:
         if c not in out.columns:
