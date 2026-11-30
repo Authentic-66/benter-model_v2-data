@@ -43,6 +43,7 @@ pp = bi.match_item1(c)
 pp.to_csv(R / "item1_match_log.csv", index=False)
 g = pp.assign(track=np.where(pp.track.isin(["DED", "CT", "GP", "MNR"]), pp.track, "other (" + pp.track + ")"))
 print(pd.crosstab(g.track, g.status, margins=True).to_string())
+print("corrections applied:", pp[pp.pp_days_off != pp.stored_days_off][["track", "race_date", "race_num", "program_num", "horse_name", "stored_days_off", "pp_days_off"]].values.tolist())
 print("resolve methods:", pp.method.value_counts().to_dict(),
       "| entry_id already filled:", int(pp.old_eid.notna().sum()), "reproduced:", int((pp.old_eid == pp.eid).sum()))
 
@@ -65,7 +66,7 @@ d["changed"] = ~((d.old == d.new) | (d.old.isna() & d.new.isna()))
 ch = d[d.changed].merge(tr, on="entry_id", how="left")
 print("rows changed:", len(ch), ch.track.value_counts().to_dict(), "| DB had no last race:", int(ch.old.isna().sum()))
 check("every changed row is a matched PP row", int(ch.ppid.isna().sum()))
-check("changed value = stored pp_days_off", int((ch.new != ch.pp_days_off).sum()))
+check("changed value = stored pp_days_off (registered corrections applied)", int((ch.new != ch.pp_days_off).sum()))
 check("changed value > 0", int((ch.new <= 0).sum()))
 check("PP newer than the DB's last race", int((ch.old.notna() & (ch.new >= ch.old)).sum()))
 must = d[d.pp_days_off.notna() & (d.pp_days_off > 0) & (d.old.isna() | (d.pp_days_off < d.old))]

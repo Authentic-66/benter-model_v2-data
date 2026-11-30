@@ -7713,6 +7713,19 @@ when it is built, and an OFF switch that reproduces 1.3.2's logged runs.
          * Every PP row is from 2026, so item 1 changes only 2026 rows. The
            2026 fold trains on earlier years, so it changes scored rows and
            never a training row.
+       * **ITEM 1 CORRECTION FILE, REGISTERED 2026-11-30 (Doug), before any
+         full-bundle result exists (B, D and C not trained).** Scratch only:
+         `candidate_1_4/registered/item1_pp_corrections.csv`, read by item 1.
+         `pp_entries_raw` is not edited anywhere.
+         * DED 2026-10-14 R5 **#3 Here Comes Hellcat**: 55 -> **59** days off.
+         * DED 2026-10-14 R5 **#4 Olympiad's Choice**: stored 102, a debut ->
+           **left unchanged** (no PP race line, no last race).
+         * Reason: the card was stored before the 10/15 PP parser fix
+           (87ee6fa: a horse's block could run into its neighbour's). Confirmed
+           by re-reading the PP file (59; debut) and by the chart's own Last
+           Raced (16Aug26 ARP; none).
+         * All 4,873 matched rows were re-read with the current parser; these
+           are the only 2 that differ in days off.
        * Each item is built on scratch only, with an OFF switch that
          reproduces 1.3.2 and its own PHASE_6E entry. Order: item 1, item 3,
          item 5 (with proofs), then B and D rebuilt and retrained, the B vs A

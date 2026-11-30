@@ -1,0 +1,3 @@
+track,race_date,race_num,program_num,horse_norm,stored_days_off,corrected_days_off,reason
+DED,2026-10-14,5,3,herecomeshellcat,55,59,stored before PP parser fix 87ee6fa; PP re-read and chart Last Raced 16Aug26 ARP
+DED,2026-10-14,5,4,olympiadschoice,102,0,stored before PP parser fix 87ee6fa; PP re-read = debut (0 = no earlier race = unchanged)

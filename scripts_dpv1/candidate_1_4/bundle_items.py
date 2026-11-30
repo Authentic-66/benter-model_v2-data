@@ -45,6 +45,7 @@ import sqlite3
 from contextlib import contextmanager
 
 import numpy as np
+from pathlib import Path
 import pandas as pd
 
 ITEMS = ("1", "3", "5")
@@ -184,6 +185,15 @@ def match_item1(conn) -> pd.DataFrame:
     from horse_resolve_cand import resolve
     pp = pd.read_sql_query("SELECT id AS ppid, source_pdf, track, race_date, race_num, program_num, horse_name, "
                            "pp_sire, entry_id AS old_eid, pp_days_off FROM pp_entries_raw ORDER BY id", conn)
+    pp["stored_days_off"] = pp["pp_days_off"]
+    cor = pd.read_csv(Path(__file__).resolve().parent / "registered" / "item1_pp_corrections.csv")
+    norm = pp.horse_name.str.lower().str.replace("[^a-z0-9]", "", regex=True)
+    for x in cor.itertuples():   # registered 2026-11-30; exactly one row, stored value as registered
+        hit = pp.index[(pp.track == x.track) & (pp.race_date == x.race_date) & (pp.race_num == x.race_num)
+                       & (pp.program_num.astype(str) == str(x.program_num)) & (norm == x.horse_norm)]
+        if len(hit) != 1 or pp.at[hit[0], "stored_days_off"] != x.stored_days_off:
+            raise RuntimeError(f"item 1 correction does not fit the stored PP rows: {x}")
+        pp.loc[hit, "pp_days_off"] = float(x.corrected_days_off)
     e = pd.read_sql_query(
         "SELECT e.id AS eid, e.horse_id, t.code AS track, rd.race_date, r.race_num FROM entries e "
         "JOIN races r ON r.id=e.race_id JOIN race_days rd ON rd.id=r.race_day_id JOIN tracks t ON t.id=rd.track_id "
