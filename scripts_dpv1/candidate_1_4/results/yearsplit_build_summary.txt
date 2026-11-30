@@ -1,0 +1,9 @@
+2026-11-29 21:48:02,447 [INFO] targets CT,DED,ELP,GP,MNR year 2023: 40034 of 327084 entries
+2026-11-29 21:50:15,628 [INFO] year 2023: 40034 rows written (total 40034); peak working set so far 1144 MB
+2026-11-29 21:50:30,427 [INFO] targets CT,DED,ELP,GP,MNR year 2024: 38052 of 327084 entries
+2026-11-29 21:52:43,097 [INFO] year 2024: 38052 rows written (total 78086); peak working set so far 1144 MB
+2026-11-29 21:52:57,974 [INFO] targets CT,DED,ELP,GP,MNR year 2025: 38204 of 327084 entries
+2026-11-29 21:55:11,389 [INFO] year 2025: 38204 rows written (total 116290); peak working set so far 1145 MB
+2026-11-29 21:55:26,522 [INFO] targets CT,DED,ELP,GP,MNR year 2026: 29261 of 327084 entries
+2026-11-29 21:57:38,323 [INFO] year 2026: 29261 rows written (total 145551); peak working set so far 1145 MB
+2026-11-29 21:57:38,337 [INFO] done - 145551 rows to entry_features_dpv1_yr in 601.0s (years 2023,2024,2025,2026); peak working set 1145 MB

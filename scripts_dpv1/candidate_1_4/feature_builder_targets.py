@@ -60,13 +60,16 @@ def peak_mb() -> float:
     return c.PeakWorkingSetSize / 2**20
 
 
-def build_features_targets(conn, cfg, targets):
+def build_features_targets(conn, cfg, targets, year=None):
     raw = fb.derive_row_local(fb.load_raw(conn))
     active = {k for k, v in cfg["features"].items() if v.get("active")}
     log.info("Config %s - %d active features", cfg["version"], len(active))
     keep = raw["track_code"].isin(targets) if targets else raw["track_code"].notna()
+    if year is not None:  # year split: only this year's target rows are kept (history is still all rows)
+        keep &= raw["race_date"].astype(str).str[:4] == str(year)
     tids = set(raw.loc[keep, "entry_id"])
-    log.info("targets %s: %d of %d entries", ",".join(sorted(targets)) if targets else "all", len(tids), len(raw))
+    log.info("targets %s%s: %d of %d entries", ",".join(sorted(targets)) if targets else "all",
+             f" year {year}" if year is not None else "", len(tids), len(raw))
 
     def cut(f):
         return f[f["entry_id"].isin(tids)].copy() if len(f) else f
@@ -130,10 +133,34 @@ def cmd_build(a):
     cfg = json.loads(Path(a.config).read_text(encoding="utf-8"))
     conn = sqlite3.connect(a.db)
     t0 = time.perf_counter()
-    df = build_features_targets(conn, cfg, _targets(a.targets))
-    fb.write_table(conn, df, a.table)
-    log.info("done - %d rows to %s in %.1fs; peak working set %.0f MB", len(df), a.table,
-             time.perf_counter() - t0, peak_mb())
+    if not a.years:
+        df = build_features_targets(conn, cfg, _targets(a.targets))
+        fb.write_table(conn, df, a.table)
+        log.info("done - %d rows to %s in %.1fs; peak working set %.0f MB", len(df), a.table,
+                 time.perf_counter() - t0, peak_mb())
+        return 0
+    # Year split: one full module pass per year, each keeping only that year's target rows.
+    # The first year replaces the table (write_table: schema types + indexes); later years
+    # append to it with the same column order. Each year is committed before the next starts.
+    schema = json.loads(fb.FEATURE_SCHEMA.read_text(encoding="utf-8"))["columns"]
+    cols, n = None, 0
+    for i, y in enumerate(int(x) for x in a.years.split(",")):
+        df = build_features_targets(conn, cfg, _targets(a.targets), year=y)
+        if i == 0:
+            fb.write_table(conn, df, a.table); cols = list(df.columns)
+        else:
+            if list(df.columns) != cols:
+                raise RuntimeError(f"year {y}: columns differ from the first year")
+            if df["entry_id"].duplicated().any():
+                raise ValueError(f"year {y}: duplicate entry_ids")
+            df.to_sql(a.table, conn, if_exists="append", index=False,
+                      dtype={c: schema[c] for c in df.columns if c in schema})
+            conn.commit()
+        n += len(df)
+        log.info("year %d: %d rows written (total %d); peak working set so far %.0f MB", y, len(df), n, peak_mb())
+        del df; gc.collect()
+    log.info("done - %d rows to %s in %.1fs (years %s); peak working set %.0f MB", n, a.table,
+             time.perf_counter() - t0, a.years, peak_mb())
     return 0
 
 
@@ -154,7 +181,11 @@ def cmd_prove(a):
         want = f"SELECT entry_id FROM {a.full} f JOIN tracks t ON t.id=f.track_id WHERE t.code IN ({q})"
         args = sorted(tg)
     else:
-        want, args = f"SELECT entry_id FROM {a.full}", []
+        want, args = f"SELECT f.entry_id FROM {a.full} f WHERE 1", []
+    if a.years:
+        ys = [y.strip() for y in a.years.split(",")]
+        want += f" AND substr(f.race_date,1,4) IN ({','.join('?' * len(ys))})"
+        args = args + ys
     n_want = conn.execute(f"SELECT count(*) FROM ({want})", args).fetchone()[0]
     n_sub = conn.execute(f"SELECT count(*) FROM {a.subset}").fetchone()[0]
     n_extra = conn.execute(f"SELECT count(*) FROM {a.subset} WHERE entry_id NOT IN ({want})", args).fetchone()[0]
@@ -189,10 +220,12 @@ def _cli():
     b.add_argument("--table", default="entry_features_dpv1_tgt")
     b.add_argument("--config", default=str(fb.DEFAULT_CONFIG))
     b.add_argument("--allow-main-table", action="store_true")
+    b.add_argument("--years", default=None, help="year split, e.g. 2023,2024,2025,2026")
     b.set_defaults(func=cmd_build)
     v = sub.add_parser("prove")
     v.add_argument("--db", required=True); v.add_argument("--targets", required=True)
     v.add_argument("--full", default=fb.FEATURES_TABLE); v.add_argument("--subset", default="entry_features_dpv1_tgt")
+    v.add_argument("--years", default=None)
     v.set_defaults(func=cmd_prove)
     a = p.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
