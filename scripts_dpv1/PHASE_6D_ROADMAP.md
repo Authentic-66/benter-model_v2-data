@@ -7555,9 +7555,93 @@ when it is built, and an OFF switch that reproduces 1.3.2's logged runs.
      to feeder_cand_022 apart from set 1's GIL 2024-08-23 / PRM 2024-09-26;
      4 live shippers re-keyed; PIT figures identical on the 18 tracks apart
      from rows after added days. Details: "Step 5, steps 1–3" in
-     `tracking/feeder_tracks_scoping.md`. **Step 4 (training) waits for Doug's
-     go** and his answer on whether the added live-track days are registered
-     (not yet written here).
+     `tracking/feeder_tracks_scoping.md`. Step 4 GO from Doug 2026-11-29,
+     after the registration below.
+   * **ADDED LIVE-TRACK DAYS, REGISTERED 2026-11-29 before any 1.4 result
+     exists.** (Doug, 2026-11-29: "register your proposed wording ... exactly
+     as written".) No 1.4 feature build, retrain or comparison had been run
+     when this was written.
+     * All three arms (A, B, C) are built from one snapshot,
+       `scratch_wide/wide.db` (live copy of 2026-11-29, DED through 11-28).
+       The arms differ only in which tracks' history they use:
+       * A: the 8 live tracks;
+       * B: the 8 live tracks plus the 10 feeder tracks;
+       * C: every track.
+     * In every arm, the live tracks include the 28 days missing from the
+       live DB:
+       * DED 2022-02-25, 03-02, 03-05, 10-05 to 10-08;
+       * EVD 2021-09-04, 09-09, 09-15;
+       * CT 2026-11-04 to 07 and 11-11 to 14;
+       * GP 2026-11-01, 06, 07, 08, 13, 14;
+       * MNR 2026-11-08 to 11.
+     * These 28 days are history only in every arm. They are never training
+       rows and never out-of-sample rows, so the set of scored races is the
+       live DB's own.
+     * Arm B's feeder history includes the two feeder days from hand set 1
+       (GIL 2024-08-23, PRM 2024-09-26).
+     * A uses frozen pars and B/C use point-in-time pars, as registered, so
+       the added days move B/C's pars but not A's.
+     * The B vs A decision and the 11/22 pass mark are unchanged.
+     * **(2a) FOURTH ARM D, information only (Doug 2026-11-29, registered
+       here before any result):** the 8 live tracks with **point-in-time**
+       pars, no feeder history. D vs A shows the effect of the pars alone;
+       B vs D the effect of feeder history alone. **B vs A stays the only
+       deciding comparison**, with the 11/22 pass mark word for word. C and
+       D are information only and cannot make 1.4 pass or fail. D is built
+       from the same snapshot with the same history as A (the 8 live tracks
+       incl. the 28 days, history only).
+     * **(2b) KNOWN BIAS, no change to the design (Doug 2026-11-29):** arm
+       A's frozen pars (`pars-v1-20261108`) were built with data through
+       November 2026, so they include hindsight relative to the 2024–26
+       folds. That favours A, which makes the B vs A test conservative.
+     * **(2c) THE SHIPPER GROUP, FIXED NOW (Doug 2026-11-29):** one list of
+       scored starts, used identically by all arms whatever history each
+       arm can see. Built read-only from the live DB by
+       `candidate_1_4/make_scored_starts.py`:
+       * **Scored starts** = the rows the training frame scores
+         (`load_full_frame`): `entry_features_dpv1` rows at the 5 model
+         tracks (CT, DED, ELP, GP, MNR), 2024-01-01 on (the registered
+         2024–26 folds), races with at least one recorded finisher. Live
+         entry ids (every arm DB keeps them). **105,453 starts**, file
+         `candidate_1_4/registered/scored_starts_2024_26.csv`, sha256
+         `3a6ca6ca738e64059242edbcc56a94fdb77d24dfb2a3bff8ab410633addcb82c`.
+       * **Group** from the chart's own "Last Raced" field
+         (`entries.last_raced_raw`), not from what an arm has loaded:
+         **no-data shipper** = last race at a track with no data in the live
+         DB (any code other than its 8 tracks CT DED ELP EVD FG GP LAD MNR,
+         foreign codes included); **data track** = last race at one of the
+         8; **first time** = no last race ("---").
+       * **Shipper list: 16,273 starts** (2024 5,983; 2025 5,788; 2026
+         4,502; GP 5,687, MNR 3,498, ELP 3,289, CT 2,928, DED 871), file
+         `candidate_1_4/registered/shipper_list_2024_26.csv` (race, horse,
+         last race and the reason it qualifies), sha256
+         `feb71e218a20a77cc8a137f3a4799cfbc34eba22ad58898b976e32ed8af8d817`.
+         The rest: data track 83,080, first time 6,100.
+     * **How each condition is computed (written before any result).** All
+       on the 105,453 scored starts, on the blended P(ITM) (`y_pred`, what
+       the live model outputs), out-of-sample fold predictions, B minus A:
+       1. overall ITM log loss lower;
+       2. ITM log loss on the shipper list lower;
+       3. calibration on the shipper list closer to actual: |mean predicted
+          P(ITM) − actual ITM rate| smaller (10-bin ECE reported alongside);
+       4. no worse on the rest (data track + first time, 89,180 starts): B's
+          log loss is not significantly higher than A's (race-clustered
+          paired bootstrap, one-sided 95%). Each subgroup is also reported.
+       Conditions 1 and 2 are judged on the point estimate, as worded
+       ("better"); race-clustered 95% intervals are reported with them.
+       PASS needs all four.
+     * **Training, every arm (written before any result):** 1.3.2's feature
+       config and fixed hyperparameters (half-life 2.5 years, l2 0.001, no
+       interaction, no new grid search), training rows from 2023-01-01
+       (2022 history only), rolling folds validating 2024, 2025, 2026,
+       training rows = the same rule from 2023-01-01, i.e. only the live DB's
+       own rows (entry ids in the live DB's frame), so no row from the 28
+       added days is ever trained on or scored. The arms differ only in their history
+       tracks and par table (A frozen; B, C, D point-in-time). **Scope:** the
+       other 1.4 bundle items (1 PP-date recency, 3 cumulative margins, 5
+       start-of-day connections) are not built and are not in any arm; this
+       test is feeder history + point-in-time pars, as the 11/27 control
+       definition implies.
 5. **Same-day features as of start of day** (added 2026-11-09, Doug). Compute
    `days_since_jockey_last_win` and `days_since_trainer_last_win` from wins
    on dates **strictly before** the race date, the rule every other
