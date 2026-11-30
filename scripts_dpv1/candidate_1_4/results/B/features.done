@@ -1,0 +1,5 @@
+{
+ "rows": 146660,
+ "log_tail": "2026-11-29 22:31:47,848 [INFO] done - 146660 rows to entry_features_dpv1 in 945.1s (years 2023,2024,2025,2026); peak working set 2133 MB",
+ "finished_at": "2026-11-29 22:31:47"
+}
