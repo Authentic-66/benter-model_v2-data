@@ -1,0 +1,7 @@
+{
+ "rows": 146660,
+ "bundle": "1,3,5",
+ "lowmem": true,
+ "log_tail": "2026-11-30 15:03:44,982 [INFO] done - 146660 rows to entry_features_dpv1 in 922.6s (years 2023,2024,2025,2026); peak working set 1643 MB",
+ "finished_at": "2026-11-30 15:03:45"
+}
