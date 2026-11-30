@@ -1,0 +1,14 @@
+{
+ "scored_rows": 105444,
+ "rows_trainer_differs": 9186,
+ "rows_jockey_differs": 19704,
+ "rows_either_differs": 24718,
+ "rows_target_leak_trainer": 1939,
+ "itm_rate_either": 0.4357957763573105,
+ "itm_rate_rest": 0.3882640041622278,
+ "A_logloss_all": 0.55415520685846,
+ "A_logloss_without_either": 0.5461968466178018,
+ "A_logloss_on_either_rows": 0.5801462493694792,
+ "A_logloss_without_target_leak": 0.5532826595672129,
+ "A_logloss_on_target_leak_rows": 0.6007323122635773
+}

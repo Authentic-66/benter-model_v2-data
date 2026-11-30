@@ -1,0 +1,10 @@
+rows: _pit 982842, _pit_cum 982842, joined 982842
+par_time_sec: 0 rows differ
+par_cell_used: 0 rows differ
+n_cell: 0 rows differ
+crossed first (finish_pos 1): 131549 rows, figure differs on 0
+official winners that did not cross first (DQ): 816; figure changed on 719 (expected, not a failure)
+beaten (crossing 2nd+): 846071; figure changed 781463; gained a figure 123070; lost a figure 1151
+beaten, figure change (cum - own): mean -4.27, median -3.55, p5 -15.25, p95 4.15
+PROOF PASS
+prove exit 0

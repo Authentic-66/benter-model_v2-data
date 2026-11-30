@@ -1,0 +1,8 @@
+== bundle 1: build
+2026-11-30 09:07:02,881 [INFO] item 1 ON: 503 target rows take the PP's newer days off
+2026-11-30 09:07:11,982 [INFO] done - 259260 rows to entry_features_dpv1_b1 in 160.1s; peak working set 1629 MB
+== prove vs live-builder table entry_features_dpv1 (control.db, live-size)
+target entries in the full build: 259260; rows in the subset table: 259260; subset rows not targets: 0
+rows in full-not-subset: 503; rows in subset-not-full: 503  (all 132 columns, values and stored types)
+columns that differ: [('last_race_days_ago', 503), ('days_since_last_race', 503)]
+NOT IDENTICAL

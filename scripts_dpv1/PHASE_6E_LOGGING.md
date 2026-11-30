@@ -2235,6 +2235,60 @@ build log".
   parser has no no-contest rule. A voided race at a live track would load
   with finish positions and count as a start.
 
+### Input changes (1.4 candidate only, NOT live), 2026-11-30: bundle items 1, 3 and 5
+
+**Doug, 2026-11-30 (option b).** The deciding 1.4 test is the registered bundle,
+so items 1, 3 and 5 are built into arms B, C and D with items 2 and 4
+(PHASE_6D_ROADMAP 1.4, "FULL-BUNDLE DECISIONS"). Arm A is the unchanged 1.3.2
+control. **Scratch only: the live parser, feature builder, model, DB, runbook
+and pipeline are unchanged.** Code: `candidate_1_4/bundle_items.py`, switched
+on by `feature_builder_targets.py --bundle 1,3,5` and `pit_pars.py build-cum`.
+**OFF switch:** with `--bundle off` (the default) none of it runs. Proof on the
+live-size `scratch_archive_impact/control.db`: the OFF build equals the live
+builder's table on all 259,260 model-track rows and all 132 columns (values
+and stored types). Proof files: `candidate_1_4/results/bundle/`.
+
+* **Item 1, PP-date recency.** Where the PP (`pp_entries_raw`, matched by
+  entry id) shows a last race newer than the DB's (`pp_days_off` < the DB's
+  days off, or the DB has none), `days_since_last_race` and
+  `last_race_days_ago` take `pp_days_off`. ON vs OFF: **only those 2 columns
+  change, on 503 rows**; the other 130 are identical. Only 1,965 rows in the
+  DB have a matched PP line (GP/CT/ELP 2026-05-08 to 09-04), all in the
+  registered scored set.
+* **Item 3, total lengths behind the winner.** `entries.beaten_lengths` is
+  each horse's margin over the next horse to cross. Rules (Doug 11/30):
+  summed in **crossing order** (`finish_pos`) from the horse that crossed
+  first, which gets 0; the winner's own margin comes from
+  `winning_margin_text`. The official order still decides placings, ITM and
+  payouts. Dead heats share one total and their margin counts once. A
+  missing margin ahead, or a gap in crossing positions, gives NULL from that
+  point on; a horse's own margin is never needed, so last-placed horses now
+  get a total. DNF: NULL.
+  * Speed figure: horse time = the race's recorded final time + total
+    lengths x SEC_PER_LENGTH, in `computed_speed_figures_dpv1_pit_cum`
+    (wide.db). **Pars unchanged on all 982,842 rows**; **all 131,549
+    crossing winners keep the same figure**. 816 official winners did not
+    cross first (DQ); 719 of their figures changed, as expected (listed in
+    `item3_dq_official_winners.csv`, not failures). Beaten horses: 781,463
+    figures change (median -3.55 points); 123,070 gain a figure (mostly last
+    place); 1,151 lose one (missing margin ahead). Coverage 80.6% -> 93.0%.
+  * `last_race_beaten_lengths` = the previous race's total lengths behind
+    the winner (Doug's decision 11/30). ON vs OFF with the same figure
+    table: **only this column changes (183,747 rows)**.
+  * Checks: the copied margin rule reproduces `beaten_lengths` for all
+    282,144 beaten finishers in the live DB; 20 beaten horses checked by hand
+    against their charts, **20/20** (`item3_spotcheck.md`, including dead
+    heats, DQ races and last-placed horses).
+* **Item 5, start-of-day connection features.**
+  `days_since_trainer_last_win` / `days_since_jockey_last_win` count only
+  wins on dates strictly before the race date. ON vs OFF: **only those 2
+  columns change** (trainer 20,338 rows, jockey 51,114). Information only
+  (Doug): in arm A's registered scored set, 24,718 of 105,444 rows carry the
+  same-day effect (trainer 9,186, jockey 19,704; 1,939 are the trainer
+  target leak). Arm A's log loss is 0.55416 on all scored rows, 0.54620
+  without those 24,718 rows, 0.58015 on them; the target-leak rows run
+  0.60073 (`item5_leak_info_armA.json`).
+
 ### Follow-ups, not started
 
 Queued 2026-08-31. None of these are Phase 6E work; Phase 6E is complete.

@@ -1,0 +1,226 @@
+============================================================
+12955 GP 2019-08-22 R 2 pgm 6 Justcallmenorman cross 5.0 off 5.0 cum 5.25
+LastRaced Pgm HorseName(Jockey) WgtM/E PP Start 1/4 1/2 Str Fin Odds Comments
+2Aug193GP4 2 Robintakincharge(Camacho,Samy) 117 Lb 2 1 11/2 11/2 11 121/4 0.80* vied,repelbids,sharp
+28Jul199GP10 1 PositivePhil(Vasquez,Miguel) 115 Lb 1 4 42 42 21/2 23/4 9.90 ratedinsde,4wdgain
+19Jul198GP4 4 Toupha(Sanchez,Jeffrey) 122 Lbf 4 5 511/2 6 41 33/4 9.10 offpace,railgain
+28Jul199GP7 5 CauseforPardon(Rendon,Jairo) 122 Lb 5 3 32 2Head 31/2 411/2 7.00 press,viedtn,flatned
+3Aug191GP3 6 Justcallmenorman(Zayas,Edgard) 117 L 6 6 6 5Head 51/2 51/2 2.10 3wdbidturn,gaveway
+28Jul199GP8 3 ComeOnVenezuela(Torres,Cristian) 112 Lb 3 2 21/2 32 6 6 20.80 pressedbtwn,faded
+============================================================
+18450 GP 2020-01-25 R 4 pgm 1 Makea Classic cross 4.0 off 4.0 cum 7.75
+LastRaced Pgm HorseName(Jockey) WgtM/E PP Start 1/4 1/2 Str Fin Odds Comments
+--- 10 MarketAnalysis(Velazquez,John) 120 L 8 6 311/2 22 12 13/4 1.30* 3wdbid1/4pl,driving
+28Jun194CD11 6 AttachmentRate(Prat,Flavien) 120 L 5 8 920 9231/2 41/2 211/4 50.20 litebmpst,5wd,closed
+--- 11 PreciseDancer(Ortiz,Jr.,Irad) 120 Lbf 9 4 511/2 3Head 33 353/4 5.80 4w,rallied,outfinished
+--- 1 MakeaClassic(Landeros,Chris) 120 L 1 9 811/2 71/2 63 41/2 21.70 4wd3/16,mildresponse
+4Oct195GPW6 3 ExpressPharoah(Jaramillo,Emisael) 120 L 3 3 11/2 11/2 21 52 6.80 yieldtowinner,faded
+21Dec196GP3 9 UnconqueredLea(Saez,Luis) 120 L 7 1 4Head 651/2 5Head 621/4 2.40 failedtothreaten
+15Nov198CD10 7 GhostGame(Juarez,Nik) 120 L 6 7 72 81/2 914 74 36.60 lightbumpst,outrun
+--- 4 SeaTrident(Castellano,Javier) 120 Lb 4 2 21/2 41 841/2 811/4 15.00 finishedafterhalf
+11Jan204GP3 12 TapiFrost(Berrios,Hector) 120 L 10 5 641/2 51 71/2 9131/2 20.90 driveninside,tired
+--- 2 Youcantcatchcurlin(Zayas,Edgard) 120 Lb 2 10 10 10 10 10 44.60 offslow&rankearly
+============================================================
+116362 CT 2021-01-06 R 6 pgm 9 I'm Able cross 10.0 off 10.0 cum 9.5
+LastRaced Pgm HorseName(Jockey) Wgt M/E PP Start 1/4 Str Fin Odds Comments
+3Dec203CT3 1 WillietheWhale(Batista,Luis) 122 Lf 1 8 82 4Head 111/2 2.70 2dturn,up1/16,drvg
+19Dec202CT8 2 TruthSerum(Diaz,Jr.,Sunday) 122 Lb 2 9 9Head 91/2 2Neck 33.50 stepslowbreak
+25Sep206CT9 6 CoconutMan(Larrosa,Gustavo) 122 Lbf 6 10 71/2 81 3Neck 56.00 hesitatedbreak
+19Nov208CT1 7 FlashyReadyRick(Rodriguez,Victor) 122 Lb 7 5 52 3Head 3Neck 3.80 6wdturn,heldon3rd
+28Nov203CT1 3 Youreoutofcontrol(Peltroche,Fredy) 122 Lbf 3 7 6Head 71/2 5Neck 1.50* lackedroomrailturn
+19Dec202CT5 4 Frosty'sMajesty(Rivera,Javier) 124 Lb 4 4 2Head 21/2 62 6.10 flattenedlateryards
+19Dec202CT6 11 WindsorCalling(Marrero,Carlos) 124 Lbf 10 2 32 61 73/4 23.80 flattenedfinal1/16
+18Dec207CT6 10 Gattosing(Araujo,Denis) 122 Lbf 9 3 10 10 83/4 20.50 neverfactored
+9Dec205CT5 5 Salerno(Hiraldo,Christian) 122 Lb 5 6 4Head 5Head 933/4 32.60 railturn,weakened
+3Dec205CT8 9 I'mAble(Cruz,Kelvin) 122 Lbf 8 1 11 11 10 22.00 pace,gaveway1/16
+  >> DeadHeats: 3rdplace-#6CoconutMan
+============================================================
+37280 GP 2021-02-27 R 3 pgm 5 Joyof Painting cross 3.0 off 2.0 cum 3.75
+LastRaced Pgm HorseName(Jockey) WgtM/E PP Start 1/4 1/2 3/4 Str Fin Odds Comments
+6Nov209KEE6 1 DQ-SpanishLoveaffair(Gaffalione,Tyler) 120 -- 1 2 21/2 31 41 1Head 123/4 1.60* ins,bumpfoe3/8,3wupr
+30Jan2110GP2 3 ConLima(Ortiz,Jr.,Irad) 120 -- 3 5 61/2 71 51/2 511/2 21 2.00 bmpgate,4p2nd,5wupr
+24Jan218GP1 5 JoyofPainting(Bravo,Joe) 118 -- 5 1 31 21/2 1Head 21 3Nose 68.90 2w,vie2nd,led,yielded
+21Jan217GP1 4 IGetIt(Vasquez,Miguel) 120 -- 4 7 71 4Head 71 61/2 41 17.70 ins,pinch/steadied3/8
+16Jan215FG1 2 Lijana(Zayas,Edgard) 118 -- 2 3 51 611/2 62 74 51 8.30 ins,3p2nd,6w1/8,stayed
+19Aug208SAR1 6 TobysHeart(Ortiz,Jose) 120 b 6 6 4Head 51/2 31/2 4Head 63/4 4.30 3wd,outkckdupr,tired
+13Jan217GP1 7 MailOrder(Alvarado,Junior) 118 b 7 4 11 1Head 21/2 31/2 751/4 29.70 insduo2nd,weakened
+2Jan219GP3 8 DesignerReady(Velazquez,John) 118 -- 8 8 8 8 8 8 8 8.70 traild2pturns,outrun
+  >> Disqualification(s): #1SpanishLoveaffairfrom1to4
+============================================================
+125180 CT 2021-11-17 R 4 pgm 6 Strollntothebank cross 4.0 off 4.0 cum 1.75
+LastRaced Pgm HorseName(Jockey) Wgt M/E PP Start 1/4 Str Fin Odds Comments
+7Oct217CT4 2 GoldandStrike(Batista,Luis) 121 Lf 2 4 11/2 11 13/4 0.80* paceinside,driving
+23Oct218CT5 5 Nancysaidso(Acosta,J.) 120 Lb 5 1 21 21 2Neck 2.70 pressed,finishedwell
+23Oct214CT4 4 StylishPaint(Peltroche,Fredy) 122 Lb 4 3 522 525 33/4 4.20 angled6p,finishwell
+29Sep217CT3 6 Strollntothebank(Villegas,Jerry) 120 Lb 6 2 31/2 31/2 433/4 10.90 drifted5p1/8,flatten
+30Sep217CT5 1 ScarletTanager(Rodriguez,Victor) 120 Lb 1 5 42 41 5313/4 15.10 inside,flattenedlane
+22Sep213CT5 3 UndeniableTouch(Trotman,Keimar) 122 Lbf 3 6 6 6 6 18.90 brokeout,bumped
+============================================================
+54413 GP 2022-03-13 R 7 pgm 11 Star Sign cross 9.0 off 9.0 cum 10.75
+LastRaced Pgm HorseName(Jockey) WgtM/E PP Start 1/4 1/2 Str Fin Odds Comments
+4Mar228GP5 5 CatchThatParty(Berrios,Hector) 120 Lb 5 9 11 91/2 11 141/4 17.40 railtrip,burstclear
+2Mar222GP2 1 StirlingDrive(Morelos,Jose) 122 Lb 1 7 62 3Head 31/2 23/4 2.60 railturns,waitupper
+13Feb229GP5 7 AThreadofBlue(Ortiz,Jr.,Irad) 122 L 7 5 51/2 61 511/2 311/2 1.50* 3-2wd,alongforshow
+18Feb223GP7 3 Merzaz(Ortiz,Jose) 120 L 3 2 1Head 211/2 21/2 421/2 9.40 railduel,drift,wknd
+13Feb227GP6 4 Lease(Castellano,Javier) 120 Lb 4 1 411/2 511/2 61 511/4 34.40 pulling2wd,empty
+2Mar222GP4 9 GracefulKitten(Nordin,Emma) 122 L 9 3 211/2 1Head 41 6Neck 9.90 dueled2wd,tired
+30Oct216WO13 2 Desolator(Bridgmohan,Shaun) 122 Lf 2 8 91 1011/2 102 7Neck 20.70 outruninside
+13Feb227GP4 6 ArcherRoad(Hernandez,Rafael) 122 L 6 10 811/2 71 711/2 7Neck 17.00 nofactor,2wd
+13Feb227GP2 11 StarSign(Gaffalione,Tyler) 122 Lb 11 6 7Head 81 8Head 923/4 6.40 failedtomenace,4-3w
+15Jan2210GP6 10 Poppy'sPride(Rios,Jesus) 122 Lb 10 4 3Head 4Head 91 10Neck 52.70 3wd,retreated
+11Feb228TAM5 8 IslandBoy(Leparoux,Julien) 120 Lf 8 11 101/2 11 11 11 39.70 outrun3-4wd
+  >> DeadHeats: 7thplace-#2Desolator
+============================================================
+138407 CT 2023-03-02 R 1 pgm 2 Tina's Song cross 6.0 off 6.0 cum 22.75
+LastRaced Pgm HorseName(Jockey) WgtM/E PP Start 1/4 1/2 Str Fin Odds Comments
+16Jan236PRX6 4 CallMeJellyRoll(Ho,Wesley) 122 Lb 4 3 110 115 115 1113/4 0.50* longlead,driving
+6Feb232PRX5 5 Creedibility(Adams,James) 115 Lbf 5 5 7 7 611/2 21 3.30 5p,along2ndlate
+13Jan236CT6 1 UpsyDaisyDo(Marrero,Carlos) 123 Lbf 1 1 431/2 53 41 33/4 20.20 3pturn,evenlylane
+3Dec222CT3 6 MoonlightMiss(Baez,Jan) 115 Lbf 6 7 51/2 41 33 421/2 13.90 4p,2pturns,empty
+7Jan231CT6 7 Unexpectedly(Lopez,Dereck) 112 L 7 6 61 61/2 51/2 563/4 15.10 bmpbrk,littlersponse
+16Feb231CT7 2 Tina'sSong(Hiraldo,Christian) 122 Lb 2 2 211/2 21 21 61 9.20 railturn,weakened
+13Jan236CT7 3 FondaRomana(Peltroche,Fredy) 122 Lbf 3 4 31 31/2 7 7 14.40 3p,weakened,eased
+============================================================
+144029 CT 2023-09-23 R 3 pgm 6 Scarlet Rebel cross 8.0 off 8.0 cum 13.0
+LastRaced Pgm HorseName(Jockey) WgtM/E PP Start 1/4 1/2 Str Fin Odds Comments
+9Sep232CT3 2 PolishtheDiamond(Latchman,Reshawn) 118 L 2 2 11 13 131/2 133/4 7.90 pace,heldwelldriving
+9Sep232CT2 5 LaMaddalena(Montano,Jose) 120 Lbf 5 4 611/2 41 22 211/2 3.60 flatten,settled2nd
+2Sep232CT5 3 Iheartrainacomn(Marrero,Carlos) 122 Lb 3 3 41/2 611/2 41/2 311/2 39.30 4p,along3rdpast1/16
+2Sep232CT2 4 JumpinJackBrass(Bocachica,Arnaldo) 118 Lb 4 8 51/2 51/2 51/2 421/2 1.20* offrail,flattened
+12Aug237CT3 8 PhilmaryCastle(Larrosa,Gustavo) 120 L 8 6 8 7Head 71 523/4 20.30 6pturns,emptylane
+3Aug236CT3 7 Laughintothebank(Concepcion,Axel) 115 Lb 7 7 7Head 8 8 63/4 3.50 littleresponse
+25Aug231CT1 1 Luzia(Mendez,Marshall) 122 Lb 1 1 31 3Head 6Head 7Neck 7.30 weakenedrailfarturn
+25Aug232CT6 6 ScarletRebel(Bocachica,Abnel) 115 Lb 6 5 2Head 2Head 31/2 8 34.50 4p,offrailturns,wknd
+============================================================
+275130 DED 2023-11-17 R 8 pgm 10 Spheroid cross 7.0 off 7.0 cum 21.5
+LastRaced Pgm HorseName(Jockey) WgtM/E PP Start 1/4 1/2 3/4 Str Fin Odds Comments
+26Oct239DED1 1 TizDonegal(Pompell,Thomas) 118 L 1 3 11/2 11/2 111/2 14 153/4 0.90* pace,wellhandled
+28Oct231DED1 9 JollyTommy(Melancon,Jansen) 119 Lb 6 5 3Head 41 3Head 21/2 221/4 2.10 5w,bid,nomatchlate
+4Nov232DED2 4 SeizetheTreasure(Torres,Hugo) 119 L 2 2 5Head 610 5Head 4Head 331/2 8.10 settled,3w,nomenace
+14Oct238DED8 5 MidnightRules(Birzer,Alex) 121 Lb 3 1 4Head 2Head 615 612 4Neck 19.30 stalk,3w,faltered
+3Nov231DED4 6 AffirmChief(Dominguez,Joel) 119 L 4 7 65 51 21/2 31 511/2 11.90 bid2w,flattenedout,
+28Oct231DED2 8 FarBeyond(Roman,Kevin) 119 Lb 5 4 2Head 3Head 411/2 5Head 681/4 8.00 stalked,4w,gaveway,
+19Oct231DED2 10 Spheroid(Vargas,Juan) 119 Lbf 7 6 7 7 7 7 7 27.60 trailedthroughout
+============================================================
+82070 GP 2024-02-09 R 7 pgm 7 Catherine Wheel cross 2.0 off 2.0 cum 5.75
+LastRaced Pgm HorseName(Jockey) WgtM/E PP Start 1/4 1/2 3/4 Str Fin Odds Comments
+11Jan246GP2 5 GunSong(Velazquez,John) 120 Lb 4 2 211/2 211/2 111/2 121/2 153/4 1.70 2wd,riddenout
+3Nov231AQU1 7 CatherineWheel(Gaffalione,Tyler) 120 L 6 4 31/2 3Head 32 211/2 231/2 1.20* 3wd,aim,lugin
+29Dec234GP1 1 MissSayely(Ortiz,Jr.,Irad) 120 Lb 1 1 11/2 11/2 2Head 34 353/4 6.60 rail,pace,held3rd
+31Dec236GP1 4 ClassicBallad(Castellano,Javier) 120 b 3 3 41 45 46 45 411/2 16.50 2wd,noclosingbid
+25Nov234CD3 6 WeeBitOMischief(Alvarado,Junior) 120 L 5 6 6 51 53 55 518 17.10 awkwardstart,3wd
+25Nov2310CD6 2 Purloin(Ortiz,Jose) 120 L 2 5 511/2 6 6 6 6 5.40 outrun2wd
+============================================================
+192107 MNR 2024-05-20 R 1 pgm 8 Sinaloa cross 6.0 off 6.0 cum 27.5
+LastRaced Pgm HorseName(Jockey) WgtM/E PP Start 1/4 1/2 3/4 Str Fin Odds Comments
+4May244TAM5 3 DQ-PerfectMoon(Barbaran,Erik) 123 Lbf 3 3 1Head 11 14 15 181/2 2.00 driving
+6May244MNR3 2 Daneland(Vega,Jose) 116 Lb 2 6 4Head 21 211/2 23 241/2 14.80 rallied
+3Oct234MNR4 5 Zinfatuation(Leon,Jose) 123 Lb 5 2 32 31 33 32 351/4 17.10 bestedothers
+4May241CT2 6 Stayinyourlane(Aviles,Yan) 123 Lb 6 4 67 51 42 44 49 2.40 nothreat
+14May242MNR6 4 Incitatusway(Weatherly,Bailey) 109 Lb 4 5 5Head 65 58 53 5Neck 46.70 outrun
+6May244MNR5 8 Sinaloa(Oliveros,Charle) 123 Lbf 7 7 7 7 7 618 6773/4 13.50 outrun
+6May244MNR2 1 BroadwayRed(Negron,Luis) 117 Lb 1 1 21 42 61 7 7 1.60* stopped,walkedoff
+  >> Disqualification(s): #3PerfectMoonfrom1to7
+============================================================
+193995 MNR 2024-07-23 R 5 pgm 8 Dixie Rag cross 3.0 off 3.0 cum 2.5
+LastRaced Pgm HorseName(Jockey) WgtM/E PP Start 1/4 1/2 3/4 Str Fin Odds Comments
+22Feb242MVR2 4 ZipsyRoseLee(Vega,Jose) 123 Lb 4 2 41/2 51 21/2 21/2 12 2.50* 3deeplane,cleared
+16Jul245MNR2 7 TestYourFaith(Weatherly,Bailey) 118 b 7 4 3Head 21 31/2 33 21/2 4.50 stalked,bidonrail
+8Jul245MNR6 2 LunaMia(Negron,Luis) 123 Lb 2 1 14 13 11/2 11/2 341/4 5.60 hookedbtwnweakened,
+11Jun245FAN4 8 DixieRag(Oliveros,Charle) 116 Lb 8 7 73 72 43 42 341/4 3.60 duckoutbreakwide
+16Jul245MNR5 6 SunsetQueen(Hernandez,Luciano) 123 Lb 6 8 8 8 51 52 5Neck 18.80 outrun,6widelane
+27Jun241FMT3 3 Snowbird(Aviles,Yan) 116 b 3 5 51/2 41 77 68 6153/4 2.50 trackedfadedfarturn
+8Jul245MNR7 5 Meowstic(Hernandez,Jairo) 123 L 5 6 6Head 61 8 72 79 59.90 foldedupfarturn
+12May241MNR4 1 RagTown(Leon,Jose) 123 -- 1 3 21 3Head 61/2 8 8 30.10 gavewayonfarturn
+  >> DeadHeats: 3rdplace-#2LunaMia
+============================================================
+89527 GP 2024-08-17 R 7 pgm 2 Ruiz Junior cross 7.0 off 7.0 cum 21.0
+LastRaced Pgm HorseName(Jockey) WgtM/E PP Start 1/4 1/2 Str Fin Odds Comments
+21Jul246GP4 3 Zizka(Reyes,Leonel) 118 b 3 3 41/2 3Head 221/2 1Neck 12.20 slipuprail,prevaild
+--- 1 TresCoronas(Ocasio,Jonathan) 118 f 1 7 11 11 11 23 29.50 clrlead,drift,yielded
+--- 6 IronHand(Gonzalez,Edwin) 118 b 6 9 9 61 421/2 341/4 4.20 trld,4wtrn,bestofrest
+3Aug247GP2 8 Lou(Zayas,Edgard) 118 b 8 5 71/2 81 611/2 411/2 1.70* passedtiringrivals
+21Jul246GP2 7 Let'sGoLiam(Rios,Jesus) 118 b 7 1 3Head 2Head 3Head 54 3.30 lackedlateresponse
+13Jul242GP3 5 Lawler(Morales,Angel) 118 -- 5 2 51/2 51 5Head 68 4.10 balkload,spd,gvway
+3Aug247GP6 2 RuizJunior(Gil,Cipriano) 118 b 2 8 82 9 83 75 81.30 nothreat
+--- 9 MrTyson(Jaramillo,Emisael) 118 -- 9 4 611/2 411/2 72 8141/2 11.70 brkout,contention,stop
+7Jul242GP7 4 Georgeisimportant(Vasquez,Miguel) 118 b 4 6 21/2 7Head 9 9 36.50 shffldbck,lostaction
+============================================================
+90105 GP 2024-09-06 R 8 pgm 7 Dropkick Murphy cross 5.0 off 5.0 cum 1.8
+LastRaced Pgm HorseName(Jockey) WgtM/E PP Start 3/16 3/8 Str Fin Odds Comments
+4Aug246GP2 2 EnsignParker(Morelos,Jose) 125 Lb 2 2 31/2 31/2 32 1Nose 13.80 stlkd,2w,bid5/16,bttld
+18Aug248GP6 5 Neophyte(VanDyke,Drayden) 125 Lb 5 3 21 211/2 1Head 23/4 3.00 stlkd,bid1/4bttld,2nd
+26Jan243GP3 3 CompetitiveSaint(Rios,Jesus) 125 Lb 3 4 51/2 511/2 52 33/4 1.70* btwn,shffldbck,lateffr
+3Aug2410GP1 1 LunaWarrior(Ocasio,Jonathan) 121 Lf 1 5 111/2 11 2Head 4Neck 4.90 vied,led,drftd,bttld,
+6Jun244GP1 7 DropkickMurphy(Reyes,Leonel) 123 b 7 1 41 41 41/2 523/4 3.70 4-5w,bid3/8,clsd1/4
+16Aug249GP2 6 MidnightChaos(Maragh,Romero) 123 L 6 7 611/2 61 7 63/4 20.70 offpace,4w,nothreat
+18Aug2410GP6 4 Lucago(Vasquez,Miguel) 125 Lbf 4 6 7 7 61/2 7 8.10 trailed,shdlittle
+============================================================
+331589 FG 2025-03-03 R 8 pgm 7 Star Ready cross 2.0 off 4.0 cum 0.5
+LastRaced Pgm HorseName(Jockey) WgtM/E PP Start 1/4 1/2 3/4 Str Fin Odds Comments
+2Feb253FG5 3 Tonteria(Loveberry,Jareth) 121 Lf 3 4 52 51/2 52 3Head 11/2 0.90* 2-3p,ralliedbtw,edged
+14Feb258FG4 7 DQ-StarReady(Barbosa,Jeiron) 121 L 7 2 21 21 21/2 11 21/2 10.30 4-3p,driftin3/16,cght
+15Feb258DED1 2 IronMoon(Hernandez,V.) 124 Lbf 2 8 61/2 62 61 51/2 311/2 14.00 ins,traffc,tghtbtw1/8
+29Jan251DED3 5 TakeoverFiftyfour(Pedroza,Jr.,Marcelino) 121 Lb 5 6 311/2 32 411/2 41 413/4 8.20 ins,wait,bmpd/stdy1/8
+5Feb258DED1 4 GameandGormley(Del-Cid,Vicente) 124 Lb 4 5 42 411/2 31 21/2 533/4 7.80 ins,3-4p2nd,bid6p,yld
+15Feb254DED2 8 PlayMaster(Florian,Jose) 116 Lb 8 3 82 9 81 841/2 63/4 45.50 bobble/tosshd,chk1/16
+17Jan252FG2 9 JacksonD(Vargas,Juan) 121 Lb 9 7 74 74 74 71/2 733/4 5.70 3-4p,5p1/4,tired
+14Feb258FG9 1 StoneAlliance(Riquelme,Jose) 121 Lb 1 9 9 81/2 9 9 81/2 62.00 inside,outrun
+14Feb251FG3 6 Nervy(Murrill,Mitchell) 121 Lf 6 1 11 11 1Head 63 9 6.50 3-2p,headd1/4,wknbtw
+  >> Disqualification(s): #7StarReadyfrom2to4
+============================================================
+98305 GP 2025-03-07 R 4 pgm 3 Money Tour cross 6.0 off 6.0 cum 17.0
+LastRaced Pgm HorseName(Jockey) WgtM/E PP Start 1/4 3/8 Str Fin Odds Comments
+15Feb256GP6 1 Neshume(Ortiz,Jr.,Irad) 118 Lb 1 3 11 121/2 15 14 1.10* led,svdgnd,drewoff
+15Feb256GP8 2 CoffeeAtKJ's(Reyes,Leonel) 118 Lb 2 5 411/2 42 22 2Neck 10.50 3p,bid1/4,improved
+14Feb254GP6 6 Cajun'sCookin(Maragh,Rajiv) 119 Lb 5 4 6 51 31/2 363/4 2.00 3-4p,bid1/4,improved
+23Feb256GP5 4 ValidSense(Ocasio,Jonathan) 118 Lb 4 2 2Head 31 41 411/2 15.30 chase,svdgnd,wkn
+--- 7 WhatItTiz(Vasquez,Miguel) 118 Lb 6 1 31 2Head 54 541/2 3.00 track,2p,faded
+7Feb259GP7 3 MoneyTour(Perez,Edgar) 118 L 3 6 5Head 6 6 6 55.10 svdgnd,nobid
+============================================================
+99684 GP 2025-04-05 R 2 pgm 5 Anacapri cross 6.0 off 6.0 cum 6.8
+LastRaced Pgm HorseName(Jockey) WgtM/E PP Start 1/4 1/2 3/4 Str Fin Odds Comments
+6Mar256GP6 3 LindsaySmiles(Zayas,Edgard) 118 Lv 3 1 111/2 11 111/2 111/2 141/2 16.10 led,svdgnd,heldclr
+28Feb252GP8 6 AcceleratedNews(Panici,Luca) 125 Lb 6 9 61 711/2 32 211/2 23/4 6.00 3p,bid3/8,lategain
+6Mar256GP3 1 SmoothClaret(Reyes,Leonel) 118 L 1 5 5Head 51/2 41/2 31/2 33/4 4.30 inside,3p2nd,improved
+--- 8 StarshipAspen(Morelos,Jose) 118 Lb 8 10 81/2 81/2 92 51 43/4 28.30 inside,2-3p,improved
+22Mar251GP3 9 OnMoonlightBay(Ruiz,Jorge) 125 Lb 9 3 71/2 6Head 5Head 61 5Nose 5.10 outside,4p,evenly
+26Feb255GP5 5 Anacapri(Rojas,Renzo) 118 Lb 5 8 10 10 10 85 651/4 73.70 trail,2-3p,passtiring
+15Mar257TAM8 10 ClashCityRocker(Bravo,Joe) 125 L 10 6 91/2 911/2 6Head 72 713/4 3.70 outside,5p,nothreat
+--- 7 SouperDessert(Gonzalez,Edwin) 118 Lb 7 2 21 211/2 21/2 41/2 8181/4 5.20 chase,2-3p,faded
+--- 4 InFactShezaZask(Vasquez,Miguel) 125 L 4 7 411/2 41/2 81/2 10 973/4 55.90 stalk,2p,tired
+6Mar256GP2 2 Chitchatchitchat(Lopez,Paco) 118 Lb 2 4 31/2 31/2 71 9Head 10 3.50* track,svdgnd,tired
+============================================================
+100306 GP 2025-04-19 R 7 pgm 9 Red River Rebel cross 2.0 off 2.0 cum 0.75
+LastRaced Pgm HorseName(Jockey) WgtM/E PP Start 3/16 3/8 Str Fin Odds Comments
+23Mar255GP5 1 ChessMaster(Panici,Luca) 120 Lb 1 4 41/2 41 2Head 13/4 6.80 svdgnd,bid1/4,duel,hld
+23Mar255GP1 9 RedRiverRebel(Reyes,Leonel) 122 L 7 2 52 52 51/2 2Nose 3.00* 3p,bid1/4,duel,miss
+29Dec247GP2 8 TapGold(Gonzalez,Edwin) 120 Lf 6 1 31/2 31/2 31 321/2 3.40 stalk,3p,duel,miss
+23Mar255GP3 7 CruzinMan(Bravo,Joe) 120 Lb 5 6 61 61 7 41/2 3.80 offpc,4p,improved
+16Mar254GP1 2 Fulanito(Jaramillo,Emisael) 122 Lb 2 3 11/2 1Head 111/2 53/4 6.70 led,svdgnd,gaveway
+15Sep249GP7 5 Sentenza(Torres,Yolber) 110 Lb 3 7 7 7 611/2 611/4 27.10 svdgnd,nothreat
+22Feb258GP3 6 Esperon(Zayas,Edgard) 120 Lb 4 5 21 21 4Head 7 3.20 prsdpc,2p,tired
+============================================================
+205080 MNR 2025-12-09 R 6 pgm 5 Fancy Princess cross 4.0 off 4.0 cum 10.0
+LastRaced Pgm HorseName(Jockey) Wgt M/E PP Start 1/4 Str Fin Odds Comments
+24Nov254MNR4 7 ScootAlong(Bendezu,Alexander) 123 Lb 7 4 42 21 151/4 1.40* drewoffdriving
+11Nov254MNR4 3 ShakeItBaby(Stokes,Joe) 123 L 3 1 1Head 12 211/2 3.20 pressedclearnomatch
+21Sep253MNR1 2 XGene(Oliveros,Charle) 123 L 2 7 75 62 331/4 9.20 ralliedlateinside
+10Nov252MNR1 5 FancyPrincess(Gonzalez,Kevin) 126 Lbf 5 8 82 83 41/2 4.40 passedafewlane
+1Dec254MNR6 1 Coastalness(Yaranga,Yuri) 118 Lb 1 2 31/2 31/2 523/4 58.40 chased,woredown
+19May251MNR3 6 Knobiesmagicsonde(Vilchez,Maikol) 118 Lbf 6 6 611/2 73 61 76.70 playednofactor
+16Nov252MNR3 9 FutureFlay(TaboadaFlores,Limber) 123 L 9 9 9 9 73/4 103.00 neverinvolved
+1Dec254MNR3 4 CastleLights(Parker,Deshawn) 123 Lb 4 3 21 5Head 873/4 4.40 pressedpace,tired,
+1Oct258MNR4 8 Somebodylovesyou(Weatherly,Bailey) 123 Lf 8 5 51/2 4Head 9 18.70 badstep,euthanized
+============================================================
+207282 MNR 2026-07-08 R 2 pgm 6 Royal Salute cross 2.0 off 2.0 cum 1.75
+LastRaced Pgm HorseName(Jockey) WgtM/E PP Start 1/4 1/2 3/4 Str Fin Odds Comments
+21Jun262MNR3 9 Bosley(Gonzalez,Kevin) 124 Lb 9 5 14 13 111/2 13 113/4 1.30* alertpace,dugin
+9Jun262MNR1 6 RoyalSalute(Barbaran,Erik) 124 Lf 6 3 34 31 21/2 22 24 3.70 stalkedpressedlate
+21Jun262MNR4 4 Analyst(Garcia,Francisco) 124 L 4 8 82 71 6Head 63 31 23.70 hadgoodlateaction
+23Jun261MNR1 7 Westhampton(Monserrate,Jr.,Jorge) 124 L 7 4 41/2 52 3Head 51/2 43/4 4.30 viedfarturn,hung,
+30Jun266MNR2 5 WingsofGod(Greenidge,Elijah) 124 L 5 1 22 22 53 31/2 5Neck 21.30 stalkedpace,short
+24May264MNR1 1 ChangeAtJamaica(Oliveros,Charle) 124 Lb 1 7 5Head 42 4Head 41/2 621/2 4.80 threatenedfadedlane
+21Jun262MNR6 8 JudgeRules(Parker,Deshawn) 124 Lbf 8 6 61 6Head 76 73 733/4 26.60 playednofactor
+29Jun264PID5 3 KeenSurge(Arroyo,Jr.,Norberto) 124 Lbf 3 9 9 9 9 83 831/4 12.70 alwaysoutrun
+13May261TDN7 2 Lucky'sPrize(Diaz,Angel) 124 Lb 2 2 72 82 8Head 9 9 56.50 showedlittle

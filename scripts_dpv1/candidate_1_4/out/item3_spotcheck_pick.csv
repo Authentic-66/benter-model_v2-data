@@ -1,0 +1,21 @@
+entry_id,code,race_date,race_num,program_num,name,finish_pos,official_finish_pos,source_pdf,n,race_id,cum
+12955,GP,2019-08-22,2,6,Justcallmenorman,5.0,5.0,Gulfstream Park\gp-results-2019\20190822-usa-gp-a-d.standard.pdf,6,1611,5.25
+18450,GP,2020-01-25,4,1,Makea Classic,4.0,4.0,Gulfstream Park\gp-results-2020\20200125-usa-gp-a-d.standard.pdf,10,2288,7.75
+116362,CT,2021-01-06,6,9,I'm Able,10.0,10.0,D:\Benter Model_v2 Data\benter-model_v2-data\CharlesTown\ct-results-2021\20210106-usa-ct-a-d.standard.pdf,10,14863,9.5
+37280,GP,2021-02-27,3,5,Joyof Painting,3.0,2.0,Gulfstream Park\gp-results-2021\20210227-usa-gp-a-d.standard.pdf,8,4557,3.75
+125180,CT,2021-11-17,4,6,Strollntothebank,4.0,4.0,D:\Benter Model_v2 Data\benter-model_v2-data\CharlesTown\ct-results-2021\20211117-usa-ct-a-d.standard.pdf,6,16134,1.75
+54413,GP,2022-03-13,7,11,Star Sign,9.0,9.0,Gulfstream Park\gp-results-2022\20220313-usa-gp-a-d.standard.pdf,11,6728,10.75
+138407,CT,2023-03-02,1,2,Tina's Song,6.0,6.0,D:\Benter Model_v2 Data\benter-model_v2-data\CharlesTown\ct-results-2023\20230302-usa-ct-a-d.standard.pdf,7,18040,22.75
+144029,CT,2023-09-23,3,6,Scarlet Rebel,8.0,8.0,D:\Benter Model_v2 Data\benter-model_v2-data\CharlesTown\ct-results-2023\20230923-usa-ct-a-d.standard.pdf,8,18783,13.0
+275130,DED,2023-11-17,8,10,Spheroid,7.0,7.0,Delta Downs\ded-results-2023\20231117-usa-ded-a-d.standard.pdf,7,32038,21.5
+82070,GP,2024-02-09,7,7,Catherine Wheel,2.0,2.0,Gulfstream Park\gp-results-2024\20240209-usa-gp-a-d.standard.pdf,6,10316,5.75
+192107,MNR,2024-05-20,1,8,Sinaloa,6.0,6.0,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20240520-usa-mnr-a-d.standard.pdf,7,25805,27.5
+193995,MNR,2024-07-23,5,8,Dixie Rag,3.0,3.0,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2024\20240723-usa-mnr-a-d.standard.pdf,8,26073,2.5
+89527,GP,2024-08-17,7,2,Ruiz Junior,7.0,7.0,Gulfstream Park\gp-results-2024\20240817-usa-gp-a-d.standard.pdf,9,11321,21.0
+90105,GP,2024-09-06,8,7,Dropkick Murphy,5.0,5.0,Gulfstream Park\gp-results-2024\20240906-usa-gp-a-d.standard.pdf,7,11402,1.8
+331589,FG,2025-03-03,8,7,Star Ready,2.0,4.0,D:\Benter Model_v2 Data\benter-model_v2-data\Fair Grounds\fg-results-2025\20250303-usa-fg-a-d.standard.pdf,9,39450,0.5
+98305,GP,2025-03-07,4,3,Money Tour,6.0,6.0,Gulfstream Park\gp-results-2025\20250307-usa-gp-a-d.standard.pdf,6,12428,17.0
+99684,GP,2025-04-05,2,5,Anacapri,6.0,6.0,Gulfstream Park\gp-results-2025\20250405-usa-gp-a-d.standard.pdf,10,12614,6.8
+100306,GP,2025-04-19,7,9,Red River Rebel,2.0,2.0,Gulfstream Park\gp-results-2025\20250419-usa-gp-a-d.standard.pdf,7,12694,0.75
+205080,MNR,2025-12-09,6,5,Fancy Princess,4.0,4.0,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2025\20251209-usa-mnr-a-d.standard.pdf,9,27684,10.0
+207282,MNR,2026-07-08,2,6,Royal Salute,2.0,2.0,D:\Benter Model_v2 Data\benter-model_v2-data\Mountaineer\mnr-results-2026\20260708-usa-mnr-a-d.standard.pdf,9,28003,1.75

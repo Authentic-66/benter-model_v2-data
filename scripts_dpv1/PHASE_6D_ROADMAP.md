@@ -7656,6 +7656,15 @@ when it is built, and an OFF switch that reproduces 1.3.2's logged runs.
        * **Item 3 decision (before any result):** `last_race_beaten_lengths`
          switches to **total lengths behind the winner** (cumulative), in
          arms B, C and D.
+       * **Item 3 rules (Doug 2026-11-30, before any result).** Total lengths
+         behind the winner are summed in **crossing order** (`finish_pos`,
+         the order the chart's margins describe), measured from the horse
+         that crossed first. The **official order** still decides placings,
+         the ITM label and payouts. Pars keep using the race's recorded final
+         time, as before. Proof: figures of the horse that **crossed first**
+         are unchanged; in the 557 DQ races, official winners that did not
+         cross first are expected to change and are listed separately, not
+         counted as failures.
        * **Arms C and D get the same items 1, 3 and 5 as B**, so B vs D
          isolates feeder history and C vs B isolates all-track history. A is
          the unchanged 1.3.2 control (frozen pars, own margins, same-day

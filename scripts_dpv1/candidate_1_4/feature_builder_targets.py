@@ -40,6 +40,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent)); sys.path.insert(0, str(HERE.parent / "new_features"))
 import feature_builder_dpv1 as fb  # noqa: E402
+sys.path.insert(0, str(HERE))
+import bundle_items as bi  # noqa: E402
 
 log = logging.getLogger("feature_builder_targets")
 LIVE_DB = (HERE.parents[1] / "scripts" / "racing_full.db").resolve()
@@ -60,8 +62,21 @@ def peak_mb() -> float:
     return c.PeakWorkingSetSize / 2**20
 
 
-def build_features_targets(conn, cfg, targets, year=None):
-    raw = fb.derive_row_local(fb.load_raw(conn))
+def build_features_targets(conn, cfg, targets, year=None, bundle=frozenset()):
+    """bundle: the 1.4 items switched ON (bundle_items.py); empty = OFF = the live code path."""
+    if "5" in bundle:
+        with bi.item5_patched():
+            return _build(conn, cfg, targets, year, bundle)
+    return _build(conn, cfg, targets, year, bundle)
+
+
+def _build(conn, cfg, targets, year, bundle):
+    raw = fb.load_raw(conn)
+    if "3" in bundle:  # item 3: total lengths behind the crossing winner replaces the own margin
+        cum = bi.cumulative_lengths(bi.load_margins(conn))
+        raw["beaten_lengths"] = raw["entry_id"].map(cum).astype(float)
+        log.info("item 3 ON: beaten_lengths = total lengths behind the crossing winner")
+    raw = fb.derive_row_local(raw)
     active = {k for k, v in cfg["features"].items() if v.get("active")}
     log.info("Config %s - %d active features", cfg["version"], len(active))
     keep = raw["track_code"].isin(targets) if targets else raw["track_code"].notna()
@@ -117,6 +132,11 @@ def build_features_targets(conn, cfg, targets, year=None):
     if extra:
         log.warning("dropping %d non-active columns: %s", len(extra), extra)
         out = out.drop(columns=extra)
+    if "1" in bundle:
+        out, n1 = bi.apply_item1(conn, out)
+        log.info("item 1 ON: %d target rows take the PP's newer days off", n1)
+    if "5" in bundle:
+        log.info("item 5 ON: trainer/jockey days since last win as of start of day")
     log.info("Final frame: %d rows x %d columns", len(out), len(out.columns))
     return out
 
@@ -134,7 +154,7 @@ def cmd_build(a):
     conn = sqlite3.connect(a.db)
     t0 = time.perf_counter()
     if not a.years:
-        df = build_features_targets(conn, cfg, _targets(a.targets))
+        df = build_features_targets(conn, cfg, _targets(a.targets), bundle=bi.parse_items(a.bundle))
         fb.write_table(conn, df, a.table)
         log.info("done - %d rows to %s in %.1fs; peak working set %.0f MB", len(df), a.table,
                  time.perf_counter() - t0, peak_mb())
@@ -145,7 +165,7 @@ def cmd_build(a):
     schema = json.loads(fb.FEATURE_SCHEMA.read_text(encoding="utf-8"))["columns"]
     cols, n = None, 0
     for i, y in enumerate(int(x) for x in a.years.split(",")):
-        df = build_features_targets(conn, cfg, _targets(a.targets), year=y)
+        df = build_features_targets(conn, cfg, _targets(a.targets), year=y, bundle=bi.parse_items(a.bundle))
         if i == 0:
             fb.write_table(conn, df, a.table); cols = list(df.columns)
         else:
@@ -221,6 +241,7 @@ def _cli():
     b.add_argument("--config", default=str(fb.DEFAULT_CONFIG))
     b.add_argument("--allow-main-table", action="store_true")
     b.add_argument("--years", default=None, help="year split, e.g. 2023,2024,2025,2026")
+    b.add_argument("--bundle", default="off", help="1.4 items ON, e.g. 1,3,5 (default off = live path)")
     b.set_defaults(func=cmd_build)
     v = sub.add_parser("prove")
     v.add_argument("--db", required=True); v.add_argument("--targets", required=True)

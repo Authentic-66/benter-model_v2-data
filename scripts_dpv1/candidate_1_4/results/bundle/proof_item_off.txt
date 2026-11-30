@@ -1,0 +1,6 @@
+== bundle off: build
+2026-11-30 09:03:25,546 [INFO] done - 259260 rows to entry_features_dpv1_boff in 169.2s; peak working set 1625 MB
+== prove vs live-builder table entry_features_dpv1 (control.db, live-size)
+target entries in the full build: 259260; rows in the subset table: 259260; subset rows not targets: 0
+rows in full-not-subset: 0; rows in subset-not-full: 0  (all 132 columns, values and stored types)
+IDENTICAL

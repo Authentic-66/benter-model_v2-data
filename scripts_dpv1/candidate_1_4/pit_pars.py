@@ -28,6 +28,13 @@ Commands
                              (+ _frozen for the comparison) into the SCRATCH
                              DB only; refuses the live DB.
   report      --db SCRATCH   comparison, coverage and burn-in CSVs.
+  build-cum   --db SCRATCH   1.4 item 3 ON: PIT figures with horse time from the TOTAL
+                             lengths behind the crossing winner (bundle_items.py rules)
+                             -> computed_speed_figures_dpv1_pit_cum. Pars unchanged (race
+                             final time). Item 3 OFF = the _pit table, untouched.
+  prove-cum   --db SCRATCH   _pit_cum vs _pit: pars identical on every row; crossing-first
+                             figures identical; DQ official winners that did not cross
+                             first listed separately. Read-only.
 """
 from __future__ import annotations
 
@@ -47,6 +54,7 @@ import speed_figures_dpv1 as sf  # noqa: E402
 LIVE_DB = (HERE.parent.parent / "scripts" / "racing_full.db").resolve()
 OUT = HERE / "out" / "step4_pit_pars"
 PIT_TABLE = "computed_speed_figures_dpv1_pit"
+PIT_CUM_TABLE = "computed_speed_figures_dpv1_pit_cum"
 FROZEN_TABLE = "computed_speed_figures_dpv1_frozen"
 EXISTING = ["CT", "DED", "ELP", "EVD", "FG", "GP", "LAD", "MNR"]
 COLS = ["entry_id", "race_id", "track_id", "horse_time_sec", "par_time_sec",
@@ -142,12 +150,15 @@ def pit_race_pars(races: pd.DataFrame) -> pd.DataFrame:
     return p
 
 
-def figures_pit(conn) -> pd.DataFrame:
+def figures_pit(conn, cumulative: bool = False) -> pd.DataFrame:
     races = load_race_times_dated(conn)
     par = pit_race_pars(races)[["race_id", "par_time_sec", "par_cell_used",
                                 "n_cell"]]
     e = sf.load_entries(conn)
     e["race_time_sec"] = e["final_time"].map(sf.parse_final_time_seconds)
+    if cumulative:  # 1.4 item 3: total lengths behind the crossing winner
+        import bundle_items as bi
+        e["beaten_lengths"] = e["entry_id"].map(bi.cumulative_lengths(bi.load_margins(conn))).astype(float)
     e["horse_time_sec"] = e["race_time_sec"] + e["beaten_lengths"] * sf.SEC_PER_LENGTH
     e = e.merge(par, on="race_id", how="left")
     e["raw_diff"] = e["par_time_sec"] - e["horse_time_sec"]
@@ -368,14 +379,62 @@ def cmd_report(a) -> int:
     return 0
 
 
+def cmd_build_cum(a) -> int:
+    if is_live(a.db):
+        raise SystemExit("REFUSED: build-cum writes a candidate table; never the live DB")
+    sys.path.insert(0, str(HERE))
+    conn = sqlite3.connect(a.db)
+    cum = figures_pit(conn, cumulative=True)
+    print(f"PIT cum: {len(cum)} entries, {cum.speed_figure.notna().sum()} with a figure "
+          f"({100 * cum.speed_figure.notna().mean():.1f}%)")
+    _write(conn, PIT_CUM_TABLE, cum)
+    conn.commit()
+    print(f"wrote {PIT_CUM_TABLE} to {a.db} (_pit, _frozen, computed_speed_figures_dpv1 untouched)")
+    return 0
+
+
+def cmd_prove_cum(a) -> int:
+    conn = ro(a.db)
+    d = pd.read_sql_query(f"""SELECT p.entry_id, p.race_id, p.par_time_sec par_p, c.par_time_sec par_c,
+        p.par_cell_used cell_p, c.par_cell_used cell_c, p.n_cell n_p, c.n_cell n_c,
+        p.speed_figure fig_p, c.speed_figure fig_c, p.horse_time_sec ht_p, c.horse_time_sec ht_c,
+        e.finish_pos, e.official_finish_pos FROM {PIT_TABLE} p JOIN {PIT_CUM_TABLE} c USING (entry_id)
+        JOIN entries e ON e.id = p.entry_id""", conn)
+    n_p = conn.execute(f"SELECT COUNT(*) FROM {PIT_TABLE}").fetchone()[0]
+    n_c = conn.execute(f"SELECT COUNT(*) FROM {PIT_CUM_TABLE}").fetchone()[0]
+    same = lambda x, y: (d[x] == d[y]) | (d[x].isna() & d[y].isna())  # noqa: E731
+    ok = n_p == n_c == len(d)
+    print(f"rows: _pit {n_p}, _pit_cum {n_c}, joined {len(d)}")
+    for a1, a2, nm in (("par_p", "par_c", "par_time_sec"), ("cell_p", "cell_c", "par_cell_used"), ("n_p", "n_c", "n_cell")):
+        bad = int((~same(a1, a2)).sum()); ok &= bad == 0
+        print(f"{nm}: {bad} rows differ")
+    w = d[d.finish_pos == 1]
+    bad = int((~(same("fig_p", "fig_c")[w.index])).sum()); ok &= bad == 0
+    print(f"crossed first (finish_pos 1): {len(w)} rows, figure differs on {bad}")
+    dq = d[(d.official_finish_pos == 1) & (d.finish_pos != 1)]
+    dq_ch = dq[~same("fig_p", "fig_c")[dq.index]]
+    print(f"official winners that did not cross first (DQ): {len(dq)}; figure changed on {len(dq_ch)} (expected, not a failure)")
+    OUT.mkdir(parents=True, exist_ok=True)
+    dq.to_csv(OUT / "item3_dq_official_winners.csv", index=False)
+    b = d[d.finish_pos > 1]
+    ch = ~same("fig_p", "fig_c")[b.index]
+    print(f"beaten (crossing 2nd+): {len(b)}; figure changed {int(ch.sum())}; gained a figure "
+          f"{int((b.fig_p.isna() & b.fig_c.notna()).sum())}; lost a figure {int((b.fig_p.notna() & b.fig_c.isna()).sum())}")
+    dd = (b.fig_c - b.fig_p).dropna()
+    print(f"beaten, figure change (cum - own): mean {dd.mean():.2f}, median {dd.median():.2f}, p5 {dd.quantile(.05):.2f}, p95 {dd.quantile(.95):.2f}")
+    print("PROOF PASS" if ok else "PROOF FAIL")
+    return 0 if ok else 1
+
+
 def _cli() -> int:
     p = argparse.ArgumentParser()
-    p.add_argument("cmd", choices=["prove-off", "check-asof", "build", "report"])
+    p.add_argument("cmd", choices=["prove-off", "check-asof", "build", "report", "build-cum", "prove-cum"])
     p.add_argument("--db", required=True)
     a = p.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
     return {"prove-off": cmd_prove_off, "check-asof": cmd_check_asof,
-            "build": cmd_build, "report": cmd_report}[a.cmd](a)
+            "build": cmd_build, "report": cmd_report,
+            "build-cum": cmd_build_cum, "prove-cum": cmd_prove_cum}[a.cmd](a)
 
 
 if __name__ == "__main__":

@@ -51,10 +51,17 @@ LIVE8 = ["CT", "DED", "ELP", "EVD", "FG", "GP", "LAD", "MNR"]
 FEEDERS = ["RP", "PRM", "LS", "OP", "CBY", "HOU", "ARP", "CD", "GIL", "IND"]
 ARMS = {  # history tracks (None = every track), par table
     "A": (LIVE8, "computed_speed_figures_dpv1_frozen"),
-    "B": (LIVE8 + FEEDERS, "computed_speed_figures_dpv1_pit"),
-    "C": (None, "computed_speed_figures_dpv1_pit"),
-    "D": (LIVE8, "computed_speed_figures_dpv1_pit"),
+    "B": (LIVE8 + FEEDERS, "computed_speed_figures_dpv1_pit_cum"),
+    "C": (None, "computed_speed_figures_dpv1_pit_cum"),
+    "D": (LIVE8, "computed_speed_figures_dpv1_pit_cum"),
 }
+# 1.4 bundle items ON per arm (registered 2026-11-30, Doug option b): items 1, 3, 5 in B, C, D
+# together with items 2 (PIT pars) and 4 (feeders, B/C); A = the unchanged 1.3.2 control.
+# Item 3's figure half is the _pit_cum table (pit_pars.py build-cum); its feature half and
+# items 1 and 5 are feature_builder_targets.py --bundle.
+BUNDLE = {"A": "off", "B": "1,3,5", "C": "1,3,5", "D": "1,3,5"}
+# The preview runs of 2026-11-29 (B without items 1, 3, 5; D's db with plain PIT figures) were
+# moved to arms/B_preview and arms/D_preview_db; superseded, not used for the verdict.
 HALF_LIFE_DAYS, L2, MAX_ITER = 913.125, 0.001, 400   # dpv1.3.2-5track-stretch hyperparameters
 TRAIN_FROM, VAL_YEARS = "2023-01-01", (2024, 2025, 2026)
 REG_HASH = "3a6ca6ca738e64059242edbcc56a94fdb77d24dfb2a3bff8ab410633addcb82c"
@@ -112,8 +119,9 @@ def stage_db(arm):
     # The arm's par table becomes the table the feature builder reads.
     c.execute("DELETE FROM computed_speed_figures_dpv1")
     c.execute(f"INSERT INTO computed_speed_figures_dpv1 SELECT * FROM {par} WHERE entry_id IN (SELECT id FROM entries)")
-    for t in ("computed_speed_figures_dpv1_pit", "computed_speed_figures_dpv1_frozen"):
-        c.execute(f"DROP TABLE {t}")
+    for t in ("computed_speed_figures_dpv1_pit", "computed_speed_figures_dpv1_frozen",
+              "computed_speed_figures_dpv1_pit_cum"):
+        c.execute(f"DROP TABLE IF EXISTS {t}")
     c.commit()
     integ = c.execute("PRAGMA integrity_check").fetchone()[0]
     fk = len(c.execute("PRAGMA foreign_key_check").fetchall())
@@ -125,7 +133,7 @@ def stage_db(arm):
     if integ != "ok" or fk:
         raise SystemExit(f"[{arm}] arm DB check failed: integrity {integ}, fk {fk}")
     tmp.replace(db)
-    done(arm, "db", {"history_tracks": tracks or "all", "par_table": par, "deleted": deleted, **counts,
+    done(arm, "db", {"history_tracks": tracks or "all", "par_table": par, "bundle": BUNDLE[arm], "deleted": deleted, **counts,
                      "integrity": integ, "fk_violations": fk})
 
 
@@ -134,7 +142,7 @@ def stage_features(arm):
     logf = ARMS_DIR / arm / "features.log"
     cmd = [sys.executable, str(HERE / "feature_builder_targets.py"), "build", "--db", str(db),
            "--targets", ",".join(MODEL_TRACKS), "--years", "2023,2024,2025,2026",
-           "--table", "entry_features_dpv1", "--allow-main-table"]
+           "--table", "entry_features_dpv1", "--allow-main-table", "--bundle", BUNDLE[arm]]
     with open(logf, "w", encoding="utf-8") as fh:
         r = subprocess.run(cmd, stdout=fh, stderr=subprocess.STDOUT)
     tail = logf.read_text(encoding="utf-8", errors="replace").splitlines()[-3:]
@@ -143,7 +151,7 @@ def stage_features(arm):
     c = sqlite3.connect(f"file:{db.as_posix()}?mode=ro", uri=True)
     n = c.execute("SELECT COUNT(*) FROM entry_features_dpv1").fetchone()[0]
     peak = [l for l in tail if "peak working set" in l]
-    done(arm, "features", {"rows": n, "log_tail": peak[-1] if peak else tail[-1]})
+    done(arm, "features", {"rows": n, "bundle": BUNDLE[arm], "log_tail": peak[-1] if peak else tail[-1]})
 
 
 def live_frame_ids():

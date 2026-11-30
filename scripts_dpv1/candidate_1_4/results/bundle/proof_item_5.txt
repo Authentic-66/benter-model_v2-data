@@ -1,0 +1,8 @@
+== bundle 5: build
+2026-11-30 09:18:43,800 [INFO] item 5 ON: trainer/jockey days since last win as of start of day
+2026-11-30 09:18:52,617 [INFO] done - 259260 rows to entry_features_dpv1_b5 in 156.4s; peak working set 1628 MB
+== prove vs live-builder table entry_features_dpv1 (control.db, live-size)
+target entries in the full build: 259260; rows in the subset table: 259260; subset rows not targets: 0
+rows in full-not-subset: 61796; rows in subset-not-full: 61796  (all 132 columns, values and stored types)
+columns that differ: [('days_since_trainer_last_win', 20338), ('days_since_jockey_last_win', 51114)]
+NOT IDENTICAL

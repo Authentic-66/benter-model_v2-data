@@ -1,0 +1,3 @@
+PIT cum: 982842 entries, 913994 with a figure (93.0%)
+wrote computed_speed_figures_dpv1_pit_cum to D:/Benter Model_v2 Data/scratch_wide/wide.db (_pit, _frozen, computed_speed_figures_dpv1 untouched)
+build exit 0

@@ -1,0 +1,8 @@
+== bundle 3: build
+2026-11-30 09:10:31,413 [INFO] item 3 ON: beaten_lengths = total lengths behind the crossing winner
+2026-11-30 09:13:02,435 [INFO] done - 259260 rows to entry_features_dpv1_b3 in 159.2s; peak working set 1626 MB
+== prove vs live-builder table entry_features_dpv1 (control.db, live-size)
+target entries in the full build: 259260; rows in the subset table: 259260; subset rows not targets: 0
+rows in full-not-subset: 183747; rows in subset-not-full: 183747  (all 132 columns, values and stored types)
+columns that differ: [('last_race_beaten_lengths', 183747)]
+NOT IDENTICAL
