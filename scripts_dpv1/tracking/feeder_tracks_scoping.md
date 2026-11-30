@@ -1221,3 +1221,21 @@ Registration 0ca509e (before any result). Checkpoints, each committed locally:
 **Resume:** Doug decides on C (e.g. close other programs and rerun as is, or another
 approach he approves). Then `PYTHONHASHSEED=0 python run_arms.py C|D` + `score_arms.py arm C|D`,
 then `score_arms.py compare` (the B vs A pass mark is only computed there).
+
+### 2026-11-30: Doug's decision 1 check (is arm B the registered 1.4?): SUBSET, stopped
+
+Doug 11/30 decision 1: if B lacks pieces the registration includes, do not score
+PASS/FAIL; report what is missing and wait. Finding (PHASE_6D_ROADMAP 1.4):
+* The 11/08 bundle registers `dpv1.4` as **one candidate model** carrying items 1-5
+  ("go into one candidate model ... None of them goes live on its own ... one retrain").
+  The 11/22 pass mark is worded for "the 1.4 candidate".
+* The 11/29 arm text (Doug) defines B as "1.4 with feeder-track history, exactly as
+  already registered: the 10 feeder tracks, history only, PIT pars", i.e. items 2 + 4.
+* The sentence "items 1, 3, 5 are not built and are not in any arm" in the 11/29
+  "Training, every arm" paragraph (0ca509e) is Claude's wording, not a decision of Doug's.
+* So B, as trained, is a **subset** of the registered bundle (items 2 + 4). Nothing scored:
+  no D, no compare, no PASS/FAIL, no roadmap C-deferral note (all in decision 2, which
+  waits). Missing items and what building each would take: see the 11/30 report to Doug.
+* Read-only fact found: `pp_entries_raw` has 1,965 rows matched to entry ids (GP/CT/ELP
+  2026-05-08..09-04), all inside the registered scored set; no other training or scored
+  row has a PP line.
