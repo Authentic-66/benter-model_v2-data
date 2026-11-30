@@ -1295,3 +1295,8 @@ stage restarts from 2023 and replaces the table), `score_arms.py arm B`, then D 
 * Hand check, 20 changed DED starts (19 shippers + Wave Maker): 20/20 (`results/bundle/item1/handcheck_pp_text.txt`).
 * The registered set has no DED 2026-11-28 starts (no live feature rows when it was built); 4 of the DED 157 are that day.
 **Resume:** Doug decides the 2 rows, then re-prove item 1, then arm B.
+
+### 2026-11-30: item 1 correction registered (cb5958e), value-level proof PASS
+
+* Doug: re-read values for the 2 stale rows (`registered/item1_pp_corrections.csv`). Re-proof: **PASS on every check**,
+  557 rows change (DED 156), and all 4,873 matched rows equal the re-read. Arm B (features, train, score) is next.

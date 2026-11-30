@@ -8,23 +8,22 @@ other (ELP)                 37      169         0        0   206
 other (EVD)                117      744         2       36   899
 other (FP)                   0        0         0      744   744
 All                        663     4873        14     1151  6701
+corrections applied: [['DED', '2026-10-14', 5, '3', 'Here Comes Hellcat', 55.0, 59.0], ['DED', '2026-10-14', 5, '4', "Olympiad's Choice", 102.0, 0.0]]
 resolve methods: {'exact': 6206, 'new': 495} | entry_id already filled: 1965 reproduced: 1965
 PASS  same rows
 columns that change: ['last_race_days_ago', 'days_since_last_race']
 PASS  only the two columns change
 PASS  the two columns agree after
-rows changed: 558 {'GP': 179, 'CT': 160, 'DED': 157, 'ELP': 53, 'MNR': 9} | DB had no last race: 169
+rows changed: 557 {'GP': 179, 'CT': 160, 'DED': 156, 'ELP': 53, 'MNR': 9} | DB had no last race: 168
 PASS  every changed row is a matched PP row
-PASS  changed value = stored pp_days_off
+PASS  changed value = stored pp_days_off (registered corrections applied)
 PASS  changed value > 0
 PASS  PP newer than the DB's last race
 PASS  every row that should change did, and no other
-PP debuts (no PP race line) matched: 299
+PP debuts (no PP race line) matched: 300
 PASS  PP debuts unchanged
 PASS  re-read of the PP file found for every changed row
-FAIL  changed value = race date - PP's most recent race date (file re-read): 2 bad
-chart Last Raced date differs from the PP date (incl. none on the chart): 1
-FAIL  PP date = the chart's own Last Raced date: 1 bad
-     entry_id track   race_date  race_num program_num               name    source_pdf  old    new  pp_days_off  reread_days pp_last_date db_last_date chart_last_track chart_last_date last_raced_raw
-354    354631   DED  2026-10-14         5           4  Olympiad's Choice  ded1014y.pdf  NaN  102.0        102.0          0.0   2026-10-14          NaN              NaN             NaN            ---
-PROOF FAIL: ["changed value = race date - PP's most recent race date (file re-read)", "PP date = the chart's own Last Raced date"]
+PASS  changed value = race date - PP's most recent race date (file re-read)
+chart Last Raced date differs from the PP date (incl. none on the chart): 0
+PASS  PP date = the chart's own Last Raced date
+PROOF PASS

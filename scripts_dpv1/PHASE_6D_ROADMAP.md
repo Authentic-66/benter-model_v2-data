@@ -7680,8 +7680,8 @@ when it is built, and an OFF switch that reproduces 1.3.2's logged runs.
          `validate_dpv1_features.py` at go-live, not before (Doug 2026-11-30).
        * **Memory fix (Doug 2026-11-30): for all remaining arms (B, D, C),**
          `candidate_1_4/lowmem.py`, used only after identical-output proofs.
-       * **ITEM 1, OPEN before any full-bundle result (found 2026-11-30; B not
-         trained).** (i) Bug in the first build, fixed: 159 rows with
+       * **ITEM 1, CLOSED by the two registrations below (found 2026-11-30; B not
+         trained then).** (i) Bug in the first build, fixed: 159 rows with
          `pp_days_off` = 0 (debut in the PP) were given 0 days off; a PP with no
          earlier race now changes nothing, as the live bridge (> 0). (ii) The
          first build matched PP rows by `pp_entries_raw.entry_id` only. That

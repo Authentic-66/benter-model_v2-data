@@ -2249,15 +2249,21 @@ builder's table on all 259,260 model-track rows and all 132 columns (values
 and stored types). Proof files: `candidate_1_4/results/bundle/`.
 
 * **Item 1, PP-date recency.** Where the PP (`pp_entries_raw`, matched by
-  entry id) shows a last race newer than the DB's (`pp_days_off` < the DB's
+  track, date, race and horse name since 2026-11-30; first build by entry id) shows a last race newer than the DB's (`pp_days_off` < the DB's
   days off, or the DB has none), `days_since_last_race` and
   `last_race_days_ago` take `pp_days_off`. **Corrected 2026-11-30:** the
   first build changed 503 rows, of which 159 were debut starters
   (`pp_days_off` 0) wrongly given 0 days off. Fixed (`pp_days_off` > 0, as
   the live bridge): ON vs OFF **only those 2 columns change, on 344 rows**.
-  **OPEN (Doug):** matched by entry id only (1,965 rows, GP/CT/ELP). The
-  entry id is empty for DED, so 1,919 scored DED starts (153 would change)
-  and 181 at CT/GP/MNR (57) are missed.
+  **Superseded the same day (Doug: YES, rule registered 5cee239; correction
+  file for 2 stale rows registered cb5958e):** matched by track, date, race
+  and resolved horse: 4,873 of 6,701 PP rows matched, 0 ambiguous, all 1,965
+  filled entry ids reproduced. ON vs OFF: only those 2 columns change, on
+  **557 rows** (GP 179, CT 160, DED 156, ELP 53, MNR 9). Value-level proof
+  PASS: every changed value equals race date minus the PP file's most recent
+  race date (files re-read) and the chart's own Last Raced date, is > 0 and
+  newer than the DB's last race; the 300 PP debuts are unchanged; hand check
+  20/20 (`candidate_1_4/results/bundle/item1/`).
 * **Item 3, total lengths behind the winner.** `entries.beaten_lengths` is
   each horse's margin over the next horse to cross. Rules (Doug 11/30):
   summed in **crossing order** (`finish_pos`) from the horse that crossed
