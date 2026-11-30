@@ -7637,11 +7637,34 @@ when it is built, and an OFF switch that reproduces 1.3.2's logged runs.
        training rows = the same rule from 2023-01-01, i.e. only the live DB's
        own rows (entry ids in the live DB's frame), so no row from the 28
        added days is ever trained on or scored. The arms differ only in their history
-       tracks and par table (A frozen; B, C, D point-in-time). **Scope:** the
-       other 1.4 bundle items (1 PP-date recency, 3 cumulative margins, 5
-       start-of-day connections) are not built and are not in any arm; this
-       test is feeder history + point-in-time pars, as the 11/27 control
-       definition implies.
+       tracks and par table (A frozen; B, C, D point-in-time). **Scope
+       (corrected 2026-11-30 by Doug; the 11/29 sentence "items 1, 3 and 5
+       are not built and are not in any arm" was Claude's wording, not
+       Doug's decision):** Items 1, 3 and 5 are built into arms B, C and D,
+       together with items 2 and 4, as registered on 11/08 and 11/09. Arm A
+       stays the unchanged 1.3.2 control.
+     * **FULL-BUNDLE DECISIONS, REGISTERED 2026-11-30 (Doug, option (b)),
+       before any full-bundle result exists.**
+       * **The deciding test is the registered 1.4 bundle** (items 1–5), B
+         vs A, with the 11/22 pass mark word for word and the computation
+         above.
+       * **Preview disclosed, superseded.** A preview of B *without* items 1,
+         3 and 5 was seen on 2026-11-29/30 (results in
+         `candidate_1_4/results/A`, `/B`): ITM log loss overall A 0.55416 /
+         B 0.55415; shippers A 0.55912 / B 0.55920. It is superseded and not
+         used for the verdict.
+       * **Item 3 decision (before any result):** `last_race_beaten_lengths`
+         switches to **total lengths behind the winner** (cumulative), in
+         arms B, C and D.
+       * **Arms C and D get the same items 1, 3 and 5 as B**, so B vs D
+         isolates feeder history and C vs B isolates all-track history. A is
+         the unchanged 1.3.2 control (frozen pars, own margins, same-day
+         connection rule, no PP-date fix).
+       * Each item is built on scratch only, with an OFF switch that
+         reproduces 1.3.2 and its own PHASE_6E entry. Order: item 1, item 3,
+         item 5 (with proofs), then B and D rebuilt and retrained, the B vs A
+         verdict, the odds-only diagnostic, and arm C last (memory fix
+         approved, identical-output proof first).
 5. **Same-day features as of start of day** (added 2026-11-09, Doug). Compute
    `days_since_jockey_last_win` and `days_since_trainer_last_win` from wins
    on dates **strictly before** the race date, the rule every other
