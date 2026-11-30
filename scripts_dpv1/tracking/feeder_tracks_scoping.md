@@ -1239,3 +1239,28 @@ PASS/FAIL; report what is missing and wait. Finding (PHASE_6D_ROADMAP 1.4):
 * Read-only fact found: `pp_entries_raw` has 1,965 rows matched to entry ids (GP/CT/ELP
   2026-05-08..09-04), all inside the registered scored set; no other training or scored
   row has a PP line.
+
+### 2026-11-30: full bundle (Doug option b): items 1, 3, 5 built and proved; arm B STOPPED (low memory)
+
+* Registration corrected 1cead59 (scope sentence replaced; preview of B without 1/3/5 disclosed and
+  superseded; item 3 = lengths behind the winner for last_race_beaten_lengths; C and D get the same
+  items). Item 3 crossing-order rule (Doug 11/30) registered before any result.
+* c485d6f: items 1, 3, 5 in `candidate_1_4/bundle_items.py` (switches: `feature_builder_targets.py
+  --bundle`, `pit_pars.py build-cum`). Proofs on control.db (live-size): OFF IDENTICAL (259,260 rows x
+  132 columns); ON changes only the intended columns (item 1: 2 cols / 503 rows; item 3:
+  last_race_beaten_lengths / 183,747; item 5: trainer 20,338, jockey 51,114). Item 3 figures:
+  `computed_speed_figures_dpv1_pit_cum` in wide.db; pars identical (982,842 rows), crossing winners
+  identical (131,549), 816 DQ official winners listed; 20/20 hand spot check. Item 5 info on arm A:
+  24,718 of 105,444 scored rows carry the same-day effect; A log loss 0.55416 all / 0.54620 without.
+  PHASE_6E entry written. Results: `candidate_1_4/results/bundle/`.
+* Preview dirs moved aside: scratch arms/B_preview, D_preview_db, C_preview_db; results/B_preview.
+* **Arm B (full bundle) STOPPED 2026-11-30 ~09:32**: db stage done (507,067 entries, 481,821 with
+  a figure, B/db.done); features: year 2023 written, then Claude Code killed the run for low system
+  memory in year 2024 at "Building career counts" (the step that stopped C). features.done not
+  written. Free memory afterwards ~4.3 GB (6.2 GB earlier in the day). The preview B (same tracks,
+  no bundle) passed this step on 11/29 with peak 2,133 MB. Not retried (Doug's rule).
+* Not run: B train/score, D, compare (no PASS/FAIL), odds-only diagnostic (script
+  `candidate_1_4/odds_baseline.py` written, not run), arm C.
+**Resume:** on Doug's word, `PYTHONHASHSEED=0 python run_arms.py B` (db stage is skipped; the features
+stage restarts from 2023 and replaces the table), `score_arms.py arm B`, then D the same way, then
+`score_arms.py compare`, then `odds_baseline.py`.
