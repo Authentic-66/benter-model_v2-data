@@ -7675,6 +7675,9 @@ when it is built, and an OFF switch that reproduces 1.3.2's logged runs.
          equally in every arm, so the comparison between arms is fair, but
          absolute log loss is slightly optimistic. **For 1.5's pre-registered
          test, fit that step on earlier years only.**
+       * **1.4 GO-LIVE CHECKLIST (only if 1.4 passes; nothing done now):** add
+         item 5's standing check ("no same-race result changes a feature") to
+         `validate_dpv1_features.py` at go-live, not before (Doug 2026-11-30).
        * **Memory fix (Doug 2026-11-30): for all remaining arms (B, D, C),**
          `candidate_1_4/lowmem.py`, used only after identical-output proofs.
        * **ITEM 1, OPEN before any full-bundle result (found 2026-11-30; B not
@@ -7687,6 +7690,29 @@ when it is built, and an OFF switch that reproduces 1.3.2's logged runs.
          CT/GP/MNR (57). The statement that no other scored row has a PP line
          was wrong. Whether to match by track, date, race and name as well is
          Doug's decision.
+       * **ITEM 1 MATCHING RULE, REGISTERED 2026-11-30 (Doug: YES), before any
+         full-bundle result exists (B, D and C not trained).**
+         * **Keys:** a `pp_entries_raw` row goes to the entry with the same
+           track, race date, race number and horse. The horse is the DB horse
+           id that the candidate card load would resolve
+           (`horse_resolve_cand.resolve`): the card loader's key
+           (lower case, letters and digits only) matched exactly to
+           `horses.normalized_name`, then the approved 11/27 suffix fallback
+           (no exact match and no suffix read: exactly one country-suffixed
+           twin, and the sires agree where both are known). The stored PP name
+           has no suffix and `pp_sire` is the sire. The entry must be that
+           horse id in that race. `entry_id` in `pp_entries_raw` is not used;
+           it must agree wherever it is filled.
+         * **No match** (race not in the DB, horse not resolved, or that horse
+           not in the race): no change, logged. **More than one** (two entries
+           for one PP row, or two PP rows for one entry): no change for any of
+           them, logged.
+         * **Value:** `pp_days_off` (race date minus the PP's most recent race
+           date), only if > 0 and less than the DB's days since last race, or
+           the DB has no last race for the horse. Otherwise unchanged.
+         * Every PP row is from 2026, so item 1 changes only 2026 rows. The
+           2026 fold trains on earlier years, so it changes scored rows and
+           never a training row.
        * Each item is built on scratch only, with an OFF switch that
          reproduces 1.3.2 and its own PHASE_6E entry. Order: item 1, item 3,
          item 5 (with proofs), then B and D rebuilt and retrained, the B vs A
