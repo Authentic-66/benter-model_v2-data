@@ -1,0 +1,60 @@
+{
+ "B_vs_A": {
+  "overall": {
+   "n": 105444,
+   "races": 14027,
+   "diff": -1.968201833391058e-05,
+   "lo95": -8.611554264711492e-05,
+   "hi95": 5.023135487056015e-05,
+   "lo_one_sided_5": -7.467388855231894e-05,
+   "share_boot_b_not_worse": 0.699
+  },
+  "shipper": {
+   "n": 16273,
+   "races": 7561,
+   "diff": 0.0001240941382019767,
+   "lo95": -0.00021482094091939872,
+   "hi95": 0.0004741345824752255,
+   "lo_one_sided_5": -0.00016752691461530508,
+   "share_boot_b_not_worse": 0.2375
+  },
+  "rest": {
+   "n": 89171,
+   "races": 13866,
+   "diff": -4.592002615381272e-05,
+   "lo95": -9.542831807793736e-05,
+   "hi95": 5.992207165331125e-06,
+   "lo_one_sided_5": -8.596868845286912e-05,
+   "share_boot_b_not_worse": 0.963
+  },
+  "data_track": {
+   "n": 83071,
+   "races": 13730,
+   "diff": -5.750755546615903e-05,
+   "lo95": -0.00010946497064691473,
+   "hi95": -3.283306634364267e-06,
+   "lo_one_sided_5": -0.00010142449024721047,
+   "share_boot_b_not_worse": 0.98
+  },
+  "first_time": {
+   "n": 6100,
+   "races": 2343,
+   "diff": 0.00011188122753568248,
+   "lo95": -3.963182888588592e-05,
+   "hi95": 0.0002549736928803069,
+   "lo_one_sided_5": -1.2630527796465634e-05,
+   "share_boot_b_not_worse": 0.076
+  },
+  "calib_gap_shipper": {
+   "A": 0.013051383036303876,
+   "B": 0.013874699732067952
+  }
+ },
+ "PASS_MARK_B_vs_A": {
+  "1_overall_ll_lower": true,
+  "2_shipper_ll_lower": false,
+  "3_shipper_calibration_closer": false,
+  "4_rest_not_significantly_worse": true,
+  "RESULT": "FAIL"
+ }
+}

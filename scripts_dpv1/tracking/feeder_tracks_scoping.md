@@ -1300,3 +1300,8 @@ stage restarts from 2023 and replaces the table), `score_arms.py arm B`, then D 
 
 * Doug: re-read values for the 2 stale rows (`registered/item1_pp_corrections.csv`). Re-proof: **PASS on every check**,
   557 rows change (DED 156), and all 4,873 matched rows equal the re-read. Arm B (features, train, score) is next.
+
+### 2026-11-30: REGISTERED VERDICT, B vs A (full bundle): **FAIL**
+
+* 1 overall LL lower: yes (-0.0000197; 95% CI spans 0). 2 shipper LL lower: **NO** (+0.000124). 3 shipper gap smaller: **NO** (0.01387 vs 0.01305). 4 rest not significantly worse: yes (-0.000046).
+* Arm D, odds-only and arm C still run in the set order, information only (`results/B`, `results/comparison.json`).
