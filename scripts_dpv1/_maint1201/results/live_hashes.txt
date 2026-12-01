@@ -1,0 +1,7 @@
+before
+42f05bcd0f57504d776362aefd592e194de53e27c02030aa4340ea857caee788 *../scripts/racing_full.db
+live dry run
+rolled back (dry run)
+42f05bcd0f57504d776362aefd592e194de53e27c02030aa4340ea857caee788 *../scripts/racing_full.db
+after commit
+57ab4f4f6ce1c5395630f22be1e6572a00312e3498a38460ace9dbe0c7c22019 *../scripts/racing_full.db

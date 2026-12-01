@@ -1,0 +1,10 @@
+rows 66 66 same keys True differing fields vs the pre-reload build (default switch): 0 []
+card_picks.py.log | DPv1 dpv1.3.2-5track-stretch — DED 2026-11-28
+card_picks.py.log | PP text reader: bridge pdfplumber; staged rows pdfplumber
+card_picks.py.log | name matching: ON (config: ON from 2026-11-05); alias matches 1, new-person rows 0 at load
+feature_builder_dpv1.py.log | 2026-12-01 13:40:17,210 [INFO] done — 327086 rows to entry_features_dpv1 in 156.8s
+load_pp_card.py.log | text reader: pdfplumber
+load_pp_card.py.log | loaded: 9 races, 66 entries into D:\Benter Model_v2 Data\scratch_wide\maint1201\dry_reloaded\card.db
+load_pp_card.py.log | name matching: ON (config: ON from 2026-11-05); alias matches 1, new-person rows 0, ambiguous 0
+load_pp_card.py.log | 2026-12-01 13:37:34,549 [INFO] name matching ON: {'exact': 84, 'core': 47, 'alias': 1} (log D:\Benter Model_v2 Data\scratch_wide\maint1201\dry_reloade
+speed_figures_dpv1.py.log | 2026-12-01 13:37:35,933 [INFO] Pars: FROZEN version pars-v1-20261108 (0 timed cells not in it -> coarse fallback)

@@ -1,0 +1,15 @@
+== start
+42f05bcd0f57504d776362aefd592e194de53e27c02030aa4340ea857caee788 */d/Benter Model_v2 Data/scratch_wide/maint1201/reload_scratch.db
+== dry run
+('GP', '2026-06-13', 1, '13', 'name', 'Van     Cleef', '->', 'Van Cleef')
+('GP', '2026-06-20', 5, '7', 'Loud Applause', 'NEW ROW', ('no_race', None, None))
+('GP', '2026-06-26', 3, '1', 'Brick City', 'NEW ROW', ('matched', 'exact_name', 116164))
+linked rows (1967,) duplicate links (0,)
+rolled back (dry run)
+42f05bcd0f57504d776362aefd592e194de53e27c02030aa4340ea857caee788 */d/Benter Model_v2 Data/scratch_wide/maint1201/reload_scratch.db
+== fail at 44 (with --commit)
+    raise RuntimeError(f"deliberate stop at card {n}")
+RuntimeError: deliberate stop at card 44
+42f05bcd0f57504d776362aefd592e194de53e27c02030aa4340ea857caee788 */d/Benter Model_v2 Data/scratch_wide/maint1201/reload_scratch.db
+== live untouched
+42f05bcd0f57504d776362aefd592e194de53e27c02030aa4340ea857caee788 *../scripts/racing_full.db

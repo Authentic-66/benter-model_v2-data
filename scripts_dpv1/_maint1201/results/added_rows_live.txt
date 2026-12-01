@@ -1,0 +1,11 @@
+added [('GP', '2026-05-30', 9, 'chapita'), ('GP', '2026-06-20', 5, 'loudapplause'), ('GP', '2026-06-26', 3, 'brickcity')] gone []
+duplicate (card,race,horse): 0 | duplicate (card,race,program): 0 (backup 0 ) | duplicate links: 0
+('gpx0530y.pdf', 9, '4', 'Chapita', "D'Angelo Jose F", 'Pena Pedro', 'Tunwoo', '30/1', 75.0, 41.0, 'matched', 'exact_name', 115522)
+   corpus: [(115522, 'GP', '2026-05-30', 9, '4', 'Chapita', 6)]
+   race programs on card: 4 2 11 9 10 3 5 1 6 7 8
+('gpx0620y.pdf', 5, '7', 'Loud Applause', 'Rodriguez Roderick R', 'Perez Luis D', 'Dak Attack', '20/1', 74.0, 58.0, 'no_race', None, None)
+   corpus: []
+   race programs on card: 1 5 4 7 2 6 3
+('gpx0626y.pdf', 3, '1', 'Brick City', 'Spatz Ronald B', 'Pena Pedro', 'Khozan', '3/1', 82.0, 71.0, 'matched', 'exact_name', 116164)
+   corpus: [(116164, 'GP', '2026-06-26', 3, '1', 'Brick City', 1)]
+   race programs on card: 3 1 5 2 4 6 7

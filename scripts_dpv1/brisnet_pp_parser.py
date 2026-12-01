@@ -298,8 +298,113 @@ def _pp_line_date(line):
 _PP_E1_TAIL_RE = re.compile(r'(\d{2,3})$')
 
 
-def extract_speed_figures(block_lines):
+# ---------------------------------------------------------------------------
+# Speed figures by position (live 2026-12-01; PHASE_6E_LOGGING.md,
+# "Live maintenance release 2026-12-01"; proof in candidate_speed_fix/)
+#
+# The text rule in extract_speed_figures keeps the late-pace figure when SPD is
+# blank or under 25, and glued post and start digits ("1 10" -> 110). In the
+# PDF, SPD is its own column: bold (font PP2B), right-aligned at x ~290. With
+# the switch on, each race line's figure is read from exactly that cell.
+#
+#   BENTER_PP_SPEED_FIX   on (default) | off (the text rule)
+#
+# Needs the standard reader (pdfplumber); any other reader with the switch on
+# raises PPReaderError. There is no automatic fallback.
+# ---------------------------------------------------------------------------
+DEFAULT_PP_SPEED_FIX = "on"
+_SPD_X0, _SPD_X1 = 276.0, 292.0           # 2c ends at 274, PP starts at 295
+_SPD_DIST_X0, _SPD_DIST_X1 = 48.0, 69.0   # DIST column, left of the going
+
+
+def pp_speed_fix_on() -> bool:
+    """The speed-reader switch (``BENTER_PP_SPEED_FIX``, default on)."""
+    v = (os.environ.get("BENTER_PP_SPEED_FIX") or DEFAULT_PP_SPEED_FIX)
+    v = v.strip().lower()
+    if v not in ("on", "off"):
+        raise PPReaderError(f"BENTER_PP_SPEED_FIX={v!r}: use on or off")
+    return v == "on"
+
+
+def _spd_key(s):
+    return re.sub(r"\s+", "", s)
+
+
+def spd_value(cell, dist):
+    """The figure in one SPD cell, or None. A minus figure is none (Brisnet
+    prints no lifetime best for it). A race whose distance is printed in yards
+    (three superscript digits, no furlongs: 870y, 1000y) carries a figure on
+    another scale that the PP's own lifetime best leaves out: none too."""
+    sup = "[" + re.escape("".join(_SUP_DIGITS)) + "]"
+    if not re.search(r"\d", dist) and len(re.findall(sup, dist)) >= 3:
+        return None
+    if re.fullmatch(r"[0-9]{1,3}", cell) and 1 <= int(cell) <= 130:
+        return int(cell)
+    return None
+
+
+def read_spd_cells(path) -> dict:
+    """``{race line without spaces: [SPD cell, distance cell]}`` from the same
+    left-crop lines the horse blocks come from. One text with two different
+    cells is ``"conflict"``."""
+    import pdfplumber
+    out = {}
+    with pdfplumber.open(Path(path)) as pdf:
+        for page in pdf.pages:
+            left = page.crop((0, 0, page.width * 0.52, page.height))
+            for ln in left.extract_text_lines(return_chars=True, strip=False):
+                if _pp_line_date(ln["text"]) is None:
+                    continue
+                ch = sorted(ln["chars"], key=lambda c: c["x0"])
+                cell = "".join(c["text"] for c in ch if c["x0"] >= _SPD_X0
+                               and c["x1"] <= _SPD_X1
+                               and c["fontname"].endswith("PP2B")).strip()
+                dist = "".join(c["text"] for c in ch
+                               if _SPD_DIST_X0 <= c["x0"] < _SPD_DIST_X1).strip()
+                k = _spd_key(ln["text"])
+                out[k] = ([cell, dist] if k not in out or out[k] == [cell, dist]
+                          else "conflict")
+    return out
+
+
+def spd_map(path) -> dict:
+    """``{race line without spaces: figure | None | "conflict"}``."""
+    return {k: (v if v == "conflict" else spd_value(*v))
+            for k, v in read_spd_cells(path).items()}
+
+
+# Race lines of the last parse: figure read / blank cell / line not found in
+# the column read / two cells for one line. The last two should be 0.
+spd_stats: dict = {}
+
+
+def _speed_figures_by_position(block_lines, smap):
+    races = {}
+    for line in block_lines:
+        d = _pp_line_date(line)
+        if d is None or d in races:
+            continue
+        v = smap.get(_spd_key(line), "missing")
+        tag = (v if v in ("missing", "conflict")
+               else "blank" if v is None else "read")
+        spd_stats[tag] = spd_stats.get(tag, 0) + 1
+        if not isinstance(v, int):
+            continue
+        if '(T)' in line or _TURF_GOING_RE.search(line):
+            surf = 'T'
+        elif re.search(r'\bAW\b|Tapeta|Polytrack|All.?Weather', line):
+            surf = 'AW'
+        else:
+            surf = 'D'
+        races[d] = (v, surf)
+    return [races[d] for d in sorted(races, reverse=True)]
+
+
+def extract_speed_figures(block_lines, smap=None):
     """Extract Brisnet speed figures from condensed PP race lines.
+
+    With ``smap`` (from :func:`spd_map`, the live reader) the figure comes from
+    the SPD column; without it, from the text rule below (switch off).
 
     Figure block reads "E1 E2/ LP [±var ±var] SPD" before the post/start
     positions, so SPD is the LAST 25-130 number in the run that follows
@@ -307,6 +412,8 @@ def extract_speed_figures(block_lines):
     Returns [(figure, surface), ...] most recent first, deduped by race
     date (extracted text repeats some lines). surface is 'T', 'AW', 'D'.
     """
+    if smap is not None:
+        return _speed_figures_by_position(block_lines, smap)
     races = {}
     for line in block_lines:
         d = _pp_line_date(line)
@@ -1434,7 +1541,7 @@ def _ols_slope(ys):
     return num / den if den else None
 
 
-def extract_form_trajectory(block_lines, race_date, page_lines=None):
+def extract_form_trajectory(block_lines, race_date, page_lines=None, smap=None):
     """Phase E3: continuous trajectory features across the horse's last 5
     PP race lines. Captures improvement/decline patterns that the binary
     `improving` flag (last vs second-last only) cannot.
@@ -1463,7 +1570,7 @@ def extract_form_trajectory(block_lines, race_date, page_lines=None):
     """
     # Speed figures: most-recent first; reverse to oldest-first for the
     # slope so positive = improving.
-    spd_pairs = extract_speed_figures(block_lines)
+    spd_pairs = extract_speed_figures(block_lines, smap)
     spd_recent_to_old = [f for f, _ in spd_pairs[:5]]
     spd_old_to_recent = list(reversed(spd_recent_to_old))
     speed_fig_slope = _ols_slope(spd_old_to_recent)
@@ -1653,7 +1760,8 @@ def _block_bounds(lines, own_indices):
     return list(zip(starts, ends))
 
 
-def parse_brisnet(text, track_code='GP', race_date=None, header_boxes=None):
+def parse_brisnet(text, track_code='GP', race_date=None, header_boxes=None,
+                  smap=None):
     """Parse PP text into races. ``header_boxes`` is
     :func:`extract_header_boxes` output (pdfplumber reader only)."""
     pages = text.split('\f')
@@ -1935,10 +2043,10 @@ def parse_brisnet(text, track_code='GP', race_date=None, header_boxes=None):
             last_class = extract_last_class(block)
             last_dist  = extract_last_distance(block)
             horse_starts = extract_horse_starts(block)
-            traj_feats = extract_form_trajectory(block, race_date, lines)
+            traj_feats = extract_form_trajectory(block, race_date, lines, smap)
 
             # ── Speed figures from PP lines in block ──────────────────────────
-            spd_figs   = extract_speed_figures(block)  # [(figure, surface), ...]
+            spd_figs   = extract_speed_figures(block, smap)  # [(figure, surface), ...]
             recent_spd = [f for f, _ in spd_figs[:5]]
             best_spd   = max((f for f, _ in spd_figs), default=None)
             best_spd_turf = max((f for f, s in spd_figs if s == 'T'),  default=None)
@@ -2329,6 +2437,12 @@ def parse_pp_file(filepath, track_code: str | None = None) -> dict:
     if track is None:
         out["error"] = "unrecognised track prefix"
         return out
+    by_position = pp_speed_fix_on()
+    if by_position and reader != "pdfplumber":
+        raise PPReaderError(
+            f"the speed reader needs the standard reader (pdfplumber), not "
+            f"{reader!r}. Unset BENTER_PP_READER, or set BENTER_PP_SPEED_FIX=off "
+            f"for the old text rule. There is no automatic fallback.")
     try:
         text = extract_text(path, reader if reader != "text" else None)
     except PPReaderError:
@@ -2351,7 +2465,14 @@ def parse_pp_file(filepath, track_code: str | None = None) -> dict:
 
     try:
         boxes = extract_header_boxes(path) if reader == "pdfplumber" else None
-        races = parse_brisnet(text, track, race_date, header_boxes=boxes)
+        smap = spd_map(path) if by_position else None
+        spd_stats.clear()
+        races = parse_brisnet(text, track, race_date, header_boxes=boxes,
+                              smap=smap)
+        if spd_stats.get("missing") or spd_stats.get("conflict"):
+            print(f"WARNING: {path.name}: speed reader could not place some "
+                  f"race lines {dict(spd_stats)}; their figures are blank",
+                  file=sys.stderr)
     except Exception as exc:                       # noqa: BLE001
         out["error"] = f"parse failed: {exc}"
         return out

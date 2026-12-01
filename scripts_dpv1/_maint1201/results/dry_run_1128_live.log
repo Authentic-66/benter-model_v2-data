@@ -1,0 +1,15 @@
+taken out of the copy: exotic_payouts 46
+taken out of the copy: computed_speed_figures 0
+taken out of the copy: entry_features_v1 0
+taken out of the copy: entry_v10_flags 0
+taken out of the copy: pp_entries_raw 66
+taken out of the copy: entry_pp_features 0
+taken out of the copy: feature_input_hashes 0
+taken out of the copy: entry_features_dpv1_inc 0
+taken out of the copy: computed_speed_figures_dpv1 0
+taken out of the copy: entry_features_dpv1 0
+load_pp_card.py rc 0 62s
+speed_figures_dpv1.py rc 0 5s
+feature_builder_dpv1.py rc 0 171s
+card_picks.py rc 0 51s
+DONE

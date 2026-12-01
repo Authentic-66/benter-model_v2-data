@@ -1,0 +1,24 @@
+racing_full.db.pre-ppingest.bak          rows 1966 races 229 max|coef diff| 2.02e-01 intercept diff 5.83e-01
+racing_full.db.pre-gp0904.bak            rows 1910 races 259 max|coef diff| 1.18e-02 intercept diff 1.80e-03
+racing_full.db.pre-classctx.bak          rows 1910 races 259 max|coef diff| 1.18e-02 intercept diff 1.80e-03
+racing_full.db.pre-pacefix.bak           rows 1910 races 259 max|coef diff| 1.18e-02 intercept diff 1.80e-03
+racing_full.db.pre-ded2526.bak           rows 1910 races 259 max|coef diff| 1.18e-02 intercept diff 1.80e-03
+racing_full.db.pre-ded-rebuild.bak       rows 1910 races 259 max|coef diff| 1.18e-02 intercept diff 1.80e-03
+racing_full.db.pre-ppmatch.bak           rows 1910 races 259 max|coef diff| 2.94e-02 intercept diff 1.20e-02
+racing_full.db.pre-ded1010.bak           rows 1910 races 259 max|coef diff| 2.94e-02 intercept diff 1.20e-02
+racing_full.db.pre-maint1201.bak         rows 1910 races 259 max|coef diff| 3.82e-02 intercept diff 4.18e-02
+common rows 1910 of 1910 1910
+corpus_starts changed 132
+pp_career_starts changed 0
+pp_days_off changed 0
+pp_races_in_60d changed 0
+pp_running_style changed 0
+pp_best_speed changed 0
+y_true changed 0
+base_logit changed 0
+program_num changed 0
+finish_pos changed 4
+corpus_starts change: mean 2.1666666666666665 by track {'CT': 77, 'GP': 40, 'ELP': 15} up 132
+is_shipper flags changed 12
+today's rows with Sept corpus_starts max diff 1.18e-02
+today's rows with Sept pp_best_speed max diff 3.82e-02

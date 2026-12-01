@@ -198,6 +198,17 @@ Delta Downs, Evangeline Downs, Fair Grounds, Louisiana Downs, Fairmount Park).
 * Archive charts in the live-track folders are committed to git only together
   with the change that loads them into the DB.
 
+## Standing rule: scripts that write to the live DB (Doug, 2026-12-01)
+
+Any script that writes to the live DB is proven on a scratch copy first,
+before it touches live. The proof includes a **dry run that leaves the
+file's sha256 unchanged** (and, for a one-transaction script, a deliberately
+failed run that also leaves it unchanged). A printed "rolled back" is not
+proof: compare the hash before and after. Why: PHASE_6E, "Live maintenance
+release 2026-12-01" (a dry run committed 87 of 88 cards, because
+`load_pp_card.stage_pp_entries` commits any open transaction). Scripts that
+need an unchanged hash after a rollback also set `pragma cache_spill=off`.
+
 ## If a check fails
 
 | Symptom | Do this |

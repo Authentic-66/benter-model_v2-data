@@ -30,7 +30,8 @@ table of record (``entry_features_dpv1``). Write-up and pass rule:
 when every row that night was an incremental update with 0 differing cells,
 0 type or id differences, equal hashes and 0 pick differences. Any difference
 resets the count to 0 and is reported (exit 1). Seeds and fallbacks are
-logged but neither count nor reset (unless they differ). The nightly full
+logged but neither count nor reset (unless they differ). A row with result
+``reset`` is not a run: it records a live input change that restarts the count. The nightly full
 build is the full-rebuild check; ``status`` warns when no comparison has run
 for 7 days (then run a full build and ``run --step weekly``).
 """
@@ -199,14 +200,15 @@ def read_log(path: Path = LOG) -> list[dict]:
 
 
 def streak(rows: list[dict]) -> int:
-    """Clean incremental nights in a row (module docstring)."""
+    """Clean incremental nights in a row (module docstring). A ``reset`` row
+    (a live input change; not a run) restarts the count at 0."""
     nights: dict[str, list[str]] = {}
     for r in rows:
         nights.setdefault(r["night"], []).append(r["result"])
     n = 0
     for night in sorted(nights):
         res = nights[night]
-        if "DIFF" in res:
+        if "DIFF" in res or "reset" in res:
             n = 0
         elif "clean" in res:
             n += 1
@@ -317,6 +319,7 @@ def status(log_path: Path = LOG) -> int:
         print("no side-by-side runs logged yet")
         return 0
     s = streak(rows)
+    rows = [r for r in rows if r["result"] != "reset"]
     last = rows[-1]
     print(f"{len(rows)} runs; streak {s} of {PASS_NIGHTS} clean nights; last "
           f"{last['night']} {last['step']}: {last['result']}")

@@ -1,0 +1,12 @@
+PASS integrity
+FAIL 1 all 71 stored fields equal the re-read: rows 6704 vs 6704, differing 87
+FAIL 1b every row read with pdfplumber
+FAIL 2 best speed above the printed lifetime best: 17 of 6250 rows with a printed figure (equal 4712, below 1521)
+FAIL 2b last speed above the printed lifetime best: 6
+FAIL 2c 8 or fewer starts equal the printed figure: 2113 of 2114
+rows whose box was not matched by name: [['DED', '2026-11-14', 11, 'Dixie', 33.0], ['DED', '2026-11-21', 1, 'Mr. Mo', 68.0], ['EVD', '2026-06-11', 2, 'Bello', 72.0], ['GP', '2026-06-06', 1, 'Iron', 82.0]]
+PASS 3 same tables
+PASS 3b all other 24 tables identical to the backup []
+PASS 3c schema identical
+PASS 4 corpus links kept: 1965 of 1965; new 2
+changed from stored: best speed 2248, last speed 1023 of 6701 rows matched by name

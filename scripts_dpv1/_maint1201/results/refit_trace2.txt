@@ -1,0 +1,10 @@
+racing_full.db.pre-gp0904.bak exact optimum: grad 1.8e-15 | live vs optimum 0.0264 | default refit vs optimum 0.0258 | objective: optimum 0.6098761295 live 0.6098784252 refit 0.6098792436
+  10 random row orders, default refit: max diff to live [np.float64(0.0149), np.float64(0.0188), np.float64(0.0125), np.float64(0.016), np.float64(0.0136), np.float64(0.0138), np.float64(0.0113), np.float64(0.012), np.float64(0.0033), np.float64(0.0216)]
+  sorted by race_date 2.02e-02
+  sorted by entry_id 1.18e-02
+  diffs by feature (default refit - live): {'career_starts_delta': np.float64(-0.0), 'is_shipper': np.float64(0.0007), 'is_first_timer': np.float64(-0.0023), 'pp_career_starts': np.float64(-0.0011), 'pp_days_off': np.float64(-0.0), 'pp_races_in_60d': np.float64(-0.0004), 'pp_best_speed__missing': np.float64(-0.0006), 'pp_best_speed': np.float64(0.0001), 'running_style_unknown': np.float64(-0.0118), 'running_style__ep': np.float64(0.0011), 'running_style__p': np.float64(0.0014), 'running_style__s': np.float64(0.0023)}
+racing_full.db.pre-maint1201.bak exact optimum: grad 8.0e-16 | live vs optimum 0.0518 | default refit vs optimum 0.0219 | objective: optimum 0.6098175296 live 0.6098332730 refit 0.6098231046
+  10 random row orders, default refit: max diff to live [np.float64(0.0501), np.float64(0.0461), np.float64(0.047), np.float64(0.049), np.float64(0.0529), np.float64(0.0448), np.float64(0.0448), np.float64(0.0569), np.float64(0.0493), np.float64(0.0475)]
+  sorted by race_date 5.15e-02
+  sorted by entry_id 3.82e-02
+  diffs by feature (default refit - live): {'career_starts_delta': np.float64(-0.0002), 'is_shipper': np.float64(-0.0382), 'is_first_timer': np.float64(0.015), 'pp_career_starts': np.float64(-0.0009), 'pp_days_off': np.float64(0.0), 'pp_races_in_60d': np.float64(-0.0014), 'pp_best_speed__missing': np.float64(-0.0081), 'pp_best_speed': np.float64(-0.0004), 'running_style_unknown': np.float64(-0.0114), 'running_style__ep': np.float64(0.0077), 'running_style__p': np.float64(0.0037), 'running_style__s': np.float64(0.0018)}

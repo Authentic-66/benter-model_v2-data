@@ -1,0 +1,15 @@
+read_a == read_b on 88 cards
+{'old': 6701, 'new': 6704, 'link kept by name': 6701, 'new row': 3}
+('CT', '2026-05-21', 6, '1', 'name', 'Shook Me      All Night', '->', 'Shook Me All Night')
+('CT', '2026-05-30', 3, '1', 'name', 'Itza    Kitty', '->', 'Itza Kitty')
+('CT', '2026-06-12', 3, '4', 'name', 'Itza     Kitty', '->', 'Itza Kitty')
+('ELP', '2026-08-22', 1, '1', 'name', 'Silver   Sniper', '->', 'Silver Sniper')
+('GP', '2026-05-15', 1, '2', 'name', 'Van    Cleef', '->', 'Van Cleef')
+('GP', '2026-05-30', 9, '4', 'Chapita', 'NEW ROW', ('matched', 'exact_name', 115522))
+('GP', '2026-06-06', 1, '13', 'name', "Don't Go       Astray", '->', "Don't Go Astray")
+('GP', '2026-06-06', 5, '2', 'name', 'Mo Town       Soul', '->', 'Mo Town Soul')
+('GP', '2026-06-13', 1, '13', 'name', 'Van     Cleef', '->', 'Van Cleef')
+('GP', '2026-06-20', 5, '7', 'Loud Applause', 'NEW ROW', ('no_race', None, None))
+('GP', '2026-06-26', 3, '1', 'Brick City', 'NEW ROW', ('matched', 'exact_name', 116164))
+linked rows (1967,) duplicate links (0,)
+rolled back (dry run)

@@ -7141,11 +7141,31 @@ the logged 1.3.2 record run reproduced row for row on every card. In short:
 * **Turn the reranker off only if both hold** over those 40 races: the
   reranked #1 is **clearly behind** the base #1 on in-the-money finishes,
   **and** P(ITM) log loss is no better than base.
-* **"Clearly behind": NOT YET SET.** Doug writes the numbers here, before
-  the 40th qualifying race is scored and before anyone tallies the
-  qualifying races. (For example: a minimum ITM deficit in races, or a
-  McNemar p-value threshold on the discordant races, plus how "no better" on
-  log loss is measured.) Until it is written, the rule cannot be applied.
+* **"Clearly behind": SET 2026-12-01 (approved by Doug as written), at
+  27 of 40.** Over the first 40 qualifying races, the reranked #1 has **at
+  least 6 fewer in-the-money finishes** than the base #1 (15 points of 40;
+  5 fewer is not enough). **"No better" on log loss:** the summed P(ITM) log
+  loss over all starters in those 40 races is equal to or higher under the
+  reranked probabilities than under the base. Both must hold.
+  * **Official count:** the races, the two #1s and the probabilities **as
+    logged** before post (`tracking/reranker_changes.csv`, `both_ran` = 1).
+    Races are never re-judged with corrected inputs. From the first card
+    built after the 2026-12-01 maintenance release the logged picks use the
+    fixed speed reader; report races 1-27 (old reader) and 28-40 (fixed)
+    separately as well as pooled. Decide on the pooled 40.
+  * **Not blind, stated plainly.** This line was to be written before anyone
+    tallied. It was not: the tally through race 27 (11/05-11/28) was seen
+    first. Reranked #1 6 W / 17 ITM, base #1 8 W / 13 ITM; in the money only
+    the reranked #1 10, only the base #1 6, both 7, neither 4. The corrected-
+    speed re-run of the same races had been seen too (7 W / 17 ITM).
+  * **Where 6 comes from.** If the two #1s were equally good and differed as
+    often as so far (16 of 27), a deficit of 6 or more in 40 fresh races comes
+    up by chance 13% of the time (5: 18%, 8: 6%). The number was not
+    chosen from the current standing.
+  * **What it means now.** The reranked #1 is 4 ahead, so the rule can only
+    trigger if it loses the last 13 by a net 10 or more (under 0.1% by chance).
+    In practice the reranker passes this review at 40. The review then says
+    "not clearly worse", not "better".
 * **Input change inside the window (2026-11-04):** PP name matching is ON
   from the first DED card dated 2026-11-05 (PHASE_6E_LOGGING.md, "Input
   change, 2026-11-04"). Rows carry `name_matching` "on"/"off"; when the

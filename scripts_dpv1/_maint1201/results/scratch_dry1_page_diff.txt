@@ -1,0 +1,2 @@
+first dry run on scratch: differing pages [121305, 121306] free-list trunk [194770] free-list leaves [121305, 121306, 121307, 194772, 194774, 194775, 194776, 194778, 194779, 194780]
+all differing pages are unused free-list leaves: True
