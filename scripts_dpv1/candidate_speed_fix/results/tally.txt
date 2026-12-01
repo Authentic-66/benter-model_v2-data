@@ -1,0 +1,34 @@
+scored races 240 cards 28 | starters 1983 with a changed best speed 640 in 222 races
+starters whose final P(ITM) moves: 1757 | mean abs move 0.0101 max 0.1637
+
+RERANKED #1 CHANGES with corrected best speed: 14 of 240 races
+           date  race base1 rr1           rr1_horse  rr1_fin fix1          fix1_horse  fix1_fin
+17   2026-10-15     1     4   4  Highstakes Hustler      1.0    5          No Rematch       2.0
+24   2026-10-15     8     1   1           Lady Ella      7.0    9             Madoria       5.0
+73   2026-10-24     5     1   5          Polar Wolf      1.0    1         Not Behavin       3.0
+74   2026-10-24     6     2   9        Our Majestic      4.0    2   Robbiesstormangel       3.0
+76   2026-10-24     8     3   2            La Foret      4.0    4  Princess Is Olivia       3.0
+90   2026-10-29     5     7   7  Highstakes Hustler      1.0    3               Hedge       5.0
+103  2026-11-04     1     7   7     Sarah's Rolling      1.0    1       Miss Landlock       2.0
+112  2026-11-05     2     2   2            Gomarkgo      2.0    1         Life's Ride       6.0
+153  2026-11-13     1     6   1      My Happy Dance      3.0    3     Rosie Spoonbill       2.0
+156  2026-11-13     4     2   1       Cajun Coaster      2.0    2        Skenes Crews       4.0
+158  2026-11-13     6     4   1       Yuma's Shadow      2.0    4         Knocked Out       1.0
+175  2026-11-18     3     6   3         Aloha Angel      4.0    6           Free Deal       2.0
+211  2026-11-24     6     1   1        Our Majestic      7.0    2    Clearly Majestic       2.0
+212  2026-11-24     7     1   1         Brisa Veloz      1.0    5          Ritzaphena       5.0
+
+all scored races                                           n=240 | base #1 74 W / 157 ITM | reranked #1 (as logged) 71 W / 159 ITM | reranked #1 (corrected) 67 W / 159 ITM | P(ITM) LL base 1207.54 logged 1197.00 corrected 1196.70
+1.3.2 cards (10/22-11/28)                                  n=188 | base #1 57 W / 126 ITM | reranked #1 (as logged) 54 W / 130 ITM | reranked #1 (corrected) 51 W / 130 ITM | P(ITM) LL base 927.51 logged 921.55 corrected 922.14
+review window, all races (11/04-11/28)                     n=137 | base #1 48 W / 100 ITM | reranked #1 (as logged) 46 W / 104 ITM | reranked #1 (corrected) 45 W / 103 ITM | P(ITM) LL base 659.46 logged 654.08 corrected 654.59
+review races as logged (reranked #1 != base #1)            n= 27 | base #1 8 W / 13 ITM | reranked #1 (as logged) 6 W / 17 ITM | reranked #1 (corrected) 7 W / 17 ITM | P(ITM) LL base 137.37 logged 136.44 corrected 136.53
+review races with corrected speed (corrected #1 != base #1) n= 28 | base #1 9 W / 14 ITM | reranked #1 (as logged) 8 W / 18 ITM | reranked #1 (corrected) 6 W / 17 ITM | P(ITM) LL base 140.05 logged 138.79 corrected 138.94
+  in both                                                  n= 24 | base #1 7 W / 11 ITM | reranked #1 (as logged) 6 W / 15 ITM | reranked #1 (corrected) 6 W / 15 ITM | P(ITM) LL base 121.75 logged 120.80 corrected 120.98
+  only as logged (correction goes back to the base #1)     n=  3 | base #1 1 W / 2 ITM | reranked #1 (as logged) 0 W / 2 ITM | reranked #1 (corrected) 1 W / 2 ITM | P(ITM) LL base 15.62 logged 15.63 corrected 15.56
+  only with corrected speed (new changes)                  n=  4 | base #1 2 W / 3 ITM | reranked #1 (as logged) 2 W / 3 ITM | reranked #1 (corrected) 0 W / 2 ITM | P(ITM) LL base 18.30 logged 17.98 corrected 17.97
+  in both, different corrected #1                          n=  1 | base #1 0 W / 0 ITM | reranked #1 (as logged) 0 W / 1 ITM | reranked #1 (corrected) 0 W / 1 ITM | P(ITM) LL base 4.40 logged 4.17 corrected 4.02
+
+logged review rows (both ran): 27 | same races and horses as rebuilt: True
+set()
+
+INFORMATION, last speed (bridged last_race_speed_figure) also corrected: base #1 changes 1 | reranked #1 changes vs logged 13 vs corrected-best-speed only 1 of 223 | LL 1108.22 vs logged 1108.01, corrected best only 1107.91 | #1 W/ITM: 62/151, corrected best only 62/151, logged 66/151
