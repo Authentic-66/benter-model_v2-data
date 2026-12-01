@@ -7773,6 +7773,50 @@ Testing them one retrain at a time would cost four paired comparisons on
 the same small DED sample. Item 5 changes only training and charted rows (not
 live card rows) and rides on the same retrain.
 
+### RESULT 2026-11-30: the 1.4 registered bundle (items 1-5) FAILED the 11/22 pass mark
+
+Deciding comparison, B (full bundle, live 8 + 10 feeder tracks) against A
+(1.3.2 control), 105,444 scored starts in 14,027 races (shipper subset
+16,273). Files: `candidate_1_4/results/comparison.json`, `results/B`,
+`results/D`, commit 009c29c.
+
+| Pass mark (all four needed) | A | B | B - A (95% interval) | Met |
+|---|---|---|---|---|
+| 1 Overall log loss lower | 0.55416 | 0.55414 | -0.000020 (-0.000086, +0.000050) | yes |
+| 2 Shipper log loss lower | 0.55912 | 0.55924 | +0.000124 (-0.000215, +0.000474) | **NO** |
+| 3 Shipper calibration gap smaller | 0.01305 | 0.01387 | +0.00082 (no interval computed) | **NO** |
+| 4 Rest not significantly worse | 0.55325 | 0.55320 | -0.000046 (-0.000095, +0.000006) | yes |
+
+* **1.4 does not go live. `HOLD_STATUS.md` stays in effect.**
+* All three registered log-loss differences have 95% intervals that include
+  zero. Outside the pass mark, one B - A subset interval does not: starts
+  with a data-track last race, -0.000058 (-0.000109, -0.000003), better.
+
+Information only (none of it changes the verdict):
+
+* **Arm D** (full bundle, live 8 only, 0f56eb4): overall 0.55414, shipper
+  0.55915, rest 0.55322, shipper gap 0.01313. D - A: overall -0.000017,
+  shipper +0.000032 (both intervals include zero); first-time starters
+  +0.000069 (0.000013, 0.000128), worse. **B - D (what feeder history adds):**
+  overall -0.0000025 (-0.000057, +0.000062), shipper +0.000092 (-0.000244,
+  +0.000440), rest -0.000020 (-0.000051, +0.000011).
+* **Overlay rules against betting every horse,** $2 ROI (95% interval):
+
+| | A | B | D | Every horse |
+|---|---|---|---|---|
+| Rule A, show | -31.7% (-34.2, -29.1) | -31.1% (-33.6, -28.5) | -30.8% (-33.2, -28.3) | -22.5% (-23.1, -22.0) |
+| Rule B, win | -24.7% (-27.5, -21.9) | -24.4% (-27.1, -21.6) | -24.5% (-27.4, -21.9) | -25.4% (-26.5, -24.1) |
+
+* **Odds-only baseline** (46bbe6a): overall log loss 0.55444 against A's
+  0.55416; A - odds-only -0.000287 (-0.000425, -0.000156). Raw Harville from
+  the tote 0.55898; Harville with Platt fitted on train 0.55453.
+* **Top pick in the money:** odds (raw Harville) 75.3%, A 74.9%, odds-only
+  pipeline 74.8%, B 74.9%.
+* **Arm C (full bundle, all 49 tracks): DROPPED (Doug 2026-11-30), NOT RUN.**
+  Its feature build was killed for low memory in year 2024 (peak 3.1 GB) and
+  not restarted. Not needed: C is information only and cannot change the
+  verdict, and B vs D shows feeder history adds nothing.
+
 ### Queued after this (not started)
 
 Updated 2026-11-08: the PP-date recency fix and the feeder-track question

@@ -1317,3 +1317,7 @@ stage restarts from 2023 and replaces the table), `score_arms.py arm B`, then D 
 ### 2026-11-30: live PP side check DONE (read-only, live DB hash unchanged)
 
 * 62 pre-fix cards, 4,631 rows, all differ somewhere; cause = old reader (pdftotext), not mainly 87ee6fa. Reranker training: only `pp_best_speed` differs among its inputs (455 of 1,910 rows). The current parser itself misreads best speed (481 of 1,917 post-fix DED rows above the PP's printed lifetime best). PHASE_6E entry logged; nothing changed. Arm C still not restarted.
+
+### 2026-11-30: 1.4 verdict recorded; arm C DROPPED (Doug)
+
+* Roadmap entry "RESULT 2026-11-30". Arm C not run (memory), not needed. Step 5 is closed.
