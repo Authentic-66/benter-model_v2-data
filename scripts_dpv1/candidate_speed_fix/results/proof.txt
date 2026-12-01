@@ -1,0 +1,39 @@
+cards 88 stored rows 6701 of 6701 | race-line reads: {'read': 100094, 'blank': 698}
+stored rows not in the re-read: []
+PASS 1 switch off == live parser on every card []
+PASS 2 switch on changes only the speed columns {}
+
+ALL: rows 6701, box found 6697, printed best found 6247 (no figure printed: 450)
+   stored       above printed  1254   equal  3127   below  1793   blank   73
+   live_reread  above printed  1530   equal  3267   below  1442   blank    8
+   fix          above printed     0   equal  4721   below  1526   blank    0
+   rows changed by the fix: vs stored 2282 | vs live re-read 2115 | last speed vs stored 1043 vs live re-read 893
+
+pre-fix cards: rows 4631, box found 4629, printed best found 4321 (no figure printed: 308)
+   stored       above printed   773   equal  2145   below  1331   blank   72
+   live_reread  above printed  1049   equal  2285   below   980   blank    7
+   fix          above printed     0   equal  3291   below  1030   blank    0
+   rows changed by the fix: vs stored 1617 | vs live re-read 1450 | last speed vs stored 786 vs live re-read 636
+
+post-fix DED: rows 2070, box found 2068, printed best found 1926 (no figure printed: 142)
+   stored       above printed   481   equal   982   below   462   blank    1
+   live_reread  above printed   481   equal   982   below   462   blank    1
+   fix          above printed     0   equal  1430   below   496   blank    0
+   rows changed by the fix: vs stored 665 | vs live re-read 665 | last speed vs stored 257 vs live re-read 257
+
+ PASS 3 best speed (fix) never above the printed lifetime best: 0
+Empty DataFrame
+Columns: [id, pdf, track, date, race, pgm, horse, postfix, in_reread, starts, stored, live_reread, fix, stored_last, live_last, fix_last, box_found, box_starts, printed]
+Index: []
+
+information: 8 or fewer lifetime starts (every race should be on the page) and fix != printed: 0 of 2112
+Empty DataFrame
+Columns: [id, pdf, track, date, race, pgm, horse, postfix, in_reread, starts, stored, live_reread, fix, stored_last, live_last, fix_last, box_found, box_starts, printed]
+Index: []
+
+no printed figure: 454 | of which the fix reads a figure: 4 | box not matched: 4
+               pdf  race pgm   horse  stored  live_reread   fix  box_found  box_starts
+2805  ded1114y.pdf    11   5   Dixie    38.0         38.0  33.0      False         NaN
+3037  ded1121y.pdf     1   2  Mr. Mo    68.0         68.0  68.0      False         NaN
+4198  evd0611y.pdf     2   3   Bello    72.0         72.0  72.0      False         NaN
+5803  gpx0606y.pdf     1  12    Iron    82.0         82.0  82.0      False         NaN

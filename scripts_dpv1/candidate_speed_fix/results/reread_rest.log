@@ -1,1 +1,35 @@
 evd0530y.pdf 95 off==live True {'read': 1748, 'blank': 26}
+evd0618y.pdf 75 off==live True {'read': 1046, 'blank': 8}
+evd0620y.pdf 95 off==live True {'read': 1396, 'blank': 14}
+evd0625y.pdf 73 off==live True {'read': 1156, 'blank': 6}
+fpk0505y.pdf 65 off==live True {'read': 1138, 'blank': 2}
+fpk0509y.pdf 62 off==live True {'read': 982, 'blank': 6}
+fpk0512y.pdf 55 off==live True {'read': 898, 'blank': 10}
+fpk0519y.pdf 51 off==live True {'read': 976, 'blank': 8}
+fpk0526y.pdf 67 off==live True {'read': 944, 'blank': 6}
+fpk0530y.pdf 77 off==live True {'read': 1370, 'blank': 8}
+fpk0602y.pdf 67 off==live True {'blank': 10, 'read': 1046}
+fpk0606y.pdf 53 off==live True {'read': 874, 'blank': 2}
+fpk0609y.pdf 49 off==live True {'read': 714, 'blank': 10}
+fpk0616y.pdf 63 off==live True {'read': 1030, 'blank': 4}
+fpk0620y.pdf 68 off==live True {'read': 1134, 'blank': 4}
+fpk0623y.pdf 67 off==live True {'read': 1246, 'blank': 4}
+gpx0508y.pdf 65 off==live True {'read': 886, 'blank': 2}
+gpx0509y.pdf 85 off==live True {'read': 844, 'blank': 4}
+gpx0515y.pdf 77 off==live True {'read': 1036, 'blank': 6}
+gpx0517y.pdf 88 off==live True {'read': 1326, 'blank': 4}
+gpx0522y.pdf 72 off==live True {'read': 898}
+gpx0530y.pdf 89 off==live True {'read': 1376, 'blank': 10}
+gpx0531y.pdf 70 off==live True {'read': 1098, 'blank': 8}
+gpx0606y.pdf 98 off==live True {'read': 1246, 'blank': 8}
+gpx0607y.pdf 82 off==live True {'read': 1176, 'blank': 6}
+gpx0612y.pdf 71 off==live True {'read': 1034, 'blank': 6}
+gpx0613y.pdf 91 off==live True {'read': 1304, 'blank': 6}
+gpx0614y.pdf 71 off==live True {'read': 856, 'blank': 4}
+gpx0619y.pdf 67 off==live True {'read': 1120, 'blank': 2}
+gpx0620y.pdf 83 off==live True {'read': 1022, 'blank': 4}
+gpx0621y.pdf 72 off==live True {'read': 1060, 'blank': 4}
+gpx0626y.pdf 55 off==live True {'read': 602}
+gpx0904y.pdf 64 off==live True {'read': 676, 'blank': 4}
+gpx1002y.pdf 68 off==live True {'read': 908, 'blank': 2}
+mnr0803y.pdf 87 off==live True {'read': 1706, 'blank': 8}

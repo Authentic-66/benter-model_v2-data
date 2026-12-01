@@ -47,3 +47,15 @@ for nm, d in (("stored", df), ("corrected", d2)):
 p = 1 / (1 + np.exp(-base)); print("base (no reranker) log loss", round(float(-(y * np.log(p) + (1 - y) * np.log(1 - p)).mean()), 5))
 z01 = base + X1.to_numpy() @ m.coef + m.intercept
 p = 1 / (1 + np.exp(-z01)); print("live pickle on corrected rows (in sample) log loss", round(float(-(y * np.log(p) + (1 - y) * np.log(1 - p)).mean()), 5))
+
+# paired 95% bootstrap by race of the cross-validated log-loss difference (corrected - stored; stored - base)
+P = {}
+for nm, d in (("stored", df), ("corrected", d2)):
+    z, _ = rr.cross_val_predict(d, m.mode, 1.0); p = 1 / (1 + np.exp(-z)); P[nm] = -(y * np.log(p) + (1 - y) * np.log(1 - p))
+p = 1 / (1 + np.exp(-base)); P["base"] = -(y * np.log(p) + (1 - y) * np.log(1 - p))
+rng = np.random.default_rng(20261130); rid = df.race_id.to_numpy(); ids = np.unique(rid)
+for a, b in (("corrected", "stored"), ("stored", "base"), ("corrected", "base")):
+    g = pd.DataFrame(dict(r=rid, v=P[a] - P[b])).groupby("r").v.agg(["sum", "count"]).loc[ids]
+    bs = [g["sum"].to_numpy()[i].sum() / g["count"].to_numpy()[i].sum() for i in (rng.integers(0, len(ids), len(ids)) for _ in range(5000))]
+    print(f"CV log loss {a} - {b}: {P[a].mean() - P[b].mean():+.5f} ({np.percentile(bs, 2.5):+.5f}, {np.percentile(bs, 97.5):+.5f})")
+print("rows where missing == first timer, corrected:", int((X1.pp_best_speed__missing == X1.is_first_timer).sum()), "stored:", int((X0.pp_best_speed__missing == X0.is_first_timer).sum()))

@@ -1330,3 +1330,8 @@ stage restarts from 2023 and replaces the table), `score_arms.py arm B`, then D 
   sign; both rules added and every card restarted. Claude Code killed the re-read (3 processes) for low memory: 53 of 90 cards done. Not restarted.
 **Resume (on Doug's word):** `python candidate_speed_fix/reread_all.py` with SPEED_FIX_CACHE="D:/Benter Model_v2 Data/scratch_wide/speed_fix_cache" (one process, skips finished cards), then speed_fix_proof, hand check
 20, rescore_logged, tally, refit_check, PHASE_6E entry, STATE_OF_MODEL_2026-11-30.md.
+
+### 2026-11-30: speed reader fix DONE on scratch (nothing live changed)
+
+* Corrects the stopped note above: 88 stored cards (62 pre-fix, 26 post-fix DED), not 90. Proof PASS, hand check 20/20; 14 of 240 reranked #1s
+  change; retrain check done. PHASE_6E entry; `tracking/STATE_OF_MODEL_2026-11-30.md` written. Doug decides whether it goes live.

@@ -1,0 +1,21 @@
+no,id,pdf,track,date,race,pgm,horse,postfix,in_reread,starts,stored,live_reread,fix,stored_last,live_last,fix_last,box_found,box_starts,printed
+1,7076,ded1121y.pdf,DED,2026-11-21,9,3,One Sure Hit,True,True,10.0,110.0,110.0,68.0,110.0,110.0,68.0,True,10.0,68.0
+2,5786,ded1023y.pdf,DED,2026-10-23,7,11,East Shore,True,True,10.0,88.0,88.0,85.0,85.0,85.0,85.0,True,29.0,90.0
+3,6747,ded1114y.pdf,DED,2026-11-14,9,2,Banquet Chef,True,True,10.0,78.0,78.0,77.0,54.0,54.0,54.0,True,15.0,77.0
+4,6178,ded1104y.pdf,DED,2026-11-04,4,6,Cutting Class,True,True,10.0,78.0,78.0,73.0,78.0,78.0,73.0,True,17.0,73.0
+5,6320,ded1106y.pdf,DED,2026-11-06,4,4,Special Moment,True,True,10.0,88.0,88.0,82.0,74.0,74.0,71.0,True,43.0,91.0
+6,6638,ded1113y.pdf,DED,2026-11-13,5,2,Motor City,True,True,10.0,83.0,83.0,81.0,83.0,83.0,72.0,True,21.0,84.0
+7,5855,ded1024y.pdf,DED,2026-10-24,6,9,Our Majestic,True,True,10.0,84.0,84.0,78.0,60.0,60.0,60.0,True,18.0,80.0
+8,7109,ded1124y.pdf,DED,2026-11-24,4,3,She's a Target,True,True,10.0,69.0,69.0,60.0,59.0,59.0,50.0,True,19.0,61.0
+9,6012,ded1029y.pdf,DED,2026-10-29,5,4,U Rascal U,True,True,10.0,74.0,74.0,75.0,66.0,66.0,67.0,True,27.0,75.0
+10,7207,ded1125y.pdf,DED,2026-11-25,8,4,Miracle On Central,True,True,10.0,78.0,78.0,72.0,67.0,67.0,67.0,True,20.0,76.0
+11,3856,evd0611y.pdf,EVD,2026-06-11,5,7,Bello Creedo,False,True,10.0,54.0,77.0,77.0,46.0,46.0,46.0,True,39.0,80.0
+12,2920,fpk0602y.pdf,FP,2026-06-02,8,1,Chasing Seattle,False,True,5.0,61.0,66.0,66.0,45.0,45.0,45.0,True,5.0,66.0
+13,2548,fpk0505y.pdf,FP,2026-05-05,8,8,Isabella's Beauty,False,True,10.0,65.0,65.0,60.0,48.0,48.0,48.0,True,10.0,60.0
+14,3526,evd0521y.pdf,EVD,2026-05-21,5,2,Bolt's Treasure,False,True,10.0,89.0,89.0,76.0,64.0,64.0,64.0,True,21.0,86.0
+15,2183,gpx0614y.pdf,GP,2026-06-14,6,6,Walking in Memphis,False,True,10.0,87.0,87.0,86.0,68.0,82.0,68.0,True,11.0,86.0
+16,4920,gpx1002y.pdf,GP,2026-10-02,4,6,Kiona,False,True,10.0,66.0,66.0,65.0,55.0,55.0,55.0,True,11.0,65.0
+17,1434,gpx0515y.pdf,GP,2026-05-15,5,3,Plagne Champagne,False,True,10.0,89.0,89.0,84.0,83.0,81.0,83.0,True,14.0,84.0
+18,5213,ded1014y.pdf,DED,2026-10-14,8,11,Take This City,False,True,11.0,80.0,80.0,69.0,59.0,59.0,59.0,True,10.0,69.0
+19,4105,evd0625y.pdf,EVD,2026-06-25,6,1,Oncoming Train,False,True,10.0,92.0,92.0,82.0,68.0,68.0,68.0,True,49.0,89.0
+20,3184,fpk0623y.pdf,FP,2026-06-23,3,4,Supremest,False,True,1.0,,,39.0,,,39.0,True,1.0,39.0

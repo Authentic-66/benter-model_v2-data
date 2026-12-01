@@ -3623,3 +3623,53 @@ FP 744, ELP 206, DED 167 = 10/10 and 10/14, MNR 87; list in `cards.csv`).
      be corrected;
   3. the reranker keeps its pickle; its training rows would then differ from the
      stored rows, so note that in any later retrain.
+
+### Input change (SCRATCH candidate only, NOT live), 2026-11-30: PP speed reader
+
+Doug 2026-11-30. Code in `candidate_speed_fix/`; the live parser, DB, model and
+pipeline are unchanged (DB hash 42f05bcd0f57 before and after). Switch
+`BENTER_PP_SPEED_FIX`, default **off** (= the live parser).
+
+* **What it does.** Reads each race line's SPD figure from its own column (bold,
+  by position) instead of taking the last 25-130 number after "E2/". The old rule
+  took the late-pace column when SPD is below 25, and glued post and start digits
+  ("1 10" as 110). Two rules added after the first version failed the proof on 7
+  DED rows: a race run in yards (870y, 1000y) gives no figure (another scale, left
+  out of Brisnet's lifetime best), and a minus figure is no figure. Surface rule
+  unchanged. It needs the standard reader (pdfplumber).
+* **Fields it changes:** best speed, best turf and AW speed, last speed, average of
+  the last 3, improving flag, speed slope, recent-high ratio. Nothing else.
+* **Proof** (`speed_fix_proof.py`, `results/proof.txt`), all 88 stored cards (62
+  pre-fix, 26 post-fix DED), 6,701 rows:
+  * switch off equals the live parser on all 88 cards; on, only those fields change;
+  * **above the printed lifetime best (6,247 rows with a printed figure): 0** (stored
+    1,254; live parser re-read 1,530). On the 4 rows whose box was not matched by
+    name (Dixie, Mr. Mo, Bello, Iron) the figure, checked by hand, equals the printed one;
+  * 8 or fewer lifetime starts: 2,112 of 2,112 equal the printed figure;
+  * **rows whose best speed changes from stored: 2,282** (pre-fix 1,617 of 4,631,
+    post-fix DED 665 of 2,070); last speed 1,043;
+  * hand check 20 of 20 on the PP pages (`results/handcheck_rows.csv`), incl. One
+    Sure Hit 11/21 (110 to 68).
+* **Logged DED cards** (`rescore_logged.py`, `tally.py`, `results/tally.txt`): 28
+  cards, 240 scored races, 1,983 starters. The 26 cards with snapshots reproduce
+  the logged rows exactly; 10/10 and 10/14 (no snapshot) use the logged row plus the
+  change in the linear best-speed term.
+  * Best speed changes on 640 starters in 222 races. **The reranked #1 changes in 14
+    of 240 races.** Reranked #1: logged 71 W / 159 ITM, corrected 67 W / 159 ITM (base
+    #1 74 W / 157 ITM). P(ITM) log loss summed: base 1207.54, logged 1197.00,
+    corrected 1196.70.
+  * **Reranker review (27):** base #1 8 W / 13 ITM; reranked #1 as logged 6 W / 17
+    ITM, with corrected speed 7 W / 17 ITM on the same 27. The set itself would be 28
+    (24 in both, 3 out, 4 in): there base #1 9 W / 14 ITM, corrected reranked #1 6 W /
+    17 ITM. The review count stays 27 as logged.
+  * Information: last speed also feeds the bridge (`last_race_speed_figure`): 449
+    bridged starters, 63 wrong. Corrected too, the base #1 changes in 1 of 223 races.
+* **Retraining** (`refit_check.py`, `results/refit.txt`; in memory, no pickle
+  written): 608 of the 1,910 training rows change (228 of 259 races; 259 stored
+  values above printed, 0 corrected; mean change -1.06). Refit on corrected rows:
+  best-speed weight 0.0122 to 0.0111, larger moves on the first-timer and
+  missing-speed terms (with corrected speed, missing equals first-timer on all 1,910
+  rows, so those two inputs become one). Race-grouped CV log loss corrected -
+  stored: -0.00034 (-0.00174, +0.00096); top-1 ITM 184 vs 181 of 259. Stored -
+  base: -0.00025 (-0.00429, +0.00377). The refit on today's stored rows does not
+  reproduce the live pickle exactly (max coefficient difference 0.038; not traced).

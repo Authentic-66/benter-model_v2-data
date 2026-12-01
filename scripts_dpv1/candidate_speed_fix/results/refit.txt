@@ -1,0 +1,28 @@
+rows 1910 races 259
+training rows whose best speed changes: 608 in 228 races | in re-read: 1910
+stored above printed 259 | corrected above printed 0 | mean change -1.06
+refit on stored rows reproduces the pickle: False max coef diff 0.03821137607567038
+                   feature      live  refit_stored  refit_corrected
+0      career_starts_delta  0.005226      0.005017         0.004969
+1               is_shipper -0.169831     -0.208042        -0.234503
+2           is_first_timer -0.464236     -0.449221        -0.237134
+3         pp_career_starts  0.010274      0.009413         0.006604
+4              pp_days_off -0.001142     -0.001129        -0.001191
+5          pp_races_in_60d -0.124211     -0.125591        -0.126915
+6   pp_best_speed__missing  0.064394      0.056259        -0.237134
+7            pp_best_speed  0.012692      0.012246         0.011069
+8    running_style_unknown -0.119477     -0.130838        -0.081298
+9        running_style__ep -0.060290     -0.052616        -0.040549
+10        running_style__p  0.190665      0.194368         0.206136
+11        running_style__s -0.000804      0.001008         0.029900 
+intercept -0.7859447219254193 -0.7441024778321649 -0.6280616085978182
+imputed median best speed: 79.0 78.0
+stored CV log loss 0.61501 top-1 ITM (181, 259)
+corrected CV log loss 0.61468 top-1 ITM (184, 259)
+base (no reranker) log loss 0.61527
+live pickle on corrected rows (in sample) log loss 0.61013
+CV log loss corrected - stored: -0.00034 (-0.00174, +0.00096)
+CV log loss stored - base: -0.00025 (-0.00429, +0.00377)
+CV log loss corrected - base: -0.00059 (-0.00437, +0.00329)
+rows where missing == first timer, corrected: 1910 stored: 1870
+note: the refit on stored rows does not reproduce the pickle exactly (max coefficient difference 0.038); the cause was not traced (trained 2026-09-01; the DB has changed since).
