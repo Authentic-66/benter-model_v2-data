@@ -1,0 +1,7 @@
+SA P4 c single fav <2-1, else top 3 | 2022: 194 seq +94%; 2023: 201 seq +99%; 2024: 209 seq +10% | {'plain': 604} | median pool 224512 | top 3 hits [508, 470, 318] of 4959
+FON P3 a top 2 | 2022: 202 seq +19%; 2023: 81 seq +81%; 2024: 68 seq +57% | {'plain': 343, 'special': 8} | median pool 1937 | top 3 hits [311, 148, 140] of 3954
+MVR P3 a top 2 | 2022: 564 seq +23%; 2023: 620 seq +14%; 2024: 582 seq +9% | {'plain': 1764, 'special': 2} | median pool 8280 | top 3 hits [321, 184, 174] of 16310
+CNL P3 c single fav <2-1, else top 3 | 2022: 64 seq +65%; 2023: 183 seq +30%; 2024: 159 seq +91% | {'plain': 405, 'special': 1} | median pool 9027 | top 3 hits [287, 204, 203] of 2696
+BTP P3 c single fav <2-1, else top 3 | 2022: 542 seq +26%; 2023: 551 seq +27%; 2024: 380 seq +15% | {'plain': 1466, 'special': 7} | median pool 3188 | top 3 hits [124, 98, 76] of 3272
+KEE P3 a top 2 | 2022: 256 seq +28%; 2023: 238 seq +27%; 2024: 245 seq -8% | {'plain': 737, 'special': 2} | median pool 85537 | top 3 hits [217, 152, 145] of 6856
+GP P3 a top 2 | 2022: 1551 seq +3%; 2023: 1460 seq +7%; 2024: 1499 seq -13% | {'plain': 4485, 'special': 25} | median pool 32835 | top 3 hits [263, 208, 173] of 35686

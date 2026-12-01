@@ -1,0 +1,16 @@
+cells 833 expected to qualify by luck: 3.8 | actual: 7
+   track cells 581 expected 2.8 actual 7
+   field cells 72 expected 0.3 actual 0
+   fav cells 72 expected 0.3 actual 0
+   pool cells 90 expected 0.4 actual 0
+   all cells 18 expected 0.1 actual 0
+ROI>0 expected: 29.9 actual 36
+                                rule  kind seg  races  days  adj_roi  adj_lo  adj_hi  adj_lo90   hit  top_share  rule_overall
+Pick 4 c single fav <2-1, else top 3 track  SA    604   276    0.658   0.022   1.349     0.119 0.070      0.103        -0.127
+                      Pick 3 a top 2 track FON    351   109    0.408  -0.003   0.876     0.056 0.302      0.138        -0.122
+                      Pick 3 a top 2 track MVR   1766   289    0.154  -0.015   0.351     0.007 0.276      0.021        -0.122
+Pick 3 c single fav <2-1, else top 3 track CNL    406    60    0.606  -0.043   1.274     0.070 0.145      0.108        -0.096
+Pick 3 c single fav <2-1, else top 3 track BTP   1473   275    0.237  -0.047   0.550    -0.006 0.147      0.039        -0.096
+                      Pick 3 a top 2 track KEE    739    99    0.163  -0.088   0.453    -0.054 0.225      0.032        -0.122
+                      Pick 3 a top 2 track  GP   4510   585   -0.005  -0.098   0.090    -0.085 0.222      0.007        -0.122
+exacta cells 408 ROI>0: 0 best: [['Exacta E5 box 2-3', 'BAQ', 805, -0.024, -0.241], ['Exacta E5 box 2-3', 'RP', 1805, -0.006, -0.138], ['Exacta E1 box top 2', 'CNL', 568, -0.004, -0.177]]

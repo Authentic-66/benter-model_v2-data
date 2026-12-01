@@ -1,0 +1,142 @@
+2022 races 26789 exactas usable 26572 P3 19147 P4 5780
+2023 races 26383 exactas usable 26161 P3 18418 P4 5705
+2024 races 25147 exactas usable 24819 P3 17313 P4 5445
+2025 races 23810 exactas usable 23589 P3 16454 P4 5286
+2026 races 20412 exactas usable 20184 P3 13937 P4 4720
+
+BASE AMOUNTS {'EX $1.0': 83512, 'EX $2.0': 38553, 'P3 $0.2': 4349, 'P3 $0.5': 55798, 'P3 $1.0': 25665, 'P3 $2.0': 1877, 'P3 $3.0': 1237, 'P4 $0.2': 961, 'P4 $0.5': 24088, 'P4 $1.0': 2502, 'P4 $2.0': 595}
+
+BY YEAR: races | exacta rows / usable | Pick 3 / usable | Pick 4 / usable
+2022 26789 | 26583 26572 | 19383 19147 | 5943 5780
+2023 26383 | 26172 26161 | 18719 18418 | 5917 5705
+2024 25147 | 24972 24819 | 17686 17313 | 5675 5445
+2025 23810 | 23607 23589 | 16782 16454 | 5495 5286
+2026 20412 | 20198 20184 | 14239 13937 | 4890 4720
+
+DUPLICATE / DROPPED ROWS {'EX misread or rare base $0.1 2022': 2, 'EX misread or rare base $0.1 2023': 1, 'EX misread or rare base $0.2 2022': 2, 'EX misread or rare base $0.2 2023': 5, 'EX misread or rare base $0.2 2024': 2, 'EX row printed twice 2022 MNR': 1011, 'EX row printed twice 2023 MNR': 967, 'EX row printed twice 2024 MNR': 1008, 'EX row printed twice 2025 MNR': 944, 'EX row printed twice 2026 MNR': 411, 'P3 misread or rare base $0.1 2023': 2, 'P3 misread or rare base $0.6 2023': 1, 'P3 misread or rare base $5.0 2025': 1, 'P3 misread or rare base $5.0 2026': 6, 'P3 row printed twice 2022 MNR': 279, 'P3 row printed twice 2023 MNR': 278, 'P3 row printed twice 2024 MNR': 278, 'P3 row printed twice 2025 MNR': 260, 'P3 row printed twice 2026 MNR': 117, 'P3 same numbers, other base or payoff (larger pool kept) 2022 CD': 1, 'P4 misread or rare base $0.6 2023': 1, 'P4 misread or rare base $5.0 2023': 1, 'P4 row printed twice 2022 MNR': 62, 'P4 row printed twice 2023 MNR': 74, 'P4 row printed twice 2024 MNR': 75, 'P4 row printed twice 2025 MNR': 53, 'P4 row printed twice 2026 MNR': 25}
+
+EXACTA ISSUES {(2022, 'winner differs from official winner'): 10, (2022, 'second differs from official second'): 1, (2023, 'winner differs from official winner'): 9, (2023, 'unreadable numbers'): 1, (2023, 'second differs from official second'): 1, (2024, 'winner differs from official winner'): 5, (2024, 'QH/Arabian race'): 147, (2024, 'second differs from official second'): 1, (2025, 'winner differs from official winner'): 18, (2026, 'second differs from official second'): 4, (2026, 'winner differs from official winner'): 10}
+
+PICK ISSUES
+('P3', 2022, 'kept, but one of several rows dropped: leg winner differs') 156
+('P3', 2022, 'kept, but one of several rows dropped: unreadable numbers') 30
+('P3', 2022, 'leg race not in the DB') 142
+('P3', 2022, 'leg winner differs') 29
+('P3', 2022, 'unreadable numbers') 65
+('P3', 2023, 'kept, but one of several rows dropped: leg winner differs') 175
+('P3', 2023, 'kept, but one of several rows dropped: unreadable numbers') 79
+('P3', 2023, 'leg race not in the DB') 128
+('P3', 2023, 'leg winner differs') 57
+('P3', 2023, 'leg without odds') 4
+('P3', 2023, 'unreadable numbers') 112
+('P3', 2024, 'QH/Arabian leg') 117
+('P3', 2024, 'kept, but one of several rows dropped: leg winner differs') 213
+('P3', 2024, 'kept, but one of several rows dropped: unreadable numbers') 150
+('P3', 2024, 'leg race not in the DB') 145
+('P3', 2024, 'leg winner differs') 22
+('P3', 2024, 'leg without odds') 6
+('P3', 2024, 'unreadable numbers') 83
+('P3', 2025, 'kept, but one of several rows dropped: leg winner differs') 111
+('P3', 2025, 'kept, but one of several rows dropped: unreadable numbers') 147
+('P3', 2025, 'leg race not in the DB') 197
+('P3', 2025, 'leg winner differs') 41
+('P3', 2025, 'leg without odds') 1
+('P3', 2025, 'unreadable numbers') 89
+('P3', 2026, 'kept, but one of several rows dropped: leg winner differs') 87
+('P3', 2026, 'kept, but one of several rows dropped: unreadable numbers') 210
+('P3', 2026, 'leg race not in the DB') 181
+('P3', 2026, 'leg winner differs') 39
+('P3', 2026, 'leg without odds') 5
+('P3', 2026, 'unreadable numbers') 77
+('P4', 2022, 'kept, but one of several rows dropped: unreadable numbers') 81
+('P4', 2022, 'leg race not in the DB') 53
+('P4', 2022, 'leg winner differs') 18
+('P4', 2022, 'unreadable numbers') 92
+('P4', 2023, 'kept, but one of several rows dropped: unreadable numbers') 76
+('P4', 2023, 'leg race not in the DB') 85
+('P4', 2023, 'leg winner differs') 28
+('P4', 2023, 'leg without odds') 2
+('P4', 2023, 'unreadable numbers') 97
+('P4', 2024, 'QH/Arabian leg') 24
+('P4', 2024, 'kept, but one of several rows dropped: unreadable numbers') 59
+('P4', 2024, 'leg race not in the DB') 71
+('P4', 2024, 'leg winner differs') 11
+('P4', 2024, 'leg without odds') 3
+('P4', 2024, 'unreadable numbers') 121
+('P4', 2025, 'kept, but one of several rows dropped: leg winner differs') 1
+('P4', 2025, 'kept, but one of several rows dropped: unreadable numbers') 4
+('P4', 2025, 'leg race not in the DB') 94
+('P4', 2025, 'leg winner differs') 21
+('P4', 2025, 'leg without odds') 2
+('P4', 2025, 'unreadable numbers') 92
+('P4', 2026, 'kept, but one of several rows dropped: unreadable numbers') 1
+('P4', 2026, 'leg race not in the DB') 33
+('P4', 2026, 'leg winner differs') 21
+('P4', 2026, 'leg without odds') 2
+('P4', 2026, 'unreadable numbers') 114
+
+EXTRA NUMBERS IN A LEG {('P4', 'extra number not a starter (scratch substitute)'): 20957, ('P3', 'extra number not a starter (scratch substitute)'): 16976, ('P3', 'ALL leg'): 781, ('P4', 'ALL leg'): 162, ('P3', 'extra number is a starter'): 31, ('P4', 'extra number is a starter'): 21}
+
+CARRYOVERS PARSED [('P4', 'LAD', '2022-05-09', 7, 12312), ('P4', 'LAD', '2022-05-10', 7, 21922), ('P4', 'LAD', '2022-05-16', 7, 53182), ('P4', 'LAD', '2022-05-17', 7, 77567), ('P4', 'CBY', '2022-07-31', 9, 5806), ('P4', 'CBY', '2022-09-10', 4, 23218), ('P4', 'CBY', '2022-09-17', 8, 14254), ('P4', 'MVR', '2022-10-24', 8, 3724), ('EX', 'FON', '2023-05-20', 4, 1), ('P4', 'LAD', '2023-06-12', 8, 7353), ('P4', 'LAD', '2023-06-25', 8, 3864), ('P4', 'LAD', '2023-07-01', 7, 4405), ('P4', 'CBY', '2023-09-13', 4, 32161), ('P4', 'MVR', '2024-01-24', 9, 7990), ('P4', 'CBY', '2024-06-27', 7, 12542), ('P4', 'MVR', '2025-01-15', 8, 4852), ('P4', 'CBY', '2025-06-28', 4, 8227), ('P4', 'CBY', '2025-06-28', 6, 9050), ('P4', 'CBY', '2026-08-01', 6, 5258), ('P4', 'LAD', '2026-08-24', 4, 3308), ('P4', 'LAD', '2026-09-02', 4, 4450)]
+
+SAMPLES
+('P3', 'TAM', '2022-01-01', 3, '6-1-6', '3correct', [['6'], ['1'], ['5']])
+('P3', 'TAM', '2022-01-01', 4, '1-6-5', '3correct', [['1'], ['5'], ['5']])
+('P3', 'GP', '2022-01-07', 8, '3-8-3', '3correct', [['3'], ['8'], ['7']])
+('P3', 'TAM', '2022-01-07', 3, '4-4-6', '3correct', [['4'], ['4'], ['2']])
+('P3', 'TAM', '2022-01-07', 4, '4-6-7', '3correct', [['4'], ['2'], ['7']])
+('P3', 'HOU', '2022-01-08', 7, '1-ALL-ALL', 'RACES7-8-9', [['4'], ['6'], ['1']])
+('P3', 'TAM', '2022-01-08', 8, '4-3-7', '3correct', [['4'], ['3'], ['6']])
+('P3', 'TAM', '2022-01-08', 9, '3-7-10', '3correct', [['3'], ['6'], ['10']])
+('EX', 'GG', '2022-01-14', 7, '4-2', [])
+('P3', 'GG', '2022-01-14', 7, '6-1-4', '3correct', [['6'], ['1'], []])
+('P3', 'GG', '2022-01-14', 8, '1-4-1', '3correct', [['1'], [], ['1']])
+('P4', 'GG', '2022-01-14', 8, '6-1/5-1/3/4/5-1', '4correct', [['6'], ['1'], [], ['1']])
+('EX', 'TUP', '2022-01-20', 4, '4-6', [])
+('P3', 'TUP', '2022-01-20', 4, '1/5/6-5-4', '3correct', [['5'], ['5'], []])
+('P4', 'TUP', '2022-01-20', 4, '5-1/5/6-5-4', '4correct', [['5'], ['5'], ['5'], []])
+('P3', 'TUP', '2022-01-20', 5, '5-4-8', '3correct', [['5'], [], ['8']])
+('P3', 'TUP', '2022-01-20', 6, '4-8-5', '3correct', [[], ['8'], ['5']])
+('P3', 'TAM', '2022-01-22', 9, '7-8-9', '3correct', [['7'], ['8'], ['8']])
+('P3', 'TAM', '2022-01-22', 10, '8-9-3', '3correct', [['8'], ['8'], ['3']])
+('EX', 'TUP', '2022-01-25', 2, '3-6', [])
+('P3', 'TUP', '2022-01-25', 3, '1/2/4-3-1', '3correct', [['1', '4'], [], ['1']])
+('P3', 'TUP', '2022-01-25', 4, '3-1-4/7', '3correct', [[], ['1'], ['7']])
+('P4', 'TUP', '2022-01-25', 4, '1/2/4-3-1-4/7', '4correct', [['1', '4'], [], ['1'], ['7']])
+('P3', 'PEN', '2022-01-28', 8, '6-3/5-3/57', '3correct', [['6'], ['3'], ['5']])
+('P3', 'TAM', '2022-02-06', 6, '7-5-1/3/7/8/9', '3correct', [['7'], ['5'], ['2']])
+('P3', 'GP', '2022-02-12', 5, '1-4-4', '3correct', [['1'], ['9'], ['4']])
+('P3', 'TAM', '2022-02-13', 4, '6-5-11', '3correct', [['6'], ['5'], ['9']])
+('P3', 'TAM', '2022-02-13', 5, '5-11-7', '3correct', [['5'], ['9'], ['7']])
+('P3', 'TAM', '2022-02-16', 9, '3-1-7/9', '3correct', [['3'], ['1'], ['6']])
+('P3', 'TUP', '2022-02-18', 8, '4-4/5-2', '3correct', [['4'], ['5'], []])
+('P4', 'TUP', '2022-02-18', 8, '3-4-4/5-2', '4correct', [['3'], ['4'], ['5'], []])
+('P3', 'TAM', '2022-02-20', 8, '8-9-8', '3correct', [['8'], ['9'], ['1']])
+('P3', 'TAM', '2022-02-20', 9, '9-8-6', '3correct', [['9'], ['1'], ['6']])
+('P3', 'TAM', '2022-02-23', 3, '7-6-5', '3correct', [['7'], ['6'], ['9']])
+('P3', 'TAM', '2022-02-23', 4, '6-5-2', '3correct', [['6'], ['9'], ['2']])
+('P3', 'TAM', '2022-02-25', 8, '5-4-1', '3correct', [['5'], ['4'], ['2']])
+('P3', 'TAM', '2022-02-25', 9, '4-1-1', '3correct', [['4'], ['2'], ['1']])
+('P3', 'TAM', '2022-02-26', 8, '3-7-6', '3correct', [['3'], ['7'], ['11']])
+('P3', 'TAM', '2022-02-26', 9, '7-6-10', '3correct', [['7'], ['11'], ['10']])
+('P3', 'GP', '2022-02-27', 9, '5-5-6', '3correct', [['5'], ['9'], ['6']])
+('P3', 'TAM', '2022-03-05', 3, '1-1-7', '3correct', [['1'], ['1'], ['2']])
+('P3', 'TAM', '2022-03-05', 4, '1-7-9', '3correct', [['1'], ['2'], ['9']])
+('P3', 'TAM', '2022-03-06', 4, '5-1-1', '3correct', [['5'], ['1'], ['4']])
+('P3', 'TAM', '2022-03-11', 3, '6-6-7', '3correct', [['6'], ['6'], ['3']])
+('P3', 'TAM', '2022-03-11', 4, '6-7-2', '3correct', [['6'], ['3'], ['2']])
+('P3', 'TAM', '2022-03-12', 3, '4-2-12', '3correct', [['4'], ['2'], ['1']])
+('P3', 'TAM', '2022-03-12', 4, '2-12-3', '3correct', [['2'], ['1'], ['3']])
+('P3', 'FG', '2022-03-13', 8, '2-3-5', '3correct', [['2'], ['6'], ['5']])
+('P3', 'TAM', '2022-03-23', 7, '5-1-4', '3correct', [['5'], ['1'], ['2']])
+('P3', 'TAM', '2022-03-23', 8, '1-4-3', '3correct', [['1'], ['2'], ['3']])
+('P3', 'TAM', '2022-03-30', 4, '5-8-8', '3correct', [['5'], ['8'], ['6']])
+('P3', 'TAM', '2022-03-30', 5, '8-8-6', '3correct', [['8'], ['6'], ['6']])
+('P3', 'TAM', '2022-04-01', 3, '3-1-12', '3correct', [['3'], ['1'], ['2']])
+('P3', 'TAM', '2022-04-01', 4, '1-12-3', '3correct', [['1'], ['2'], ['3']])
+('P3', 'GP', '2022-04-02', 9, '4-1-3', '3correct', [['4'], ['4'], ['3']])
+('P3', 'TAM', '2022-04-02', 5, '10-5-6', '3correct', [['10'], ['5'], ['5']])
+('P3', 'TAM', '2022-04-02', 6, '5-6-1', '3correct', [['5'], ['5'], ['1']])
+('P3', 'TAM', '2022-04-03', 3, '4-4-3', '3correct', [['4'], ['4'], ['5']])
+('P3', 'TAM', '2022-04-03', 4, '4-3-1', '3correct', [['4'], ['5'], ['1']])
+('P3', 'TAM', '2022-04-06', 3, '6-3-3', '3correct', [['6'], ['3'], ['2']])
