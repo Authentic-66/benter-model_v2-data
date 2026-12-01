@@ -1321,3 +1321,12 @@ stage restarts from 2023 and replaces the table), `score_arms.py arm B`, then D 
 ### 2026-11-30: 1.4 verdict recorded; arm C DROPPED (Doug)
 
 * Roadmap entry "RESULT 2026-11-30". Arm C not run (memory), not needed. Step 5 is closed.
+
+### 2026-11-30: speed reader fix (scratch, `candidate_speed_fix/`), STOPPED for low memory, waiting on Doug
+
+* Built: `pp_speed_fix.py` (SPD read from its own column; switch `BENTER_PP_SPEED_FIX`, default off; live parser not edited),
+  `reread_all.py` (one JSON per stored card, resumable, not committed), `speed_fix_proof.py`, `rescore_logged.py`, `tally.py`, `refit_check.py` (the last three not run).
+* The first version failed the proof on 7 DED rows (yard-distance sprints on another figure scale), plus minus figures read without the
+  sign; both rules added and every card restarted. Claude Code killed the re-read (3 processes) for low memory: 53 of 90 cards done. Not restarted.
+**Resume (on Doug's word):** `python candidate_speed_fix/reread_all.py` with SPEED_FIX_CACHE="D:/Benter Model_v2 Data/scratch_wide/speed_fix_cache" (one process, skips finished cards), then speed_fix_proof, hand check
+20, rescore_logged, tally, refit_check, PHASE_6E entry, STATE_OF_MODEL_2026-11-30.md.
