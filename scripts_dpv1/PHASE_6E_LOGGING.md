@@ -3813,3 +3813,15 @@ code 2026-12-01):
   changed (per-table fingerprint).
 * **Until then:** drop duplicates on all row fields before any query that
   sums or counts MNR payouts.
+
+### Status at close, 2026-12-02
+
+* Live DB sha256 `57ab4f4f6ce1` (verified after the 12/01 release). Card builds
+  can resume.
+* Next DED card: runbook B+C as usual. It is the first card of the new
+  side-by-side streak (1/14).
+* HOLD_STATUS unchanged. The exotics study is closed (holdout 0 of 5 pass; see
+  PHASE_6D_ROADMAP "Exotics study").
+* Open for Doug, both proposed above and not fixed: the `stage_pp_entries`
+  commit bug (until fixed: after a failed `load`, restore the `-run.bak`) and
+  the MNR duplicate payout rows.
