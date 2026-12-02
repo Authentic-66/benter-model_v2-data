@@ -8055,3 +8055,8 @@ Left out by the 2-per-rule cap: Pick 3 a at KEE (+16%, lower bound -9%) and GP (
   fail: a FAIL does not prove there is nothing, and a PASS is only worth a morning-line
   check and a forward test. Not a betting go-ahead. HOLD_STATUS is unchanged.
 * Final-odds look-ahead favours the Pick tickets (see the known bias).
+
+**HOLDOUT APPROVED by Doug 2026-12-01** for the shortlist exactly as written above,
+with the registered pass mark (own-money column, holdout ROI > 0% and the 5th
+percentile above -5%).
+* Interpretation, set before the holdout: with 5 pairs, the chance that at least one passes by luck is roughly 10-20%. A PASS means a lead to paper-track for at least 3 months on new races. It doesn't mean real money. A FAIL with low power doesn't prove there's no edge, but nothing gets bet on it.
