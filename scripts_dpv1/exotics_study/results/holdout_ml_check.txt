@@ -1,0 +1,27 @@
+sequences skipped: {'a starter without a morning line': 3}
+                            rule      ranking  seqs  days                tracks  cost     ret  hit   roi    p5   p95  ticket_differs
+                      P3 a top 2   final odds   469    71 CT DED ELP EVD GP MNR  3752 3904.32 21.1   4.1 -26.3  38.3            89.8
+                      P3 a top 2 morning line   469    71 CT DED ELP EVD GP MNR  3752 3073.15 15.8 -18.1 -45.0  11.1            89.8
+P3 c single fav <2-1, else top 3   final odds   469    71 CT DED ELP EVD GP MNR  1433 1476.70 10.7   3.0 -32.7  44.2            97.4
+P3 c single fav <2-1, else top 3 morning line   469    71 CT DED ELP EVD GP MNR  6421 4563.36 19.4 -28.9 -48.4  -9.0            97.4
+P4 c single fav <2-1, else top 3   final odds   128    64     CT DED ELP EVD GP   560  748.90  7.8  33.7 -53.5 152.5            97.7
+P4 c single fav <2-1, else top 3 morning line   128    64     CT DED ELP EVD GP  4148 3215.49 15.6 -22.5 -52.9  11.5            97.7
+
+by track (own money ROI %, final odds vs morning line):
+  P3 a top 2 CT: n 82 | -12 vs -38
+  P3 a top 2 DED: n 182 | +4 vs -2
+  P3 a top 2 ELP: n 14 | +330 vs -100
+  P3 a top 2 EVD: n 65 | -49 vs -18
+  P3 a top 2 GP: n 124 | +7 vs -18
+  P3 a top 2 MNR: n 2 | -100 vs -100
+  P3 c single fav <2-1, else top 3 CT: n 82 | +102 vs -0
+  P3 c single fav <2-1, else top 3 DED: n 182 | -3 vs -21
+  P3 c single fav <2-1, else top 3 ELP: n 14 | +1 vs -100
+  P3 c single fav <2-1, else top 3 EVD: n 65 | -87 vs -29
+  P3 c single fav <2-1, else top 3 GP: n 124 | +13 vs -47
+  P3 c single fav <2-1, else top 3 MNR: n 2 | -100 vs -100
+  P4 c single fav <2-1, else top 3 CT: n 24 | +154 vs +60
+  P4 c single fav <2-1, else top 3 DED: n 55 | +48 vs -38
+  P4 c single fav <2-1, else top 3 ELP: n 1 | -100 vs -100
+  P4 c single fav <2-1, else top 3 EVD: n 9 | -100 vs +92
+  P4 c single fav <2-1, else top 3 GP: n 39 | -20 vs -30

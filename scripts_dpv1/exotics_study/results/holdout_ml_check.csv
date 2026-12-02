@@ -1,0 +1,7 @@
+rule,ranking,seqs,days,tracks,cost,ret,hit,roi,p5,p95,ticket_differs
+P3 a top 2,final odds,469,71,CT DED ELP EVD GP MNR,3752,3904.32,21.1,4.1,-26.3,38.3,89.8
+P3 a top 2,morning line,469,71,CT DED ELP EVD GP MNR,3752,3073.15,15.8,-18.1,-45.0,11.1,89.8
+"P3 c single fav <2-1, else top 3",final odds,469,71,CT DED ELP EVD GP MNR,1433,1476.7,10.7,3.0,-32.7,44.2,97.4
+"P3 c single fav <2-1, else top 3",morning line,469,71,CT DED ELP EVD GP MNR,6421,4563.36,19.4,-28.9,-48.4,-9.0,97.4
+"P4 c single fav <2-1, else top 3",final odds,128,64,CT DED ELP EVD GP,560,748.9,7.8,33.7,-53.5,152.5,97.7
+"P4 c single fav <2-1, else top 3",morning line,128,64,CT DED ELP EVD GP,4148,3215.49,15.6,-22.5,-52.9,11.5,97.7

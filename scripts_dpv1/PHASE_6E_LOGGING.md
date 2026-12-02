@@ -3766,3 +3766,50 @@ failure is known.
   `ensure_pp_raw_table`. Then a normal load must give the same rows as today.
 * **Until then:** after a failed `load`, restore the `-run.bak` rather than
   continuing.
+
+### Live data issue logged 2026-12-01, NOT FIXED: MNR exotic payout rows are stored twice
+
+Found by the exotics study. MNR chart PDFs list their payout block twice and the
+loader keeps both, so `exotic_payouts` holds every MNR row twice (same race,
+wager, numbers, payoff and pool, new id). Extra rows in the live DB: 2021 4,187;
+2022 3,912; 2023 3,782; 2024 3,939; 2025 3,656; 2026 1,594 = **21,070**. No other
+track has an exact duplicate row. `scratch_wide/wide.db` has the same duplicates.
+Nothing was changed.
+
+**Who reads `exotic_payouts`, and whether MNR is double-counted** (checked in the
+code 2026-12-01):
+* Card night is not affected. `card_picks.py` does not read payouts.
+  `tracking/ticket_replay.py`, `tracking/bet_type_hits.py` and
+  `tracking/paired_2026-11-01/run_card.py` read DED only.
+* Already safe: `dpv1_metrics.load_payouts` (drops duplicates, with a comment
+  saying MNR is doubled), `validate_phase6a.py` and `scripts_v2a/itm_metrics.py`
+  (take the first row per race and wager), `exotics_study/extract.py` (drops
+  duplicates), `exotics_study/don_p4.py` (DED, uses a set).
+* **Affected:**
+  * `payout_model.py` `_collect`/`fit`: every MNR row enters the fit twice. The
+    MNR cells change only where some MNR days are not doubled. The all-track
+    fallback and the field-size corrections give MNR double weight.
+    `dpv1_payout_model.json` (fitted 2026-08-22, 99,021 rows) was built this way.
+    `handicap_card.py` and `ticket_ev.py` use it; neither is part of card night.
+  * Row counts: `run_validation.py`, `analyze_full_load.py`,
+    `candidate_1_4/step3_checks.py` (per-race payout count) and the exotics data
+    check (`exotics_study/check2.py`, where it was reported) count MNR rows twice.
+  * Any new ad-hoc query that sums payoffs, or counts payout rows, over MNR.
+* **Proposed fix (later, on Doug's approval, scratch first by the runbook
+  rule):**
+  1. Loader: in `db_loader.ingest_exotics`, skip a row identical to one already
+     taken for that race (wager type, numbers, qualifier, payoff, pool,
+     carryover). This is per race, so a real dead-heat row (different numbers)
+     is kept.
+  2. Data: one script that deletes the higher-id copy of each exact duplicate,
+     dry run first (sha256 unchanged on a scratch copy), then expected count
+     21,070, then live.
+  3. Refit `payout_model` only if a tool that uses it comes back into use.
+* **Proposed test:** load an MNR chart into a scratch copy and check that each
+  payout row is stored once and the row count matches the payout lines on the
+  PDF. A DED dead-heat chart must keep both rows. After the clean-up, a
+  `GROUP BY` on all row fields must return no group with more than 1 row (every
+  track and year), and MNR must lose exactly 21,070 rows with no other table
+  changed (per-table fingerprint).
+* **Until then:** drop duplicates on all row fields before any query that
+  sums or counts MNR payouts.

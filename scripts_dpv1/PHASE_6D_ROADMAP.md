@@ -8060,3 +8060,34 @@ Left out by the 2-per-rule cap: Pick 3 a at KEE (+16%, lower bound -9%) and GP (
 with the registered pass mark (own-money column, holdout ROI > 0% and the 5th
 percentile above -5%).
 * Interpretation, set before the holdout: with 5 pairs, the chance that at least one passes by luck is roughly 10-20%. A PASS means a lead to paper-track for at least 3 months on new races. It doesn't mean real money. A FAIL with low power doesn't prove there's no edge, but nothing gets bet on it.
+
+**HOLDOUT RESULT (2026-12-01): 0 of 5 PASS.** Run on 2025-01-01 to 2026-11-28 with
+`exotics_study/holdout.py`. The grading functions are explore.py's own and
+unchanged. Output: `results/holdout.txt`, `holdout.csv`. Own money in the pool.
+
+| # | Pair | n | Hit | ROI | 90% interval | Needed to pass | Verdict |
+|---|---|---|---|---|---|---|---|
+| 1 | Pick 4 c, SA | 443 | 7.2% | +6.8% | -33 to +52 | about +38% | FAIL |
+| 2 | Pick 3 a, FON | 142 | 18.3% | +14.1% | -32 to +73 | about +47% | FAIL |
+| 3 | Pick 3 a, MVR | 417 | 26.4% | +18.5% | -11 to +49 | about +25% | FAIL |
+| 4 | Pick 3 c, CNL | 455 | 9.2% | +8.2% | -37 to +58 | about +42% | FAIL |
+| 5 | Pick 3 c, BTP | 713 | 12.9% | +5.3% | -21 to +34 | about +23% | FAIL |
+
+* All five fail on the 5th percentile; all five ROIs are above 0%. By year they
+  swing hard: MVR +40% / -51%, CNL +51% / -47%, BTP -18% / +30%, FON -15% /
+  +42%, SA +9% / +5% (2025 / 2026).
+* No carry-in sequences in any pair.
+* Luck under no edge, if each pair's true ROI is its rule's explore average (-10%
+  to -13%): each passes 2-4% of the time (normal) or 0.2-2.4% (holdout bootstrap
+  shifted). At least one of 5 passes 13% (normal) or 7.5% (bootstrap). If every
+  true ROI were 0%: 33%.
+* **Morning-line check.** None of the 5 tracks has a PP card, so it cannot be run
+  on the pairs. On the 469 Pick 3 and 128 Pick 4 holdout sequences that do have
+  PP cards (CT, DED, ELP, EVD, GP, MNR), the same rules ranked by morning line
+  instead of final odds: Pick 3 a +4% -> -18%, Pick 3 c +3% -> -29%, Pick 4 c
+  +34% -> -23% (`results/holdout_ml_check.txt`). Rule c singles far less often by
+  morning line, so its cost rises 4-7 times. The final-odds look-ahead is worth
+  about 20-55 ROI points. **This bias is in every result in this study.**
+* Per the interpretation set before the run: FAIL with low power does not prove
+  there is no edge, but nothing gets bet on it. No paper-tracking lead.
+  HOLD_STATUS unchanged.

@@ -1,0 +1,21 @@
+HOLDOUT 2025-01-01 to 2026-11-28, own money in the pool (registered column)
+                                   pair   n  n_own  days  cost     ret  hit  roi    p5  p95  lo95  hi95 verdict  printed_roi  need  top_share  carry_in_left_out
+ P4 c single fav <2-1, else top 3 | SA 443    443   185  2071 2212.55  7.2  6.8 -33.1 51.7 -39.4  62.4    FAIL          6.9  37.7       12.7                  0
+                      P3 a top 2 | FON 142    142    59  1136 1296.67 18.3 14.1 -31.5 72.7 -38.4  84.3    FAIL         28.9  46.6       21.6                  0
+                      P3 a top 2 | MVR 417    417    67  3336 3951.83 26.4 18.5 -10.9 48.9 -16.8  55.0    FAIL         19.7  24.5        3.9                  0
+P3 c single fav <2-1, else top 3 | CNL 455    455    73  1733 1874.60  9.2  8.2 -36.7 58.0 -43.1  69.4    FAIL          9.6  42.2        9.2                  0
+P3 c single fav <2-1, else top 3 | BTP 713    713   178   997 1049.67 12.9  5.3 -21.0 34.0 -26.1  40.8    FAIL          6.1  22.8        6.1                  0
+
+P4 c single fav <2-1, else top 3 | SA | 2025: n 233 +9%; 2026: n 210 +5%
+P3 a top 2 | FON | 2025: n 70 -15%; 2026: n 72 +42%
+P3 a top 2 | MVR | 2025: n 319 +40%; 2026: n 98 -51%
+P3 c single fav <2-1, else top 3 | CNL | 2025: n 259 +51%; 2026: n 196 -47%
+P3 c single fav <2-1, else top 3 | BTP | 2025: n 369 -18%; 2026: n 344 +30%
+
+LUCK UNDER NO EDGE (true ROI = the rule's overall explore ROI)
+  SA P4 c single fav <2-1, else top 3: rule ROI -12.7%, holdout sd 26.0%, ROI needed +37.7% | P(pass) normal 2.6%, shifted bootstrap 1.5% | if true ROI were 0%: 7.3%
+  FON P3 a top 2: rule ROI -12.2%, holdout sd 31.4%, ROI needed +46.6% | P(pass) normal 3.1%, shifted bootstrap 1.8% | if true ROI were 0%: 6.9%
+  MVR P3 a top 2: rule ROI -12.2%, holdout sd 17.9%, ROI needed +24.5% | P(pass) normal 2.0%, shifted bootstrap 0.2% | if true ROI were 0%: 8.6%
+  CNL P3 c single fav <2-1, else top 3: rule ROI -9.6%, holdout sd 28.7%, ROI needed +42.2% | P(pass) normal 3.5%, shifted bootstrap 2.4% | if true ROI were 0%: 7.1%
+  BTP P3 c single fav <2-1, else top 3: rule ROI -9.6%, holdout sd 16.9%, ROI needed +22.8% | P(pass) normal 2.8%, shifted bootstrap 1.8% | if true ROI were 0%: 8.9%
+  at least one of 5 passes: normal 13.3%, shifted bootstrap 7.5% | if every true ROI were 0%: 33.2%
