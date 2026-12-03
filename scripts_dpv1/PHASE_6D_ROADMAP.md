@@ -8193,3 +8193,19 @@ qualifies under the written rule; no second or third.
   Interpretation as in the exotics study: a PASS = paper-track for 3 months on new
   races, not real money; a FAIL with low power does not prove there is no edge, but
   nothing gets bet on it. HOLD_STATUS unchanged.
+
+**Holdout DECLINED on 2026-12-03, before running (Doug).** Only 1 of 93 eligible
+cells met the bar (about what noise would produce), its explore ROI was negative
+(-3.6%), and its "unknown trainer" group means something different in 2022 (history
+before the archive) than in 2025-26 (genuinely low-volume trainers), so the holdout
+wouldn't test the same rule. The tie-break wording above is accepted as written.
+
+**Conclusions (study CLOSED 2026-12-03).**
+* The crowd prices debut runners correctly on win: 10.2% actual against 10.2%
+  implied (all tracks, explore).
+* Trainer debut records sort win % but are fully priced: every band loses 22-28%
+  on $2 win.
+* Odds-movement first look (2026 PP cards only, small sample): heavily backed debut
+  runners were overbet (62% ITM but -48% win ROI), and drifting debut runners
+  rarely won (4.1%).
+* No rule goes forward. Holdout never graded. HOLD_STATUS unchanged.
