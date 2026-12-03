@@ -8091,3 +8091,58 @@ unchanged. Output: `results/holdout.txt`, `holdout.csv`. Own money in the pool.
 * Per the interpretation set before the run: FAIL with low power does not prove
   there is no edge, but nothing gets bet on it. No paper-tracking lead.
   HOLD_STATUS unchanged.
+
+## First-time starter study (2026-12-03)
+
+Doug's request, read-only, prompted by DED 12/03 R3 (#7 She's More Wicked, trainer
+Allen Landry, debut, 6-1 ML -> 9-5 favourite, won) and R1 (#7 Rescue Squad, 8-1 ML
+-> 8-5, 2nd). The model stays on HOLD and this study does not touch it, the live DB,
+the runbook or the pipeline. Data: `scratch_wide/wide.db` (charts through
+2026-11-28); PP cards from `pp_entries_raw` (read-only). Scripts and output:
+`scripts_dpv1/debut_study/`.
+
+**Split, written 2026-12-03 before any result was computed.**
+* **EXPLORE = 2022-01-01 to 2024-12-31.** Steps 3-4 and every choice.
+* **HOLDOUT = 2025-01-01 to 2026-11-28.** No debut result is graded on it until
+  Doug approves the shortlist. Step 1 counts runners in all years; it grades nothing.
+* Step 5 (odds movement) uses PP cards, which exist for 2026 only (all holdout
+  years). It is a first look with no pass or fail, and it plays no part in the
+  shortlist.
+
+**Definitions, fixed before results.**
+* **First-time starter (debut):** chart Last Raced is blank (`---`). Cross-check:
+  no earlier start for the same horse_id in wide.db. Disagreements are counted both
+  ways; the chart field is the definition.
+* **Runners:** starters in Thoroughbred races (QuarterHorse and Arabian races out;
+  races with no breed kept), non-betting starters out, runners with no final odds
+  out. Coupled entries are graded per runner as charted.
+* **Comparison group:** the other (non-debut) runners in the same races, i.e. races
+  with at least one debut runner.
+* **Grading:** official finish order. $2 win / place / show ROI from the chart's
+  payouts (dead-heat payouts as charted). Implied win % = 1/(odds+1), normalised to
+  sum to 1 within the race (takeout removed); the raw figure is also shown.
+* **Final-odds bands:** under 2-1 (< 2.0); 2-1 to 4-1 (2.0 to < 4.5); 9-2 to 9-1
+  (4.5 to < 10.0); 10-1+ (>= 10.0).
+* **Trainer key:** last name + first name (middle initials dropped; "Last, First M"
+  and "Last First M" forms joined). Trainer debut record is point-in-time: the
+  trainer's debut runners at ALL tracks in wide.db, races in the 730 days before
+  the race day (that day excluded). Bands: fewer than 10 debut starters =
+  "unknown"; under 10%; 10-19%; 20%+. Tracks enter the archive from 2021-2022, so
+  early-2022 records are short and lean to "unknown".
+* **Odds movement (step 5):** ratio = final odds / morning line. Shortened a lot:
+  < 0.5; shortened: 0.5 to < 0.8; about the same: 0.8 to 1.25; drifted: > 1.25.
+  PP rows joined to chart runners by track, date, race and program number. Final
+  odds are not known when the bet is made, so this is optimistic.
+* **Interval:** 95% bootstrap by race day (track and date), 2,000 resamples, on the
+  explore; the holdout uses the 5th percentile of the same bootstrap.
+
+**Shortlist rule (Doug).** From steps 3-4 only. A rule = a bet type ($2 win, place
+or show) on debut runners in one cell of scope (DED or all tracks) x trainer band
+(or all) x final-odds band (or all). At most 3 rules, each with at least 200 explore
+bets and a 95% lower bound above -10%. If more than 3 qualify: highest lower bound
+first, at most one per bet type-and-scope pair unless fewer than 3 would remain.
+**Pass mark on the holdout, each rule on its own:** ROI above 0% AND the 5th
+percentile above -5%. Interpretation as in the exotics study: a PASS means a lead
+to paper-track for 3 months on new races, not real money; a FAIL with low power
+does not prove there is no edge, but nothing gets bet on it. HOLD_STATUS unchanged.
+The shortlist is written here before the holdout is run.
