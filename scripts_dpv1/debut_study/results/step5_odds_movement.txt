@@ -1,0 +1,31 @@
+PP rows 6839; joined to charted runners 4875; name agrees 4849; no ML 1
+usable runners 4848 in 623 races; debut 339; races with a debut 113
+by track: track     CT   DED  ELP  EVD    GP  MNR
+runners  787  1980  164  743  1118   56
+debut     29   132   39   43    96    0
+
+FIRST LOOK, SMALL SAMPLE, NO PASS OR FAIL. Final odds are not known when the bet is made: optimistic.
+              group                   move    n  win%  imp%  itm%  win_roi  place_roi  show_roi
+              debut                    all  339   8.3  10.5  31.3    -32.5      -16.6     -21.9
+              debut shortened a lot (<0.5)   29  17.2  24.1  62.1    -47.9      -33.1      -5.8
+              debut    shortened (0.5-0.8)   60  15.0  18.1  45.0    -31.2      -28.9     -20.1
+              debut  about same (0.8-1.25)   78   9.0  11.5  34.6     -0.3       17.2      -5.4
+              debut        drifted (>1.25)  172   4.1   5.2  19.8    -44.9      -24.9     -32.5
+  other, same races                    all  583  14.6  13.2  40.1    -33.7      -25.6     -16.5
+  other, same races shortened a lot (<0.5)   74  41.9  35.8  70.3     -8.2      -18.6      -9.2
+  other, same races    shortened (0.5-0.8)   89  22.5  20.7  57.3     -9.6      -15.8     -14.9
+  other, same races  about same (0.8-1.25)  105  19.0  13.8  48.6      1.8       -4.6      -4.3
+  other, same races        drifted (>1.25)  315   4.4   5.6  25.4    -58.4      -37.1     -22.7
+other, all PP races                    all 4509  13.2  12.9  38.9    -24.0      -26.5     -22.1
+other, all PP races shortened a lot (<0.5)  505  32.7  31.5  68.3    -17.5      -17.0      -8.5
+other, all PP races    shortened (0.5-0.8)  732  22.8  20.9  58.3    -12.3      -11.8      -8.1
+other, all PP races  about same (0.8-1.25) 1017  13.8  13.7  44.3    -17.7      -21.2     -15.9
+other, all PP races        drifted (>1.25) 2255   5.4   5.8  23.6    -32.2      -35.8     -32.4
+
+DED debut runners: 132; by move:
+                         n  wins  itm   ret
+move                                       
+about same (0.8-1.25)   33     2   11  29.2
+drifted (>1.25)         47     3    8  79.2
+shortened (0.5-0.8)     34     5   15  52.6
+shortened a lot (<0.5)  18     2   11  16.6

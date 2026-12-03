@@ -1,0 +1,22 @@
+entry_id,race_id,race_date,track,race_num,breed,horse_id,trainer_id,trainer,program_num,last_raced_raw,final_odds,fin,finish_status,win_payout,place_payout,show_payout,non_betting,tkey,debut_chart,debut_db,year
+255740,29539,2026-07-26,ELP,5,Thoroughbred,3128,261,"Asmussen, Steven",9,---,6.48,8.0,finished,,,,0,asmussen|steven,True,False,2026
+255803,29547,2026-07-31,ELP,4,Thoroughbred,3621,492,"Harty, Eoin",2,---,4.56,3.0,finished,,,4.0,0,harty|eoin,True,False,2026
+255986,29567,2026-08-02,ELP,5,Thoroughbred,4092,258,"Cox, Brad",8,---,8.09,3.0,finished,,,5.76,0,cox|brad,True,False,2026
+256108,29581,2026-08-07,ELP,9,Thoroughbred,1554,261,"Asmussen, Steven",10,---,26.34,11.0,finished,,,,0,asmussen|steven,True,False,2026
+333908,39744,2025-12-20,FG,4,Thoroughbred,157,46,"DeVaux, Cherie",6,---,1.6,1.0,finished,5.2,3.6,3.0,0,devaux|cherie,True,False,2025
+337023,40136,2026-03-07,FG,5,Thoroughbred,438,258,"Cox, Brad",4,---,14.9,8.0,finished,,,,0,cox|brad,True,False,2026
+358554,43136,2026-10-30,GP,1,Thoroughbred,2412,210,"David, Carlos",3,---,18.3,4.0,finished,,,,0,david|carlos,True,False,2026
+398163,49685,2026-04-23,AQU,1,Thoroughbred,2737,226,"Summers, Chad",7,---,14.09,2.0,finished,,13.0,6.4,0,summers|chad,True,False,2026
+471080,60822,2026-04-28,CD,5,Thoroughbred,5060,286,"Stewart, Dallas",10,---,9.77,3.0,finished,,,7.04,0,stewart|dallas,True,False,2026
+471984,60925,2026-05-15,CD,4,Thoroughbred,2521,151,"Casse, Mark",1,---,3.43,1.0,finished,8.86,5.38,3.64,0,casse|mark,True,False,2026
+473509,61123,2026-06-14,CD,6,Thoroughbred,5712,258,"Cox, Brad",11,---,2.94,7.0,finished,,,,0,cox|brad,True,False,2026
+524600,68010,2026-08-08,DMR,1,Thoroughbred,3153,654,"Mullins, Jeff",1,---,11.9,4.0,finished,,,,0,mullins|jeff,True,False,2026
+620396,82515,2025-08-16,IND,6,Thoroughbred,738,2119,"Cunningham, S.",10,---,4.2,3.0,finished,,,3.8,0,cunningham|s,True,False,2025
+640606,85285,2025-04-18,KEE,2,Thoroughbred,2232,397,"D'Angelo, Jose",5,---,3.46,3.0,finished,,,3.2,0,dangelo|jose,True,False,2025
+643911,85662,2026-10-07,KEE,8,Thoroughbred,1446,165,"Walsh, Brendan",6,---,6.74,8.0,finished,,,,0,walsh|brendan,True,False,2026
+644287,85706,2026-10-14,KEE,5,Thoroughbred,625,258,"Cox, Brad",9,---,3.94,5.0,finished,,,,0,cox|brad,True,False,2026
+678329,90379,2025-09-26,LRL,10,Thoroughbred,1841,198,"Duarte, Jr., Jorge",3,---,13.4,7.0,finished,,,,0,duarte|jr,True,False,2025
+746750,99588,2025-12-12,OP,7,Thoroughbred,1806,258,"Cox, Brad",1,---,4.4,2.0,finished,,6.6,4.8,0,cox|brad,True,False,2025
+867334,118425,2026-09-11,RP,1,Thoroughbred,1776,2574,"Gustafson, Austin",3,---,5.9,5.0,finished,,,,0,gustafson|austin,True,False,2026
+899825,122924,2026-06-11,SA,4,Thoroughbred,4917,707,"Hanson, Ryan",2,---,26.2,6.0,finished,,,,0,hanson|ryan,True,False,2026
+958141,131522,2026-06-25,TDN,2,Thoroughbred,1650,1558,"Rivera, Nestor",1,---,1.4,2.0,finished,,3.0,2.2,0,rivera|nestor,True,False,2026

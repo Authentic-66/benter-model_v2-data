@@ -1,0 +1,2 @@
+holdout bets, show / ALL / unknown trainer / under 2-1: 103  by year: {2025: 51, 2026: 52}
+unknown share of holdout debuts by year: {2025: 0.27, 2026: 0.27}

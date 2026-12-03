@@ -1,0 +1,14 @@
+cells looked at: 150; with >= 200 bets: 93; ROI > 0: 1; lower bound > -10%: 1
+
+Top 10 by lower bound (>= 200 bets):
+scope     tband      band   bet    n   roi    lo   hi
+  ALL   unknown under 2-1  show  335  -3.6  -9.6  2.2
+  ALL under 10% under 2-1 place  262  -0.7 -10.5  8.3
+  ALL       all under 2-1  show 1807  -8.6 -11.1 -5.9
+  ALL under 10% under 2-1  show  249  -4.2 -11.2  2.7
+  ALL       all under 2-1 place 1891  -9.8 -13.2 -6.4
+  ALL    10-19% under 2-1  show  667 -10.9 -15.3 -6.3
+  ALL      20%+ under 2-1 place  575  -9.3 -15.4 -3.2
+  ALL      20%+ under 2-1  show  556 -10.8 -15.5 -6.1
+  ALL under 10% under 2-1   win  267  -2.2 -16.2 12.6
+  ALL   unknown under 2-1   win  367  -4.3 -16.4  7.1

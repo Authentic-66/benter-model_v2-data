@@ -8146,3 +8146,50 @@ percentile above -5%. Interpretation as in the exotics study: a PASS means a lea
 to paper-track for 3 months on new races, not real money; a FAIL with low power
 does not prove there is no edge, but nothing gets bet on it. HOLD_STATUS unchanged.
 The shortlist is written here before the holdout is run.
+
+**Step 1 counts (all years, no grading).** 50,285 debut runners 2022 to 2026-11-28
+(5.5% of Thoroughbred runners); DED 1,343 (303 / 290 / 258 / 253 / 239). The DB
+check agrees on 50,264. Chart debut but earlier DB start: 21, all horse names reused
+(a 2019-20 GP horse and a different 2025-26 debutant share one horse_id); the chart
+is right. Chart says raced before, no earlier DB start: 29,011, of which 18,824 are
+2022 (archive start), about 2,000-3,300 a year after. Table: `results/step1_counts.txt`.
+
+**Explore results (2022-2024, written 2026-12-03).** `results/step3_baseline.txt`,
+`results/step4_trainer_bands.txt`.
+* The crowd prices debut runners about right on win: all tracks 32,569 debut
+  runners in 13,238 races win 10.2% against 10.2% implied (takeout removed); DED 851
+  win 9.9% against 9.5%. $2 win ROI -23.3% (other runners in the same races -25.7%),
+  place -27.7%, show -29.0%. At the same win % they finish in the money less often
+  than other runners, so place and show are worse. Odds bands: debut runners under
+  2-1 win 39.4% against 36.2% implied (-12.1% win ROI); 10-1+ -27.4% (other runners
+  -36.2%).
+* Trainer bands do sort win %: all tracks unknown 7.5%, under 10% 9.1%, 10-19%
+  12.2%, 20%+ 17.8%, but the odds already carry it (implied 7.6 / 8.5 / 12.7 / 18.0%)
+  and no band makes money. DED 10-19% +8.3% win on 201 (95% interval -31 to +46).
+* 150 cells looked at, 93 with 200+ bets: 1 with ROI above 0%, 1 with a lower bound
+  above -10%. Noise alone would give about that many.
+* Allen Landry (information only): 65 debut runners 2022-24 (42 at DED), 21.5% wins
+  (17.4% implied), ITM 52%, $2 win -23.1%, place -12.6%, show -0.6%.
+
+**Step 5 first look (2026 PP cards, small sample, no pass or fail).** 339 debut
+runners matched (DED 132). Debut runners whose final odds were under half their
+morning line: 29, 5 wins, $2 win -48%. Drifted (over 1.25x ML): 172, $2 win -45%.
+About the same: 78, -0.3%. Final odds are not known when the bet is made. Not used
+for the shortlist. `results/step5_odds_movement.txt`.
+
+**PROPOSED SHORTLIST (waiting for Doug; the holdout has not been run).** One rule
+qualifies under the written rule; no second or third.
+
+| # | Rule | Explore bets | ROI | 95% interval | Holdout bets (count only) |
+|---|---|---|---|---|---|
+| 1 | $2 show on debut runners at all tracks, final odds under 2-1, trainer debut record "unknown" (fewer than 10 debut starters in the prior 2 years) | 335 | -3.6% | -9.6 to +2.2 | 103 |
+
+* Caution, stated before the holdout: 62% of the explore bets are 2022 runners,
+  when "unknown" mostly meant a trainer whose history predates the archive. In
+  2025-26 "unknown" is 27% of debut runners and means low-volume trainers, a
+  different group. It is the best of 93 cells, so regression is expected.
+* **Pass mark:** holdout show ROI above 0% AND the 5th percentile of the race-day
+  bootstrap above -5%. With 103 bets the rule needs about +4% to pass.
+  Interpretation as in the exotics study: a PASS = paper-track for 3 months on new
+  races, not real money; a FAIL with low power does not prove there is no edge, but
+  nothing gets bet on it. HOLD_STATUS unchanged.
