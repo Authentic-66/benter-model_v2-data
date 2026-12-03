@@ -6,9 +6,6 @@ def add_trainer_pit(target, full):
     h = full[full.debut_chart & ~full.breed.isin(["QuarterHorse", "Arabian"]) & full.tkey.notna()]
     h = h.assign(w=h.fin.eq(1).astype(int))[["tkey", "race_date", "w"]].sort_values(["tkey", "race_date"])
     st = np.zeros(len(target), int); wn = np.zeros(len(target), int)
-    pos = {k: i for i, k in enumerate(target.index)}
-    for k, g in h.groupby("tkey", sort=False):
-        t = target[target.tkey == k] if False else None
     hist = {k: (g.race_date.to_numpy(), np.concatenate([[0], g.w.cumsum().to_numpy()])) for k, g in h.groupby("tkey")}
     for i, (k, d) in enumerate(zip(target.tkey.to_numpy(), target.race_date.to_numpy())):
         if k not in hist:
