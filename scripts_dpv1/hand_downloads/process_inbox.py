@@ -15,14 +15,24 @@ Per PDF:
      target DB) -> moved to inbox/duplicates/, noted, not loaded.
   4. Renamed to the archive format <yyyymmdd>-<ctry>-<trk>-a-d.standard.pdf and moved to
      <repo>/<folder>/<trk>-results-<year>/ (folder from tracks.csv; same layout as the archive).
-  5. Loaded into the TARGET DB (config.json "target_db"):
-       * the live DB  -> scripts_dpv1/load_chart.py, unchanged (its backup, its refusals; a new track is
-         refused there, as on card night);
-       * a scratch DB -> the same path in-process (load_chart.preflight + retrain_pipeline.load_charts +
-         the same count checks), a new track created first (as archive_impact/load_archive.py).
-  6. Ticked off in hand_list.csv / hand_list.html (status "loaded <date>" or the refusal).
-  7. Coverage of DED starters' previous races, before and after, on the target DB.
-config.json lives next to the inbox and names the target DB, the parse cache and the PP-lines file.
+  5. Loaded by track (Doug, 2026-12-04; PLAN.md section 20):
+       * a track ALREADY in the live DB (it has race days there) -> the LIVE DB, through
+         scripts_dpv1/load_chart.py unchanged (its checked backup, its refusals), as normal maintenance;
+       * any other track -> the SCRATCH DB (config.json "scratch_db"), the same path in-process
+         (load_chart.preflight + retrain_pipeline.load_charts + the same count checks), a new track
+         created first (as archive_impact/load_archive.py). Those charts stay in scratch until a model
+         trained to use them passes its own test.
+     The dry run prints, for every file, which DB it would go to. Duplicates are checked against the
+     DB that file would go to.
+  6. Ticked off in hand_list.csv / hand_list.html (status "loaded <date> (live|scratch)" or the refusal).
+  7. Coverage of DED starters' previous races, before and after, on each DB that received a file
+     (--no-coverage skips it).
+config.json lives next to the inbox and names the scratch DB, the parse cache and the PP-lines file.
+
+--sandbox DIR (proofs only): DIR/live.db stands in for the live DB, DIR/scratch.db for the scratch DB,
+DIR/inbox for the inbox and DIR for the hand list; DIR/cache is the parse cache. Files move under
+<repo>/_inbox_sandbox/ (the loader stores chart paths relative to the repo); delete that folder after a
+proof. Nothing else outside DIR is written.
 """
 from __future__ import annotations
 
@@ -92,9 +102,9 @@ def read_header(pdf: Path):
     return True, None, None, "no chart header found on page 1 (first line: %r)" % (lines[0][:60] if lines else "")
 
 
-def on_disk_index():
+def on_disk_index(root: Path = REPO):
     idx = set()
-    for p in REPO.rglob("*.pdf"):
+    for p in root.rglob("*.pdf"):
         if "_bad_charts" in p.parts or ".git" in p.parts:
             continue
         m = LONG_RE.match(p.name)
@@ -117,14 +127,16 @@ def load_scratch(db: Path, pdf: Path, cache: Path):
         trk = parsed.get("track_code")
         new = ""
         if trk and not conn.execute("SELECT 1 FROM tracks WHERE code=?", (trk,)).fetchone():
-            with conn:
-                db_loader.get_or_create_track(conn, trk, parsed.get("track_text"))
+            # Not committed on its own: the insert stays in the open transaction, so it commits with the
+            # chart (load_charts' `with conn`) or is discarded with it. A failed load leaves the DB as it was.
+            db_loader.get_or_create_track(conn, trk, parsed.get("track_text"))
             new = " (new track created)"
         track, d, day, n_ent = lc.preflight(conn, parsed, pdf, False)
         with contextlib.redirect_stdout(io.StringIO()):
             res = rp.load_charts(conn, [pdf], cache)
         t = res["totals"]
         if t["errors"] or t["not_charts"] or t["cards"] != 1:
+            conn.rollback()
             return False, "FAILED: the load reported an error; rolled back"
         after = db_loader.day_status(conn, track, d)
         if after["races"] != parsed["race_count"] or after["entries"] != n_ent:
@@ -132,13 +144,20 @@ def load_scratch(db: Path, pdf: Path, cache: Path):
         return True, f"loaded {t['races']} races, {t['entries']} entries{new}"
     except SystemExit as exc:
         return False, str(exc)[:300]
+    except Exception as exc:  # noqa: BLE001  a damaged PDF must not stop the run; nothing was committed
+        conn.rollback()
+        return False, f"FAILED: {exc!r}"[:300]
     finally:
         conn.close()
 
 
-def load_live(pdf: Path):
-    r = subprocess.run([sys.executable, str(REPO / "scripts_dpv1/load_chart.py"), str(pdf)], cwd=str(REPO),
-                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+def load_live(pdf: Path, db: Path = LIVE_DB, cache: Path | None = None):
+    """load_chart.py unchanged. On the real live DB it runs exactly as on card night (default DB, its
+    own backup check); on a stand-in copy (--sandbox) it is pointed there with --require-backup."""
+    cmd = [sys.executable, str(REPO / "scripts_dpv1/load_chart.py"), str(pdf)]
+    if db.resolve() != LIVE_DB:
+        cmd += ["--db", str(db), "--require-backup"] + (["--cache", str(cache)] if cache else [])
+    r = subprocess.run(cmd, cwd=str(REPO), capture_output=True, text=True, encoding="utf-8", errors="replace")
     tail = (r.stdout + r.stderr).strip().splitlines()[-3:]
     return r.returncode == 0, " | ".join(tail)[:300]
 
@@ -149,22 +168,45 @@ def coverage_line(target: Path, pp_lines):
     return f"{n} starters with a previous race elsewhere: last race {a1 / n:.1%} ({a1}), last 3 {a3 / n:.1%} ({a3})"
 
 
+def db_days(db: Path):
+    c = sqlite3.connect(f"file:{db.as_posix()}?mode=ro", uri=True)
+    try:
+        return {(t, d) for t, d in c.execute(
+            "SELECT t.code, rd.race_date FROM race_days rd JOIN tracks t ON t.id=rd.track_id")}
+    finally:
+        c.close()
+
+
 def main():
+    # load_chart.py's messages can carry characters the Windows console code page cannot print
+    # (e.g. a damaged PDF's bytes); a print must never stop a run halfway.
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--execute", action="store_true")
+    ap.add_argument("--no-coverage", action="store_true", help="skip the coverage lines (slow)")
+    ap.add_argument("--sandbox", help="proofs only: a folder with live.db, scratch.db, inbox/ (see the docstring)")
     a = ap.parse_args()
     cfg = json.loads((HAND / "config.json").read_text(encoding="utf-8"))
-    target = Path(cfg["target_db"]).resolve(); cache = Path(cfg["cache"]); pp_lines = cfg.get("pp_lines")
-    print(f"target DB: {target}{'  (LIVE)' if target == LIVE_DB else '  (scratch)'}")
-    pdfs = sorted(p for p in INBOX.glob("*") if p.is_file() and p.suffix.lower() == ".pdf")
+    pp_lines = cfg.get("pp_lines")
+    if a.sandbox:
+        sb = Path(a.sandbox).resolve()
+        live, scratch, inbox, root, hand, cache = (sb / "live.db", sb / "scratch.db", sb / "inbox",
+                                                   REPO / "_inbox_sandbox", sb, sb / "cache")
+    else:
+        live, scratch = LIVE_DB, Path(cfg.get("scratch_db") or cfg["target_db"]).resolve()
+        inbox, root, hand, cache = INBOX, REPO, HAND, Path(cfg["cache"])
+    if scratch == live:
+        raise SystemExit("config.json scratch_db is the live DB: refused")
+    live_days, scratch_days = db_days(live), db_days(scratch)
+    live_tracks = {t for t, _ in live_days}
+    print(f"live DB:    {live}" + ("  (STAND-IN, --sandbox)" if a.sandbox else "  (LIVE)"))
+    print(f"            <- tracks already in it: {', '.join(sorted(live_tracks))} (load_chart.py, its backup and refusals)")
+    print(f"scratch DB: {scratch}")
+    print(f"            <- every other track (stays in scratch until a model trained on it passes its own test)")
+    pdfs = sorted(p for p in inbox.glob("*") if p.is_file() and p.suffix.lower() == ".pdf")
     if not pdfs:
         print("inbox is empty"); return 0
-    tr = cov.track_info(); hm = header_map(); disk = on_disk_index()
-    c = sqlite3.connect(f"file:{target.as_posix()}?mode=ro", uri=True)
-    in_db = {(t, d) for t, d in c.execute("SELECT t.code, rd.race_date FROM race_days rd JOIN tracks t ON t.id=rd.track_id")}
-    c.close()
-    if a.execute:
-        print("coverage before:", coverage_line(target, pp_lines))
+    tr = cov.track_info(); hm = header_map(); disk = on_disk_index(root)
     plan, notes = [], []
     for p in pdfs:
         ok, hname, d, note = read_header(p)
@@ -177,44 +219,55 @@ def main():
             notes.append((p.name, f"header '{hname}' {d}: track code {'unknown' if not codes else 'ambiguous ' + str(sorted(codes))}"
                                   " (add it to header_names.json)")); continue
         trk = codes.pop()
-        if (trk, d) in disk or (trk, d) in in_db:
-            plan.append((p, trk, d, "duplicate", None)); continue
+        where = "live" if trk in live_tracks else "scratch"
+        if (trk, d) in disk or (trk, d) in (live_days if where == "live" else scratch_days):
+            plan.append((p, trk, d, "duplicate", None, where)); continue
         info = tr.get(trk, {})
         ctry = "can" if info.get("country") == "CAN" else "usa"
         folder = info.get("folder") or trk
-        dest = REPO / folder / f"{trk.lower()}-results-{d[:4]}" / f"{d.replace('-', '')}-{ctry}-{trk.lower()}-a-d.standard.pdf"
-        plan.append((p, trk, d, "new", dest)); disk.add((trk, d))
-    for p, trk, d, kind, dest in plan:
-        print(f"  {p.name}: {trk} {d} -> " + ("duplicate, to inbox/duplicates/" if kind == "duplicate"
-                                             else str(dest.relative_to(REPO))))
+        dest = root / folder / f"{trk.lower()}-results-{d[:4]}" / f"{d.replace('-', '')}-{ctry}-{trk.lower()}-a-d.standard.pdf"
+        plan.append((p, trk, d, "new", dest, where)); disk.add((trk, d))
+    for p, trk, d, kind, dest, where in plan:
+        if kind == "duplicate":
+            print(f"  {p.name}: {trk} {d} -> duplicate (already on disk or in the {where} DB), to inbox/duplicates/")
+        else:
+            print(f"  {p.name}: {trk} {d} -> {'LIVE DB (load_chart.py)' if where == 'live' else 'scratch DB'}; "
+                  f"file to {dest.relative_to(root)}")
     for n, why in notes:
         print(f"  {n}: STAYS in the inbox: {why}")
     if not a.execute:
         print("dry run: nothing moved or loaded (pass --execute)"); return 0
-    rows = cov.read_hand_list() if (HAND / "hand_list.csv").exists() else []
+    used = {w: db for w, db in (("live", live), ("scratch", scratch))
+            if any(k == "new" and wh == w for _, _, _, k, _, wh in plan)}
+    if not a.no_coverage:
+        for w, db in used.items():
+            print(f"coverage before ({w}):", coverage_line(db, pp_lines))
+    rows = cov.read_hand_list(hand) if (hand / "hand_list.csv").exists() else []
     pos = {(r["track"], r["date"]): r for r in rows}
     stamp = datetime.now().strftime("%Y-%m-%d %H:%M")
-    with open(INBOX / "_notes.txt", "a", encoding="utf-8") as fh:
+    with open(inbox / "_notes.txt", "a", encoding="utf-8") as fh:
         for n, why in notes:
             fh.write(f"{stamp}  {n}: {why}\n")
-        for p, trk, d, kind, dest in plan:
+        for p, trk, d, kind, dest, where in plan:
             if kind == "duplicate":
-                (INBOX / "duplicates").mkdir(exist_ok=True)
-                shutil.move(str(p), str(INBOX / "duplicates" / p.name))
+                (inbox / "duplicates").mkdir(exist_ok=True)
+                shutil.move(str(p), str(inbox / "duplicates" / p.name))
                 fh.write(f"{stamp}  {p.name}: duplicate of {trk} {d}, moved to duplicates/\n")
                 continue
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.move(str(p), str(dest))
-            okl, msg = load_live(dest) if target == LIVE_DB else load_scratch(target, dest, cache)
-            print(f"  {trk} {d}: {'OK ' if okl else 'NOT LOADED '}{msg}")
+            okl, msg = load_live(dest, live, cache) if where == "live" else load_scratch(scratch, dest, cache)
+            print(f"  {trk} {d} ({where}): {'OK ' if okl else 'NOT LOADED '}{msg}")
             if (trk, d) in pos:
-                pos[(trk, d)]["status"] = (f"loaded {stamp[:10]}" if okl else f"on disk, not loaded: {msg[:80]}")
+                pos[(trk, d)]["status"] = (f"loaded {stamp[:10]} ({where})" if okl else f"on disk, not loaded: {msg[:80]}")
     if rows:
-        sf = HAND / "hand_list_summary.json"
+        sf = hand / "hand_list_summary.json"
         summ = json.loads(sf.read_text(encoding="utf-8")) if sf.exists() else []
         summ = [x for x in summ if not x.startswith("Last ticked off")] + [f"Last ticked off {stamp}."]
-        cov.write_hand_list(rows, summ)
-    print("coverage after: ", coverage_line(target, pp_lines))
+        cov.write_hand_list(rows, summ, hand)
+    if not a.no_coverage:
+        for w, db in used.items():
+            print(f"coverage after ({w}): ", coverage_line(db, pp_lines))
     return 0
 
 

@@ -807,6 +807,32 @@ made.
 
 ## 20. Downloader RETIRED; hand downloads; all chart data to the live DB (Doug, 2026-11-29)
 
+**UPDATE 2026-12-04 (Doug): live-DB tracks load live now; other tracks stay in scratch.**
+"Load everything live at 1.4 go-live" no longer applies: 1.4 FAILED its pass mark on
+11/30 (PHASE_6D_ROADMAP, "RESULT 2026-11-30"), so there is no go-live to wait for.
+The rule from 12/04:
+* **Hand-downloaded or archive charts for tracks ALREADY in the live DB** (tracks with
+  race days in `scripts/racing_full.db`: CT, DED, ELP, EVD, FG, GP, LAD and MNR on 12/04)
+  **load live with `load_chart.py` as normal maintenance.** That means its checked backup,
+  its refusals and a PHASE_6E entry. These are input changes for horses with races
+  there, as with the EVD/LAD charts on 11/05.
+* **Charts for every other track stay in scratch** (`scratch_archive_impact/archive.db`)
+  **until a model trained to use them passes its own test.**
+* `process_inbox.py` routes each file by track: a live-DB track goes to the live DB
+  through `load_chart.py`, unchanged, and anything else goes to scratch. The dry run
+  prints which DB each file would go to, and duplicates are checked against that DB.
+  `config.json` names only the scratch DB (`scratch_db`). The script still runs only
+  when Doug says so.
+* Proved on scratch copies on 12/04 (PHASE_6E entry of that date). A dry run and a
+  failed run left both DB hashes unchanged; a good run put GP in the stand-in live DB
+  only and TAM in scratch only.
+* Nothing was loaded into the live DB on 12/04. Archive charts already on disk for
+  live-DB tracks (e.g. the six GP Nov 2026 charts, held since 11/29) are not loaded
+  yet. Loading them is a separate maintenance step on Doug's word.
+
+The 11/29 text below is kept as the record. Where it says the inbox targets scratch
+only, or that everything loads live at 1.4 go-live, the update above replaces it.
+
 **The downloader is retired.** Equibase blocked scripted requests on 11/18
 (batch_13), 11/18 14:32, 11/19, 11/21 and again on 11/29 (section 19). Doug is
 not contacting Equibase.
@@ -844,7 +870,7 @@ not contacting Equibase.
     `inbox/_notes.txt`.
   * `header_names.json` holds the chart-header names that `tracks.csv`
     doesn't spell the same way (SWF, ATO, CT, MNR …).
-* **Target DB: the scratch copy with the archive loaded**,
+* **(Superseded 12/04: routed by track, see the update above.) Target DB: the scratch copy with the archive loaded**,
   `D:/Benter Model_v2 Data/scratch_archive_impact/archive.db`, because Part 2
   (the live load) did not run. It changes to the live DB only on Doug's word.
   With the live DB as target, the script calls `load_chart.py` unchanged,
@@ -862,13 +888,13 @@ model that can handle any track's PP file.
   step.
 
 **Decisions (Doug, 11/29, after the impact report):**
-* **The live load waits for 1.4.** When 1.4 goes live, all archive charts and
+* **(Superseded 12/04: 1.4 failed 11/30; live-DB tracks load live now, see the update above.) The live load waits for 1.4.** When 1.4 goes live, all archive charts and
   every hand chart go into the live DB together, with one PHASE_6E
   input-change entry and one side-by-side streak restart.
 * Until then the live DB is unchanged and the streak carries on from 10/14.
 * The six-card measurement is not rerun (the code check settles it; see the
   roadmap).
-* **Inbox target stays the scratch `archive.db`**, including the DED 2022 gap
+* **(Superseded 12/04 for live-DB tracks.) Inbox target stays the scratch `archive.db`**, including the DED 2022 gap
   days (2022-10-05..08 and late Feb–Mar 2022). Those days are not on disk;
   Doug downloads them by hand from set 1.
 * **Hand list:**

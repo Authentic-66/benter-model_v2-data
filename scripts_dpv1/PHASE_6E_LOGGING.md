@@ -3904,3 +3904,55 @@ code 2026-12-01):
   so a list rebuild keeps them. FG is a live-DB track, while the inbox script
   loads into the scratch archive by default, so how they go live is Doug's call
   when the files are in.
+
+### bet_type_hits proof; inbox routes by track (live-DB tracks live), 2026-12-04 evening
+
+* Live model, runbook and nightly pipeline unchanged. **Nothing was loaded into
+  the live DB**: `racing_full.db` sha256 `81c39c745b0d…` at the start and the end.
+* **`bet_type_hits.py` identity proof (excluded_runs change, 8c0f287): PASS.**
+  * First pair, default hashing: old and new differ on one line only, the
+    no-data track list on line 301. The committed file has a third order. The
+    counts are the same and only the order of tied tracks differs: line 356 builds
+    the list from a `set` and sorts by count alone, so ties follow Python's
+    per-process string hash. That was already the case before the change.
+  * Rerun with `PYTHONHASHSEED=0` for both: output file and printout
+    byte-identical. About 25 minutes per run.
+* **New rule (Doug, 12/04), PLAN.md section 20 and roadmap updated:** "load
+  everything live at 1.4 go-live" is retired (1.4 FAILED 11/30).
+  * Hand-downloaded or archive charts for tracks already in the live DB load
+    live with `load_chart.py` as normal maintenance (each one is an input change
+    with a PHASE_6E entry).
+  * Other tracks stay in scratch until a model trained to use them passes its
+    own test.
+* **`hand_downloads/process_inbox.py`:**
+  * It routes each file by track: tracks with race days in the live DB go
+    there through `load_chart.py` (unchanged; on the real live DB the call is
+    exactly as before), and everything else goes to scratch.
+  * The dry run prints the DB for every file. Duplicates are checked against
+    that DB.
+  * New flags: `--no-coverage`, and `--sandbox DIR` for proofs only.
+  * `config.json`: `target_db` renamed `scratch_db`; the old key is still read.
+  * Three pre-existing faults fixed. (1) A load message the console couldn't
+    print crashed the run partway (stdout is now UTF-8). (2) On the scratch
+    route a parse exception crashed the run; it is now reported for that file
+    and the run goes on. (3) On the scratch route a new track was committed
+    before the load, so a failed load left the track row behind. The insert
+    now commits with the chart or is discarded with it.
+* **Proof on scratch copies of the live DB** (`D:/Benter Model_v2
+  Data/scratch_inbox_proof/`, log `proof_log.txt`):
+  * P1, dry run (7 files): both DB hashes, the hand list and the inbox were
+    unchanged. GP 2026-11-01 went live, TAM 2022-01-01 to scratch, the DED
+    12/03 copy was caught as a duplicate, and a non-PDF and an unreadable CD
+    chart stayed in the inbox.
+  * P2, failed run (`--execute`): a GP chart with page 3 damaged (live route)
+    and a TAM chart with page 3 damaged (scratch route, new track). Both NOT
+    LOADED, the run finished, both hashes unchanged.
+  * P3, good run: GP 11/01 loaded in the stand-in live DB only (11 races, 73
+    entries, checked backup taken). TAM 2022-01-01 loaded in scratch only (10
+    races, 75 entries, new track). The duplicate went to duplicates/.
+    quick_check ok on both.
+  * Real dry run with the new config: inbox empty, live hash unchanged.
+* **Known, not changed:** a file that fails to load has already been moved into
+  its archive folder, and its hand-list row says "on disk, not loaded" (as
+  before). The six GP Nov 2026 charts on disk (held since 11/29) are now
+  eligible for a live load, but none was loaded; that needs Doug's word.

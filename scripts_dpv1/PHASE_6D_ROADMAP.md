@@ -7402,7 +7402,7 @@ picks change, load nothing and report. Scripts are in
      past races with no speed figures at the new tracks, and its "looks
      unraced" (`*__missing`) inputs would switch off for those shippers. 1.3.2
      was never trained on that, and 52 races could not settle it either way.
-  2. **The live load waits for 1.4.** When 1.4 goes live, ALL archive charts
+  2. **(SUPERSEDED 2026-12-04, see the note after this list.) The live load waits for 1.4.** When 1.4 goes live, ALL archive charts
      and every hand-downloaded chart go into the live DB at the same time,
      with one PHASE_6E input-change entry and one side-by-side streak
      restart. Until then the live DB stays as it is, and the side-by-side
@@ -7411,6 +7411,7 @@ picks change, load nothing and report. Scripts are in
      DED 2022 gap charts (hand list ranks 1–4, 10, 11, 19, …). Those charts
      are not on disk anywhere on D:. They load into scratch as Doug downloads
      them, and live at 1.4 go-live.
+     **Superseded 2026-12-04 for live-DB tracks** (see the note after this list).
   4. **Hand list:**
      * EVD 2023-08-10 is a permanent gap (image-only) and is removed from the
        list.
@@ -7421,6 +7422,18 @@ picks change, load nothing and report. Scripts are in
   5. **Build wide, test narrow** (replaces the 1.4-history / 1.5 questions):
      scoping in `tracking/build_wide_test_narrow_scoping.md`. Nothing built.
      The 1.4 test and pass mark are unchanged.
+
+* **UPDATE 2026-12-04 (Doug): decisions 2 and 3 are superseded.** 1.4 FAILED on
+  11/30, so "load everything live at 1.4 go-live" no longer applies. New rule:
+  * Hand-downloaded or archive charts for tracks already in the live DB load live
+    with `load_chart.py` as normal maintenance (checked backup, refusals, a
+    PHASE_6E input-change entry each time).
+  * Charts for other tracks stay in scratch until a model trained to use them
+    passes its own test.
+  * `process_inbox.py` routes each file by track, and its dry run shows the DB.
+    Proved on scratch copies 12/04 (PHASE_6E).
+  * Nothing was loaded live on 12/04. Details: `tracking/chart_archive/PLAN.md`
+    section 20.
 
 ### 1.4 candidate (bundled 2026-11-08, not started)
 
