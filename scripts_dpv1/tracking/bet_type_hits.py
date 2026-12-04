@@ -40,9 +40,10 @@ PRED = [r for r in PRED if r["track"] == "DED"]
 CARDS = sorted(d for d in {r["race_date"] for r in PRED} if db.execute(
     f"select count(*) {J} where t.code='DED' and rd.race_date=? and e.official_finish_pos=1", (d,)).fetchone()[0])
 EXCLUDE = {"Model": {("2026-10-14", n) for n in (1, 2, 3, 4)}, "Don": {("2026-11-04", 1)}, "Doug": set()}
-# DED 12/02: the model card was built after the races (12/03 09:27), so no model
-# picks before post; Don's 12/02 picks still count (Doug, 2026-12-04).
-EXCLUDE["Model"] |= {("2026-12-02", n) for n in range(1, 9)}
+# Record run = latest logged run not in excluded_runs.csv. A card whose record run was
+# built after the races has no model picks before post (Don's and Doug's still count).
+from excluded_runs import built_after_post, is_excluded
+AFTER_POST = {}   # card -> record run time, for cards whose model run was built after post
 
 runners = defaultdict(list); pay = {}; favs = defaultdict(list)
 q = ",".join("?" * len(CARDS))
@@ -72,13 +73,16 @@ for d, rn, w, nums, qual, po in db.execute(f"""select rd.race_date, r.race_num, 
 def model():
     best = {}
     for r in PRED:
-        if r["race_date"] not in CARDS:
+        if r["race_date"] not in CARDS or is_excluded(r):
             continue
         k = (r["race_date"], r["race_num"])
         if k not in best or r["generated_at"] > best[k][0]:
             best[k] = (r["generated_at"], {})
         if r["generated_at"] == best[k][0]:
             best[k][1][r["pgm"]] = r["p_itm"]
+    for k, (g, _) in list(best.items()):
+        if built_after_post(k[0], g):
+            AFTER_POST[k[0]] = g; del best[k]
     for k, (_, ps) in best.items():
         if runners.get(k):
             RAW["Model"][k] = sorted(ps, key=lambda p: -ps[p])   # full field as logged (Pick tickets)
@@ -209,7 +213,8 @@ if OUT.exists():
 o += ["## Rules", "",
      "- **Picks:** model = post-scratch top four by P(ITM) from the latest logged run per race; Doug = `doug_picks.csv`; "
      "Don = `don_picks.csv` (his alt fills a scratched slot, as in `ticket_replay.py`). For win/place/show and the boxes, scratched horses drop out and the rest move up.",
-     "- **Excluded:** the model's 10/14 R1-R4 (logged after post), the model's 12/02 card (built after post, 12/03 09:27), Don's 11/04 R1 (arrived after R1 ran), "
+     "- **Excluded:** the model's 10/14 R1-R4 (logged after post), " + "".join(
+         f"the model's {d[5:7]}/{d[8:10]} card (built after post, {g[5:7]}/{g[8:10]} {g[11:16]}), " for d, g in sorted(AFTER_POST.items())) + "Don's 11/04 R1 (arrived after R1 ran), "
      "Doug's MISSING nights, PASS races (10/23 R3, R5) and the reference-only 11/19 R1. Don's 11/13 picks count, as logged.",
      "- **Payouts:** chart figures. Win/place/show at $2; exacta $1, trifecta $0.50, superfecta $0.10, Picks $0.50. "
      "A dead heat pays both horses (and either finish order in the exotics). A DNF stays in the list and cannot hit.",

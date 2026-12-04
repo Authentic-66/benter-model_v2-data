@@ -3872,3 +3872,35 @@ code 2026-12-01):
   the PP file). Not adjusted; Doug sends the history lines. 12/02 PP file
   never charged.
 * Reviews: `tracking/DED_2026-12-02_review.md`, `tracking/DED_2026-12-03_review.md`.
+
+### Excluded runs file + FG hand-download rows, 2026-12-04
+
+* Live model, live DB, runbook and card pipeline unchanged. HOLD unchanged.
+* **`tracking/excluded_runs.csv`** (date, track, run_time, reason, added), Doug's
+  OK 12/04: logged runs that are never a card's record. First row: DED 12/02 run
+  `2026-12-03T09:45:22`, "built with the 12/03 PP file by mistake; no picks
+  file". Helper `tracking/excluded_runs.py`.
+* The four tracking scripts drop the 12/02 special cases and skip any run in the
+  file, then take the latest of what is left: `watch_people_tally.py`,
+  `missing_last_race_tally.py`, `ticket_replay.py`, `bet_type_hits.py`. For
+  12/02 the record is then 09:27, which was built after post. The replay and
+  bet-type hits leave a card's model picks out when its record run was generated
+  on a later date than the races (`built_after_post`; in the DED log only 12/02
+  qualifies). Don's and Doug's picks still count.
+* **Identity proof** (old vs new code, same DB): `watch_people_tally` (printout
+  and CSV), `missing_last_race_tally` (printout and `--json`) and `ticket_replay`
+  (CSV and printout) are byte-identical, and the replay CSV equals the committed
+  one. Without the file the watch tally takes 09:45 for 12/02, so the file is
+  what decides it. `bet_type_hits.py` proof NOT run yet: its baseline was
+  stopped by the system for low memory; it compiles, and the rules line is now
+  built from the data with the same wording.
+* **`score_predictions.py` (pipeline) left alone:** its 12/02 headline uses
+  the excluded 09:45 run. The record figures for 12/02 (09:27, accuracy only) are
+  in `tracking/DED_2026-12-02_review.md`.
+* **Hand-download list:** FG 2026-11-20 (last race of 12/02 R7 #4 My Hintof
+  Platinum and 12/03 R1 #2 My Leo) and FG 2026-11-19 (last race of 12/02 R8 #9
+  Highly Flammable) added as ranks 706-707 (set 29) with a top note in
+  `hand_list.html`, and as open rows in `tracking/chart_archive/known_gaps.csv`
+  so a list rebuild keeps them. FG is a live-DB track, while the inbox script
+  loads into the scratch archive by default, so how they go live is Doug's call
+  when the files are in.

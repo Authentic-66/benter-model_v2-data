@@ -46,6 +46,7 @@ sys.path.insert(0, str(HERE.parent))
 sys.path.insert(0, str(HERE))
 from dpv1_runtime import DEFAULT_DB  # noqa: E402
 from check_watch_list import load_watch_list, person_matches  # noqa: E402
+from excluded_runs import is_excluded  # noqa: E402
 
 LOG = HERE.parent / "logs" / "predictions.jsonl"
 OUT = HERE / "watch_people_tally.csv"
@@ -56,23 +57,18 @@ MEET_START = "2026-10-09"
 # next card, PHASE_6E), so a race is logged
 # under one of them; the tally pools the meet's record across all of them.
 LIVE_MODELS = ("dpv1.3.0-5track", "dpv1.3.1-5track-clean", "dpv1.3.2-5track-stretch")
-# Cards where the latest run is not the record. DED 12/02: record = 12/03 09:27
-# (ded1202y.pdf, built after post: accuracy only); the 09:45 rerun used the 12/03
-# PP file and is not a record (Doug, 2026-12-04).
-RECORD_RUN_OVERRIDE = {"2026-12-02": "2026-12-03T09:27:44"}
 
 
 def record_runs(path: Path = LOG) -> dict:
     """``(date, race, pgm) -> logged row`` for the live model's latest run
-    (or the run named in RECORD_RUN_OVERRIDE)."""
+    after skipping runs listed in tracking/excluded_runs.csv."""
     rows = []
     with open(path, encoding="utf-8") as fh:
         for line in fh:
             r = json.loads(line)
-            if r.get("track") == TRACK and r.get("model_version") in LIVE_MODELS:
-                o = RECORD_RUN_OVERRIDE.get(r["race_date"])
-                if o is None or r["generated_at"] == o:
-                    rows.append(r)
+            if (r.get("track") == TRACK and r.get("model_version") in LIVE_MODELS
+                    and not is_excluded(r)):
+                rows.append(r)
     latest: dict = {}
     for r in rows:
         k = (r["race_date"], int(r["race_num"]))

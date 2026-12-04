@@ -27,6 +27,8 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts_dpv1")); sys.path.insert(0, str(ROOT / "scripts"))
 import brisnet_pp_parser as bp        # noqa: E402
 import equibase_pdf_parser as ep      # noqa: E402
+sys.path.insert(0, str(ROOT / "scripts_dpv1/tracking"))
+from excluded_runs import is_excluded  # noqa: E402
 
 RAN = ("finished", "dnf", "DNF")
 
@@ -47,15 +49,10 @@ def load_logs(d0, d1):
     gen = {}
     for l in open(ROOT / "scripts_dpv1/logs/predictions.jsonl", encoding="utf-8"):
         r = json.loads(l)
-        if r["track"] == "DED" and d0 <= r["race_date"] <= d1:
+        if r["track"] == "DED" and d0 <= r["race_date"] <= d1 and not is_excluded(r):
             k = (r["race_date"], r["race_num"])
             if k not in gen or r["generated_at"] > gen[k]:
-                gen[k] = r["generated_at"]      # record run = latest logged run
-    # DED 12/02: record = 12/03 09:27 (built after post, accuracy only); the 09:45
-    # rerun used the 12/03 PP file and is not a record (Doug, 2026-12-04).
-    for k in gen:
-        if k[0] == "2026-12-02":
-            gen[k] = "2026-12-03T09:27:44"
+                gen[k] = r["generated_at"]      # record run = latest logged run not in excluded_runs.csv
     sc = {}
     for l in open(ROOT / "scripts_dpv1/logs/scored_predictions.jsonl", encoding="utf-8"):
         r = json.loads(l)
