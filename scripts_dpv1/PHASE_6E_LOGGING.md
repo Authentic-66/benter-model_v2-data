@@ -3825,3 +3825,21 @@ code 2026-12-01):
 * Open for Doug, both proposed above and not fixed: the `stage_pp_entries`
   commit bug (until fixed: after a failed `load`, restore the `-run.bak`) and
   the MNR duplicate payout rows.
+
+### Status at close, 2026-12-03
+
+* Live DB, model, runbook and pipeline untouched this session (all queries
+  read-only on `scratch_wide/wide.db`, plus a read-only look at `pp_entries_raw`).
+* DED 12/02 and 12/03 cards were logged by Doug and committed in 22b855c (12/02 run
+  09:27 and 09:45 by the snapshots, picks file 09:27 only; 12/03 run 10:00). Not
+  checked by Claude and NOT scored: neither chart (DED120226USA.pdf,
+  DED120326USA.pdf) is on disk yet. Next: score both with the step list once Doug
+  saves the charts. Side-by-side streak position for these cards to be confirmed
+  then.
+* First-time starter study CLOSED (989d161, 8f860cb, 4a2f0fc, e1ec454): holdout
+  declined before running; conclusions in PHASE_6D_ROADMAP "First-time starter
+  study". No rule goes forward. HOLD_STATUS unchanged.
+* Read-only answers given in chat, nothing stored: jockey wet-track records
+  (Pompell, Ramos) and wet profiles for DED 12/03 R5-R8 (12/03 was sloppy).
+* Open items unchanged from 2026-12-02: the `stage_pp_entries` commit bug and the
+  MNR duplicate payout rows.
