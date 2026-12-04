@@ -74,3 +74,15 @@ date,event,amount,balance
 2026-11-28,"CT 11/28 R1 superfecta part-wheel stake (6,7 / 6,7 / 2,4,5 / 1-7 x $0.10, 24 combos, lost; personal)",-2.40,40.34
 2026-11-28,"DED 11/28 R4 exacta box stake (5,8 x $1, lost). Day: $6.80 wagered on DED (qualifies for the PP rebate) + $2.40 CT, $0 returned. 47.54 - 9.20 = 38.34",-2.00,38.34
 2026-11-29,"DED 11/28 PP rebate (TwinSpires 'adjustment', posted 11/29; refund of the 11/28 PP file, 11/28 DED wagering $6.80 qualified). Balance = TwinSpires $42.19 (Doug, 11/29 11:47 AM CT): RECONCILED (38.34 + 3.85 = 42.19, no difference)",3.85,42.19
+2026-12-02,"DED 12/02 PP file (ded1202y.pdf, used for the 12/02 card built 12/03): NEVER CHARGED by TwinSpires (Doug, 12/04). No amount; noted only",,42.19
+2026-12-03,DED 12/03 PP file purchase (9:15 AM; ded1203y.pdf),-3.85,38.34
+2026-12-03,"DED 12/03 R3 win stake ($2 on #3, lost)",-2.00,36.34
+2026-12-03,"DED 12/03 R5 superfecta part-wheel stake (7/3/1-7/1-7 x $0.10, lost)",-2.00,34.34
+2026-12-03,"DED 12/03 R6 show stake ($1 on #8, lost)",-1.00,33.34
+2026-12-03,"DED 12/03 R6 superfecta stake (9/5/1/4 x $0.10, lost)",-0.10,33.24
+2026-12-03,"DED 12/03 R6 trifecta part-wheel stake (9/5/1,4 x $0.50, lost)",-1.00,32.24
+2026-12-03,"DED 12/03 R6 exacta box stake (5,9 x $1, lost). Balance = TwinSpires $30.24 (Doug, 12/03 7:07 PM CT, after the R6 bets, before R7): matches (42.19 - 3.85 - 8.10 = 30.24)",-2.00,30.24
+2026-12-03,"DED 12/03 R7 superfecta box stake (2,3,4,5 x $0.10, 24 combos)",-2.40,27.84
+2026-12-03,"DED 12/03 R7 superfecta box payout (3-2-4-5, $12.58 per $0.10; chart $12.58). Day: $10.50 wagered on DED (qualifies for the PP rebate), $12.58 returned",12.58,40.42
+2026-12-04,"DED 12/03 PP rebate (TwinSpires refund, posted overnight; 12/03 DED wagering $10.50 qualified)",3.85,44.27
+2026-12-04,"DED 12/04 PP file purchase (morning; ded1204y.pdf). Calculated balance 40.42 (30.24 - 2.40 + 12.58 + 3.85 - 3.85). TwinSpires ACTUAL $40.37 (Doug, 12/04 after this PP file): OPEN DIFFERENCE -$0.05, not adjusted; Doug sends the history lines to resolve it. 12/04 PP rebate pending (needs >= $2 on the 12/04 card)",-3.85,40.42

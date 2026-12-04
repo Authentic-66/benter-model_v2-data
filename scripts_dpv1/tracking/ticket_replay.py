@@ -84,11 +84,16 @@ def pick_leg(k, picks):
     return [p if p in ran else FAV[k] for p in picks if p in ran or FAV[k]]
 
 # --- picks ----------------------------------------------------------------
+# Cards whose model run was built AFTER the races (no picks before post): no model
+# tickets. Don's and Doug's picks for those cards still count. DED 12/02 was built
+# 12/03 09:27 (plus a 09:45 rerun with the 12/03 PP file); Doug, 2026-12-04.
+MODEL_BUILT_AFTER_POST = {"2026-12-02"}
+
 def model_picks():
     best = {}
     for l in open(f"{ROOT}/scripts_dpv1/logs/predictions.jsonl", encoding="utf-8"):
         r = json.loads(l)
-        if r["track"] != "DED" or r["race_date"] not in CARDS:
+        if r["track"] != "DED" or r["race_date"] not in CARDS or r["race_date"] in MODEL_BUILT_AFTER_POST:
             continue
         k = (r["race_date"], r["race_num"])
         g = r["generated_at"]

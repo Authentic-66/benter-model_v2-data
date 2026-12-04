@@ -40,6 +40,9 @@ PRED = [r for r in PRED if r["track"] == "DED"]
 CARDS = sorted(d for d in {r["race_date"] for r in PRED} if db.execute(
     f"select count(*) {J} where t.code='DED' and rd.race_date=? and e.official_finish_pos=1", (d,)).fetchone()[0])
 EXCLUDE = {"Model": {("2026-10-14", n) for n in (1, 2, 3, 4)}, "Don": {("2026-11-04", 1)}, "Doug": set()}
+# DED 12/02: the model card was built after the races (12/03 09:27), so no model
+# picks before post; Don's 12/02 picks still count (Doug, 2026-12-04).
+EXCLUDE["Model"] |= {("2026-12-02", n) for n in range(1, 9)}
 
 runners = defaultdict(list); pay = {}; favs = defaultdict(list)
 q = ",".join("?" * len(CARDS))
@@ -206,7 +209,7 @@ if OUT.exists():
 o += ["## Rules", "",
      "- **Picks:** model = post-scratch top four by P(ITM) from the latest logged run per race; Doug = `doug_picks.csv`; "
      "Don = `don_picks.csv` (his alt fills a scratched slot, as in `ticket_replay.py`). For win/place/show and the boxes, scratched horses drop out and the rest move up.",
-     "- **Excluded:** the model's 10/14 R1-R4 (logged after post), Don's 11/04 R1 (arrived after R1 ran), "
+     "- **Excluded:** the model's 10/14 R1-R4 (logged after post), the model's 12/02 card (built after post, 12/03 09:27), Don's 11/04 R1 (arrived after R1 ran), "
      "Doug's MISSING nights, PASS races (10/23 R3, R5) and the reference-only 11/19 R1. Don's 11/13 picks count, as logged.",
      "- **Payouts:** chart figures. Win/place/show at $2; exacta $1, trifecta $0.50, superfecta $0.10, Picks $0.50. "
      "A dead heat pays both horses (and either finish order in the exotics). A DNF stays in the list and cannot hit.",

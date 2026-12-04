@@ -51,6 +51,11 @@ def load_logs(d0, d1):
             k = (r["race_date"], r["race_num"])
             if k not in gen or r["generated_at"] > gen[k]:
                 gen[k] = r["generated_at"]      # record run = latest logged run
+    # DED 12/02: record = 12/03 09:27 (built after post, accuracy only); the 09:45
+    # rerun used the 12/03 PP file and is not a record (Doug, 2026-12-04).
+    for k in gen:
+        if k[0] == "2026-12-02":
+            gen[k] = "2026-12-03T09:27:44"
     sc = {}
     for l in open(ROOT / "scripts_dpv1/logs/scored_predictions.jsonl", encoding="utf-8"):
         r = json.loads(l)

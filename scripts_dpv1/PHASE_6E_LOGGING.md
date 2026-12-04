@@ -3843,3 +3843,32 @@ code 2026-12-01):
   (Pompell, Ramos) and wet profiles for DED 12/03 R5-R8 (12/03 was sloppy).
 * Open items unchanged from 2026-12-02: the `stage_pp_entries` commit bug and the
   MNR duplicate payout rows.
+
+### DED 12/02 + 12/03 close-out, 2026-12-04
+
+* Live model, runbook and card pipeline unchanged. Model on HOLD (HOLD_STATUS
+  unchanged).
+* **Side-by-side:** none ran for the 12/02 or 12/03 builds (no longer
+  checkable). The 12/04 build (Doug, 10:17) was checked before any chart load:
+  clean, **streak 1 of 14** (restarted at 0 by the 12/01 release). The 12/04
+  picks stand; not rebuilt.
+* **Charts loaded** with `load_chart.py` (backups `pre-ded1202res.bak`,
+  `pre-ded1203res.bak`, both verified; `errors` 0): 12/02 8 races, 58 entries
+  (10 scratches, 2 DNF); 12/03 8 races, 59 entries (8 scratches). 12/03 sloppy
+  (sealed).
+* **12/02 was built after post** (12/03 09:27, `ded1202y.pdf`). Confirmed from
+  `ded1203-run.bak` (12/03 09:30): the day held 0 finishes, odds, payouts and
+  times at build time. Scored for accuracy only. A second 12/02 run at 09:45
+  used `--pp-file ded1203y.pdf` (the 12/03 file); no picks file, not a record.
+  Both runs are in `predictions.jsonl` / `scored_predictions.jsonl` (append-only,
+  untouched); `score_predictions.py` headlines the latest (09:45).
+* **Tracking scripts (not pipeline) pinned for 12/02:** `watch_people_tally.py`
+  and `missing_last_race_tally.py` use the 09:27 run; `ticket_replay.py` and
+  `bet_type_hits.py` leave the model's 12/02 picks out (built after post); Don's
+  12/02 picks count. Replay: 873 earlier rows unchanged, +45.
+* **Data-track gap found:** FG 11/19 and 11/20 charts are not in the DB (3 DED
+  starters' last races). Not loaded.
+* **Bankroll OPEN −$0.05:** calculated $40.42, TwinSpires $40.37 (12/04 after
+  the PP file). Not adjusted; Doug sends the history lines. 12/02 PP file
+  never charged.
+* Reviews: `tracking/DED_2026-12-02_review.md`, `tracking/DED_2026-12-03_review.md`.
