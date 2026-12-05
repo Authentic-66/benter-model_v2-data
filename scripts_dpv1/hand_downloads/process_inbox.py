@@ -2,6 +2,7 @@
 
     python scripts_dpv1/hand_downloads/process_inbox.py            # dry run: what it would do, no changes
     python scripts_dpv1/hand_downloads/process_inbox.py --execute  # do it
+    python scripts_dpv1/hand_downloads/process_inbox.py --scratch-only [--execute]  # scratch route only
 
 Inbox: D:/Benter Model_v2 Data/hand_downloads/inbox/  (Doug saves the PDFs there from his browser;
 no download is ever made by this script or any other).
@@ -28,6 +29,10 @@ Per PDF:
   7. Coverage of DED starters' previous races, before and after, on each DB that received a file
      (--no-coverage skips it).
 config.json lives next to the inbox and names the scratch DB, the parse cache and the PP-lines file.
+
+--scratch-only (Doug, 2026-12-05): load only the scratch-route files. Live-route files are not loaded
+and not filed into the repo: they move to inbox/hold_for_live/ (noted in _notes.txt, hand-list status
+"held for live load"), for a planned live batch through load_chart.py. Nothing is written to the live DB.
 
 --sandbox DIR (proofs only): DIR/live.db stands in for the live DB, DIR/scratch.db for the scratch DB,
 DIR/inbox for the inbox and DIR for the hand list; DIR/cache is the parse cache. Files move under
@@ -184,6 +189,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--execute", action="store_true")
     ap.add_argument("--no-coverage", action="store_true", help="skip the coverage lines (slow)")
+    ap.add_argument("--scratch-only", action="store_true",
+                    help="load scratch-route files only; live-route files move to inbox/hold_for_live/")
     ap.add_argument("--sandbox", help="proofs only: a folder with live.db, scratch.db, inbox/ (see the docstring)")
     a = ap.parse_args()
     cfg = json.loads((HAND / "config.json").read_text(encoding="utf-8"))
@@ -226,10 +233,14 @@ def main():
         ctry = "can" if info.get("country") == "CAN" else "usa"
         folder = info.get("folder") or trk
         dest = root / folder / f"{trk.lower()}-results-{d[:4]}" / f"{d.replace('-', '')}-{ctry}-{trk.lower()}-a-d.standard.pdf"
+        if where == "live" and a.scratch_only:
+            plan.append((p, trk, d, "hold", inbox / "hold_for_live" / p.name, where)); continue
         plan.append((p, trk, d, "new", dest, where)); disk.add((trk, d))
     for p, trk, d, kind, dest, where in plan:
         if kind == "duplicate":
             print(f"  {p.name}: {trk} {d} -> duplicate (already on disk or in the {where} DB), to inbox/duplicates/")
+        elif kind == "hold":
+            print(f"  {p.name}: {trk} {d} -> LIVE route, NOT LOADED (--scratch-only): to inbox/hold_for_live/")
         else:
             print(f"  {p.name}: {trk} {d} -> {'LIVE DB (load_chart.py)' if where == 'live' else 'scratch DB'}; "
                   f"file to {dest.relative_to(root)}")
@@ -253,6 +264,17 @@ def main():
                 (inbox / "duplicates").mkdir(exist_ok=True)
                 shutil.move(str(p), str(inbox / "duplicates" / p.name))
                 fh.write(f"{stamp}  {p.name}: duplicate of {trk} {d}, moved to duplicates/\n")
+                continue
+            if kind == "hold":
+                dest.parent.mkdir(exist_ok=True)
+                if dest.exists():
+                    print(f"  {trk} {d} (live): NOT MOVED, hold_for_live/{p.name} already exists")
+                    continue
+                shutil.move(str(p), str(dest))
+                fh.write(f"{stamp}  {p.name}: {trk} {d} live route, held (--scratch-only), moved to hold_for_live/\n")
+                print(f"  {trk} {d} (live): HELD in inbox/hold_for_live/ (not loaded)")
+                if (trk, d) in pos:
+                    pos[(trk, d)]["status"] = f"held for live load {stamp[:10]} (inbox/hold_for_live)"
                 continue
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.move(str(p), str(dest))

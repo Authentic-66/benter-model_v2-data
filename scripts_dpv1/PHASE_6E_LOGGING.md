@@ -4018,3 +4018,77 @@ sha256 81c39c745b0d... at close.
   input-change entry for the whole batch; the side-by-side streak restarts
   (it stands at 1 of 14 after 12/04). Delete the scratch folder and the
   per-chart backups after Doug confirms.
+
+### Hand set 2: scratch route loaded, live route held for Sunday; --scratch-only; gap-load list now 37, 2026-12-05
+
+Doug 2026-12-05: dry run set 2; load scratch-route files now; DON'T load
+live-route files: hold them in inbox/hold_for_live/ and add them to the Sunday
+live gap-load list; add `--scratch-only` if the script can't split the run,
+proved on a scratch copy first. Nothing went into the live DB (sha256
+81c39c745b0d... throughout).
+
+* **Set 2 = 25 PDFs, all on the hand list (set 2), no extras, no real
+  duplicates.**
+  * Live route (7, HELD): EVD 2021-07-24, 08-21, 09-11, 09-17, 09-18;
+    DED 2022-02-26, 03-03 -> `hand_downloads/inbox/hold_for_live/`, hand-list
+    status "held for live load 2026-12-05".
+  * Scratch route (17, LOADED into `scratch_archive_impact/archive.db`):
+    LS 2022-07-21..24; EMD 2023-08-20, 08-27, 09-02, 09-09, 09-16; CLS
+    2023-10-22, 10-28, 10-29; LS 2023-11-03; HAW 2024-09-22 (new track);
+    TP 2024-12-14 (new track); KD 2025-09-07; HCN 2026-08-08. +17 days, +155
+    races, +1,138 entries, +2 tracks (equal to the per-chart lines);
+    quick_check ok. Copy taken first: `archive.db.pre-set2.bak` (ffadad97...).
+  * **LS 2023-11-03 loaded 11 races with 0 entries:** a Quarter Horse card
+    (9 QH, 2 Mixed); the chart parser finds no horse table in QH charts
+    ("horse_table_header_not_found"). Same as the 426 zero-entry QH/Mixed days
+    already in archive.db from the archive build. Its 4 DED starters stay
+    uncovered.
+  * **Not loaded, still in the inbox: FAN 2024-10-22.** The header reads
+    "FanDuel Sportsbook and Horse Racing" (Fairmount Park's later name), which
+    is not in tracks.csv or header_names.json; and the chart parser itself
+    reads 0 races from it. Needs a header-name entry AND parser work; nothing
+    done.
+* **`process_inbox.py --scratch-only`** (new flag): scratch-route files load as
+  before; live-route files are not loaded and not filed into the repo, they
+  move to `inbox/hold_for_live/` (note + hand-list status). Without the flag
+  the script is unchanged.
+* **Proof** (`D:/Benter Model_v2 Data/scratch_inbox_proof2/`, log
+  `proof_log.txt`; copies of live and archive.db):
+  * P1 dry run `--scratch-only` (25 set-2 copies + a damaged LS chart): both
+    hashes, the hand list and the inbox unchanged; no backup next to live.
+  * P2 failed run `--execute --scratch-only` (damaged LS 2022-07-21, page 3
+    stream overwritten; EVD 2021-07-24; FAN): LS NOT LOADED, both hashes
+    unchanged, EVD moved to hold_for_live, FAN stayed.
+  * P3 good run on all 25: 17 loaded to the scratch copy, 7 held, FAN stayed;
+    stand-in live hash unchanged, no backup taken.
+* **Operator error, corrected, nothing loaded:** the first real `--execute`
+  ran while P3's `<repo>/_inbox_sandbox/` was still there, so all 17
+  scratch-route files were taken as "already on disk" and moved to
+  `inbox/duplicates/` (both hashes unchanged; the 7 holds were right). Folder
+  deleted, files moved back, correction line in `_notes.txt`, rerun: as P3.
+  Lesson: delete `_inbox_sandbox` straight after each sandbox run.
+* **Coverage** (DED starters' previous races elsewhere; last race / last 3):
+  * Scratch archive.db, before set 2: all 95.3% / 89.9% (8,300); 2023+ 96.8%
+    / 93.2% (6,539). After: all 95.8% / 90.6%; 2023+ 97.2% / 93.5%.
+  * Live DB now: all 78.7% / 69.6% (8,032); 2023+ 79.7% / 71.6% (6,563).
+    After Sunday without set 2 (30 charts): all 78.9% / 69.9%; 2023+ 79.8% /
+    71.7%. With set 2 (37): all 78.9% / 70.1%; 2023+ 79.8% / 71.8%.
+  * The two DBs count a different set of starters (archive.db is a copy of
+    11/29); compare within a DB only.
+* **Sunday live gap-load list: 37 charts**, now tracked in
+  `scripts_dpv1/tracking/live_gap_load_20261206.csv` (n, track, date, file
+  now, load path, origin): the registered 28 + the 7 held set-2 charts + FG
+  2026-11-19 and 11-20 (on disk since 12/05 06:36, untracked; committed with
+  the load). The 7 held files must be moved from `hold_for_live/` to their
+  load path (repo folder) before `load_chart.py`, which needs repo paths.
+* **Rehearsal extended to 37** on `scratch_gapload_1206/live_copy.db` (which
+  had the 28): the 9 added charts dry run (hash unchanged) then load: 0
+  errors, +667 entries (= charts); dead heats only. Rebuild: speed (frozen
+  pars, 1 timed cell not in them), features 329,808 rows (169 s), card_picks
+  DED 12/04: correct model, name matching ON; vs the logged 12/04 picks **#1
+  and top four unchanged in all 9 races**, mean |dP(ITM)| 0.40 pts, largest
+  R4 Olympic Flame +6.4. Temporary repo copies (`_gapload_rehearsal/`)
+  deleted.
+* Scratch folders to delete after Sunday (Doug's OK): `scratch_gapload_1206`
+  (~29 GB with per-chart backups), `scratch_inbox_proof2`,
+  `scratch_inbox_proof`; `archive.db.pre-set2.bak`.
