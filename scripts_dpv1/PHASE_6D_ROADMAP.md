@@ -8222,3 +8222,41 @@ wouldn't test the same rule. The tie-break wording above is accepted as written.
   runners were overbet (62% ITM but -48% win ROI), and drifting debut runners
   rarely won (4.1%).
 * No rule goes forward. Holdout never graded. HOLD_STATUS unchanged.
+
+## Shadow forward test (registered 2026-12-05, before any shadow result)
+
+Doug's wording, registered exactly as written (2026-12-05), before the shadow
+DB existed and before any look-back (Part 3) result:
+
+> "Shadow forward test, registered 2026-12-05. On each DED card from 12/05 on
+> (if the shadow is ready before that card's first post; otherwise from the
+> next card), the same 1.3.2 model is run on live and on shadow from the same
+> PP file. After 20 cards: shadow 'helps' only if its ITM log loss is lower
+> than live's overall AND on shippers, and not worse on non-shippers. Any
+> other result means 'no clear benefit'. Low power: about 20 cards may not
+> separate them. Information only; it can't lift HOLD_STATUS."
+
+Working definitions, fixed with the registration (so neither can be chosen
+after seeing results):
+* **Shadow** = `D:/Benter Model_v2 Data/shadow/shadow.db`: a copy of the live
+  DB on 2026-12-05 plus every archive and hand-downloaded chart on disk that
+  the live DB lacks (all tracks, new tracks allowed), loaded with the live
+  parser and load_chart.py's checks. Same model file, same frozen pars, same
+  PP file, same card_picks call (`--pp-file`).
+* **Live** = the card of record: the latest run in `logs/predictions.jsonl`
+  for that card, skipping `tracking/excluded_runs.csv`. A card whose live run
+  was built after post (generated on a later date than the race) is left out
+  of the test, for both.
+* **Shipper** = a starter whose last race in that card's PP file was at a
+  track other than the live DB's 8 (CT DED ELP EVD FG GP LAD MNR); the same
+  no-data rule as the 1.4 shipper group (2c, 2026-11-29) and
+  `bet_type_hits.py`, read from the PP file so it is fixed before post.
+  Non-shipper = every other starter (data-track last race or first-time).
+* **ITM log loss** = mean over starters (scratches out; finish from the chart)
+  of -[y ln p + (1-y) ln(1-p)], p = the logged post-scratch P(ITM), y = finished
+  1st-3rd (official finish). Both sides scored on the same starters.
+* "Lower" / "not worse" are point comparisons of the 20-card means, with no
+  tolerance; a tie on non-shippers counts as "not worse".
+* Script: `scripts_dpv1/shadow/shadow_card.py` (Doug runs it after the normal
+  card build; not part of the pipeline). Per-card log:
+  `scripts_dpv1/tracking/shadow_forward_test.csv`.
