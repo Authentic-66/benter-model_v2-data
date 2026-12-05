@@ -3956,3 +3956,43 @@ code 2026-12-01):
   its archive folder, and its hand-list row says "on disk, not loaded" (as
   before). The six GP Nov 2026 charts on disk (held since 11/29) are now
   eligible for a live load, but none was loaded; that needs Doug's word.
+
+### Live gap load prepared; bet_type_hits tie order, 2026-12-04 late (IN PROGRESS at close)
+
+Doug 2026-12-04: (1) break ties in the bet_type_hits no-data track list by
+name; (2) PREPARE the live gap load, LOAD only on Doug's go (planned Sunday
+12/06, no DED card that night). Nothing was loaded into the live DB; live
+sha256 81c39c745b0d... at close.
+
+* **(1) Tie order.** `scripts_dpv1/tracking/bet_type_hits.py` line 356 now
+  sorts by `(-count, track)`. The edit is in the working tree, **NOT
+  COMMITTED**: proof runs with PYTHONHASHSEED=0 and 12345 were still running
+  at close (outputs `tie0.md/.txt`, `tie1.md/.txt` in the session scratchpad
+  `s1204/exr/bth/`, which a reboot may clear). Pass = vs `new0.md` only line
+  301 differs, same tracks and counts, order within ties only; tie0 == tie1.
+  If the scratchpad is gone, rerun both seeds (about 25 min each), compare,
+  then commit.
+* **(2) Gap list: 28 charts**, exactly the registered 28 days (DED 2022 x7,
+  EVD 2021 x3, CT Nov 2026 x8, GP Nov 2026 x6, MNR Nov 2026 x4). Load order
+  and paths: `D:/Benter Model_v2 Data/scratch_gapload_1206/load_list.txt`
+  (date order, repo copies). Also found: EVD 2023-08-10 (excluded, permanent
+  image-only chart, known_gaps.csv); every chart has an identical copy in
+  `scratch_wide/pdfs`; all 28 PDFs are already tracked in git. FG 2026-11-19
+  and 11-20 not on disk yet (add if Doug downloads them before the go).
+* **Scratch rehearsal** (`scratch_gapload_1206/`, copy of live, sha matched):
+  * `load_chart.py --dry-run --require-backup` on all 28: all pass, no
+    backup taken, hash unchanged (`dryrun_log.txt`).
+  * Real load, one `load_chart.py --db <copy> --cache <scratch cache>
+    --require-backup` per chart: 24 of 28 loaded, 0 refused, when this was
+    written (`load_log.txt`).
+  * STILL TO DO: finish/tally the load (races, entries, errors),
+    integrity_check, then speed_figures compute + feature_builder build +
+    `card_picks --track DED --date 2026-12-04 --pp-file "Delta
+    Downs/ded-pps-files/ded1204y.pdf" --db <copy>` (no --save) and compare
+    with `picks/DED_2026-12-04_20261204-1017.csv`. Report to Doug.
+* **On Doug's go (live):** verified backup of the live DB; load the list with
+  `load_chart.py` (default checked backup each); runbook A checks per chart;
+  integrity_check; confirm the next card build works; one PHASE_6E
+  input-change entry for the whole batch; the side-by-side streak restarts
+  (it stands at 1 of 14 after 12/04). Delete the scratch folder and the
+  per-chart backups after Doug confirms.
