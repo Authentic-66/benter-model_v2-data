@@ -3972,6 +3972,14 @@ sha256 81c39c745b0d... at close.
   301 differs, same tracks and counts, order within ties only; tie0 == tie1.
   If the scratchpad is gone, rerun both seeds (about 25 min each), compare,
   then commit.
+  **RESULT: PASS** (late 12/04). tie0 == tie1 byte for byte (md and
+  printout). Against `new0`, the only differing line is the no-data track
+  list (line 301 in the committed layout): same tracks and counts, ties now
+  in name order. (The new outputs went to fresh paths, so they have no
+  hand-written Summary section; the script carries that over only from the
+  file it overwrites. Compared with that section removed.) Committed.
+  `DED_bet_type_hits.md` itself was not regenerated; its next rerun picks up
+  the new order.
 * **(2) Gap list: 28 charts**, exactly the registered 28 days (DED 2022 x7,
   EVD 2021 x3, CT Nov 2026 x8, GP Nov 2026 x6, MNR Nov 2026 x4). Load order
   and paths: `D:/Benter Model_v2 Data/scratch_gapload_1206/load_list.txt`

@@ -353,7 +353,7 @@ o += ["## Subsets: place and show", "",
 o += ps_rows("forward test", hc_csv) + ps_rows("meet-wide", hc_all) + [""]
 o += ["**No-data shippers**: horses whose last PP race was at a track with no data in the DB "
       f"({len(nd_ran)} such starters on the {len(CARDS)} cards; tracks: "
-      + ", ".join(f"{t} {n}" for t, n in sorted(defaultdict(int, {t: sum(1 for k in nd_ran if nodata[k] == t) for t in set(nodata.values())}).items(), key=lambda x: -x[1]) if n)
+      + ", ".join(f"{t} {n}" for t, n in sorted(defaultdict(int, {t: sum(1 for k in nd_ran if nodata[k] == t) for t in set(nodata.values())}).items(), key=lambda x: (-x[1], x[0])) if n)
       + "). *Top pick* = the source's #1 was one; *on the list* = every one in the source's top four, "
       "each bet on its own; *any list* = every distinct one on at least one of the three lists.", ""] + BH
 for s in SRC:
