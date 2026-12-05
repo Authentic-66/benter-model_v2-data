@@ -3993,11 +3993,25 @@ sha256 81c39c745b0d... at close.
   * Real load, one `load_chart.py --db <copy> --cache <scratch cache>
     --require-backup` per chart: 24 of 28 loaded, 0 refused, when this was
     written (`load_log.txt`).
-  * STILL TO DO: finish/tally the load (races, entries, errors),
-    integrity_check, then speed_figures compute + feature_builder build +
-    `card_picks --track DED --date 2026-12-04 --pp-file "Delta
-    Downs/ded-pps-files/ded1204y.pdf" --db <copy>` (no --save) and compare
-    with `picks/DED_2026-12-04_20261204-1017.csv`. Report to Doug.
+  * **REHEARSAL RESULT (late 12/04): PASS.** All 28 loaded, 0 refused,
+    `"errors": 0` on every chart, each with its own verified backup. +28 race
+    days, +248 races, +1,856 entries (equal to the charts' totals);
+    integrity_check ok. Parser notes: 4 disqualifications, 2 dead heats, and
+    unparsed-row warnings in MNR 2026-11-11 R3 (2 furlongs): all 5 horses
+    loaded with finish and odds; only the race's final time (22.26) is blank
+    (1,657 races in the DB already have none). All Thoroughbred.
+  * Test build on the copy: `speed_figures_dpv1.py compute` and
+    `feature_builder_dpv1.py build` (329,141 rows = entries; 154.6 s), then
+    `card_picks` DED 12/04 with `ded1204y.pdf` (no --save): header
+    `dpv1.3.2-5track-stretch`, name matching ON, no PP-reader warning
+    (`build_log.txt`, `card_1204.txt`).
+  * Against the logged 12/04 picks (10:17): **#1 unchanged in all 9 races,
+    top four unchanged in every race**; P(ITM) moves by 0.2-0.4 pts on
+    average, largest R4 #1 Olympic Flame 30.1 -> 36.3 (cov 65). This mixes
+    two effects: the 28 days and the 12/02 + 12/03 charts loaded after the
+    10:17 build (the live features were 117 entries behind the live entries).
+  * Live sha256 81c39c745b0d... unchanged throughout. The scratch folder holds
+    the copy plus 28 per-chart backups; delete after the live load.
 * **On Doug's go (live):** verified backup of the live DB; load the list with
   `load_chart.py` (default checked backup each); runbook A checks per chart;
   integrity_check; confirm the next card build works; one PHASE_6E
