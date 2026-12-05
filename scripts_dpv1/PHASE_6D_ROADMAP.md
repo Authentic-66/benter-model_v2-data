@@ -8253,8 +8253,12 @@ after seeing results):
   `bet_type_hits.py`, read from the PP file so it is fixed before post.
   Non-shipper = every other starter (data-track last race or first-time).
 * **ITM log loss** = mean over starters (scratches out; finish from the chart)
-  of -[y ln p + (1-y) ln(1-p)], p = the logged post-scratch P(ITM), y = finished
-  1st-3rd (official finish). Both sides scored on the same starters.
+  of -[y ln p + (1-y) ln(1-p)], p = the logged pre-race P(ITM) (`p_itm` in the
+  prediction log, the published value), y = finished 1st-3rd (official
+  finish). Both sides joined and scored with `score_predictions.score_card`
+  (same scratch and DNF rules as the live record), on the same starters.
+  (Corrected 2026-12-05, before any shadow result: the first wording said
+  "post-scratch P(ITM)", which the log does not hold.)
 * "Lower" / "not worse" are point comparisons of the 20-card means, with no
   tolerance; a tie on non-shippers counts as "not worse".
 * Script: `scripts_dpv1/shadow/shadow_card.py` (Doug runs it after the normal
