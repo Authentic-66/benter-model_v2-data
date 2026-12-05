@@ -4092,3 +4092,72 @@ proved on a scratch copy first. Nothing went into the live DB (sha256
 * Scratch folders to delete after Sunday (Doug's OK): `scratch_gapload_1206`
   (~29 GB with per-chart backups), `scratch_inbox_proof2`,
   `scratch_inbox_proof`; `archive.db.pre-set2.bak`.
+
+### Shadow DB built; shadow forward test registered and started (card 1 = 12/05); look back, 2026-12-05
+
+Doug 2026-12-05: a SHADOW DB to see what full shipper history does to the live
+model's picks. Information only. Live DB, model, runbook and nightly pipeline
+unchanged; nothing written to the live DB (sha256 819f4cdb0c5a... = Doug's
+12/05 card build, unchanged through the session).
+
+* **Registration first:** roadmap "Shadow forward test", `9752d0e` (Doug's
+  wording verbatim + fixed definitions), log-loss wording corrected before any
+  result `d39f2bb` (the log holds the published pre-race P(ITM), not a
+  post-scratch one).
+* **Tools** (`scripts_dpv1/shadow/`, `e140d19`): `build_shadow.py`
+  (copy / list / load), `shadow_card.py` (nightly, by hand, not pipeline),
+  `look_back.py`, `shippers.py`.
+* **Proofs on scratch copies** (`D:/Benter Model_v2 Data/shadow_proof/`):
+  * build_shadow: `copy` verified (sha = live, integrity ok); full dry run of
+    all 11,091 charts on a live copy: hash unchanged; failed runs (damaged
+    chart, a day already holding a chart, a new-track non-chart FAN file):
+    hash unchanged, no track row left behind; good run of 10 (6 new tracks,
+    2 held files): counts equal to the charts.
+  * shadow_card `card` on Doug's pre-12/05 backup (`ded1205-run.bak`, sha
+    checked): loads the PP card, rebuilds, picks: **all 80 rows identical to
+    the live 12/05 run** (P(ITM), P(win), base/final, rank, coverage, shipper
+    flag, reranker delta). So the shadow pipeline = the live build on live data.
+  * shadow_card `chart` on `pre-ded1203res.bak`: chart load ok; scoring
+    refused the rebuilt run as built after post (the registered exclusion);
+    with the proof-only switch (needs `--out-csv`), live 12/03 scored 35.155751
+    over 59 starters, #1 0/8 win, 6/8 ITM = the official scored record exactly.
+  * The first card proof wrote 160 name-match rows to the LIVE
+    `logs/name_matches.jsonl` (load_pp_card had no shadow log setting). Found
+    at once, removed (exactly the 13:44:32Z rows), and every shadow step now
+    gets the shadow's own name-match log. A later run left every live log and
+    tracking file unchanged (hash of all of them before/after).
+* **Shadow build** (`D:/Benter Model_v2 Data/shadow/shadow.db`): copy of live
+  at 07:33 (819f4cdb...), then 11,091 charts not in it (every long- and
+  short-name chart under the repo + the 7 in hold_for_live; permanent gap EVD
+  2023-08-10 left out), loaded oldest first with the live parser (parse cache
+  from the 11/29 build reused, sha-checked; the parser is unchanged since
+  10/22) and load_chart.py's checks, new tracks allowed.
+  * **Loaded 11,015**, refused 62 (61 FanDuel-era FAN + FL 2023-08-15: parser
+    reads 0 races), failed 14 (damaged PDFs, the 11/29 set). +98,180 races,
+    +667,219 entries, +48,513 horses, +43 tracks (51 in all); 345 loaded
+    charts are QH/mixed cards with no entries. Integrity ok. All 37 Sunday-list
+    charts are in it.
+  * Run time: load 1 h 49 min (6,534 s); speed 15 s; feature build 6.5 min
+    (`feature_builder_targets.py --targets DED --lowmem`, peak 3.0 GB, 32,340
+    DED rows). Disk: shadow folder 3.4 GB (DB 1.25 GB, parse cache 1.4 GB,
+    look-back control copy 0.8 GB).
+  * Speed figures: frozen pars, so the 664,696 entries at new tracks have no
+    figure (as expected); the 8 tracks 280,005 of 329,888.
+  * Coverage of DED starters' previous races (last race / last 3): live all
+    78.7% / 69.6% (8,032), 2023+ 79.7% / 71.6% (6,563); shadow all 95.8% /
+    90.7% (8,338), 2023+ 97.2% / 93.5% (6,563).
+* **Forward test card 1 = DED 12/05**: shadow card built 09:30, before first
+  post (4:40 PM CT). vs live: #1 differs in R3 (6 -> 8) and R4 (1 -> 3); top
+  4 also reordered in R5, R7, R8 (R8 shipper #4 enters). Compare file
+  `shadow/compare/DED_2026-12-05.txt`. Scored after the 12/05 chart with
+  `shadow_card.py chart`.
+* **Look back (NOT A TEST), 29 cards 10/10-12/03, 12/02 out**: control (plain
+  live copy) vs shadow, both rebuilt the same way (results-loaded, starters
+  only). #1 changes 51 of 248 (21%; 21 with a shipper involved), top-4 set
+  changes 89 (36%). Mean P(ITM) move 2.9 pts (shippers 11.4, non-shippers
+  2.2). Scored: #1 win 27.8% -> 29.8%, #1 ITM 68.5% -> 66.9%, winner in top 4
+  78.6% -> 74.6%, ITM log loss all 0.5904 -> 0.5873, shippers (158) 0.6227 ->
+  0.5848, non-shippers (1,884) 0.5877 -> 0.5875. Full table
+  `tracking/shadow_look_back_2026-12-05.md`.
+* Scratch to delete later (Doug's OK): `shadow_proof/` (2.3 GB). Keep
+  `shadow/`.
