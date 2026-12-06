@@ -8406,3 +8406,19 @@ of the same cell is -15.1%. Doug decides whether it goes in; if not, Rule 1
 alone is the holdout.
 
 STOP here: the holdout runs only after Doug's go is written below this line.
+
+### Key race study: Doug's decision (2026-12-06, before the holdout was run)
+
+Doug: run the holdout for **Rule 1 only** (odds + KRS + KR_MISS ITM term, all
+tracks, coefficients frozen on explore), pass mark exactly as written above.
+**Rule 2 is DROPPED as data-mined:** it was the best of 16 DED explore cells,
+and the all-track version of the same cell loses 15%. It will not be tested.
+Either way `key_race_report.py` stays as a handicapping tool Doug runs after
+card builds (not a model input).
+Holdout implementation (fixed now): explore = 2022-2024 starters, holdout =
+2025-01-01..2026-12-05 starters; b = 0.354579 (frozen, not recomputed);
+odds-only and KRS models fitted on explore, scored on holdout; gain = mean
+per-starter ITM log-loss difference, 95% interval from race-level sums
+(same method as the explore out-of-time check); (b) = KRS coefficient refitted
+on holdout with race-clustered 95% interval. PASS = (a) interval above 0 AND
+(b) interval above 0; anything else = FAIL.
