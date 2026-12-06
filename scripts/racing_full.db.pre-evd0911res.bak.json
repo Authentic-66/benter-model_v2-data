@@ -1,0 +1,9 @@
+{
+ "track": "EVD",
+ "chart_date": "2021-09-11",
+ "backup": "racing_full.db.pre-evd0911res.bak",
+ "created_utc": "2026-12-06T17:19:22+00:00",
+ "sha256": "9c5fd506917951316670c9f1e627e931321e720352965dc355de04b7b2214ed8",
+ "integrity": "ok",
+ "day_in_backup": null
+}

@@ -1,0 +1,9 @@
+{
+ "track": "GP",
+ "chart_date": "2026-11-01",
+ "backup": "racing_full.db.pre-gp1101res.bak",
+ "created_utc": "2026-12-06T17:25:12+00:00",
+ "sha256": "486cb3f12e1f51449b639eee2668fc5577f255d7eea6750ebbf6867f85c46d24",
+ "integrity": "ok",
+ "day_in_backup": null
+}

@@ -4161,3 +4161,62 @@ unchanged; nothing written to the live DB (sha256 819f4cdb0c5a... = Doug's
   `tracking/shadow_look_back_2026-12-05.md`.
 * Scratch to delete later (Doug's OK): `shadow_proof/` (2.3 GB). Keep
   `shadow/`.
+
+### Input change: live gap load, 37 charts (Doug's GO), 2026-12-06
+
+Doug 2026-12-06 (Sunday close-out, part 5): "verified backup of the live DB,
+then load the Sunday list into the LIVE DB with load_chart.py". Model on HOLD
+(unchanged). This is the one PHASE_6E input-change entry for the whole batch.
+
+* **Before:** DED 12/04 and 12/05 charts loaded and scored first (runbook A;
+  `589ea7c`). Then a whole-DB copy, `scripts/racing_full.db.pre-gapload1206.bak`:
+  sha256 e475e71e34fb6370... = live, integrity_check ok (4,967 race days,
+  43,974 races, 327,351 entries).
+* **The 7 held files** (EVD 2021-07-24, 08-21, 09-11, 09-17, 09-18; DED
+  2022-02-26, 03-03) moved from `hand_downloads/inbox/hold_for_live/` to their
+  load paths (sha256 checked after the move); the hold folder is empty.
+* **Load:** `load_chart.py <load path>` once per chart, in list order
+  (`tracking/live_gap_load_20261206.csv`), default checked backup each
+  (`racing_full.db.pre-<trk><mmdd>res.bak`, 37 files, 25 GB). The driver
+  stopped at the first chart that was not a clean load; none was.
+  * **37 of 37 loaded, 0 refused, `"errors": 0` on every chart.** +37 race
+    days, **+331 races, +2,523 entries** (2,510 with a finish) = the charts'
+    totals = the 12/05 rehearsal (1,856 + 667). After: 5,004 / 44,305 /
+    329,874; integrity_check ok. Live sha256 now 8206175148ff6360...
+  * Parser notes: 4 disqualifications (EVD 2021-09-15 R5, DED 2022-03-02 R3,
+    DED 2022-10-08 R7, CT 2026-11-06 R5), 4 dead heats (EVD 2021-07-24 R7,
+    MNR 2026-11-11 R1, CT 2026-11-14 R2, FG 2026-11-19 R5). Unparsed-row
+    warnings in MNR 2026-11-11 R3 and **MNR 2026-11-10 R6** (the rehearsal
+    noted only the first): every horse loaded with finish and odds; only the
+    race's final time is blank in both.
+* **Checks after:** runbook A per chart (lines above); integrity ok; counts
+  exact. **Test card build on a scratch copy of the post-load DB** (live not
+  rebuilt): speed (frozen pars-v1-20261108, 1 timed cell not in them, same
+  as the control), features 329,874 rows = entries (165 s), `card_picks` DED
+  12/05 with `ded1205y.pdf`, no `--save`: model `dpv1.3.2-5track-stretch`,
+  name matching ON in the config; its "loaded with name matching OFF" warning
+  is an artefact of re-running a charted day (no PP match log for it).
+  * **Gap load's own effect** (same build on a copy of the pre-gapload
+    backup, compared): #1 changes in **R3** (#6 Unosailor -6.9 pts: his last
+    race, FG 11/19, is now in the DB; #8 becomes #1) and **R4** (#1 -> #3, a
+    near-tie); R5 #7/#8 swap at 3-4; mean |dP(ITM)| 0.28 pts over 72 runners.
+    Both #1 changes are the shadow's two #1 changes on 12/05 (looked at after
+    the result; not evidence).
+* **Live shipper coverage** (`hand_downloads/coverage.py report`, DED starters
+  2022+ whose previous race was at another track; last race / last 3):
+  before 8,049 starters 78.7% / 69.6%; after 8,355 (the 9 new DED 2022 days
+  add starters) 79.2% / 70.6%. Same starters: 2023+ 79.7% / 71.6% -> 79.8% /
+  71.9%; current meet 84.4% / 76.5% -> 84.7% / 76.8%.
+* **Records:** gap list status "loaded LIVE 2026-12-06"; known_gaps FG
+  2026-11-19 / 11-20 closed; hand list statuses for the 9 hand-route charts;
+  the 9 newly tracked PDFs and the per-chart backup `.json` files committed.
+* **Side-by-side streak restarts:** reset row in
+  `incremental_side_by_side.csv` (it was 2 of 14 after 12/05, clean). The
+  next card is 1 of 14. The next card build (runbook B) rebuilds the full
+  features on live as usual.
+* **Deleted after the checks (Doug's OK):** `scratch_gapload_1206/` (29 GB),
+  `scratch_inbox_proof2/`, `scratch_inbox_proof/`, `shadow_proof/`,
+  `scratch_archive_impact/archive.db.pre-set2.bak`, and today's test-build
+  copies. **Kept:** `pre-gapload1206.bak`, the 37 per-chart backups (25 GB;
+  delete on Doug's word), `pre-ded1204res.bak`, `pre-ded1205res.bak`,
+  `shadow/`.
