@@ -8264,3 +8264,70 @@ after seeing results):
 * Script: `scripts_dpv1/shadow/shadow_card.py` (Doug runs it after the normal
   card build; not part of the pipeline). Per-card log:
   `scripts_dpv1/tracking/shadow_forward_test.csv`.
+
+## Key race study (registered 2026-12-06, before any result)
+
+Doug's request (2026-12-06): read-only KEY RACE / NEXT-OUT analysis. The model
+stays on HOLD; nothing here touches the live model, the live DB, the runbook
+or the pipeline. Data = `D:/Benter Model_v2 Data/shadow/shadow.db` (most
+complete history), opened read-only, point in time: for a race on date D only
+races dated strictly before D count. Information only; it can't lift
+HOLD_STATUS.
+
+**Split, fixed now (2026-12-06), before any backtest number was computed:**
+EXPLORE = races dated 2022-01-01 .. 2024-12-31; HOLDOUT = 2025-01-01 ..
+2026-12-05 (the last shadow chart). The holdout is not opened until Doug has
+seen the explore results and the proposal below and says go. Key races and
+next-outs may come from any earlier date (2021 key races count for a 2022
+starter); only the starter's own race date decides explore vs holdout.
+
+Working definitions (fixed with the registration):
+* **Starter** = an entry in a Thoroughbred race (`races.breed='Thoroughbred'`)
+  in the shadow DB. Finish = `official_finish_pos` (fallback `finish_pos`);
+  DNF = behind every finisher.
+* **Key race** of a starter on date D = that horse's most recent start in the
+  shadow DB before D, kept ONLY if its date equals the last-race date the
+  chart of today's race prints for the horse (`entries.last_raced_raw`,
+  e.g. `3Feb244GP3` -> 2024-02-03). A mismatch (a chart missing from the
+  shadow) or a first-time starter (`---`) = "last race not on file": no
+  measure. (Nightly report: the last-race date comes from the PP file instead,
+  D minus `pp_days_off`.)
+* **Horses ahead** = starters in the key race with a better official finish.
+  A last-out winner has none: no measure.
+* **Next-out** of a horse ahead = its first start after the key race in the
+  shadow DB, counted only if dated strictly before D. "Ran back" = has one.
+* **Class of a race**: type code from `race_type` (CLM, MCL, MSW, MOC, ALW,
+  AOC, STR/SOC, STK, OTH). **Next-out class vs the key race:**
+  (1) if both races are claiming (CLM or MCL) with a claiming price: ratio
+  next/key > 1.10 = higher, < 0.90 = lower, else same; (2) otherwise compare
+  purses the same way (> 1.15 higher, < 1/1.15 lower, else same);
+  (3) then the maiden step: key race maiden (MCL/MSW/MOC) and next-out
+  non-maiden at "same" -> higher; key race non-maiden and next-out maiden ->
+  lower. Missing price/purse on either side = unknown (not counted as same or
+  higher).
+* **Per starter counts:** n_ahead, n_ran (ran back), nw (next-out wins), nitm
+  (next-out 1st-3rd), nw_sh and nitm_sh (the same, at same or higher class).
+* **"Strong" key race (the nightly flag, fixed):** nw >= 2, OR (n_ran >= 2 and
+  nitm_sh / n_ran >= 0.50).
+* **Continuous measure (the model term):** KRS = (nitm_sh + 2*b) / (n_ran + 2)
+  - b, where b = the explore-period mean of nitm_sh / n_ran over starters with
+  n_ran >= 1, computed once on explore and frozen (reported with the results).
+  KRS = 0 and KR_MISS = 1 when there is no measure (no key race on file, last-out
+  winner, or n_ran = 0); KR_MISS = 0 otherwise.
+* **Odds baseline:** q = 1/(final_odds+1), p = q normalised within the race
+  over betting starters (`non_betting=0`, odds present). Baseline logistic
+  model: y ~ logit(p) + ln(field size). Test model: baseline + KRS + KR_MISS.
+  Run for y = ITM and y = win; on DED starters and on all-track starters.
+  Report the KRS coefficient with a 95% interval (race-clustered sandwich
+  SE), the in-sample log-loss change on explore, and an out-of-time check
+  inside explore (fit 2022-2023, score 2024). A check with logit(p)^2 added
+  to both models is reported too, so curvature in the odds is not credited
+  to KRS.
+* **ROI:** $2 win and $2 place on every betting starter with a "strong" key
+  race, by final-odds band (< 2-1, 2-1 to < 5-1, 5-1 to < 10-1, 10-1 up), next
+  to the same band's ROI for all betting starters with a measure (not strong)
+  as the comparison. Payouts from the chart (dead heats as paid).
+
+After the explore results: at most 2 rules or one model term, each with a
+pass mark, written below, then STOP and send to Doug before the holdout.
+Scripts: `scripts_dpv1/key_race/` (nightly report + backtest), read-only.
