@@ -1,0 +1,39 @@
+{
+ "rule": "Rule 1 only",
+ "holdout": [
+  "2025-01-01",
+  "2026-12-05"
+ ],
+ "b_frozen": 0.354579,
+ "n_holdout": 334861,
+ "races_holdout": 45266,
+ "measured_holdout": 148396,
+ "explore_coefs_frozen": {
+  "const_logitp_lnfield_KRS_KRMISS": [
+   3.33183,
+   0.95233,
+   -0.8222,
+   0.13795,
+   0.00821
+  ]
+ },
+ "explore_KRS_ci95": [
+  0.0849,
+  0.191
+ ],
+ "a_ll_base": 0.556403,
+ "a_ll_kr": 0.55639,
+ "a_gain_per_starter": 1.26e-05,
+ "a_ci95": [
+  -9.7e-06,
+  3.5e-05
+ ],
+ "b_KRS_refit": 0.1106,
+ "b_ci95": [
+  0.0419,
+  0.1794
+ ],
+ "a_pass": false,
+ "b_pass": true,
+ "verdict": "FAIL"
+}

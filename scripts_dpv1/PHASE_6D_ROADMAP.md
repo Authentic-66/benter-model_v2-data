@@ -8422,3 +8422,22 @@ per-starter ITM log-loss difference, 95% interval from race-level sums
 (same method as the explore out-of-time check); (b) = KRS coefficient refitted
 on holdout with race-clustered 95% interval. PASS = (a) interval above 0 AND
 (b) interval above 0; anything else = FAIL.
+
+### Key race study: HOLDOUT RESULT, Rule 1 (2026-12-06) = **FAIL**
+
+`key_race_backtest.py holdout` -> `scripts_dpv1/key_race/holdout_results.json`
+(shadow.db read-only, sha256 cf95e247... unchanged). Holdout 334,861 starters
+in 45,266 races (2025-01-01..2026-12-05), 148,396 with a measure. Explore fit
+frozen: KRS +0.138 (same as the explore report, so the code path matches).
+
+* (a) ITM log loss on holdout: odds-only 0.556403, odds+KRS 0.556390; gain
+  **+0.0000126 nats per starter, 95% interval [-0.0000097, +0.0000350]**,
+  which includes 0 -> **fails**.
+* (b) KRS refitted on holdout: **+0.111 [+0.042, +0.179]** -> passes.
+
+Verdict per the pass mark: **FAIL** (both were required). Reading: the key
+race's ITM signal is real and in the same direction in both periods, but it is
+too small to improve on the final odds by a measurable amount (about 1/40 of
+the model's ~0.0005-nat share in the 11/20 overlay test). No model term, no
+bet rule. The study is closed; `key_race_report.py` stays as Doug's
+handicapping tool (run by hand after card builds; not a model input).

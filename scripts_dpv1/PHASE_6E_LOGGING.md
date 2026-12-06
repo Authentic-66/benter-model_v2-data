@@ -4223,3 +4223,12 @@ then load the Sunday list into the LIVE DB with load_chart.py". Model on HOLD
   (`racing_full.db.pre-<trk><mmdd>res.bak` for the 37 list charts; their
   committed `.json` records stay). The whole-DB `pre-gapload1206.bak` covers
   a restore of the batch.
+
+### Hand-download list: FG 2026-11-21 added (2026-12-06)
+
+* Found by the key race report on DED 12/05: R2 #1 Tonteria's last race (PP:
+  21Nov26 FG, turf mile, OC12.5k/n1x, 10th) is in neither the live DB nor
+  shadow.db, and the chart is not on disk. Added as hand_list rank 708 (set 29,
+  note in `hand_list.html`) and an open row in
+  `tracking/chart_archive/known_gaps.csv`. FG is a live-DB track, so it goes
+  live via load_chart.py on Doug's word when the file is in. No DB was touched.

@@ -1,7 +1,7 @@
 """Key race study backtest (PHASE_6D_ROADMAP "Key race study", registered 2026-12-06 before any result).
 
 Read-only on the shadow DB. EXPLORE ONLY: every starter dated after 2024-12-31 is dropped before any outcome
-is read; --holdout is refused until Doug's go is written in the roadmap (then add it deliberately).
+is read. holdout = Rule 1 only (Doug's go 2026-12-06, roadmap 5b678a8): fit on explore, score 2025-01-01..2026-12-05.
 
     python scripts_dpv1/key_race/key_race_backtest.py explore [--out <json>]
 
@@ -23,6 +23,8 @@ sys.path.insert(0, str(HERE))
 import key_race_core as kc  # noqa: E402
 
 EXPLORE = ("2022-01-01", "2024-12-31")
+HOLDOUT = ("2025-01-01", "2026-12-05")
+B_FROZEN = 0.354579  # explore value, frozen in the roadmap proposal
 BANDS = [(0, 2, "<2-1"), (2, 5, "2-1 to <5-1"), (5, 10, "5-1 to <10-1"), (10, 1e9, "10-1 up")]
 
 
@@ -168,7 +170,7 @@ def main():
     ap.add_argument("--out", default=str(HERE / "explore_results.json"))
     a = ap.parse_args()
     if a.mode == "holdout":
-        raise SystemExit("REFUSED: the holdout runs only after Doug's go is recorded in PHASE_6D_ROADMAP")
+        return holdout(a)
     db = kc.connect_ro(a.shadow)
     starts = kc.load_starts(db)
     print("starts loaded", len(starts), flush=True)
@@ -197,6 +199,47 @@ def main():
                       "measured": int((D.KR_MISS == 0).sum()), "strong": int(D.strong.sum())}
         print(scope, "done", flush=True)
     Path(a.out).write_text(json.dumps(res, indent=1), encoding="utf-8")
+    print(json.dumps(res, indent=1))
+
+
+def prep(starts, win):
+    T = add_odds(measures(starts, *win))
+    T["KR_MISS"] = ((~T.on_file) | (T.ahead == 0) | (T.ran == 0)).astype(int)
+    T["KRS"] = np.where(T.KR_MISS == 1, 0.0, (T.nitm_sh + 2 * B_FROZEN) / (T.ran + 2) - B_FROZEN)
+    return T[T.p.notna() & (T.p > 0) & (T.p < 1) & (T.field >= 2)]
+
+
+def holdout(a):
+    """Rule 1 only (Doug's go 2026-12-06, roadmap 5b678a8). Rule 2 dropped."""
+    db = kc.connect_ro(a.shadow)
+    starts = kc.load_starts(db)
+    E, Hd = prep(starts, EXPLORE), prep(starts, HOLDOUT)
+    del starts
+    print("explore", len(E), "holdout", len(Hd), flush=True)
+    ye, yh = E.y_itm.to_numpy().astype(float), Hd.y_itm.to_numpy().astype(float)
+    ge, gh = E.rid.to_numpy(), Hd.rid.to_numpy()
+    bb, _ = logit_fit(design(E, kr=False), ye, ge)
+    bt, se_e = logit_fit(design(E, kr=True), ye, ge)
+    lb, lt = ll(design(Hd, kr=False), yh, bb), ll(design(Hd, kr=True), yh, bt)
+    d = pd.Series(lb - lt).groupby(gh).sum()
+    n = len(yh)
+    gain = float(d.sum() / n)
+    half = float(1.96 * d.std() * np.sqrt(len(d)) / n)
+    br, ser = logit_fit(design(Hd, kr=True), yh, gh)
+    i = 3
+    res = {"rule": "Rule 1 only", "holdout": HOLDOUT, "b_frozen": B_FROZEN, "n_holdout": n, "races_holdout": int(len(d)),
+           "measured_holdout": int((Hd.KR_MISS == 0).sum()),
+           "explore_coefs_frozen": {"const_logitp_lnfield_KRS_KRMISS": [round(float(x), 5) for x in bt]},
+           "explore_KRS_ci95": [round(float(bt[i] - 1.96 * se_e[i]), 4), round(float(bt[i] + 1.96 * se_e[i]), 4)],
+           "a_ll_base": round(float(lb.mean()), 6), "a_ll_kr": round(float(lt.mean()), 6),
+           "a_gain_per_starter": round(gain, 7), "a_ci95": [round(gain - half, 7), round(gain + half, 7)],
+           "b_KRS_refit": round(float(br[i]), 4),
+           "b_ci95": [round(float(br[i] - 1.96 * ser[i]), 4), round(float(br[i] + 1.96 * ser[i]), 4)]}
+    res["a_pass"] = res["a_ci95"][0] > 0
+    res["b_pass"] = res["b_ci95"][0] > 0
+    res["verdict"] = "PASS" if res["a_pass"] and res["b_pass"] else "FAIL"
+    out = HERE / "holdout_results.json"
+    out.write_text(json.dumps(res, indent=1), encoding="utf-8")
     print(json.dumps(res, indent=1))
 
 
