@@ -4217,6 +4217,9 @@ then load the Sunday list into the LIVE DB with load_chart.py". Model on HOLD
 * **Deleted after the checks (Doug's OK):** `scratch_gapload_1206/` (29 GB),
   `scratch_inbox_proof2/`, `scratch_inbox_proof/`, `shadow_proof/`,
   `scratch_archive_impact/archive.db.pre-set2.bak`, and today's test-build
-  copies. **Kept:** `pre-gapload1206.bak`, the 37 per-chart backups (25 GB;
-  delete on Doug's word), `pre-ded1204res.bak`, `pre-ded1205res.bak`,
-  `shadow/`.
+  copies. **Kept:** `pre-gapload1206.bak`, `pre-ded1204res.bak`,
+  `pre-ded1205res.bak`, `shadow/`.
+* **37 per-chart backups deleted 2026-12-06 (Doug's OK)**, 27.5 GB
+  (`racing_full.db.pre-<trk><mmdd>res.bak` for the 37 list charts; their
+  committed `.json` records stay). The whole-DB `pre-gapload1206.bak` covers
+  a restore of the batch.
