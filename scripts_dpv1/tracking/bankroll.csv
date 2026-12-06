@@ -83,6 +83,26 @@ date,event,amount,balance
 2026-12-03,"DED 12/03 R6 trifecta part-wheel stake (9/5/1,4 x $0.50, lost)",-1.00,32.24
 2026-12-03,"DED 12/03 R6 exacta box stake (5,9 x $1, lost). Balance = TwinSpires $30.24 (Doug, 12/03 7:07 PM CT, after the R6 bets, before R7): matches (42.19 - 3.85 - 8.10 = 30.24)",-2.00,30.24
 2026-12-03,"DED 12/03 R7 superfecta box stake (2,3,4,5 x $0.10, 24 combos)",-2.40,27.84
-2026-12-03,"DED 12/03 R7 superfecta box payout (3-2-4-5, $12.58 per $0.10; chart $12.58). Day: $10.50 wagered on DED (qualifies for the PP rebate), $12.58 returned",12.58,40.42
-2026-12-04,"DED 12/03 PP rebate (TwinSpires refund, posted overnight; 12/03 DED wagering $10.50 qualified)",3.85,44.27
-2026-12-04,"DED 12/04 PP file purchase (morning; ded1204y.pdf). Calculated balance 40.42 (30.24 - 2.40 + 12.58 + 3.85 - 3.85). TwinSpires ACTUAL $40.37 (Doug, 12/04 after this PP file): OPEN DIFFERENCE -$0.05, not adjusted; Doug sends the history lines to resolve it. 12/04 PP rebate pending (needs >= $2 on the 12/04 card)",-3.85,40.42
+2026-12-03,"DED 12/03 R7 superfecta box payout (3-2-4-5). TwinSpires paid $12.53 per $0.10 (chart $12.58: dime-superfecta rounding). Amended 12/06 from 12.58 (Doug): this was the -$0.05 open on 12/04, now RESOLVED. Day: $10.50 wagered on DED (qualifies for the PP rebate), $12.53 returned",12.53,40.37
+2026-12-04,"DED 12/03 PP rebate (TwinSpires refund, posted overnight; 12/03 DED wagering $10.50 qualified)",3.85,44.22
+2026-12-04,"DED 12/04 PP file purchase (10:09 AM; ded1204y.pdf). Balance 40.37 = TwinSpires actual (Doug 12/04): the -$0.05 gap was the 12/03 R7 payout (TwinSpires $12.53 vs chart $12.58), RESOLVED 12/06. 12/04 PP rebate: earned (DED R3 $2.40 >= $2), refunded 12/05 3:56 AM",-3.85,40.37
+2026-12-04,"DED 12/04 R3 superfecta part-wheel stake (2,3,6/2,3,6/2,3,6/1-7 x $0.10, 24 combos)",-2.40,37.97
+2026-12-04,DED 12/04 R3 superfecta payout (TwinSpires $8.45 per $0.10; chart $8.48),8.45,46.42
+2026-12-04,"GP 12/04 R9 superfecta part-wheel stake (4,6,9/4,6,9/4,6,9/2-4,6-9 x $0.10, 24 combos; personal)",-2.40,44.02
+2026-12-04,GP 12/04 R9 superfecta payout (TwinSpires $5.24; personal),5.24,49.26
+2026-12-04,"FG 12/04 R6 superfecta part-wheel stake (2-4/2-4/2-4/1-4,6 x $0.10, 12 combos, lost; personal)",-1.20,48.06
+2026-12-04,"BEL 12/04 R8 exacta box stake (4,5 x $1, lost; personal)",-2.00,46.06
+2026-12-04,"OP 12/04 R7 exacta stake (4/5 x $1, lost; personal). RECONCILED: 45.06 = TwinSpires (Doug, 12/04 evening)",-1.00,45.06
+2026-12-05,DED 12/04 PP rebate (TwinSpires refund 3:56 AM; 12/04 DED wagering $2.40 qualified),3.85,48.91
+2026-12-05,DED 12/05 PP file purchase (7:04 AM; ded1205y.pdf),-3.85,45.06
+2026-12-05,"BEL 12/05 R9 win stake ($2 on #1, lost; personal)",-2.00,43.06
+2026-12-05,"BEL 12/05 R9 superfecta box stake (1,5,6,8 x $0.10, 24 combos, lost; personal)",-2.40,40.66
+2026-12-05,"DED 12/05 R2 superfecta box stake (3,4,6,7 x $0.10, 24 combos, lost)",-2.40,38.26
+2026-12-05,"DED 12/05 R5 superfecta box stake (1,2,4,5 x $0.10, 24 combos, lost)",-2.40,35.86
+2026-12-05,"DED 12/05 R5 win stake ($1 on #5, lost)",-1.00,34.86
+2026-12-05,"CT 12/05 R3 superfecta box stake (1,2,4,7 x $0.10, 24 combos, lost; personal)",-2.40,32.46
+2026-12-05,"DED 12/05 R6 superfecta part-wheel stake (6/2,4/2,4/1-5,7,8 x $0.10, 10 combos, lost)",-1.00,31.46
+2026-12-05,"TP 12/05 R7 superfecta part-wheel stake (4,7/4,7/1-4,7,8/1-4,7,8 x $0.10, 24 combos, lost; personal)",-2.40,29.06
+2026-12-05,"CT 12/05 R6 superfecta part-wheel stake (2,7/2,7/4,8,10/1-4,7-10 x $0.10, 30 combos; personal)",-3.00,26.06
+2026-12-05,"CT 12/05 R6 superfecta payout (TwinSpires $9.90; personal). 12/05 bets: $19.00 wagered, $9.90 back, -$9.10 (DED $6.80 wagered, qualifies for the PP rebate)",9.90,35.96
+2026-12-06,"DED 12/05 PP rebate (TwinSpires refund, posted 12/06 morning). RECONCILED: 39.81 = TwinSpires actual (Doug, 12/06 morning; 45.06 + 3.85 - 3.85 - 9.10 + 3.85). Nothing pending",3.85,39.81

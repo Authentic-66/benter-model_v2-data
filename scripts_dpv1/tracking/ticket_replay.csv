@@ -347,6 +347,30 @@ Model,2026-12-03,Pick 4 (a) top 1,2,0,1.0,0.0
 Model,2026-12-03,Pick 4 (b) top 2,2,0,16.0,0.0
 Model,2026-12-03,Pick 5 (a) top 1,2,0,1.0,0.0
 Model,2026-12-03,Pick 5 (b) top 2,2,0,32.0,0.0
+Model,2026-12-04,Win,9,2,18.0,10.6
+Model,2026-12-04,Win (top P(win)),9,2,18.0,10.6
+Model,2026-12-04,Exacta box 2,9,0,18.0,0.0
+Model,2026-12-04,Trifecta box 3,9,2,27.0,14.45
+Model,2026-12-04,Superfecta box 4,9,2,21.6,55.45
+Model,2026-12-04,Super wheel 3/3/3/ALL,9,2,30.6,11.25
+Model,2026-12-04,Pick 3 (a) top 1,7,0,3.5,0.0
+Model,2026-12-04,Pick 3 (b) top 2,7,0,28.0,0.0
+Model,2026-12-04,Pick 4 (a) top 1,2,0,1.0,0.0
+Model,2026-12-04,Pick 4 (b) top 2,2,0,16.0,0.0
+Model,2026-12-04,Pick 5 (a) top 1,2,0,1.0,0.0
+Model,2026-12-04,Pick 5 (b) top 2,2,0,32.0,0.0
+Model,2026-12-05,Win,9,1,18.0,2.8
+Model,2026-12-05,Win (top P(win)),9,1,18.0,2.8
+Model,2026-12-05,Exacta box 2,9,1,18.0,6.9
+Model,2026-12-05,Trifecta box 3,9,0,27.0,0.0
+Model,2026-12-05,Superfecta box 4,9,1,21.6,15.76
+Model,2026-12-05,Super wheel 3/3/3/ALL,9,0,27.0,0.0
+Model,2026-12-05,Pick 3 (a) top 1,7,0,3.5,0.0
+Model,2026-12-05,Pick 3 (b) top 2,7,0,28.0,0.0
+Model,2026-12-05,Pick 4 (a) top 1,2,0,1.0,0.0
+Model,2026-12-05,Pick 4 (b) top 2,2,0,16.0,0.0
+Model,2026-12-05,Pick 5 (a) top 1,2,0,1.0,0.0
+Model,2026-12-05,Pick 5 (b) top 2,2,0,32.0,0.0
 Don,2026-10-14,Win,8,1,16.0,7.6
 Don,2026-10-14,Exacta box 2,8,1,16.0,26.2
 Don,2026-10-14,Trifecta box 3,8,0,24.0,0.0
@@ -666,6 +690,28 @@ Don,2026-12-03,Pick 4 (a) top 1,2,0,1.0,0.0
 Don,2026-12-03,Pick 4 (b) top 2,2,0,16.0,0.0
 Don,2026-12-03,Pick 5 (a) top 1,2,0,1.0,0.0
 Don,2026-12-03,Pick 5 (b) top 2,2,0,32.0,0.0
+Don,2026-12-04,Win,9,3,18.0,15.8
+Don,2026-12-04,Exacta box 2,9,1,18.0,5.7
+Don,2026-12-04,Trifecta box 3,9,2,27.0,14.45
+Don,2026-12-04,Superfecta box 4,8,1,19.2,2.77
+Don,2026-12-04,Super wheel 3/3/3/ALL,9,2,30.6,11.25
+Don,2026-12-04,Pick 3 (a) top 1,7,0,3.5,0.0
+Don,2026-12-04,Pick 3 (b) top 2,7,1,28.0,13.55
+Don,2026-12-04,Pick 4 (a) top 1,2,0,1.0,0.0
+Don,2026-12-04,Pick 4 (b) top 2,2,0,16.0,0.0
+Don,2026-12-04,Pick 5 (a) top 1,2,0,1.0,0.0
+Don,2026-12-04,Pick 5 (b) top 2,2,0,32.0,0.0
+Don,2026-12-05,Win,9,2,18.0,6.6
+Don,2026-12-05,Exacta box 2,9,1,18.0,6.9
+Don,2026-12-05,Trifecta box 3,9,0,27.0,0.0
+Don,2026-12-05,Superfecta box 4,7,0,16.8,0.0
+Don,2026-12-05,Super wheel 3/3/3/ALL,9,0,27.0,0.0
+Don,2026-12-05,Pick 3 (a) top 1,7,0,3.5,0.0
+Don,2026-12-05,Pick 3 (b) top 2,7,0,28.0,0.0
+Don,2026-12-05,Pick 4 (a) top 1,2,0,1.0,0.0
+Don,2026-12-05,Pick 4 (b) top 2,2,0,16.0,0.0
+Don,2026-12-05,Pick 5 (a) top 1,2,0,1.0,0.0
+Don,2026-12-05,Pick 5 (b) top 2,2,0,32.0,0.0
 Doug,2026-10-21,Win,8,3,16.0,19.0
 Doug,2026-10-21,Exacta box 2,7,1,14.0,12.0
 Doug,2026-10-21,Trifecta box 3,7,0,21.0,0.0
@@ -917,3 +963,25 @@ Doug,2026-12-03,Pick 4 (a) top 1,2,0,1.0,0.0
 Doug,2026-12-03,Pick 4 (b) top 2,2,0,16.0,0.0
 Doug,2026-12-03,Pick 5 (a) top 1,2,0,1.0,0.0
 Doug,2026-12-03,Pick 5 (b) top 2,2,0,32.0,0.0
+Doug,2026-12-04,Win,9,2,18.0,9.6
+Doug,2026-12-04,Exacta box 2,9,1,18.0,5.7
+Doug,2026-12-04,Trifecta box 3,9,3,27.0,40.95
+Doug,2026-12-04,Superfecta box 4,6,1,14.4,2.77
+Doug,2026-12-04,Super wheel 3/3/3/ALL,9,3,30.6,38.36
+Doug,2026-12-04,Pick 3 (a) top 1,7,0,3.5,0.0
+Doug,2026-12-04,Pick 3 (b) top 2,7,1,28.0,27.1
+Doug,2026-12-04,Pick 4 (a) top 1,2,0,1.0,0.0
+Doug,2026-12-04,Pick 4 (b) top 2,2,0,16.0,0.0
+Doug,2026-12-04,Pick 5 (a) top 1,2,0,1.0,0.0
+Doug,2026-12-04,Pick 5 (b) top 2,2,0,32.0,0.0
+Doug,2026-12-05,Win,9,4,18.0,43.2
+Doug,2026-12-05,Exacta box 2,9,0,18.0,0.0
+Doug,2026-12-05,Trifecta box 3,9,1,27.0,6.1
+Doug,2026-12-05,Superfecta box 4,6,0,14.4,0.0
+Doug,2026-12-05,Super wheel 3/3/3/ALL,9,1,27.0,7.65
+Doug,2026-12-05,Pick 3 (a) top 1,7,0,3.5,0.0
+Doug,2026-12-05,Pick 3 (b) top 2,7,0,28.0,0.0
+Doug,2026-12-05,Pick 4 (a) top 1,2,0,1.0,0.0
+Doug,2026-12-05,Pick 4 (b) top 2,2,0,16.0,0.0
+Doug,2026-12-05,Pick 5 (a) top 1,2,0,1.0,0.0
+Doug,2026-12-05,Pick 5 (b) top 2,2,0,32.0,0.0

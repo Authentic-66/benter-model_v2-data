@@ -152,3 +152,21 @@ DED,2026-12-03,5,5,Big Country Boy,4.7,3,0,0,0,13,13,0,on,none; post-test #7
 DED,2026-12-03,6,6,Daryl's Bolt,6.9,2,0,0,1,40,278,0,on,"stale last race: PP days off 40, DB last race FG 2026-02-28 (278 days): the last start (EUR 2026-10-24, track not in the corpus) is not in the DB. Reranked #1 (base #1 #5 6th)"
 DED,2026-12-03,7,2,Forty Three Cents,2.3,2,0,0,0,36,36,0,on,none; post-test #8
 DED,2026-12-03,8,3,C Note Gia,1.0,2,0,0,0,19,19,0,on,"none; post-scratch #1 (base #1 #2 RT's Cajun Star scratched, gate)"
+DED,2026-12-04,1,6,Mahoney Road,1.6,2,0,0,0,28,28,0,on,none; reranked #1 (base #1 #4 finished 3); post-test high-confidence
+DED,2026-12-04,2,4,Hold My Hat,1.2,1,0,0,0,37,37,0,on,none
+DED,2026-12-04,3,6,Alotlikechocolate,2.2,3,0,0,0,13,13,0,on,none; post-test high-confidence
+DED,2026-12-04,4,2,Bobby's Native One,4.9,6,0,0,0,9,9,0,on,none
+DED,2026-12-04,5,3,Radiant Rebel,2.7,3,0,0,0,16,16,0,on,none
+DED,2026-12-04,6,7,Captain Junuh,2.8,5,0,0,0,35,35,0,on,none; post-test high-confidence
+DED,2026-12-04,7,1,Purrrfect Rhythm,5.9,3,0,0,0,87,87,0,on,none
+DED,2026-12-04,8,8,Trupeg's Dynasty,2.1,1,0,0,0,36,36,0,on,none; reranked #1 (base #1 #1 finished 6)
+DED,2026-12-04,9,5,Flora Bound,2.0,4,0,0,0,22,22,0,on,none; post-scratch #1 (logged #1 #6 scratched)
+DED,2026-12-05,1,6,Miss Landlock,0.4,1,0,0,0,15,15,0,on,none; post-test high-confidence
+DED,2026-12-05,2,6,Double Edge Sword,3.8,5,0,0,0,21,21,0,on,none
+DED,2026-12-05,3,6,Unosailor,5.8,4,0,0,1,16,42,0,on,"stale last race: PP days off 16, DB last race DED 2026-10-24 (42 days): the last start is not in the DB; reranked #1 (base #1 #5 finished 5)"
+DED,2026-12-05,4,1,Imperial Cruiser,1.6,2,0,0,0,36,36,0,on,none
+DED,2026-12-05,5,2,Obsidian Storm,6.2,4,0,0,0,11,11,0,on,none
+DED,2026-12-05,6,2,Promise Me Money,0.5,4,0,0,0,37,37,0,on,none; post-test high-confidence
+DED,2026-12-05,7,4,Senor Smoke,9.4,8,0,0,0,17,17,0,on,none
+DED,2026-12-05,8,5,Luau Larry's,1.2,2,0,0,0,30,30,0,on,none; post-test high-confidence
+DED,2026-12-05,9,6,Youcandoitboy,4.8,4,0,0,0,22,22,0,on,none; post-test high-confidence
