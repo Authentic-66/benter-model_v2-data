@@ -1,0 +1,451 @@
+DED 2026-12-05  KEY RACE / NEXT-OUT report  (shadow.db, read-only; only races before 2026-12-05 count)
+Ahd = horses ahead in the last race; Ran = of those, ran back before tonight; W/ITM = next-out wins/1st-3rd;
+W+/ITM+ = same or higher class; STRONG = W>=2, or Ran>=2 and ITM+/Ran>=50%.
+
+R1  6.5f  Dirt
+    # Horse                Key race                            Fin Ahd Ran  W ITM  W+ ITM+  Flag
+    1 Custom Value         11/04/26 DED R1 CLM SNW2L $14k     8th/10   7   5  1   2   1    2  
+    2 Ancho                11/19/26 DED R1 CLM SNW2L $14k     6th/8   5   1  0   0   0    0  
+    3 Regal Time           11/20/26 DED R9 CLM SNW2L $14k     10th/10   9   1  0   1   0    1  
+    4 Faye L.              11/20/26 DED R9 CLM SNW2L $14k     4th/10   3   1  0   1   0    1  
+    5 Educated Wish        11/20/26 DED R9 CLM SNW2L $14k     7th/10   6   1  0   1   0    1  
+    6 Miss Landlock        11/20/26 DED R9 CLM SNW2L $14k     2nd/10   1   0  0   0   0    0  
+    7 Mo Pumpkin           11/19/26 DED R1 CLM SNW2L $14k     2nd/8   1   0  0   0   0    0  
+    8 One Fancy Lady       11/20/26 DED R9 CLM SNW2L $14k     8th/10   7   1  0   1   0    1  
+    9 Littlebitofaqueen    10/21/26 DED R6 CLM 5k NW2L $13k   8th/9   7   6  1   2   1    2  
+   10 She's a Target       11/24/26 DED R4 CLM 5k NW2L $13k   5th/8   4   0  0   0   0    0  
+   11 Talkabout            07/04/26 EVD R9 CLM SNW2L $15k     8th/10   7   7  2   2   1    1  STRONG
+    #1 Custom Value - key race 11/04/26 DED R1 CLM SNW2L $14k, 8th/10:
+       1st Sarah's Rolling        next: 11/24/26 DED  CLM 5k NW3LX $13k             1st  same
+       2nd Miss Landlock          next: 11/20/26 DED  CLM SNW2L $14k                2nd  same
+       3rd Faye L.                next: 11/20/26 DED  CLM SNW2L $14k                4th  same
+       4th Provoker               not run back before tonight
+       5th Jade's Wicked Doll     next: 11/24/26 DED  CLM 5k NW2L $13k              7th  same
+       6th She'sa Target          next: 11/24/26 DED  CLM 5k NW2L $13k              5th  same
+       7th Mary Claire            not run back before tonight
+    #2 Ancho - key race 11/19/26 DED R1 CLM SNW2L $14k, 6th/8:
+       1st All Star Tout          not run back before tonight
+       2nd Mo Pumpkin             not run back before tonight
+       3rd Call Fern              not run back before tonight
+       4th Awree                  next: 11/28/26 DED  CLM 7.5k NW2L $16k            5th  same
+       5th Lucky Bead Lady        not run back before tonight
+    #3 Regal Time - key race 11/20/26 DED R9 CLM SNW2L $14k, 10th/10:
+       1st Be Back Again          not run back before tonight
+       2nd Miss Landlock          not run back before tonight
+       3rd Reaux Day              next: 12/04/26 DED  CLM 5k NW2L $13k              2nd  same
+       4th Faye L.                not run back before tonight
+       5th One Sweet Deal         not run back before tonight
+       6th Sid's Chica            not run back before tonight
+       7th Educated Wish          not run back before tonight
+       8th One Fancy Lady         not run back before tonight
+       9th My Pal Magic           not run back before tonight
+    #4 Faye L. - key race 11/20/26 DED R9 CLM SNW2L $14k, 4th/10:
+       1st Be Back Again          not run back before tonight
+       2nd Miss Landlock          not run back before tonight
+       3rd Reaux Day              next: 12/04/26 DED  CLM 5k NW2L $13k              2nd  same
+    #5 Educated Wish - key race 11/20/26 DED R9 CLM SNW2L $14k, 7th/10:
+       1st Be Back Again          not run back before tonight
+       2nd Miss Landlock          not run back before tonight
+       3rd Reaux Day              next: 12/04/26 DED  CLM 5k NW2L $13k              2nd  same
+       4th Faye L.                not run back before tonight
+       5th One Sweet Deal         not run back before tonight
+       6th Sid's Chica            not run back before tonight
+    #6 Miss Landlock - key race 11/20/26 DED R9 CLM SNW2L $14k, 2nd/10:
+       1st Be Back Again          not run back before tonight
+    #7 Mo Pumpkin - key race 11/19/26 DED R1 CLM SNW2L $14k, 2nd/8:
+       1st All Star Tout          not run back before tonight
+    #8 One Fancy Lady - key race 11/20/26 DED R9 CLM SNW2L $14k, 8th/10:
+       1st Be Back Again          not run back before tonight
+       2nd Miss Landlock          not run back before tonight
+       3rd Reaux Day              next: 12/04/26 DED  CLM 5k NW2L $13k              2nd  same
+       4th Faye L.                not run back before tonight
+       5th One Sweet Deal         not run back before tonight
+       6th Sid's Chica            not run back before tonight
+       7th Educated Wish          not run back before tonight
+    #9 Littlebitofaqueen - key race 10/21/26 DED R6 CLM 5k NW2L $13k, 8th/9:
+       1st I Love Mango's         next: 10/31/26 DED  CLM 10k SNW3L $22k            6th  higher
+       2nd Sarah's Rolling        next: 11/04/26 DED  CLM SNW2L $14k                1st  same
+       3rd Coco Bella Blue        next: 11/05/26 DED  CLM 5k NW2L $13k              2nd  same
+       4th Security Queen         next: 11/05/26 DED  CLM 5k NW2L $13k              6th  same
+       5th Ry Ry                  not run back before tonight
+       6th Provoker               next: 11/04/26 DED  CLM SNW2L $14k                4th  same
+       7th Mary Claire            next: 11/04/26 DED  CLM SNW2L $14k                7th  same
+    #10 She's a Target - key race 11/24/26 DED R4 CLM 5k NW2L $13k, 5th/8:
+       1st Spun Silk              not run back before tonight
+       2nd K Dog                  not run back before tonight
+       3rd Miss Leona             not run back before tonight
+       4th Obsidian Storm         not run back before tonight
+    #11 Talkabout - key race 07/04/26 EVD R9 CLM SNW2L $15k, 8th/10:
+       1st Stella Guitar          next: 07/25/26 EVD  CLM 5k SNW3L $15k             5th  same
+       2nd Kara Flash             next: 07/31/26 EVD  CLM SNW2L $15k                4th  same
+       3rd Jazzy Gal              next: 07/24/26 EVD  CLM 5k NW2L $11k              1st  lower
+       4th Welcometomyholiday     next: 07/31/26 EVD  CLM SNW2L $15k                1st  same
+       5th Jade's Wicked Doll     next: 07/21/26 LAD  CLM 10k SNW2 L $14k           7th  same
+       6th Magical Deal           next: 07/31/26 EVD  CLM SNW2L $15k                8th  same
+       7th No Deductible          next: 08/14/26 EVD  CLM SNW2L $15k                6th  same
+
+R2  5f  Dirt
+    # Horse                Key race                            Fin Ahd Ran  W ITM  W+ ITM+  Flag
+    1 Tonteria             last race not on file (PP: 11/21/26)
+    2 The Boss Soss        11/04/26 DED R7 STR $28k           1st/9  won it: nobody ahead
+    3 Rocketeightyeight    11/27/26 DED R2 CLM 4k NW2Y $11k   1st/9  won it: nobody ahead
+    4 Straight Luck        11/14/26 DED R6 SOC 12.5k $27k     1st/8  won it: nobody ahead
+    5 Three Echoes         11/20/26 DED R6 CLM 10k $19k       4th/6   3   0  0   0   0    0  
+    6 Double Edge Sword    11/14/26 DED R6 SOC 12.5k $27k     3rd/8   2   0  0   0   0    0  
+    7 Jabran               11/19/26 DED R6 SOC 10k $24k       1st/8  won it: nobody ahead
+    8 Flashy Lover         11/06/26 DED R4 STR $24k           6th/9   5   5  1   3   1    3  STRONG  (PP order 7th; official placing used - DQ?)
+    9 Helladic             11/14/26 DED R6 SOC 12.5k $27k     5th/8   4   0  0   0   0    0  
+    #5 Three Echoes - key race 11/20/26 DED R6 CLM 10k $19k, 4th/6:
+       1st Time to Tell           not run back before tonight
+       2nd Petitfor               not run back before tonight
+       3rd Bettys Cash            not run back before tonight
+    #6 Double Edge Sword - key race 11/14/26 DED R6 SOC 12.5k $27k, 3rd/8:
+       1st Straight Luck          not run back before tonight
+       2nd Hap Hot                not run back before tonight
+    #8 Flashy Lover - key race 11/06/26 DED R4 STR $24k, 6th/9:
+       1st Jabran                 next: 11/19/26 DED  SOC 10k $24k                  1st  same
+       2nd Mahoney Road           next: 12/04/26 DED  STR $24k                      2nd  same
+       3rd Special Moment         next: 11/19/26 DED  SOC 10k $24k                  4th  same
+       4th Grand Oracle           next: 11/28/26 DED  CLM NW3L $25k                 2nd  same
+       5th Call My Banker         next: 11/19/26 DED  SOC 10k $24k                  5th  same
+    #9 Helladic - key race 11/14/26 DED R6 SOC 12.5k $27k, 5th/8:
+       1st Straight Luck          not run back before tonight
+       2nd Hap Hot                not run back before tonight
+       3rd Double Edge Sword      not run back before tonight
+       4th G'wildcat              not run back before tonight
+
+R3  6.5f  Dirt
+    # Horse                Key race                            Fin Ahd Ran  W ITM  W+ ITM+  Flag
+    1 Scoot Zum            no last race in the PP (first-time starter)
+    2 Get Back Jack        11/13/26 DED R3 MSW $43k           7th/9   6   0  0   0   0    0  
+    3 Chainsaw Man         no last race in the PP (first-time starter)
+    4 The Man Right Here   no last race in the PP (first-time starter)
+    5 King Gabes Money     11/13/26 DED R3 MSW $43k           4th/9   3   0  0   0   0    0  
+    6 Unosailor            11/19/26 FG R4 MSW $52k            7th/10   6   0  0   0   0    0  
+    7 Cousin Michael       11/06/26 DED R3 MSW $43k           7th/10   6   4  2   2   1    1  STRONG
+    8 Cheers to Standard   11/13/26 DED R3 MSW $43k           2nd/9   1   0  0   0   0    0  
+    9 Tommys Summer Day    no last race in the PP (first-time starter)
+   10 California Reacher   no last race in the PP (first-time starter)
+    #2 Get Back Jack - key race 11/13/26 DED R3 MSW $43k, 7th/9:
+       1st Brother Ron            not run back before tonight
+       2nd Cheers to Standard     not run back before tonight
+       3rd The Wicked Outlaw      not run back before tonight
+       4th King Gabes Money       not run back before tonight
+       5th Stormin' Starfist      not run back before tonight
+       6th Pocketnaut             not run back before tonight
+    #5 King Gabes Money - key race 11/13/26 DED R3 MSW $43k, 4th/9:
+       1st Brother Ron            not run back before tonight
+       2nd Cheers to Standard     not run back before tonight
+       3rd The Wicked Outlaw      not run back before tonight
+    #6 Unosailor - key race 11/19/26 FG R4 MSW $52k, 7th/10:
+       1st Lovefor Country        not run back before tonight
+       2nd Eye for Trouble        not run back before tonight
+       3rd New Chief              not run back before tonight
+       4th Quiet Imperial         not run back before tonight
+       5th Show Me My Money       not run back before tonight
+       6th Guru                   not run back before tonight
+    #7 Cousin Michael - key race 11/06/26 DED R3 MSW $43k, 7th/10:
+       1st Essential George       next: 11/19/26 FG   STK $100k                     5th  higher
+       2nd K R Maximus            next: 11/27/26 DED  MSW $35k                      1st  lower
+       3rd Our Friend Armando     not run back before tonight
+       4th Favtastic              not run back before tonight
+       5th Parole Pass            next: 12/02/26 DED  MSW $43k                      1st  same
+       6th Show Me My Money       next: 11/19/26 FG   MSW $52k                      5th  higher
+    #8 Cheers to Standard - key race 11/13/26 DED R3 MSW $43k, 2nd/9:
+       1st Brother Ron            not run back before tonight
+
+R4  5f  Dirt
+    # Horse                Key race                            Fin Ahd Ran  W ITM  W+ ITM+  Flag
+    1 Imperial Cruiser     10/30/26 DED R5 CLM 10k NW2L $18k  1st/10  won it: nobody ahead
+    2 You Good             11/19/26 DED R8 CLM $14k           1st/9  won it: nobody ahead
+    3 Leobobanna           11/25/26 DED R4 CLM 10k SNW3L $22k 2nd/7   1   0  0   0   0    0  
+    4 Bearcat              11/14/26 DED R4 CLM 5k NW3L $13k   1st/9  won it: nobody ahead
+    5 Angelic Knight       09/07/26 EVD R5 CLM 5k NW3L $11k   1st/8  won it: nobody ahead
+    6 Daddy's Gift         11/13/26 DED R2 ALW SNW1X $44k     4th/9   3   1  0   0   0    0  
+    7 Pericles             10/31/26 DED R2 ALW SNW1X $44k     7th/9   6   4  1   2   1    2  STRONG
+    #3 Leobobanna - key race 11/25/26 DED R4 CLM 10k SNW3L $22k, 2nd/7:
+       1st Go Get Trae            not run back before tonight
+    #6 Daddy's Gift - key race 11/13/26 DED R2 ALW SNW1X $44k, 4th/9:
+       1st Mingling Mo            not run back before tonight
+       2nd He's Exaggerating      next: 12/03/26 DED  AOC 50k SNW2L $44k            4th  same
+       3rd Dynamite Tonight       not run back before tonight
+    #7 Pericles - key race 10/31/26 DED R2 ALW SNW1X $44k, 7th/9:
+       1st Two Good Old Guys      not run back before tonight
+       2nd Mingling Mo            next: 11/13/26 DED  ALW SNW1X $44k                1st  same
+       3rd Dirty Straight Up      not run back before tonight
+       4th Dynamite Tonight       next: 11/13/26 DED  ALW SNW1X $44k                3rd  same
+       5th Hand                   next: 11/13/26 DED  ALW SNW1X $44k                5th  same
+       6th Flashy Boy             next: 11/13/26 DED  ALW SNW1X $44k                7th  same
+
+R5  8f  Dirt
+    # Horse                Key race                            Fin Ahd Ran  W ITM  W+ ITM+  Flag
+    1 Air Sahara           11/05/26 DED R6 CLM 5k NW2L $13k   3rd/8   2   1  0   0   0    0  
+    2 Obsidian Storm       11/24/26 DED R4 CLM 5k NW2L $13k   4th/8   3   0  0   0   0    0  
+    3 Be Nice              10/29/26 DED R4 CLM 7.5k NW2L $16k 8th/8   7   4  1   2   0    1  
+    4 Vern                 11/21/26 DED R4 CLM 5k NW2L $13k   6th/9   5   1  1   1   1    1  
+    5 Voodoo Lady          11/21/26 DED R4 CLM 5k NW2L $13k   8th/9   7   1  1   1   1    1  
+    6 Ariceli Aces         11/14/26 DED R11 MCL 5k $10k       1st/10  won it: nobody ahead
+    7 Seraphina Sea        10/29/26 DED R4 CLM 7.5k NW2L $16k 5th/8   4   3  1   2   0    1  
+    8 Ry Ry                10/21/26 DED R6 CLM 5k NW2L $13k   5th/9   4   4  1   2   1    2  STRONG
+    9 Call Fern            11/19/26 DED R1 CLM SNW2L $14k     3rd/8   2   0  0   0   0    0  
+    #1 Air Sahara - key race 11/05/26 DED R6 CLM 5k NW2L $13k, 3rd/8:
+       1st Eskenforaveand Ak      not run back before tonight
+       2nd Coco Bella Blue        next: 11/28/26 DED  CLM 7.5k NW2L $16k            4th  higher
+    #2 Obsidian Storm - key race 11/24/26 DED R4 CLM 5k NW2L $13k, 4th/8:
+       1st Spun Silk              not run back before tonight
+       2nd K Dog                  not run back before tonight
+       3rd Miss Leona             not run back before tonight
+    #3 Be Nice - key race 10/29/26 DED R4 CLM 7.5k NW2L $16k, 8th/8:
+       1st Jailhouse Religion     not run back before tonight
+       2nd Blue Mist              next: 11/28/26 DED  CLM 7.5k NW2L $16k            2nd  same
+       3rd La Jefacita            next: 11/28/26 DED  CLM 7.5k NW2L $16k            6th  same
+       4th Annie's Allie          next: 11/21/26 DED  CLM 5k NW2L $13k              1st  lower
+       5th Seraphina Sea          not run back before tonight
+       6th Vern                   next: 11/21/26 DED  CLM 5k NW2L $13k              6th  lower
+       7th Lolo's Girl            not run back before tonight
+    #4 Vern - key race 11/21/26 DED R4 CLM 5k NW2L $13k, 6th/9:
+       1st Annie's Allie          not run back before tonight
+       2nd Redriver Storm         not run back before tonight
+       3rd Mo Kitty               not run back before tonight
+       4th Galene                 not run back before tonight
+       5th Breaker Wave           next: 12/04/26 DED  CLM 5k NW2L $13k              1st  same
+    #5 Voodoo Lady - key race 11/21/26 DED R4 CLM 5k NW2L $13k, 8th/9:
+       1st Annie's Allie          not run back before tonight
+       2nd Redriver Storm         not run back before tonight
+       3rd Mo Kitty               not run back before tonight
+       4th Galene                 not run back before tonight
+       5th Breaker Wave           next: 12/04/26 DED  CLM 5k NW2L $13k              1st  same
+       6th Vern                   not run back before tonight
+       7th Great Fortune          not run back before tonight
+    #7 Seraphina Sea - key race 10/29/26 DED R4 CLM 7.5k NW2L $16k, 5th/8:
+       1st Jailhouse Religion     not run back before tonight
+       2nd Blue Mist              next: 11/28/26 DED  CLM 7.5k NW2L $16k            2nd  same
+       3rd La Jefacita            next: 11/28/26 DED  CLM 7.5k NW2L $16k            6th  same
+       4th Annie's Allie          next: 11/21/26 DED  CLM 5k NW2L $13k              1st  lower
+    #8 Ry Ry - key race 10/21/26 DED R6 CLM 5k NW2L $13k, 5th/9:
+       1st I Love Mango's         next: 10/31/26 DED  CLM 10k SNW3L $22k            6th  higher
+       2nd Sarah's Rolling        next: 11/04/26 DED  CLM SNW2L $14k                1st  same
+       3rd Coco Bella Blue        next: 11/05/26 DED  CLM 5k NW2L $13k              2nd  same
+       4th Security Queen         next: 11/05/26 DED  CLM 5k NW2L $13k              6th  same
+    #9 Call Fern - key race 11/19/26 DED R1 CLM SNW2L $14k, 3rd/8:
+       1st All Star Tout          not run back before tonight
+       2nd Mo Pumpkin             not run back before tonight
+
+R6  5f  Dirt
+    # Horse                Key race                            Fin Ahd Ran  W ITM  W+ ITM+  Flag
+    1 Jackson's Speaker    11/11/26 DED R1 MCL $10k           6th/9   5   2  0   0   0    0  
+    2 Promise Me Money     10/29/26 DED R8 MCL $16k           4th/10   3   3  0   2   0    2  STRONG
+    3 Heath's Soldier      11/11/26 DED R1 MCL $10k           4th/9   3   2  0   0   0    0  
+    4 Miska Muska          09/08/26 LAD R7 MCL 10k $12k       3rd/8   2   2  0   1   0    0  
+    5 Triple               11/13/26 DED R9 MCL $10k           6th/9   5   4  0   1   0    1  
+    6 Samuel               07/18/26 EVD R9 MCL 5k $14k        9th/12   8   8  1   4   0    3  
+    7 El Avion             11/12/26 DED R5 MCL $25k           9th/9   8   1  0   0   0    0  
+    8 Zong's to Blame      10/29/26 DED R8 MCL $16k           10th/10   9   7  0   3   0    2  
+    #1 Jackson's Speaker - key race 11/11/26 DED R1 MCL $10k, 6th/9:
+       1st He's Readyto Win       next: 11/28/26 DED  CLM 5k SNW2L $14k             7th  higher
+       2nd Severus Squall         not run back before tonight
+       3rd Make Mea Deal          next: 11/25/26 DED  MCL 10k $18k                  6th  higher
+       4th Heath's Soldier        not run back before tonight
+       5th El Gansito             not run back before tonight
+    #2 Promise Me Money - key race 10/29/26 DED R8 MCL $16k, 4th/10:
+       1st Yalla Vamos            next: 11/19/26 DED  AOC 50k NW2L $36k             3rd  higher
+       2nd Cinco Blake            next: 11/12/26 DED  MCL $25k                      3rd  higher
+       3rd One Sure Hit           next: 11/21/26 DED  MCL $10k                      4th  lower
+    #3 Heath's Soldier - key race 11/11/26 DED R1 MCL $10k, 4th/9:
+       1st He's Readyto Win       next: 11/28/26 DED  CLM 5k SNW2L $14k             7th  higher
+       2nd Severus Squall         not run back before tonight
+       3rd Make Mea Deal          next: 11/25/26 DED  MCL 10k $18k                  6th  higher
+    #4 Miska Muska - key race 09/08/26 LAD R7 MCL 10k $12k, 3rd/8:
+       1st AG's Charlie           next: 10/16/26 DED  CLM 10k SNW2L $22k            7th  higher
+       2nd Electric Man           next: 09/30/26 LAD  MCL $9.9k                     3rd  lower
+    #5 Triple - key race 11/13/26 DED R9 MCL $10k, 6th/9:
+       1st Vekowin                next: 11/24/26 DED  CLM 7.5k NW2L $16k            4th  higher
+       2nd One Grand Slam         next: 11/25/26 DED  MCL 10k $18k                  2nd  higher
+       3rd Youcandoitboy          not run back before tonight
+       4th Coleccionde Gatos      next: 11/25/26 DED  MCL 10k $18k                  7th  higher
+       5th Everlovingmo           next: 12/03/26 DED  MCL $10k                      8th  same
+    #6 Samuel - key race 07/18/26 EVD R9 MCL 5k $14k, 9th/12:
+       1st Life's Ride            next: 10/16/26 DED  CLM 10k SNW2L $22k            5th  higher
+       2nd Ocean Voyager          next: 07/28/26 LAD  MCL $7.5k                     1st  lower
+       3rd He'sa Real Outfit      next: 08/06/26 EVD  MCL 5k $14k                   5th  same
+       4th King Jules             next: 08/01/26 EVD  MCL 5k $14k                   5th  same
+       5th Straight Dropbilly     next: 08/06/26 EVD  MCL 5k $14k                   2nd  same
+       6th Iron Fortune           next: 08/26/26 LAD  MCL 5k $11k                   3rd  same
+       7th Greatizlove            next: 08/01/26 EVD  MCL 5k $14k                   3rd  same
+       8th Stanley Little Boy     next: 08/06/26 EVD  MCL 5k $14k                   6th  same
+    #7 El Avion - key race 11/12/26 DED R5 MCL $25k, 9th/9:
+       1st Shred It Up            not run back before tonight
+       2nd Zong's Creed           next: 11/21/26 DED  MSW $35k                      6th  higher
+       3rd Cinco Blake            not run back before tonight
+       4th HQ Wilson              not run back before tonight
+       5th Carrythe Flag          not run back before tonight
+       6th Wildly Wicked          not run back before tonight
+       7th Sergeant Slew          not run back before tonight
+       8th Donegal Now            not run back before tonight
+    #8 Zong's to Blame - key race 10/29/26 DED R8 MCL $16k, 10th/10:
+       1st Yalla Vamos            next: 11/19/26 DED  AOC 50k NW2L $36k             3rd  higher
+       2nd Cinco Blake            next: 11/12/26 DED  MCL $25k                      3rd  higher
+       3rd One Sure Hit           next: 11/21/26 DED  MCL $10k                      4th  lower
+       4th Promise Me Money       not run back before tonight
+       5th Time to Jive           next: 11/27/26 DED  MCL $16k                      4th  same
+       6th Fruit Basket           next: 11/21/26 DED  MCL $10k                      2nd  lower
+       7th Sky Witness            next: 11/20/26 FG   MCL 30k $22k                 10th  higher
+       8th Let's Get Together     not run back before tonight
+       9th Biblical Stones        next: 11/21/26 DED  MCL $10k                      8th  lower
+
+R7  7.5f  Dirt
+    # Horse                Key race                            Fin Ahd Ran  W ITM  W+ ITM+  Flag
+    1 Give Me a Try        06/12/26 EVD R4 CLM 5k SNW3L $15k  11th/12  10   9  1   1   1    1  
+    2 Cut Day              11/04/26 DED R6 CLM 5k NW3L $13k   6th/8   5   5  1   3   1    3  STRONG
+    3 Chief Dust Maker     11/14/26 DED R5 CLM 5k NW3L $13k   7th/10   6   1  0   0   0    0  
+    4 Senor Smoke          11/18/26 DED R2 CLM 5k SNW2L $14k  1st/9  won it: nobody ahead
+    5 Due We Dare          11/05/26 DED R1 CLM 5k SNW3L $14k  4th/9   3   1  0   0   0    0  
+    6 Lewis Memorial       11/05/26 DED R1 CLM 5k SNW3L $14k  2nd/9   1   1  0   0   0    0  
+    7 Big Duck             11/07/26 DED R8 ALW $44k           10th/10   9   2  0   1   0    0  
+    8 Easy Eddie A         11/05/26 DED R1 CLM 5k SNW3L $14k  5th/9   4   1  0   0   0    0  
+    9 Iron Moon            05/11/26 LAD R2 CLM 5k SNW3L $10k  6th/6   5   4  0   1   0    1  
+   10 Majestic Palace      11/12/26 DED R6 CLM 10k SNW3L $22k 3rd/6   2   2  1   1   1    1  STRONG
+    #1 Give Me a Try - key race 06/12/26 EVD R4 CLM 5k SNW3L $15k, 11th/12:
+       1st Clearly Majestic       next: 07/09/26 EVD  ALW SNW1X $41k                8th  higher
+       2nd Daddy's Code           next: 06/25/26 EVD  CLM 5k NW3L $11k              1st  same
+       3rd Doolgaroux             next: 07/02/26 EVD  CLM 5k SNW3L $15k             7th  same
+       4th Cut Day                next: 07/10/26 EVD  CLM 5k SNW3L $15k             4th  same
+       5th Hudson's Day           next: 07/02/26 EVD  CLM 5k SNW3L $15k             6th  same
+       6th Easy Eddie A           next: 07/02/26 EVD  CLM 5k SNW3L $15k             8th  same
+       7th Josan                  next: 11/05/26 DED  CLM 5k SNW3L $14k             DNF  same
+       8th Louisiana Luca         next: 08/08/26 HCN  CLM 5k $7k                    7th  same
+       9th Chief Kimosabi         next: 07/02/26 EVD  CLM 5k SNW3L $15k             9th  same
+      10th Tapthe Tequila         not run back before tonight
+    #2 Cut Day - key race 11/04/26 DED R6 CLM 5k NW3L $13k, 6th/8:
+       1st Last Attack            next: 11/19/26 DED  SOC 5k $15k                   6th  higher
+       2nd Asaasy                 next: 11/13/26 DED  CLM 10k NW3L $18k             1st  higher
+       3rd Midshakin              next: 11/25/26 DED  CLM 5k NW3L $13k              2nd  same
+       4th Lovea Fighter          next: 11/25/26 DED  CLM 5k NW3L $13k              9th  same
+       5th Butchy Boy             next: 11/25/26 DED  CLM 5k NW3L $13k              3rd  same
+    #3 Chief Dust Maker - key race 11/14/26 DED R5 CLM 5k NW3L $13k, 7th/10:
+       1st First Class Harlow     not run back before tonight
+       2nd Ruiz Junior            not run back before tonight
+       3rd Easy Like Breezy       next: 11/28/26 DED  CLM NW3L $25k                 7th  higher
+       4th Ambiguous              not run back before tonight
+       5th Cutting Class          not run back before tonight
+       6th Northof Bali           not run back before tonight
+    #5 Due We Dare - key race 11/05/26 DED R1 CLM 5k SNW3L $14k, 4th/9:
+       1st Zippy Toga             next: 11/21/26 DED  CLM 10k $23k                  6th  higher
+       2nd Lewis Memorial         not run back before tonight
+       3rd Midnight Halo          not run back before tonight
+    #6 Lewis Memorial - key race 11/05/26 DED R1 CLM 5k SNW3L $14k, 2nd/9:
+       1st Zippy Toga             next: 11/21/26 DED  CLM 10k $23k                  6th  higher
+    #7 Big Duck - key race 11/07/26 DED R8 ALW $44k, 10th/10:
+       1st Sarah's Runner         not run back before tonight
+       2nd Inchhighatahundred     not run back before tonight
+       3rd Von Erich              not run back before tonight
+       4th Cool Guitar            not run back before tonight
+       5th Seitan                 not run back before tonight
+       6th Gold Thief             next: 11/25/26 DED  CLM 10k SNW3L $22k            5th  lower
+       7th Clearly Majestic       next: 11/24/26 DED  CLM 5k NW4LX $14k             2nd  lower
+       8th Mc Z                   not run back before tonight
+       9th Seehoss                not run back before tonight
+    #8 Easy Eddie A - key race 11/05/26 DED R1 CLM 5k SNW3L $14k, 5th/9:
+       1st Zippy Toga             next: 11/21/26 DED  CLM 10k $23k                  6th  higher
+       2nd Lewis Memorial         not run back before tonight
+       3rd Midnight Halo          not run back before tonight
+       4th Due We Dare            not run back before tonight
+    #9 Iron Moon - key race 05/11/26 LAD R2 CLM 5k SNW3L $10k, 6th/6:
+       1st Blazing Saber          next: 05/25/26 LAD  CLM 5k $8.5k                  6th  same
+       2nd Dixie's Astro          next: 06/02/26 LAD  CLM 5k NW3LX $8k              7th  same
+       3rd Live Affair            next: 06/02/26 LAD  CLM 5k NW3LX $8k              3rd  same
+       4th Blame Me Seriously     next: 07/03/26 LAD  CLM 5k NW3LX $8k              6th  same
+       5th Heza Sexy Zong         not run back before tonight
+    #10 Majestic Palace - key race 11/12/26 DED R6 CLM 10k SNW3L $22k, 3rd/6:
+       1st CF Spunie Style        next: 12/04/26 DED  STR $24k                      7th  same
+       2nd Go Get Trae            next: 11/25/26 DED  CLM 10k SNW3L $22k            1st  same
+
+R8  7f  Dirt
+    # Horse                Key race                            Fin Ahd Ran  W ITM  W+ ITM+  Flag
+    1 Go Leroy Go          09/10/26 CBY R2 MSW $23k           1st/6  won it: nobody ahead
+    2 Forever Chapin       10/31/26 DED R3 MSW $35k           1st/8  won it: nobody ahead
+    3 Wave Maker           11/05/26 DED R7 AOC 50k NW2L $36k  3rd/6   2   0  0   0   0    0  
+    4 Trick Shot Tommy     11/13/26 IND R10 STK $103.45k      4th/12   3   0  0   0   0    0  
+    5 Luau Larry's         11/05/26 DED R7 AOC 50k NW2L $36k  2nd/6   1   0  0   0   0    0  
+    6 Rhone Valley         11/18/26 DED R7 MCL 20k $23k       1st/7  won it: nobody ahead
+    7 Kason's Buckaroo     11/05/26 DED R7 AOC 50k NW2L $36k  4th/6   3   0  0   0   0    0  
+    #3 Wave Maker - key race 11/05/26 DED R7 AOC 50k NW2L $36k, 3rd/6:
+       1st Mo Sippi               not run back before tonight
+       2nd Luau Larry's           not run back before tonight
+    #4 Trick Shot Tommy - key race 11/13/26 IND R10 STK $103.45k, 4th/12:
+       1st Merrylegs              not run back before tonight
+       2nd Kansascityjustice      not run back before tonight
+       3rd Unbridled Moon         not run back before tonight
+    #5 Luau Larry's - key race 11/05/26 DED R7 AOC 50k NW2L $36k, 2nd/6:
+       1st Mo Sippi               not run back before tonight
+    #7 Kason's Buckaroo - key race 11/05/26 DED R7 AOC 50k NW2L $36k, 4th/6:
+       1st Mo Sippi               not run back before tonight
+       2nd Luau Larry's           not run back before tonight
+       3rd Wave Maker             not run back before tonight
+
+R9  6.5f  Dirt
+    # Horse                Key race                            Fin Ahd Ran  W ITM  W+ ITM+  Flag
+    1 Straight Dropbilly   11/20/26 DED R3 MCL 10k $18k       3rd/8   2   0  0   0   0    0  
+    2 El Gansito           11/11/26 DED R1 MCL $10k           5th/9   4   2  0   0   0    0  
+    3 Lil J. Henry         08/29/26 EVD R9 MCL 5k $14k        8th/12   7   6  3   5   3    5  STRONG
+    4 Geaux Warrior        11/21/26 DED R9 MCL $10k           5th/9   4   0  0   0   0    0  
+    5 Make Me a Deal       11/25/26 DED R3 MCL 10k $18k       6th/10   5   0  0   0   0    0  
+    6 Youcandoitboy        11/13/26 DED R9 MCL $10k           3rd/9   2   2  0   1   0    1  STRONG
+    7 Exhilaration         02/21/26 FG R7 MSW $54k            7th/8   6   6  0   4   0    4  STRONG
+    8 Texano Hero          11/21/26 DED R9 MCL $10k           9th/9   8   1  0   0   0    0  
+    9 Daat                 11/21/26 DED R9 MCL $10k           7th/9   6   1  0   0   0    0  
+    #1 Straight Dropbilly - key race 11/20/26 DED R3 MCL 10k $18k, 3rd/8:
+       1st Gary P                 not run back before tonight
+       2nd Sailor Mike            not run back before tonight
+    #2 El Gansito - key race 11/11/26 DED R1 MCL $10k, 5th/9:
+       1st He's Readyto Win       next: 11/28/26 DED  CLM 5k SNW2L $14k             7th  higher
+       2nd Severus Squall         not run back before tonight
+       3rd Make Mea Deal          next: 11/25/26 DED  MCL 10k $18k                  6th  higher
+       4th Heath's Soldier        not run back before tonight
+    #3 Lil J. Henry - key race 08/29/26 EVD R9 MCL 5k $14k, 8th/12:
+       1st Seeking Aces           next: 10/21/26 DED  CLM 5k SNW2L $14k             4th  higher
+       2nd Straight Dropbilly     next: 10/16/26 DED  MCL 5k $10k                   2nd  same
+       3rd Mo'z Star Sailor       next: 09/14/26 LAD  MCL 5k $12.1k                 1st  same
+       4th Saboteur               not run back before tonight
+       5th Taurean                next: 09/29/26 LAD  MCL 10k $13.2k                1st  higher
+       6th King Jules             next: 10/10/26 DED  MCL $16k                      1st  same
+       7th Sailor Mike            next: 10/30/26 DED  MCL 10k $18k                  2nd  higher
+    #4 Geaux Warrior - key race 11/21/26 DED R9 MCL $10k, 5th/9:
+       1st Wolfcamp               not run back before tonight
+       2nd Fruit Basket           not run back before tonight
+       3rd Greatizlove            not run back before tonight
+       4th One Sure Hit           not run back before tonight
+    #5 Make Me a Deal - key race 11/25/26 DED R3 MCL 10k $18k, 6th/10:
+       1st Alajuela               not run back before tonight
+       2nd One Grand Slam         not run back before tonight
+       3rd Betrbready             not run back before tonight
+       4th Playboy Rocket         not run back before tonight
+       5th Noisemaker             not run back before tonight
+    #6 Youcandoitboy - key race 11/13/26 DED R9 MCL $10k, 3rd/9:
+       1st Vekowin                next: 11/24/26 DED  CLM 7.5k NW2L $16k            4th  higher
+       2nd One Grand Slam         next: 11/25/26 DED  MCL 10k $18k                  2nd  higher
+    #7 Exhilaration - key race 02/21/26 FG R7 MSW $54k, 7th/8:
+       1st Sargent Sully          next: 04/12/26 KEE  ALW NW1X $120k                5th  higher
+       2nd Great Moment           next: 04/10/26 KEE  MSW $110k                     3rd  higher
+       3rd Puteketeke             next: 04/10/26 KEE  MSW $110k                     2nd  higher
+       4th Chianti Town           next: 03/21/26 FG   MSW $75k                      5th  higher
+       5th Swaging                next: 04/10/26 KEE  MCL $55k                      3rd  same
+       6th Transformational       next: 04/03/26 OP   MSW $110k                     2nd  higher
+    #8 Texano Hero - key race 11/21/26 DED R9 MCL $10k, 9th/9:
+       1st Wolfcamp               not run back before tonight
+       2nd Fruit Basket           not run back before tonight
+       3rd Greatizlove            not run back before tonight
+       4th One Sure Hit           not run back before tonight
+       5th Geaux Warrior          not run back before tonight
+       6th In Full Motion         next: 12/03/26 DED  MCL $10k                      9th  same
+       7th Daat                   not run back before tonight
+       8th Biblical Stones        not run back before tonight
+    #9 Daat - key race 11/21/26 DED R9 MCL $10k, 7th/9:
+       1st Wolfcamp               not run back before tonight
+       2nd Fruit Basket           not run back before tonight
+       3rd Greatizlove            not run back before tonight
+       4th One Sure Hit           not run back before tonight
+       5th Geaux Warrior          not run back before tonight
+       6th In Full Motion         next: 12/03/26 DED  MCL $10k                      9th  same
+
+Horses 80: key race on file 74 (won it 13, STRONG 11), last race not on file 1, first-time starters 5.

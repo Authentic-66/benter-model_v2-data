@@ -8331,3 +8331,78 @@ Working definitions (fixed with the registration):
 After the explore results: at most 2 rules or one model term, each with a
 pass mark, written below, then STOP and send to Doug before the holdout.
 Scripts: `scripts_dpv1/key_race/` (nightly report + backtest), read-only.
+
+### Key race study: EXPLORE results (2026-12-06; holdout NOT run)
+
+`key_race_backtest.py explore` -> `scripts_dpv1/key_race/explore_results.json`
+(shadow.db read-only, sha256 cf95e247... unchanged before/after). b frozen =
+**0.354579**.
+
+Coverage, explore starters (all tracks, Thoroughbred): 581,703. First-time
+32,621; key race on file 487,061; last race not on file 62,021 (11% of
+non-first-timers); won last 67,669; measured (>= 1 horse ahead ran back
+before the race) 250,774 (43%); strong 69,441. Horses ahead that ran back:
+646,341, 98.4% of them the horse's true next start per the next chart's
+last-raced field; class never unknown (purse fallback). Known gap: 8% of
+claiming races carry no claiming price in the DB, so those comparisons use
+purse.
+
+KRS term (logistic, race-clustered 95% CI; ll gain = nats per starter, + = KRS
+model better):
+
+| scope | y | KRS coef [95% CI] | in-sample ll gain | out-of-time 2024 ll gain [95% CI] |
+|---|---|---|---|---|
+| all tracks (581,686) | ITM | +0.138 [+0.085, +0.191] | +0.0000227 | +0.0000181 [-0.0000137, +0.0000500] |
+| all tracks | win | +0.069 [-0.005, +0.143] | +0.0000069 | +0.0000066 [-0.0000096, +0.0000228] |
+| DED (17,097) | ITM | +0.298 [+0.020, +0.576] | +0.000120 | -0.0000517 [-0.000563, +0.000460] |
+| DED | win | +0.110 [-0.314, +0.535] | +0.0000108 | +0.0000200 [-0.0000682, +0.000108] |
+
+Adding logit(p)^2 to both models changes nothing (to 4 dp). Reading: on all
+tracks the key race carries real but tiny ITM information beyond the final
+odds (the coefficient is clear of 0; a strong-looking KRS of +0.2 moves the
+logit by ~0.03). The out-of-time gain is about 1/25 of the model's share in the
+11/20 overlay test (~0.0005 nats) and its interval includes 0. On DED alone the
+2024 out-of-time check is slightly worse.
+
+$2 ROI, strong vs measured-not-strong, by final odds (chart payouts):
+
+| scope | band | strong n | win ROI | place ROI | not-strong n | win ROI | place ROI |
+|---|---|---|---|---|---|---|---|
+| all | <2-1 | 6,837 | -13.8% | -11.2% | 19,240 | -15.4% | -11.9% |
+| all | 2-1 to <5-1 | 15,607 | -15.1% | -17.0% | 41,575 | -17.5% | -17.3% |
+| all | 5-1 to <10-1 | 15,304 | -18.6% | -20.5% | 39,678 | -21.1% | -23.3% |
+| all | 10-1 up | 31,689 | -31.3% | -33.5% | 80,836 | -36.8% | -35.8% |
+| DED | <2-1 | 217 | -25.2% | -20.9% | 599 | -15.7% | -13.3% |
+| DED | 2-1 to <5-1 | 504 | -3.7% (SE 8.0) | -6.7% | 1,305 | -16.9% | -18.1% |
+| DED | 5-1 to <10-1 | 533 | -28.4% | -14.4% | 1,386 | -17.1% | -22.2% |
+| DED | 10-1 up | 1,327 | -42.4% | -33.9% | 3,368 | -45.8% | -40.5% |
+
+No strong cell is profitable. On all tracks, strong is 1-5 points less bad than
+not-strong in every band (consistent with the small coefficient), never near
+break-even. The DED 2-1 to <5-1 win cell (-3.7%) is the best of 16 DED cells
+and within 1 SE of the all-track rate after allowing for the search: treat
+as noise.
+
+### Key race study: PROPOSAL for the holdout (2026-12-06; sent to Doug, NOT run)
+
+Fixed before the holdout is opened; nothing below is re-tuned on holdout data.
+Holdout = starters 2025-01-01 .. 2026-12-05, same code, same frozen b.
+
+**Rule 1 (model term, the main proposal).** ITM ~ logit(p) + ln(field) + KRS +
+KR_MISS, all tracks. Coefficients fitted on EXPLORE (2022-2024) and frozen;
+scored on the holdout against the odds-only model also fitted on explore.
+PASS only if BOTH: (a) holdout ITM log-loss gain per starter > 0 with its
+race-clustered 95% interval above 0; and (b) the KRS coefficient refitted on
+the holdout is > 0 with a 95% interval above 0. Even a pass means "key race
+adds a little beyond the tote", not an edge: information only, a candidate
+feature for a future version's own pre-registered test; it can't lift
+HOLD_STATUS.
+
+**Rule 2 (bet rule, offered but NOT recommended).** DED, strong key race,
+final odds 2-1 to < 5-1, $2 win on every such betting starter. PASS only if
+holdout ROI > 0 on >= 150 bets. Not recommended: it is the best of 16 DED
+explore cells (selection), -3.7% with SE 8 points, and the all-track version
+of the same cell is -15.1%. Doug decides whether it goes in; if not, Rule 1
+alone is the holdout.
+
+STOP here: the holdout runs only after Doug's go is written below this line.

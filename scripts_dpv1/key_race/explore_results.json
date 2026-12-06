@@ -1,0 +1,424 @@
+{
+ "split": [
+  "2022-01-01",
+  "2024-12-31"
+ ],
+ "b_frozen": 0.354579,
+ "coverage": {
+  "starters": 581703,
+  "first_time": 32621,
+  "key_race_on_file": 487061,
+  "not_on_file_non_first": 62021,
+  "won_last": 67669,
+  "measured": 250774,
+  "strong": 69441,
+  "horses_ahead": 1626821,
+  "ran_back": 646341,
+  "ran_back_true_next_start": 635983,
+  "ran_back_class_unknown": 0
+ },
+ "DED": {
+  "itm": {
+   "odds": {
+    "n": 17097,
+    "races": 2100,
+    "KRS_coef": 0.2983,
+    "KRS_ci95": [
+     0.0204,
+     0.5763
+    ],
+    "KR_MISS_coef": -0.0085,
+    "KR_MISS_ci95": [
+     -0.0754,
+     0.0583
+    ],
+    "ll_base": 0.556122,
+    "ll_kr": 0.556002,
+    "ll_gain_per_starter": 0.00012,
+    "oot_2024": {
+     "n": 4944,
+     "ll_gain_per_starter": -5.17e-05,
+     "ci95": [
+      -0.0005633,
+      0.0004598
+     ],
+     "KRS_coef_2022_23": 0.3628
+    }
+   },
+   "odds+odds^2": {
+    "n": 17097,
+    "races": 2100,
+    "KRS_coef": 0.2984,
+    "KRS_ci95": [
+     0.0205,
+     0.5763
+    ],
+    "KR_MISS_coef": -0.0083,
+    "KR_MISS_ci95": [
+     -0.0752,
+     0.0585
+    ],
+    "ll_base": 0.55612,
+    "ll_kr": 0.556,
+    "ll_gain_per_starter": 0.00012,
+    "oot_2024": {
+     "n": 4944,
+     "ll_gain_per_starter": -5.29e-05,
+     "ci95": [
+      -0.0005646,
+      0.0004588
+     ],
+     "KRS_coef_2022_23": 0.3628
+    }
+   }
+  },
+  "win": {
+   "odds": {
+    "n": 17097,
+    "races": 2100,
+    "KRS_coef": 0.1102,
+    "KRS_ci95": [
+     -0.3144,
+     0.5348
+    ],
+    "KR_MISS_coef": -0.017,
+    "KR_MISS_ci95": [
+     -0.1121,
+     0.0781
+    ],
+    "ll_base": 0.306918,
+    "ll_kr": 0.306907,
+    "ll_gain_per_starter": 1.08e-05,
+    "oot_2024": {
+     "n": 4944,
+     "ll_gain_per_starter": 2e-05,
+     "ci95": [
+      -6.82e-05,
+      0.0001081
+     ],
+     "KRS_coef_2022_23": 0.0734
+    }
+   },
+   "odds+odds^2": {
+    "n": 17097,
+    "races": 2100,
+    "KRS_coef": 0.1099,
+    "KRS_ci95": [
+     -0.3132,
+     0.5331
+    ],
+    "KR_MISS_coef": -0.0181,
+    "KR_MISS_ci95": [
+     -0.1128,
+     0.0766
+    ],
+    "ll_base": 0.306841,
+    "ll_kr": 0.30683,
+    "ll_gain_per_starter": 1.13e-05,
+    "oot_2024": {
+     "n": 4944,
+     "ll_gain_per_starter": 2.08e-05,
+     "ci95": [
+      -6.93e-05,
+      0.0001109
+     ],
+     "KRS_coef_2022_23": 0.0744
+    }
+   }
+  },
+  "roi": [
+   {
+    "band": "<2-1",
+    "group": "strong",
+    "n": 217,
+    "wins": 80,
+    "win_roi": -0.2521,
+    "win_roi_se": 0.0689,
+    "place_hits": 126,
+    "place_roi": -0.2094,
+    "place_roi_se": 0.0481
+   },
+   {
+    "band": "<2-1",
+    "group": "measured, not strong",
+    "n": 599,
+    "wins": 238,
+    "win_roi": -0.1573,
+    "win_roi_se": 0.0439,
+    "place_hits": 366,
+    "place_roi": -0.1332,
+    "place_roi_se": 0.0298
+   },
+   {
+    "band": "2-1 to <5-1",
+    "group": "strong",
+    "n": 504,
+    "wins": 116,
+    "win_roi": -0.0365,
+    "win_roi_se": 0.0804,
+    "place_hits": 212,
+    "place_roi": -0.0671,
+    "place_roi_se": 0.0512
+   },
+   {
+    "band": "2-1 to <5-1",
+    "group": "measured, not strong",
+    "n": 1305,
+    "wins": 264,
+    "win_roi": -0.1689,
+    "win_roi_se": 0.0467,
+    "place_hits": 503,
+    "place_roi": -0.181,
+    "place_roi_se": 0.0297
+   },
+   {
+    "band": "5-1 to <10-1",
+    "group": "strong",
+    "n": 533,
+    "wins": 49,
+    "win_roi": -0.2837,
+    "win_roi_se": 0.0985,
+    "place_hits": 137,
+    "place_roi": -0.1443,
+    "place_roi_se": 0.0658
+   },
+   {
+    "band": "5-1 to <10-1",
+    "group": "measured, not strong",
+    "n": 1386,
+    "wins": 144,
+    "win_roi": -0.1711,
+    "win_roi_se": 0.0664,
+    "place_hits": 325,
+    "place_roi": -0.2224,
+    "place_roi_se": 0.0393
+   },
+   {
+    "band": "10-1 up",
+    "group": "strong",
+    "n": 1327,
+    "wins": 35,
+    "win_roi": -0.4242,
+    "win_roi_se": 0.1125,
+    "place_hits": 123,
+    "place_roi": -0.3389,
+    "place_roi_se": 0.0678
+   },
+   {
+    "band": "10-1 up",
+    "group": "measured, not strong",
+    "n": 3368,
+    "wins": 94,
+    "win_roi": -0.458,
+    "win_roi_se": 0.061,
+    "place_hits": 275,
+    "place_roi": -0.4046,
+    "place_roi_se": 0.0387
+   }
+  ],
+  "measured": 9239,
+  "strong": 2581
+ },
+ "all_tracks": {
+  "itm": {
+   "odds": {
+    "n": 581686,
+    "races": 77811,
+    "KRS_coef": 0.138,
+    "KRS_ci95": [
+     0.0849,
+     0.191
+    ],
+    "KR_MISS_coef": 0.0082,
+    "KR_MISS_ci95": [
+     -0.003,
+     0.0194
+    ],
+    "ll_base": 0.560568,
+    "ll_kr": 0.560545,
+    "ll_gain_per_starter": 2.27e-05,
+    "oot_2024": {
+     "n": 187165,
+     "ll_gain_per_starter": 1.81e-05,
+     "ci95": [
+      -1.37e-05,
+      5e-05
+     ],
+     "KRS_coef_2022_23": 0.1464
+    }
+   },
+   "odds+odds^2": {
+    "n": 581686,
+    "races": 77811,
+    "KRS_coef": 0.138,
+    "KRS_ci95": [
+     0.085,
+     0.1911
+    ],
+    "KR_MISS_coef": 0.0083,
+    "KR_MISS_ci95": [
+     -0.0029,
+     0.0194
+    ],
+    "ll_base": 0.560567,
+    "ll_kr": 0.560544,
+    "ll_gain_per_starter": 2.27e-05,
+    "oot_2024": {
+     "n": 187165,
+     "ll_gain_per_starter": 1.82e-05,
+     "ci95": [
+      -1.36e-05,
+      5e-05
+     ],
+     "KRS_coef_2022_23": 0.1464
+    }
+   }
+  },
+  "win": {
+   "odds": {
+    "n": 581686,
+    "races": 77811,
+    "KRS_coef": 0.0691,
+    "KRS_ci95": [
+     -0.0048,
+     0.1431
+    ],
+    "KR_MISS_coef": -0.0184,
+    "KR_MISS_ci95": [
+     -0.0338,
+     -0.0029
+    ],
+    "ll_base": 0.328885,
+    "ll_kr": 0.328879,
+    "ll_gain_per_starter": 6.9e-06,
+    "oot_2024": {
+     "n": 187165,
+     "ll_gain_per_starter": 6.6e-06,
+     "ci95": [
+      -9.6e-06,
+      2.28e-05
+     ],
+     "KRS_coef_2022_23": 0.0778
+    }
+   },
+   "odds+odds^2": {
+    "n": 581686,
+    "races": 77811,
+    "KRS_coef": 0.0687,
+    "KRS_ci95": [
+     -0.0052,
+     0.1426
+    ],
+    "KR_MISS_coef": -0.0184,
+    "KR_MISS_ci95": [
+     -0.0338,
+     -0.0029
+    ],
+    "ll_base": 0.328876,
+    "ll_kr": 0.328869,
+    "ll_gain_per_starter": 6.9e-06,
+    "oot_2024": {
+     "n": 187165,
+     "ll_gain_per_starter": 6.5e-06,
+     "ci95": [
+      -9.6e-06,
+      2.27e-05
+     ],
+     "KRS_coef_2022_23": 0.0775
+    }
+   }
+  },
+  "roi": [
+   {
+    "band": "<2-1",
+    "group": "strong",
+    "n": 6837,
+    "wins": 2761,
+    "win_roi": -0.138,
+    "win_roi_se": 0.0132,
+    "place_hits": 4305,
+    "place_roi": -0.1121,
+    "place_roi_se": 0.0086
+   },
+   {
+    "band": "<2-1",
+    "group": "measured, not strong",
+    "n": 19240,
+    "wins": 7772,
+    "win_roi": -0.1538,
+    "win_roi_se": 0.0078,
+    "place_hits": 12134,
+    "place_roi": -0.1193,
+    "place_roi_se": 0.0051
+   },
+   {
+    "band": "2-1 to <5-1",
+    "group": "strong",
+    "n": 15607,
+    "wins": 3152,
+    "win_roi": -0.1508,
+    "win_roi_se": 0.0139,
+    "place_hits": 6117,
+    "place_roi": -0.1703,
+    "place_roi_se": 0.0086
+   },
+   {
+    "band": "2-1 to <5-1",
+    "group": "measured, not strong",
+    "n": 41575,
+    "wins": 8253,
+    "win_roi": -0.175,
+    "win_roi_se": 0.0084,
+    "place_hits": 16462,
+    "place_roi": -0.1727,
+    "place_roi_se": 0.0052
+   },
+   {
+    "band": "5-1 to <10-1",
+    "group": "strong",
+    "n": 15304,
+    "wins": 1573,
+    "win_roi": -0.1864,
+    "win_roi_se": 0.0198,
+    "place_hits": 3725,
+    "place_roi": -0.2045,
+    "place_roi_se": 0.0119
+   },
+   {
+    "band": "5-1 to <10-1",
+    "group": "measured, not strong",
+    "n": 39678,
+    "wins": 3982,
+    "win_roi": -0.2106,
+    "win_roi_se": 0.0121,
+    "place_hits": 9452,
+    "place_roi": -0.2328,
+    "place_roi_se": 0.0072
+   },
+   {
+    "band": "10-1 up",
+    "group": "strong",
+    "n": 31689,
+    "wins": 1055,
+    "win_roi": -0.3126,
+    "win_roi_se": 0.0242,
+    "place_hits": 2985,
+    "place_roi": -0.335,
+    "place_roi_se": 0.0136
+   },
+   {
+    "band": "10-1 up",
+    "group": "measured, not strong",
+    "n": 80836,
+    "wins": 2515,
+    "win_roi": -0.368,
+    "win_roi_se": 0.0143,
+    "place_hits": 7279,
+    "place_roi": -0.3578,
+    "place_roi_se": 0.0085
+   }
+  ],
+  "measured": 250766,
+  "strong": 69437
+ }
+}
