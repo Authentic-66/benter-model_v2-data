@@ -1,0 +1,101 @@
+{
+ "arm": "B",
+ "n_cols": 34,
+ "cols": [
+  "last_race_finish_pos",
+  "last_race_won",
+  "last_race_was_maiden",
+  "career_starts",
+  "race_type",
+  "claiming_price",
+  "class_change_from_last",
+  "class_score_change_from_last",
+  "speed_trajectory_3_races",
+  "track_distance_par_time_sec",
+  "gate_break_avg_last_3",
+  "days_since_last_race",
+  "second_race_back_pattern",
+  "distance_furlongs",
+  "distance_change_from_last_race",
+  "distance_change_bucket",
+  "track_condition",
+  "condition_change_from_last_race",
+  "track_code",
+  "starts_at_track",
+  "wins_at_track",
+  "is_shipping_today",
+  "blinkers_change_flag",
+  "is_first_time_blinkers",
+  "is_first_time_lasix",
+  "lasix_off",
+  "last_race_speed_figure",
+  "best_fig_last3",
+  "avg_class_recent",
+  "low_finish_variance",
+  "class_drop_signed",
+  "class_direction",
+  "class_context_missing",
+  "rail_feet"
+ ],
+ "live_max_entry_id": 367850,
+ "folds": [
+  {
+   "year": 2023,
+   "train_years": [
+    2022
+   ],
+   "n_train": 38854,
+   "n_val": 40034,
+   "n_inputs": 90,
+   "fund_loss": 22027.984628808677
+  },
+  {
+   "year": 2024,
+   "train_years": [
+    2023
+   ],
+   "n_train": 40034,
+   "n_val": 38052,
+   "n_inputs": 89,
+   "fund_loss": 22473.57954044971,
+   "blend_fitted_on": 2023,
+   "alpha": 0.039067359828981255,
+   "beta": 0.8260946515902267,
+   "gamma": -0.049909856177602026
+  },
+  {
+   "year": 2025,
+   "train_years": [
+    2023,
+    2024
+   ],
+   "n_train": 78086,
+   "n_val": 38204,
+   "n_inputs": 89,
+   "fund_loss": 38399.06711489645,
+   "blend_fitted_on": 2024,
+   "alpha": 0.10398659571978858,
+   "beta": 0.7962164688426279,
+   "gamma": -0.0298979633453731
+  },
+  {
+   "year": 2026,
+   "train_years": [
+    2023,
+    2024,
+    2025
+   ],
+   "n_train": 116290,
+   "n_val": 29378,
+   "n_inputs": 97,
+   "fund_loss": 50522.69638261331,
+   "blend_fitted_on": 2025,
+   "alpha": 0.08451554580585399,
+   "beta": 0.7937915538276807,
+   "gamma": -0.03429258821872513
+  }
+ ],
+ "n_scored": 105453,
+ "fold_preds_sha256": "db8014766668588f06a9bc2a45667103a96e3937d17356e2ca7c476d0e74eabb",
+ "seconds": 26
+}
