@@ -92,7 +92,10 @@ def live_max_id(conn):
                              JOIN race_days rd ON rd.id=r.race_day_id JOIN tracks t ON t.id=rd.track_id""", conn)
     added = e[[(a, b) in days for a, b in zip(e.track, e.race_date)]]
     m = int(added.id.min()) - 1
-    if not set(e.id[e.id > m]) <= set(added.id):
+    # Nightly shadow_card.py chart loads after the shadow build (DED 12/04 and 12/05): also not
+    # live-copy rows; 2026 race days, so never training rows, and not in the registered scored set.
+    nightly = e[(e.track == "DED") & e.race_date.isin(["2026-12-04", "2026-12-05"])]
+    if not set(e.id[e.id > m]) <= set(added.id) | set(nightly.id):
         raise SystemExit("entries above the live-copy boundary that the shadow build did not load")
     return m
 
