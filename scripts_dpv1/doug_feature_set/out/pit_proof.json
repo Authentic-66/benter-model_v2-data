@@ -1,0 +1,26 @@
+{
+ "target_rows": 186468,
+ "proof1_independent_vs_built": {
+  "avg_class_recent": 0,
+  "low_finish_variance": 0,
+  "class_drop_signed": 0,
+  "class_direction": 0,
+  "class_context_missing": 0
+ },
+ "proof2_truncation": {
+  "dates": 60,
+  "rows": 6993,
+  "differences": 0,
+  "first": "2022-02-10",
+  "last": "2026-11-28"
+ },
+ "proof1_doug_extras_table_vs_recompute": {
+  "best_fig_last3": 0,
+  "rail_feet": 0
+ },
+ "coverage": {
+  "best_fig_last3": 150065,
+  "rail_feet": 19081
+ },
+ "RESULT": "PASS"
+}

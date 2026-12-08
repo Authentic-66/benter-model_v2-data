@@ -1,0 +1,152 @@
+2026-12-08 12:03:19,287 [INFO] Loading entries across all loaded tracks…
+2026-12-08 12:03:39,600 [INFO]   994570 entries; by track: {'GP': 120212, 'CT': 56968, 'PRX': 50752, 'WO': 44269, 'LRL': 41869, 'MNR': 40131, 'IND': 37716, 'DED': 32326, 'TAM': 31719, 'SA': 31671, 'PEN': 27724, 'FG': 27530, 'OP': 27446, 'CD': 27130, 'TDN': 26191, 'MVR': 26017, 'AQU': 24987, 'EVD': 24545, 'FL': 24052, 'BTP': 22267, 'DEL': 22001, 'RP': 21500, 'TUP': 18625, 'PRM': 17632, 'GG': 17417, 'DMR': 17211, 'LAD': 16476, 'LS': 14587, 'CBY': 13843, 'KEE': 13828, 'HOU': 13369, 'ELP': 11686, 'FON': 10436, 'CNL': 9953, 'BAQ': 8770, 'ALB': 5925, 'ARP': 5550, 'FP': 3572, 'SWF': 1928, 'MED': 1848, 'GIL': 657, 'LEG': 545, 'EMD': 542, 'KD': 243, 'CLS': 243, 'ATO': 179, 'HCN': 175, 'TP': 104, 'EUR': 91, 'HAW': 59, 'MTH': 53}
+2026-12-08 12:03:39,600 [INFO] Deriving row-local columns…
+2026-12-08 12:04:04,161 [INFO]   detecting trouble in trip comments…
+2026-12-08 12:04:07,993 [INFO] Config dpv1.5.5 - 125 active features
+2026-12-08 12:04:08,379 [INFO] targets CT,DED,ELP,GP,MNR year 2022: 39541 of 994570 entries
+2026-12-08 12:04:08,382 [INFO]   before context: peak 2467 MB
+2026-12-08 12:04:08,382 [INFO] Building prior-race context…
+2026-12-08 12:04:22,868 [INFO]   prior-race lookup in 14.5s
+2026-12-08 12:04:22,868 [INFO] Building career counts…
+2026-12-08 12:04:23,200 [INFO]   after context (incl. career counts): peak 2733 MB
+2026-12-08 12:07:07,047 [INFO]   [dpv1 aggregates] 39 cols in 163.8s (peak 2819 MB)
+2026-12-08 12:07:07,254 [INFO]   [dpv1 class_change] 5 cols in 0.1s (peak 2819 MB)
+2026-12-08 12:07:23,739 [INFO]   [dpv1 class_change/trainer] 4 cols in 16.4s (peak 2819 MB)
+2026-12-08 12:07:43,115 [INFO]   [dpv1 class_context] 11 cols in 19.3s (peak 2819 MB)
+2026-12-08 12:08:00,488 [INFO]   [dpv1 recent_form] 6 cols in 17.3s (peak 2819 MB)
+2026-12-08 12:08:08,059 [INFO]   [dpv1 cross_track] 11 cols in 7.5s (peak 2819 MB)
+2026-12-08 12:08:28,241 [INFO]   [dpv1 pace_bias] 7 cols in 20.1s (peak 2819 MB)
+2026-12-08 12:08:28,585 [INFO]   [dpv1 pedigree] 0 cols in 0.3s (peak 2819 MB)
+2026-12-08 12:08:29,332 [INFO]   [dpv1 equipment] 6 cols in 0.7s (peak 2819 MB)
+2026-12-08 12:08:44,701 [INFO]   [dpv1 field_experience] 13 cols in 15.3s (peak 2819 MB)
+2026-12-08 12:08:48,648 [INFO]   [dpv1 extras] 4 cols in 3.9s (peak 2819 MB)
+2026-12-08 12:09:49,067 [INFO]   [dpv1 stretch_run] 2 cols in 60.4s
+2026-12-08 12:09:49,162 [INFO]   [v1 bucket 1] 8 cols in 0.1s
+2026-12-08 12:09:58,638 [INFO]   [v1 bucket 6] 7 cols in 9.4s
+2026-12-08 12:09:58,686 [INFO]   [v1 bucket 7] 4 cols in 0.0s
+2026-12-08 12:09:59,426 [INFO] Merging 15 frames...
+2026-12-08 12:09:59,442 [INFO]     superseded by an earlier frame: ['gate_break_avg_last_3', 'surface_change_from_last_race']
+2026-12-08 12:09:59,446 [INFO] Final frame: 39541 rows x 132 columns
+2026-12-08 12:09:59,449 [INFO] Writing entry_features_dpv1 (drop-and-replace)…
+2026-12-08 12:10:02,495 [INFO] year 2022: 39541 rows written (total 39541); peak working set so far 3013 MB
+2026-12-08 12:10:02,527 [INFO] Loading entries across all loaded tracks…
+2026-12-08 12:10:22,107 [INFO]   994570 entries; by track: {'GP': 120212, 'CT': 56968, 'PRX': 50752, 'WO': 44269, 'LRL': 41869, 'MNR': 40131, 'IND': 37716, 'DED': 32326, 'TAM': 31719, 'SA': 31671, 'PEN': 27724, 'FG': 27530, 'OP': 27446, 'CD': 27130, 'TDN': 26191, 'MVR': 26017, 'AQU': 24987, 'EVD': 24545, 'FL': 24052, 'BTP': 22267, 'DEL': 22001, 'RP': 21500, 'TUP': 18625, 'PRM': 17632, 'GG': 17417, 'DMR': 17211, 'LAD': 16476, 'LS': 14587, 'CBY': 13843, 'KEE': 13828, 'HOU': 13369, 'ELP': 11686, 'FON': 10436, 'CNL': 9953, 'BAQ': 8770, 'ALB': 5925, 'ARP': 5550, 'FP': 3572, 'SWF': 1928, 'MED': 1848, 'GIL': 657, 'LEG': 545, 'EMD': 542, 'KD': 243, 'CLS': 243, 'ATO': 179, 'HCN': 175, 'TP': 104, 'EUR': 91, 'HAW': 59, 'MTH': 53}
+2026-12-08 12:10:22,107 [INFO] Deriving row-local columns…
+2026-12-08 12:10:46,321 [INFO]   detecting trouble in trip comments…
+2026-12-08 12:10:50,041 [INFO] Config dpv1.5.5 - 125 active features
+2026-12-08 12:10:50,410 [INFO] targets CT,DED,ELP,GP,MNR year 2023: 40034 of 994570 entries
+2026-12-08 12:10:50,410 [INFO]   before context: peak 3013 MB
+2026-12-08 12:10:50,410 [INFO] Building prior-race context…
+2026-12-08 12:11:04,797 [INFO]   prior-race lookup in 14.4s
+2026-12-08 12:11:04,797 [INFO] Building career counts…
+2026-12-08 12:11:05,110 [INFO]   after context (incl. career counts): peak 3013 MB
+2026-12-08 12:13:45,386 [INFO]   [dpv1 aggregates] 39 cols in 160.3s (peak 3013 MB)
+2026-12-08 12:13:45,605 [INFO]   [dpv1 class_change] 5 cols in 0.1s (peak 3013 MB)
+2026-12-08 12:14:02,039 [INFO]   [dpv1 class_change/trainer] 4 cols in 16.4s (peak 3013 MB)
+2026-12-08 12:14:20,641 [INFO]   [dpv1 class_context] 11 cols in 18.6s (peak 3013 MB)
+2026-12-08 12:14:37,730 [INFO]   [dpv1 recent_form] 6 cols in 17.0s (peak 3013 MB)
+2026-12-08 12:14:45,000 [INFO]   [dpv1 cross_track] 11 cols in 7.2s (peak 3013 MB)
+2026-12-08 12:15:05,284 [INFO]   [dpv1 pace_bias] 7 cols in 20.2s (peak 3013 MB)
+2026-12-08 12:15:05,618 [INFO]   [dpv1 pedigree] 0 cols in 0.3s (peak 3013 MB)
+2026-12-08 12:15:06,348 [INFO]   [dpv1 equipment] 6 cols in 0.7s (peak 3013 MB)
+2026-12-08 12:15:21,690 [INFO]   [dpv1 field_experience] 13 cols in 15.3s (peak 3013 MB)
+2026-12-08 12:15:25,597 [INFO]   [dpv1 extras] 4 cols in 3.9s (peak 3013 MB)
+2026-12-08 12:16:26,367 [INFO]   [dpv1 stretch_run] 2 cols in 60.7s
+2026-12-08 12:16:26,446 [INFO]   [v1 bucket 1] 8 cols in 0.1s
+2026-12-08 12:16:35,906 [INFO]   [v1 bucket 6] 7 cols in 9.4s
+2026-12-08 12:16:35,959 [INFO]   [v1 bucket 7] 4 cols in 0.0s
+2026-12-08 12:16:36,594 [INFO] Merging 15 frames...
+2026-12-08 12:16:36,610 [INFO]     superseded by an earlier frame: ['gate_break_avg_last_3', 'surface_change_from_last_race']
+2026-12-08 12:16:36,610 [INFO] Final frame: 40034 rows x 132 columns
+2026-12-08 12:16:38,964 [INFO] year 2023: 40034 rows written (total 79575); peak working set so far 3020 MB
+2026-12-08 12:16:38,980 [INFO] Loading entries across all loaded tracks…
+2026-12-08 12:16:58,500 [INFO]   994570 entries; by track: {'GP': 120212, 'CT': 56968, 'PRX': 50752, 'WO': 44269, 'LRL': 41869, 'MNR': 40131, 'IND': 37716, 'DED': 32326, 'TAM': 31719, 'SA': 31671, 'PEN': 27724, 'FG': 27530, 'OP': 27446, 'CD': 27130, 'TDN': 26191, 'MVR': 26017, 'AQU': 24987, 'EVD': 24545, 'FL': 24052, 'BTP': 22267, 'DEL': 22001, 'RP': 21500, 'TUP': 18625, 'PRM': 17632, 'GG': 17417, 'DMR': 17211, 'LAD': 16476, 'LS': 14587, 'CBY': 13843, 'KEE': 13828, 'HOU': 13369, 'ELP': 11686, 'FON': 10436, 'CNL': 9953, 'BAQ': 8770, 'ALB': 5925, 'ARP': 5550, 'FP': 3572, 'SWF': 1928, 'MED': 1848, 'GIL': 657, 'LEG': 545, 'EMD': 542, 'KD': 243, 'CLS': 243, 'ATO': 179, 'HCN': 175, 'TP': 104, 'EUR': 91, 'HAW': 59, 'MTH': 53}
+2026-12-08 12:16:58,500 [INFO] Deriving row-local columns…
+2026-12-08 12:17:22,637 [INFO]   detecting trouble in trip comments…
+2026-12-08 12:17:26,352 [INFO] Config dpv1.5.5 - 125 active features
+2026-12-08 12:17:26,729 [INFO] targets CT,DED,ELP,GP,MNR year 2024: 38052 of 994570 entries
+2026-12-08 12:17:26,729 [INFO]   before context: peak 3020 MB
+2026-12-08 12:17:26,729 [INFO] Building prior-race context…
+2026-12-08 12:17:40,924 [INFO]   prior-race lookup in 14.2s
+2026-12-08 12:17:40,924 [INFO] Building career counts…
+2026-12-08 12:17:41,257 [INFO]   after context (incl. career counts): peak 3020 MB
+2026-12-08 12:20:21,582 [INFO]   [dpv1 aggregates] 39 cols in 160.3s (peak 3020 MB)
+2026-12-08 12:20:21,788 [INFO]   [dpv1 class_change] 5 cols in 0.1s (peak 3020 MB)
+2026-12-08 12:20:37,442 [INFO]   [dpv1 class_change/trainer] 4 cols in 15.6s (peak 3020 MB)
+2026-12-08 12:20:56,137 [INFO]   [dpv1 class_context] 11 cols in 18.7s (peak 3020 MB)
+2026-12-08 12:21:13,196 [INFO]   [dpv1 recent_form] 6 cols in 17.0s (peak 3020 MB)
+2026-12-08 12:21:20,519 [INFO]   [dpv1 cross_track] 11 cols in 7.3s (peak 3020 MB)
+2026-12-08 12:21:40,804 [INFO]   [dpv1 pace_bias] 7 cols in 20.2s (peak 3020 MB)
+2026-12-08 12:21:41,138 [INFO]   [dpv1 pedigree] 0 cols in 0.3s (peak 3020 MB)
+2026-12-08 12:21:41,881 [INFO]   [dpv1 equipment] 6 cols in 0.7s (peak 3020 MB)
+2026-12-08 12:21:57,414 [INFO]   [dpv1 field_experience] 13 cols in 15.5s (peak 3020 MB)
+2026-12-08 12:22:01,338 [INFO]   [dpv1 extras] 4 cols in 3.9s (peak 3020 MB)
+2026-12-08 12:23:02,267 [INFO]   [dpv1 stretch_run] 2 cols in 60.9s
+2026-12-08 12:23:02,350 [INFO]   [v1 bucket 1] 8 cols in 0.1s
+2026-12-08 12:23:11,844 [INFO]   [v1 bucket 6] 7 cols in 9.5s
+2026-12-08 12:23:11,907 [INFO]   [v1 bucket 7] 4 cols in 0.0s
+2026-12-08 12:23:12,597 [INFO] Merging 15 frames...
+2026-12-08 12:23:12,603 [INFO]     superseded by an earlier frame: ['gate_break_avg_last_3', 'surface_change_from_last_race']
+2026-12-08 12:23:12,603 [INFO] Final frame: 38052 rows x 132 columns
+2026-12-08 12:23:16,157 [INFO] year 2024: 38052 rows written (total 117627); peak working set so far 3020 MB
+2026-12-08 12:23:16,188 [INFO] Loading entries across all loaded tracks…
+2026-12-08 12:23:35,682 [INFO]   994570 entries; by track: {'GP': 120212, 'CT': 56968, 'PRX': 50752, 'WO': 44269, 'LRL': 41869, 'MNR': 40131, 'IND': 37716, 'DED': 32326, 'TAM': 31719, 'SA': 31671, 'PEN': 27724, 'FG': 27530, 'OP': 27446, 'CD': 27130, 'TDN': 26191, 'MVR': 26017, 'AQU': 24987, 'EVD': 24545, 'FL': 24052, 'BTP': 22267, 'DEL': 22001, 'RP': 21500, 'TUP': 18625, 'PRM': 17632, 'GG': 17417, 'DMR': 17211, 'LAD': 16476, 'LS': 14587, 'CBY': 13843, 'KEE': 13828, 'HOU': 13369, 'ELP': 11686, 'FON': 10436, 'CNL': 9953, 'BAQ': 8770, 'ALB': 5925, 'ARP': 5550, 'FP': 3572, 'SWF': 1928, 'MED': 1848, 'GIL': 657, 'LEG': 545, 'EMD': 542, 'KD': 243, 'CLS': 243, 'ATO': 179, 'HCN': 175, 'TP': 104, 'EUR': 91, 'HAW': 59, 'MTH': 53}
+2026-12-08 12:23:35,682 [INFO] Deriving row-local columns…
+2026-12-08 12:23:59,684 [INFO]   detecting trouble in trip comments…
+2026-12-08 12:24:03,437 [INFO] Config dpv1.5.5 - 125 active features
+2026-12-08 12:24:03,801 [INFO] targets CT,DED,ELP,GP,MNR year 2025: 38204 of 994570 entries
+2026-12-08 12:24:03,801 [INFO]   before context: peak 3020 MB
+2026-12-08 12:24:03,801 [INFO] Building prior-race context…
+2026-12-08 12:24:18,214 [INFO]   prior-race lookup in 14.4s
+2026-12-08 12:24:18,214 [INFO] Building career counts…
+2026-12-08 12:24:18,530 [INFO]   after context (incl. career counts): peak 3020 MB
+2026-12-08 12:26:59,847 [INFO]   [dpv1 aggregates] 39 cols in 161.3s (peak 3020 MB)
+2026-12-08 12:27:00,033 [INFO]   [dpv1 class_change] 5 cols in 0.1s (peak 3020 MB)
+2026-12-08 12:27:15,848 [INFO]   [dpv1 class_change/trainer] 4 cols in 15.8s (peak 3020 MB)
+2026-12-08 12:27:34,487 [INFO]   [dpv1 class_context] 11 cols in 18.6s (peak 3020 MB)
+2026-12-08 12:27:51,558 [INFO]   [dpv1 recent_form] 6 cols in 17.0s (peak 3020 MB)
+2026-12-08 12:27:58,845 [INFO]   [dpv1 cross_track] 11 cols in 7.3s (peak 3020 MB)
+2026-12-08 12:28:19,138 [INFO]   [dpv1 pace_bias] 7 cols in 20.3s (peak 3020 MB)
+2026-12-08 12:28:19,486 [INFO]   [dpv1 pedigree] 0 cols in 0.3s (peak 3020 MB)
+2026-12-08 12:28:20,217 [INFO]   [dpv1 equipment] 6 cols in 0.7s (peak 3020 MB)
+2026-12-08 12:28:35,597 [INFO]   [dpv1 field_experience] 13 cols in 15.3s (peak 3020 MB)
+2026-12-08 12:28:39,476 [INFO]   [dpv1 extras] 4 cols in 3.8s (peak 3020 MB)
+2026-12-08 12:29:40,449 [INFO]   [dpv1 stretch_run] 2 cols in 60.9s
+2026-12-08 12:29:40,530 [INFO]   [v1 bucket 1] 8 cols in 0.1s
+2026-12-08 12:29:50,250 [INFO]   [v1 bucket 6] 7 cols in 9.7s
+2026-12-08 12:29:50,310 [INFO]   [v1 bucket 7] 4 cols in 0.0s
+2026-12-08 12:29:51,032 [INFO] Merging 15 frames...
+2026-12-08 12:29:51,049 [INFO]     superseded by an earlier frame: ['gate_break_avg_last_3', 'surface_change_from_last_race']
+2026-12-08 12:29:51,052 [INFO] Final frame: 38204 rows x 132 columns
+2026-12-08 12:29:55,223 [INFO] year 2025: 38204 rows written (total 155831); peak working set so far 3021 MB
+2026-12-08 12:29:55,251 [INFO] Loading entries across all loaded tracks…
+2026-12-08 12:30:14,705 [INFO]   994570 entries; by track: {'GP': 120212, 'CT': 56968, 'PRX': 50752, 'WO': 44269, 'LRL': 41869, 'MNR': 40131, 'IND': 37716, 'DED': 32326, 'TAM': 31719, 'SA': 31671, 'PEN': 27724, 'FG': 27530, 'OP': 27446, 'CD': 27130, 'TDN': 26191, 'MVR': 26017, 'AQU': 24987, 'EVD': 24545, 'FL': 24052, 'BTP': 22267, 'DEL': 22001, 'RP': 21500, 'TUP': 18625, 'PRM': 17632, 'GG': 17417, 'DMR': 17211, 'LAD': 16476, 'LS': 14587, 'CBY': 13843, 'KEE': 13828, 'HOU': 13369, 'ELP': 11686, 'FON': 10436, 'CNL': 9953, 'BAQ': 8770, 'ALB': 5925, 'ARP': 5550, 'FP': 3572, 'SWF': 1928, 'MED': 1848, 'GIL': 657, 'LEG': 545, 'EMD': 542, 'KD': 243, 'CLS': 243, 'ATO': 179, 'HCN': 175, 'TP': 104, 'EUR': 91, 'HAW': 59, 'MTH': 53}
+2026-12-08 12:30:14,705 [INFO] Deriving row-local columns…
+2026-12-08 12:30:39,132 [INFO]   detecting trouble in trip comments…
+2026-12-08 12:30:42,831 [INFO] Config dpv1.5.5 - 125 active features
+2026-12-08 12:30:43,197 [INFO] targets CT,DED,ELP,GP,MNR year 2026: 30637 of 994570 entries
+2026-12-08 12:30:43,197 [INFO]   before context: peak 3021 MB
+2026-12-08 12:30:43,197 [INFO] Building prior-race context…
+2026-12-08 12:30:57,442 [INFO]   prior-race lookup in 14.2s
+2026-12-08 12:30:57,442 [INFO] Building career counts…
+2026-12-08 12:30:57,744 [INFO]   after context (incl. career counts): peak 3021 MB
+2026-12-08 12:33:38,253 [INFO]   [dpv1 aggregates] 39 cols in 160.5s (peak 3021 MB)
+2026-12-08 12:33:38,452 [INFO]   [dpv1 class_change] 5 cols in 0.1s (peak 3021 MB)
+2026-12-08 12:33:54,081 [INFO]   [dpv1 class_change/trainer] 4 cols in 15.6s (peak 3021 MB)
+2026-12-08 12:34:12,635 [INFO]   [dpv1 class_context] 11 cols in 18.5s (peak 3021 MB)
+2026-12-08 12:34:29,766 [INFO]   [dpv1 recent_form] 6 cols in 17.1s (peak 3021 MB)
+2026-12-08 12:34:37,050 [INFO]   [dpv1 cross_track] 11 cols in 7.2s (peak 3021 MB)
+2026-12-08 12:34:57,470 [INFO]   [dpv1 pace_bias] 7 cols in 20.4s (peak 3021 MB)
+2026-12-08 12:34:57,803 [INFO]   [dpv1 pedigree] 0 cols in 0.3s (peak 3021 MB)
+2026-12-08 12:34:58,527 [INFO]   [dpv1 equipment] 6 cols in 0.7s (peak 3021 MB)
+2026-12-08 12:35:13,875 [INFO]   [dpv1 field_experience] 13 cols in 15.3s (peak 3021 MB)
+2026-12-08 12:35:17,782 [INFO]   [dpv1 extras] 4 cols in 3.9s (peak 3021 MB)
+2026-12-08 12:36:18,316 [INFO]   [dpv1 stretch_run] 2 cols in 60.5s
+2026-12-08 12:36:18,397 [INFO]   [v1 bucket 1] 8 cols in 0.0s
+2026-12-08 12:36:27,846 [INFO]   [v1 bucket 6] 7 cols in 9.4s
+2026-12-08 12:36:27,894 [INFO]   [v1 bucket 7] 4 cols in 0.0s
+2026-12-08 12:36:28,568 [INFO] Merging 15 frames...
+2026-12-08 12:36:28,570 [INFO]     superseded by an earlier frame: ['gate_break_avg_last_3', 'surface_change_from_last_race']
+2026-12-08 12:36:28,586 [INFO] Final frame: 30637 rows x 132 columns
+2026-12-08 12:36:32,390 [INFO] year 2026: 30637 rows written (total 186468); peak working set so far 3021 MB
+2026-12-08 12:36:32,415 [INFO] done - 186468 rows to entry_features_dpv1 in 1993.1s (years 2022,2023,2024,2025,2026); peak working set 3021 MB
