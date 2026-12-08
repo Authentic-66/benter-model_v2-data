@@ -1,0 +1,72 @@
+{
+ "arm": "C",
+ "n_cols": 5,
+ "cols": [
+  "final_odds",
+  "log_final_odds",
+  "implied_probability",
+  "is_favorite",
+  "market_probability_normalized"
+ ],
+ "live_max_entry_id": 367850,
+ "folds": [
+  {
+   "year": 2023,
+   "train_years": [
+    2022
+   ],
+   "n_train": 38854,
+   "n_val": 40034,
+   "n_inputs": 5,
+   "fund_loss": 19311.06285549087
+  },
+  {
+   "year": 2024,
+   "train_years": [
+    2023
+   ],
+   "n_train": 40034,
+   "n_val": 38052,
+   "n_inputs": 5,
+   "fund_loss": 19537.43023875148,
+   "blend_fitted_on": 2023,
+   "alpha": 0.11322078152434677,
+   "beta": 0.7446726299326085,
+   "gamma": -0.0541322506643423
+  },
+  {
+   "year": 2025,
+   "train_years": [
+    2023,
+    2024
+   ],
+   "n_train": 78086,
+   "n_val": 38204,
+   "n_inputs": 5,
+   "fund_loss": 33445.620642524635,
+   "blend_fitted_on": 2024,
+   "alpha": 0.11594556358855825,
+   "beta": 0.7209909832148045,
+   "gamma": -0.05446535764916643
+  },
+  {
+   "year": 2026,
+   "train_years": [
+    2023,
+    2024,
+    2025
+   ],
+   "n_train": 116290,
+   "n_val": 29378,
+   "n_inputs": 9,
+   "fund_loss": 43990.902752818365,
+   "blend_fitted_on": 2025,
+   "alpha": 0.04752436017948929,
+   "beta": 0.7717327539100376,
+   "gamma": -0.061278146339491885
+  }
+ ],
+ "n_scored": 105453,
+ "fold_preds_sha256": "17cd721e4a5e3c2f023201e1e5cac298826f49e3ae38885702036dbc7c6ccb62",
+ "seconds": 21
+}
