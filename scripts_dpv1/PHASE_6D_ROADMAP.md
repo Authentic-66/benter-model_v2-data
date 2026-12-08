@@ -8572,3 +8572,33 @@ shippers, non-shippers; top pick (highest blended P(ITM), and highest own
 P(ITM)) win % and ITM %; top-pick $2 win ROI from the charted win payouts;
 B's 10 most heavily weighted inputs (coefficients on standardised inputs of
 B's 2026-fold model).
+
+### Doug feature-set test: RESULT 2026-12-08 = **B FAILS** (information only)
+
+`doug_feature_set/arms.py score` -> `doug_feature_set/out/scores.json`. 105,444 scored
+starts in 14,027 races (the 9 no-odds GP 2025-03-30 starts dropped from every arm, as in
+1.4). PIT proof PASS before training (`out/pit_proof.json`). shadow.db untouched.
+
+ITM log loss (lower = better):
+
+| Arm | Own, overall | Own, shippers | Own, non-shippers | Blended, overall | Blended, shippers | Blended, non-shippers |
+|---|---|---|---|---|---|---|
+| A (96, 1.3.2) | 0.61069 | 0.62756 | 0.60762 | 0.55423 | 0.55916 | 0.55333 |
+| B (Doug's 34) | 0.64172 | 0.66664 | 0.63717 | 0.55438 | 0.55915 | 0.55350 |
+| C (odds only) | 0.55940 | 0.56459 | 0.55845 | 0.55448 | 0.55946 | 0.55357 |
+| D (B + jockey, trainer) | 0.63148 | 0.65204 | 0.62773 | 0.55450 | 0.55925 | 0.55363 |
+
+Top pick (highest blended P(ITM)), 14,027 races: A win 39.1% / ITM 74.9% / $2 win ROI
+-15.7%; B 39.0% / 74.8% / -16.0%; C 38.9% / 74.8% / -16.1%; D 39.0% / 74.9% / -16.0%.
+Own-model top pick: A 29.7% / 65.7% / -19.5%; B 27.2% / 62.4% / -16.6%; C 38.8% /
+74.5% / -14.7%; D 28.6% / 64.1% / -19.4%.
+
+Pass mark:
+1. B own 0.64172 vs A own 95% interval [0.60871, 0.61255]: **NOT MET** (paired B - A
+   +0.0310 [+0.0295, +0.0325]).
+2. Gain over odds-only: B 0.00010 vs A 0.00025: **NOT MET** (paired B - A blended
+   +0.000146 [+0.000025, +0.000277], worse; on shippers -0.000008 [-0.00041, +0.00041]).
+
+B does not go on paper nightly. HOLD_STATUS unchanged. Not deciding: D's own model beats
+B's (-0.0102), but blended D is worse than B (+0.000124 [+0.000061, +0.000190]); the
+jockey/trainer rates add information the odds already carry.
