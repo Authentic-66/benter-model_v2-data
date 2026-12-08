@@ -8602,3 +8602,41 @@ Pass mark:
 B does not go on paper nightly. HOLD_STATUS unchanged. Not deciding: D's own model beats
 B's (-0.0102), but blended D is worse than B (+0.000124 [+0.000061, +0.000190]); the
 jockey/trainer rates add information the odds already carry.
+
+## Doug short-price test (registered 2026-12-08, before any new result)
+
+Doug's request (2026-12-08), after the read-only check that day: across DED 10/21-12/05
+(208 races), Doug's post-scratch top picks under 2-1 won 47.2% against 38.1% implied
+(+9.1 points, 95% interval -1.0 to +19.5). That check is the reason for this test, not
+evidence for it: **those 208 races, and every card through 2026-12-05, don't count.**
+**Paper only:** no money, no model change. HOLD_STATUS is unchanged.
+
+**Races in the test.** From the first DED card after 2026-12-05 onward, every race where:
+* Doug's **top pick** is the first horse in his listed order (`doug_picks.csv`) that ran
+  (post-scratch; his list only, no alt; non-betting starters are not picks);
+* his picks were **logged before post** (sent before that race's chart off time). A race
+  that went off before the picks arrived is left out (`--late`). MISSING, PASS and blank
+  rows have no pick and are left out;
+* that horse goes off **under 2-1** at final odds (chart `final_odds` < 2.0).
+
+**Recorded per race** (`tracking/short_price_test.csv`, via
+`tracking/short_price_test.py add --date D` after the card is scored): final odds; implied
+win chance = 1/(odds+1) divided by the sum of 1/(odds+1) over the race's betting runners
+(the normalisation used in the 12/08 check); official finish; won (a $2 win payout; a
+dead heat counts and pays as charted); the $2 win payout.
+
+**Stop:** at 100 races, or at the end of the meet if fewer.
+
+**Pass mark (all three):**
+1. actual win % minus mean implied win chance is **above 0**;
+2. the **90% interval** of that difference has its **lower end above -2 points**
+   (bootstrap over races, 10,000 resamples, seed 20261208);
+3. **$2 win ROI above -5%** (total win payouts / ($2 x races) - 1).
+
+**Reporting:** running totals at every card scoring (`short_price_test.py status`). A
+running total is not a verdict; the verdict is at 100 races (or the meet's end).
+
+**Information only, same records: the model's over-5-1 top picks** (does 1-for-44 hold
+up?). Model #1 = highest logged P(ITM) among horses that ran, from the record run
+(`excluded_runs.csv` rules; a run built after post is left out), final odds > 5.0.
+Same columns (arm `MODEL_LONG`), reported with a 95% interval; no pass mark.
