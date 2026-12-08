@@ -8441,3 +8441,134 @@ too small to improve on the final odds by a measurable amount (about 1/40 of
 the model's ~0.0005-nat share in the 11/20 overlay test). No model term, no
 bet rule. The study is closed; `key_race_report.py` stays as Doug's
 handicapping tool (run by hand after card builds; not a model input).
+
+## Doug feature-set test (registered 2026-12-08, before any build or training)
+
+Doug's request (2026-12-08): a PARED-DOWN model on the factors he uses when
+handicapping (ticked on `tracking/feature_checklist.html`). Read-only test.
+The model stays on HOLD; nothing here touches the live model, the live DB,
+the runbook or the pipeline. **Information only: it can't lift
+HOLD_STATUS.** A pass means B is worth running nightly alongside live, on
+paper. Scripts: `scripts_dpv1/doug_feature_set/`. Data:
+`D:/Benter Model_v2 Data/scratch_doug_fs/` (a verified copy of
+`shadow/shadow.db`; shadow.db itself is not written, sha256 checked before
+and after).
+
+### Doug's factors mapped to features (arm B)
+
+| Doug's factor | Feature(s) |
+|---|---|
+| Where he finished last time | `last_race_finish_pos` |
+| Won last time out | `last_race_won` |
+| Last race was a maiden race | `last_race_was_maiden` |
+| Career starts | `career_starts` |
+| Kind of race | `race_type` |
+| Claiming price | `claiming_price` |
+| Up, same or down in class from last race | `class_change_from_last` |
+| How big that class move is | `class_score_change_from_last` |
+| Figures improving or declining over last 3 | `speed_trajectory_3_races` |
+| Par time for this track, distance and surface | `track_distance_par_time_sec` |
+| How sharply he breaks | `gate_break_avg_last_3` |
+| Days since his last race | `days_since_last_race` (the identical `last_race_days_ago` dropped) |
+| Second start back off a layoff | `second_race_back_pattern` |
+| Today's distance in furlongs | `distance_furlongs` |
+| Longer or shorter than last time | `distance_change_from_last_race` |
+| Sprint to route, route to sprint | `distance_change_bucket` |
+| Track condition | `track_condition` |
+| Different track condition than last time | `condition_change_from_last_race` |
+| Which track | `track_code` |
+| His starts at this track | `starts_at_track` |
+| His wins at this track | `wins_at_track` |
+| Shipping in | `is_shipping_today` |
+| Blinkers on or off today | `blinkers_change_flag` |
+| First time blinkers | `is_first_time_blinkers` |
+| First time Lasix | `is_first_time_lasix` (the identical `lasix_first_time` dropped) |
+| Lasix taken off today | `lasix_off` |
+| Brisnet speed figures | **SUBSTITUTE** (below): `last_race_speed_figure` + NEW `best_fig_last3` |
+| Class context | `avg_class_recent`, `low_finish_variance`, `class_drop_signed`, `class_direction`, `class_context_missing` (definitions below) |
+| Turf rail setting | NEW `rail_feet` (missing allowed) |
+
+32 features. The two dropped duplicates were checked equal on every row of
+shadow.db's feature table (32,176 of 32,176) before registration.
+
+* **Brisnet speed figure substitution.** Brisnet figures are PP-only (PP
+  files from May 2026; no 2023-25 history), so B uses our own chart-based
+  figures (`computed_speed_figures_dpv1`, the frozen pars 1.3.2 uses):
+  `last_race_speed_figure` (existing) and **`best_fig_last3`** = the highest
+  non-NULL figure among the horse's 3 most recent starts dated strictly
+  before today's race date (any track); NULL if none of the 3 has a figure.
+  Known limit: shadow.db's 43 added tracks have no pars, so a start there
+  has no figure (it still counts as one of the 3).
+* **Class context, exact point-in-time definitions** (the 6D Gap #10/#11
+  definitions, `new_features/class_context_features.py`, built by the
+  unchanged feature builder). Window = the horse's prior **finished** starts
+  (`finish_pos` not NULL) dated **strictly before** today's race date, any
+  track: the last 5, or the last 3 when only 3 or 4 exist; fewer than 3 =
+  no window. Class = `dpv1_common.class_score_vec` ladder.
+  * **Average class over the last 5** = `avg_class_recent` = mean class of
+    the window's starts (no window: imputed with today's class, and
+    `class_context_missing` = 1).
+  * **Steady finishes** = `low_finish_variance` = 1 if the sample SD of the
+    window's finish positions is <= 1.5, else 0 (0 with no window).
+  * **True drop** = `class_direction` = DROPPING when today's class is more
+    than 0.5 ladder points below the window average (RISING above, SAME
+    within, NO_HISTORY with no window); `class_drop_signed` = today minus
+    the window average (its size).
+  * **Proof required before training:** an independent recomputation (own
+    code, from the raw tables, using only starts dated before the race date)
+    equals the built columns on every target row; and for a sample of race
+    dates, recomputing with every race on or after that date removed gives
+    the same values.
+* **Turf rail setting** = `rail_feet` = `races.temporary_rail_feet` of
+  today's race (known before the race), NULL where not charted (dirt races
+  and most turf races); the preprocessor's missing indicator applies.
+
+### Arms
+
+* **A** = 1.3.2's pinned 96 features (`candidate_1_4/registered/fund_cols_1_3_2.json`), the control.
+* **B** = Doug's 32 above.
+* **C** = odds only: the market block (`prepare_training_dpv1.DPV1_MARKET_FEATURES`)
+  as the only inputs, same fold code and blend (as `candidate_1_4/odds_baseline.py`).
+* **D (information only)** = B + `jockey_365d_winrate_shrunk` +
+  `trainer_365d_winrate_shrunk`. The jockey/trainer combo is NOT in the
+  built feature table (config-inactive), so it is not available and not added.
+
+### Data, training and scoring (same as 1.4 except the two points marked)
+
+* **All arms from one feature build on the shadow.db copy** (so shippers have
+  their history): `candidate_1_4/feature_builder_targets.py --targets
+  CT,DED,ELP,GP,MNR --years 2022,...,2026 --bundle off --lowmem` (1.3.2's
+  rules: frozen pars, no 1.4 items). (**Different from 1.4**, which used
+  wide.db.)
+* **Training rows:** 2023+ at the 5 model tracks, restricted to the live DB's
+  own rows (entry ids that came from the live copy, not from charts added to
+  the shadow), as in 1.4. 1.3.2's fixed settings: half-life 913.125 days, l2
+  0.001, max_iter 400, no interaction terms. Folds validate 2024, 2025, 2026
+  (train on all earlier years from 2023).
+* **Scored:** the registered 105,453 starts
+  (`candidate_1_4/registered/scored_starts_2024_26.csv`, sha256 3a6ca6ca...)
+  with the fixed shipper list (group `no_data_shipper`); non-shippers =
+  `data_track` + `first_time`. The 9 GP 2025-03-30 starts with no odds are
+  dropped from every arm, as in 1.4.
+* **Blend fitted on EARLIER years only (the 1.5 rule; different from 1.4).**
+  The 3-parameter model-plus-odds blend for year Y is fitted on year Y-1's
+  out-of-sample predictions, never on Y: 2025 on the 2024 fold's, 2026 on
+  the 2025 fold's. For 2024, a blend-only fold trains the same arm on 2022
+  rows (live DB's own) and predicts 2023; 2024's blend is fitted on those
+  2023 predictions. That 2022 fold is used for nothing else.
+
+### Pass mark for B (both needed; information only)
+
+1. **B on its own (no odds) is no worse than A on its own:** B's own ITM log
+   loss (`p_fund`) is <= the upper end of A's own log loss 95% interval
+   (race-clustered bootstrap, 2,000 resamples, seed 20261129). The paired
+   B - A difference with its interval is reported alongside.
+2. **B blended improves on odds-only (C) by at least as much as A blended:**
+   (C - B_blended) >= (C - A_blended) in ITM log loss (point estimates,
+   blended `y_pred`), i.e. B_blended <= A_blended. Paired interval reported.
+
+Reported for every arm (not deciding): own and blended ITM log loss overall,
+shippers, non-shippers; top pick (highest blended P(ITM), and highest own
+P(ITM)) win % and ITM %; top-pick $2 win ROI from the charted win payouts;
+B's 10 most heavily weighted inputs (coefficients on standardised inputs of
+B's 2026-fold model).
