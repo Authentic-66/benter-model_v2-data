@@ -210,13 +210,13 @@ def build() -> str:
             n += 1
             tag = ' <span class="pp" title="Filled from the PP on race night when the horse has no chart history">PP fill</span>' if code in PP_FILLED else ""
             parts.append(
-                f'<li><label><input type="checkbox" data-k="{e(code)}">'
+                f'<li><label><input type="checkbox" data-k="{e(code)}" data-n="{e(text)}">'
                 f'<span class="t">{e(text)}{tag}</span></label></li>')
         parts.append("</ul>")
     assert n == 96
 
     extra_rows = "".join(
-        f'<li><label><input type="checkbox" data-k="x{i}"><span class="t">{e(f)} '
+        f'<li><label><input type="checkbox" data-k="x{i}" data-n="{e(f)}"><span class="t">{e(f)} '
         f'<span class="h h-{e(s.split()[0].lower())}">{e(s)}</span>'
         f'{"<br><span class=d>" + e(d) + "</span>" if d else ""}</span></label></li>'
         for i, (f, s, d) in enumerate(NOT_IN_MODEL))
@@ -241,10 +241,13 @@ input:checked+.t{{font-weight:600}}
 .d{{font-size:.85em;color:#666;font-weight:normal}}
 .note{{font-size:.9em;color:#444;background:#f6f6f6;border-radius:6px;padding:8px 10px;margin:8px 0}}
 #bar{{position:sticky;top:0;background:#fff;padding:6px 0;border-bottom:1px solid #ddd;display:flex;justify-content:space-between;align-items:center;z-index:1}}
-button{{font-size:.9em;padding:4px 10px}}
+button{{font-size:.9em;padding:4px 10px;margin-left:6px}}
+#copied{{font-size:.85em;color:#17652f}}
+#copybox{{display:none;width:100%;height:10em;margin:6px 0;font:14px monospace}}
 </style></head><body>
 <h1>Model 1.3.2: the 96 features</h1>
-<div id="bar"><span id="count">0 of 96 ticked</span><button id="clr">Clear</button></div>
+<div id="bar"><span id="count">0 of 96 ticked</span><span><span id="copied"></span><button id="cp">Copy my ticks</button><button id="clr">Clear</button></span></div>
+<textarea id="copybox" readonly></textarea>
 <div class="note"><b>PP-only check (item 2):</b> none of the 96 is PP-only. All of them are
 worked out from Equibase result charts, so all can be trained on 2023-25 history.
 The <span class="pp">PP fill</span> tag marks 20 that are also filled in from the PP file
@@ -266,6 +269,16 @@ function upd(){{document.getElementById('count').textContent=
 bx.forEach(b=>{{try{{b.checked=localStorage.getItem(K+b.dataset.k)==='1'}}catch(e){{}}
   b.addEventListener('change',()=>{{try{{localStorage.setItem(K+b.dataset.k,b.checked?'1':'0')}}catch(e){{}}upd();}});}});
 document.getElementById('clr').onclick=()=>{{bx.forEach(b=>{{b.checked=false;try{{localStorage.removeItem(K+b.dataset.k)}}catch(e){{}}}});upd();}};
+function ticks(){{return bx.filter(b=>b.checked).map(b=>b.dataset.n).join(String.fromCharCode(10));}}
+function said(m){{const c=document.getElementById('copied');c.textContent=m;setTimeout(()=>c.textContent='',3000);}}
+function fallback(t){{const ta=document.getElementById('copybox');ta.value=t;ta.style.display='block';ta.focus();ta.select();
+  let ok=false;try{{ok=document.execCommand('copy')}}catch(e){{}}
+  said(ok?'Copied':'Select all in the box and copy');}}
+document.getElementById('cp').onclick=()=>{{const t=ticks();
+  if(!t){{said('Nothing ticked');return;}}
+  const n=t.split(String.fromCharCode(10)).length;
+  if(navigator.clipboard&&window.isSecureContext){{navigator.clipboard.writeText(t).then(()=>said('Copied '+n),()=>fallback(t));}}
+  else fallback(t);}};
 upd();
 </script></body></html>
 """
