@@ -1,0 +1,103 @@
+{
+ "arm": "D",
+ "n_cols": 36,
+ "cols": [
+  "last_race_finish_pos",
+  "last_race_won",
+  "last_race_was_maiden",
+  "career_starts",
+  "race_type",
+  "claiming_price",
+  "class_change_from_last",
+  "class_score_change_from_last",
+  "speed_trajectory_3_races",
+  "track_distance_par_time_sec",
+  "gate_break_avg_last_3",
+  "days_since_last_race",
+  "second_race_back_pattern",
+  "distance_furlongs",
+  "distance_change_from_last_race",
+  "distance_change_bucket",
+  "track_condition",
+  "condition_change_from_last_race",
+  "track_code",
+  "starts_at_track",
+  "wins_at_track",
+  "is_shipping_today",
+  "blinkers_change_flag",
+  "is_first_time_blinkers",
+  "is_first_time_lasix",
+  "lasix_off",
+  "last_race_speed_figure",
+  "best_fig_last3",
+  "avg_class_recent",
+  "low_finish_variance",
+  "class_drop_signed",
+  "class_direction",
+  "class_context_missing",
+  "rail_feet",
+  "jockey_365d_winrate_shrunk",
+  "trainer_365d_winrate_shrunk"
+ ],
+ "live_max_entry_id": 367850,
+ "folds": [
+  {
+   "year": 2023,
+   "train_years": [
+    2022
+   ],
+   "n_train": 38854,
+   "n_val": 40034,
+   "n_inputs": 92,
+   "fund_loss": 21673.602101713448
+  },
+  {
+   "year": 2024,
+   "train_years": [
+    2023
+   ],
+   "n_train": 40034,
+   "n_val": 38052,
+   "n_inputs": 91,
+   "fund_loss": 22047.102512878144,
+   "blend_fitted_on": 2023,
+   "alpha": 0.007353303259064119,
+   "beta": 0.831690691325417,
+   "gamma": -0.058912747950689
+  },
+  {
+   "year": 2025,
+   "train_years": [
+    2023,
+    2024
+   ],
+   "n_train": 78086,
+   "n_val": 38204,
+   "n_inputs": 91,
+   "fund_loss": 37688.0386089212,
+   "blend_fitted_on": 2024,
+   "alpha": 0.053175984677810324,
+   "beta": 0.8006886861072396,
+   "gamma": -0.05003979672188806
+  },
+  {
+   "year": 2026,
+   "train_years": [
+    2023,
+    2024,
+    2025
+   ],
+   "n_train": 116290,
+   "n_val": 29378,
+   "n_inputs": 99,
+   "fund_loss": 49603.24141908763,
+   "blend_fitted_on": 2025,
+   "alpha": 0.02908345704690206,
+   "beta": 0.8015866560248317,
+   "gamma": -0.056242532412159846
+  }
+ ],
+ "n_scored": 105453,
+ "fold_preds_sha256": "aa90f3412212b761e2b47f13cf621873599d44832d966754e6775b6ca3627ab8",
+ "seconds": 28
+}
