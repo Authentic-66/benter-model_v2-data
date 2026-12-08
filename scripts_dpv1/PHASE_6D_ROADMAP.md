@@ -8488,7 +8488,7 @@ and after).
 | Class context | `avg_class_recent`, `low_finish_variance`, `class_drop_signed`, `class_direction`, `class_context_missing` (definitions below) |
 | Turf rail setting | NEW `rail_feet` (missing allowed) |
 
-32 features. The two dropped duplicates were checked equal on every row of
+34 columns (count corrected 2026-12-08 before any training; it first read 32). The two dropped duplicates were checked equal on every row of
 shadow.db's feature table (32,176 of 32,176) before registration.
 
 * **Brisnet speed figure substitution.** Brisnet figures are PP-only (PP
@@ -8526,7 +8526,7 @@ shadow.db's feature table (32,176 of 32,176) before registration.
 ### Arms
 
 * **A** = 1.3.2's pinned 96 features (`candidate_1_4/registered/fund_cols_1_3_2.json`), the control.
-* **B** = Doug's 32 above.
+* **B** = Doug's 34 columns above.
 * **C** = odds only: the market block (`prepare_training_dpv1.DPV1_MARKET_FEATURES`)
   as the only inputs, same fold code and blend (as `candidate_1_4/odds_baseline.py`).
 * **D (information only)** = B + `jockey_365d_winrate_shrunk` +
