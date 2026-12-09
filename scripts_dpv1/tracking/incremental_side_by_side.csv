@@ -14,3 +14,4 @@ run_at,night,track,step,side_mode,reason,seeds_new,seeds_changed,seeds_removed,a
 2026-12-04T16:35:21+00:00,2026-12-04,DED,card,incremental,ok,283,0,66,7,283,85941,54.2,327303,327303,0,0,0,0,True,84,0,clean,1,
 2026-12-06T16:40:12+00:00,2026-12-05,DED,card,incremental,ok,197,0,135,29,281,85968,54.7,327365,327365,0,0,0,0,True,80,0,clean,2,
 2026-12-06T17:43:55+00:00,2026-12-06,DED,note,,"live gap load 2026-12-06 (37 charts: EVD 2021 x8, DED 2022 x9, GP/CT/MNR Nov 2026 x18, FG 2026-11-19/20; PHASE_6E 2026-12-06); restart at 0 from the next card (Doug)",,,,,,,,,,,,,,,,,reset,0,
+2026-12-09T21:28:35+00:00,2026-12-09,DED,card,full,closure 329944 rows is over 60% of 329944,,,,,,,217.6,329944,329944,0,0,0,0,True,70,0,fallback,0,
