@@ -106,12 +106,13 @@ date,event,amount,balance
 2026-12-05,"CT 12/05 R6 superfecta part-wheel stake (2,7/2,7/4,8,10/1-4,7-10 x $0.10, 30 combos; personal)",-3.00,26.06
 2026-12-05,"CT 12/05 R6 superfecta payout (TwinSpires $9.90; personal). 12/05 bets: $19.00 wagered, $9.90 back, -$9.10 (DED $6.80 wagered, qualifies for the PP rebate)",9.90,35.96
 2026-12-06,"DED 12/05 PP rebate (TwinSpires refund, posted 12/06 morning). RECONCILED: 39.81 = TwinSpires actual (Doug, 12/06 morning; 45.06 + 3.85 - 3.85 - 9.10 + 3.85). Nothing pending",3.85,39.81
-2026-12-06,"TP 12/06 R5 Jackpot 8 quick-pick stake ($1.00, lost; personal)",-1.00,38.81
-2026-12-06,"TP 12/06 R6 superfecta part-wheel stake (5/3/1-7/1-7 x $0.10, 20 combos, lost; personal)",-2.00,36.81
-2026-12-06,"WM (Woodbine Mohawk) 12/06 R10 trifecta box stake (1,4,8 x $0.20, 6 combos, lost; personal)",-1.20,35.61
-2026-12-06,"WM (Woodbine Mohawk) 12/06 R11 Super Hi-5 stake (3/2,8/2,8,10/1,2,8,10/1,2,8,10 x $0.20, 8 combos, lost; personal)",-1.60,34.01
-2026-12-06,"UNEXPLAINED +11.27: 39.81 (12/06 morning, reconciled) less the four 12/06 evening stakes ($5.80) = 34.01, but Doug gives $45.28 after 12/06. Logged so the balance follows TwinSpires; OPEN, ask Doug what it is (an unreported win or a deposit?)",11.27,45.28
+2026-12-06,"12/06 simulcast bets, net +$11.27 (TwinSpires balance $51.08 before the evening bets; Doug 12/10)",11.27,51.08
+2026-12-06,"TP 12/06 R5 Jackpot 8 quick-pick stake ($1.00, lost; personal)",-1.00,50.08
+2026-12-06,"TP 12/06 R6 superfecta part-wheel stake (5/3/1-7/1-7 x $0.10, 20 combos, lost; personal)",-2.00,48.08
+2026-12-06,"WM (Woodbine Mohawk) 12/06 R10 trifecta box stake (1,4,8 x $0.20, 6 combos, lost; personal)",-1.20,46.88
+2026-12-06,"WM (Woodbine Mohawk) 12/06 R11 Super Hi-5 stake (3/2,8/2,8,10/1,2,8,10/1,2,8,10 x $0.20, 8 combos, lost; personal). 12/06 RECONCILED: 45.28 = TwinSpires after 12/06 (Doug; 51.08 - 5.80)",-1.60,45.28
 2026-12-09,DED 12/09 PP file purchase (2:55 PM; ded1209y.pdf),-3.85,41.43
 2026-12-09,"CT 12/09 R4 superfecta box stake (1,2,4,6 x $0.10, 24 combos; personal)",-2.40,39.03
 2026-12-09,CT 12/09 R4 superfecta payout (TwinSpires $12.75; personal; +$10.35 net),12.75,51.78
-2026-12-10,"DED 12/09 PP rebate NOT EARNED: no DED bet was placed on the 12/09 card, so no refund will come (amount 0). PP REFUND RULE: the $3.85 refund needs a minimum $2 bet on that DED card; bets at other tracks (CT, TP, WM...) do not count. RECONCILED: 51.78 = TwinSpires actual (Doug, 12/10 morning; 45.28 - 3.85 + 10.35). Open item: the +11.27 on 12/06 (row above)",0.00,51.78
+2026-12-10,"DED 12/09 PP rebate NOT EARNED: no DED bet was placed on the 12/09 card, so no refund will come (amount 0). PP REFUND RULE: the $3.85 refund needs a minimum $2 bet on that DED card; bets at other tracks (CT, TP, WM...) do not count. RECONCILED: 51.78 = TwinSpires actual (Doug, 12/10 morning; 45.28 - 3.85 + 10.35). The +11.27 on 12/06 = Doug's 12/06 simulcast bets (resolved 12/10). Nothing open",0.00,51.78
+2026-12-10,DED 12/10 PP file purchase (ded1210y.pdf),-3.85,47.93
