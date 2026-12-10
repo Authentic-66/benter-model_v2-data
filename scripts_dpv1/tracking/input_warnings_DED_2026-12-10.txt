@@ -1,0 +1,24 @@
+DED 2026-12-10 input warnings (display only), from a card_picks run WITHOUT --save on live, 2026-12-10 after the 10:18 card of record; same model output.
+
+R1      7   2    Perfect Delight    18.0  20.1     5.4   90  7/2    105.4 -2.0
+        ⚠ INPUT — stale last race: PP says 22 days off, the DB's last race is 40 days back (newer race not in the DB)
+R1      9  10  Eskenforaveand Ak    17.6  17.4     5.4   92  8/1     97.5     
+        ⚠ INPUT — stale last race: PP says 22 days off, the DB's last race is 35 days back (newer race not in the DB)
+R1     11   3        Fern Spirit    15.0  17.3     4.9   92 12/1    101.3 -2.2
+        ⚠ INPUT — stale last race: PP says 22 days off, the DB's last race is 57 days back (newer race not in the DB)
+R1     12   7            My Idea     8.3   8.6     2.6   91 20/1     97.2     
+        ⚠ INPUT — stale last race: PP says 22 days off, the DB's last race is 57 days back (newer race not in the DB)
+R2      1  11           Hay Jude    48.8  43.9    17.6   92  2/1    123.6 +4.9
+        ⚠ INPUT — stale last race: PP says 19 days off, the DB's last race is 40 days back (newer race not in the DB)
+R2      4   1 Tdzshininluckystar    29.8  29.2     9.7   91  4/1    119.3     
+        ⚠ INPUT — stale last race: PP says 19 days off, the DB's last race is 41 days back (newer race not in the DB)
+R3      7   5    Blessed Diana    22.0  23.1     7.0   54 15/1              
+        ⚠ INPUT — first-time starter (no PP race lines): the shipper flag is wrong
+R5      5   7 Astrologysprotege    30.5  32.9     9.1   93 10/1    117.5 -2.4
+        ⚠ INPUT — stale last race: PP says 14 days off, the DB's last race is 33 days back (newer race not in the DB)
+R6      5   3 Charlie Prime    34.7  32.3    10.5   92 15/1    110.1 +2.4
+        ⚠ INPUT — stale last race: PP says 14 days off, the DB's last race is 97 days back (newer race not in the DB)
+R8      6   6     Cain Bridge    30.9  32.8     9.7   53  8/1              
+        ⚠ INPUT — first-time starter (no PP race lines): the shipper flag is wrong
+R8      7   2   Classic Desir    29.0  30.8     8.8   53  6/1              
+        ⚠ INPUT — first-time starter (no PP race lines): the shipper flag is wrong

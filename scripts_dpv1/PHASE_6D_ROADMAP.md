@@ -7166,6 +7166,13 @@ the logged 1.3.2 record run reproduced row for row on every card. In short:
     trigger if it loses the last 13 by a net 10 or more (under 0.1% by chance).
     In practice the reranker passes this review at 40. The review then says
     "not clearly worse", not "better".
+  * **2026-12-10, at 33 of 40 (Doug):** the reranked #1 leads by 5 ITM
+    (7 / 20 vs base 8 / 15) with 7 races left. One race can move the gap by
+    at most 1, so at worst the reranked #1 ends 2 behind (5 - 7): the
+    "clearly behind" condition (6 or more fewer ITM) **can no longer be
+    met**, and the reranker cannot be turned off by this review. The
+    remaining 7 races are still logged and reported, so the review closes
+    at 40 as registered.
 * **Input change inside the window (2026-11-04):** PP name matching is ON
   from the first DED card dated 2026-11-05 (PHASE_6E_LOGGING.md, "Input
   change, 2026-11-04"). Rows carry `name_matching` "on"/"off"; when the

@@ -814,6 +814,75 @@ def shipper_flags(card, per_horse_cov, db, race_date: str) -> list[bool]:
 
 
 
+# -----------------------------------------------------------------------------
+# Input warnings (display only, Doug 2026-12-10; PHASE_6E "Black Iron" entry).
+#
+# Lines printed under a horse whose stored last-race inputs look wrong. They
+# read the pre-bridge frame (the DB's values) and the staged PP rows, and are
+# printed in the picks .txt only. Nothing here feeds the model, the
+# probabilities, the ranking, the picks CSV, the prediction log or the
+# snapshot.
+#
+# * speed figure / margin outside the corpus's normal range: the live speed
+#   figure adds the horse's OWN margin over the next finisher to the winner's
+#   time, so a big margin over an eased horse gives a very low figure (DED
+#   12/09 R7 Black Iron: 55.25 lengths, figure 19.35). Cut-offs are the live
+#   corpus's 0.5th / 99.5th percentile figure and 99th percentile margin
+#   (2026-12-10).
+# * stale last race: the PP's last race is newer than the DB's (the newer
+#   race is at a track or on a date the DB does not hold).
+# * shipper flag on a first-time starter: no PP race lines, so the horse is
+#   unraced, not a shipper (DED 12/09 R4 Mark's Diva).
+# -----------------------------------------------------------------------------
+WARN_FIG_LOW = 45.8
+WARN_FIG_HIGH = 95.0
+WARN_MARGIN = 22.0
+WARN_STALE_DAYS = 3
+
+
+def _num(v) -> float:
+    try:
+        x = float(v)
+    except (TypeError, ValueError):
+        return float("nan")
+    return x
+
+
+def input_warnings(frame_pre, programs, shipper, db, track: str, date: str,
+                   race_num: int) -> dict:
+    """``normalised program number -> [warning text]``; display only."""
+    pp = pp_rows_for_race(db, track, date, race_num)
+    out: dict = {}
+    cols = frame_pre.columns
+    for i, pgm in enumerate(programs):
+        key = _norm_pgm(pgm)
+        row = frame_pre.iloc[i]
+        msgs = []
+        fig = _num(row["last_race_speed_figure"]) if "last_race_speed_figure" in cols else float("nan")
+        mar = _num(row["last_race_beaten_lengths"]) if "last_race_beaten_lengths" in cols else float("nan")
+        dbd = _num(row["days_since_last_race"]) if "days_since_last_race" in cols else float("nan")
+        if np.isfinite(fig) and (fig < WARN_FIG_LOW or fig > WARN_FIG_HIGH):
+            msgs.append(f"DB speed figure last race {fig:.1f} is outside the "
+                        f"normal range ({WARN_FIG_LOW:g}-{WARN_FIG_HIGH:g})")
+        if np.isfinite(mar) and mar >= WARN_MARGIN:
+            msgs.append(f"DB margin over next finisher {mar:.2f} lengths "
+                        f"(likely ahead of an eased or trailing horse)")
+        p = pp.get(key) or {}
+        ppd = _num(p.get("pp_days_off"))
+        starts = _num(p.get("pp_career_starts"))
+        if (np.isfinite(ppd) and ppd > 0 and np.isfinite(dbd)
+                and dbd - ppd > WARN_STALE_DAYS):
+            msgs.append(f"stale last race: PP says {ppd:.0f} days off, the DB's "
+                        f"last race is {dbd:.0f} days back (newer race not in "
+                        f"the DB)")
+        if i < len(shipper) and shipper[i] and np.isfinite(starts) and starts == 0:
+            msgs.append("first-time starter (no PP race lines): the shipper "
+                        "flag is wrong")
+        if msgs:
+            out[key] = msgs
+    return out
+
+
 def card_is_scored(db, track: str, date: str) -> tuple[int, int]:
     """``(races with a recorded finish, races on the card)`` for one card.
 
@@ -990,6 +1059,13 @@ def one_race(track: str, date: str, race_num: int, model, db, pp_file,
     out = score_race(card, model, race_num=race_num, base_cov=base_cov,
                      pp_rows=pp_rows, shipper=shipper, ml_map=ml_map,
                      iters=iters, seed=seed, use_classctx=use_classctx)
+    try:  # display only; never allowed to stop the card
+        out["input_warnings"] = input_warnings(frame_pre, card.programs(),
+                                               shipper, db, track, date,
+                                               race_num)
+    except Exception as exc:  # noqa: BLE001
+        log.warning("R%s: input warnings skipped (%s)", race_num, exc)
+        out["input_warnings"] = {}
     out["snapshot_inputs"] = {"frame_pre": frame_pre, "frame_post": frame_post,
                               "base_cov": base_cov,
                               "pp_rows": pp_rows, "shipper": shipper,
@@ -1111,6 +1187,7 @@ def print_race(r: dict) -> None:
     print(f"    feature coverage {r['coverage'] * 100:.0f}%")
 
     d = r["table"].copy()
+    r_warn = r.get("input_warnings") or {}   # display only (see input_warnings)
     # "+/-" makes visible WHEN the reranker acted and in WHICH direction, so a
     # reader is never left guessing whether a pick is the base model's opinion
     # or an adjusted one. Blank below the threshold to keep the page quiet.
@@ -1140,6 +1217,8 @@ def print_race(r: dict) -> None:
         if row.get("_shipper"):
             print("        ⚠ SHIPPER — check PP directly, model may be blind "
                   "to prior form")
+        for msg in r_warn.get(_norm_pgm(row["pgm"]), []):
+            print(f"        ⚠ INPUT — {msg}")
 
 
 # -----------------------------------------------------------------------------

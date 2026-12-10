@@ -115,7 +115,11 @@ starters, sum P(ITM) 23.11 vs 24 ITM.
 | **pooled** | **33** | **7 / 20** | **8 / 15** | **167.79 → 166.28** |
 
 "Clearly behind" needs the reranked #1 at least 6 ITM behind at 40; it is 5
-ahead, and its log loss is lower. 7 races to go.
+ahead, and its log loss is lower. 7 races to go. **With a 5-ITM lead and 7
+races left (one race moves the gap by at most 1), the "clearly behind"
+condition can no longer be met** (noted 12/10 on Doug's word; roadmap
+review rule). The remaining races are still logged and the review closes at
+40 as registered.
 
 ## Post-test high-confidence log, for the record only
 

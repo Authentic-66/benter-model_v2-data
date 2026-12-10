@@ -4303,3 +4303,53 @@ snapshots and the live DB read-only).
      are byte-identical with the warning on.
   3. Not recommended: clipping or blanking these values inside 1.3.2 (that
      is a model-input change made without a test).
+
+### Display-only change, 2026-12-10 (Doug's approval): `card_picks.py` input warnings
+
+Approved by Doug 12/10 as display only. The model, features, probabilities,
+rankings, picks CSV, prediction log and card snapshot are unchanged. The only
+change is extra `⚠ INPUT — ...` lines in the picks .txt, under a horse when:
+
+* its DB last-race speed figure is outside 45.8-95.0 (corpus 0.5th / 99.5th
+  percentiles), or its DB margin over the next finisher is 22+ lengths
+  (99th percentile): the Black Iron pattern (entry above);
+* its PP days off are more than 3 days shorter than the DB's days since its
+  last race (stale last race: the newer race is not in the DB);
+* it carries the shipper flag but has no PP race lines (a first-time starter,
+  not a shipper; DED 12/09 R4 Mark's Diva).
+
+`input_warnings()` reads the pre-bridge frame and `pp_entries_raw`; any error
+in it is logged and skipped, never fatal. The result is kept in
+`r["input_warnings"]`, outside the table, `snapshot_inputs` and
+`prediction_rows`.
+
+**Proof (scratch, before any live use).** A copy of
+`racing_full.db.pre-ded1209res.bak` (the 12/09 pre-race build; sha
+5795e22e..., unchanged after both runs) and the DED 12/09 card built twice
+with `--save` into `D:/Benter Model_v2 Data/scratch_warn_proof/`: A = the
+committed `card_picks.py`, B = with the warning.
+* Picks CSV **byte-identical**.
+* Picks .txt: identical apart from the `generated` line and **5 added
+  warning lines**: R2 #11 Righteous Star (stale, PP 18 vs DB 55 days; scratched
+  also-eligible), R4 #1 Mark's Diva (first-time starter flagged shipper), R7
+  #5 Black Iron (figure 19.3, margin 55.25, stale 741 vs 878 days).
+* 70 prediction rows identical apart from id, `generated_at` and
+  `picks_file`; and identical to the real 12/09 record run (15:16:25).
+* Snapshot races identical; meta differs only in time, stamp and picks file.
+* The live DB was not used by the proof (`--db` on the copy, logs to the
+  scratch folder, name-match log redirected).
+
+**First use, DED 12/10.** The 12/10 card of record (10:18) was built with the
+unchanged script before the proof. The warnings for it come from a second run
+**without `--save`** on live (live sha and prediction log unchanged; .txt
+identical apart from 11 warning lines). Flags: 4 R1 horses whose last race
+was the cancelled DED 11/18 R6 (no contest, so no result exists: harmless),
+R2 #11 Hay Jude and #1 Tdzshininluckystar (FG 11/21, open gap), R5 #7
+Astrologysprotege and R6 #3 Charlie Prime (FG 11/26, new gap, added to
+`known_gaps.csv`), and first-time starters flagged shipper R3 #5, R8 #6, R8
+#2. No Black Iron-style figure or margin on the 12/10 card. From the next
+card the warnings appear in the saved .txt.
+
+The side-by-side for 12/10 ran while the script was being edited; its
+card_picks runs compare main and side with the same code and do not read the
+warning (result clean, 74 rows, 0 diffs).
