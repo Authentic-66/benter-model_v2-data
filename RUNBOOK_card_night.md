@@ -45,7 +45,15 @@ Fill these for the scored card (all in `scripts_dpv1/tracking/`), then write
   Over-4-1 subset = FINAL odds over 4.0 (Doug 2026-11-15, as
   pre-registered). In the review, show the morning-line view as reference
   only. Pass mark: see PHASE_6D_ROADMAP (open until Doug picks, before race 40).
-* `consensus_top1.csv`: one row per post-scratch three-way #1.
+* `consensus_top1.csv`: one row per post-scratch three-way #1 (Model, Doug,
+  Don only; Random never counts).
+* **Random** (from 12/09): `bet_type_hits.py` grades it like the other
+  sources (a scratch promotes the next horse in its random order); report
+  it in the review as the control line. If the card has no Random picks
+  (not run before post), leave it out; never make them after post.
+* **Short-price test** (registered 12/08): `python
+  scripts_dpv1/tracking/short_price_test.py add --date <date> [--late R,..]`
+  and report the running totals.
 * `top_pick_data_issues.csv`: one row per post-scratch #1.
 * `late_jockey_changes.csv`: one row per PP rider who did not ride (compare
   the chart's jockeys against `pp_entries_raw.pp_jockey`).
@@ -108,7 +116,15 @@ python scripts_dpv1/tracking/check_watch_list.py --track DED --date 2026-11-10
 python scripts_dpv1/speed_figures_dpv1.py compute
 python scripts_dpv1/feature_builder_dpv1.py build
 python scripts_dpv1/card_picks.py --track DED --date 2026-11-10 --pp-file "Delta Downs/ded-pps-files/ded1110y.pdf" --save
+python scripts_dpv1/tracking/random_picks.py --date 2026-11-10
 ```
+
+* **Random control picks** (added 2026-12-09): run `random_picks.py` right
+  after the card build, **before first post**, and commit
+  `tracking/random_picks.csv` straight away (the commit time is the proof).
+  It refuses a re-roll and a card whose results are loaded. `--verify`
+  re-derives the orders from the recorded seed. Random is a control group
+  only: not in consensus, the short-price test or any registered test.
 
 **Good:**
 * The backup writes `racing_full.db.ded1110-run.bak` plus `.json`, with no

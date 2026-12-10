@@ -3,8 +3,9 @@
 Usage: python scripts_dpv1/tracking/bet_type_hits.py [out.md]
 
 Sources: the model (latest logged run per race, re-ranked by P(ITM) among the
-horses that ran), Doug (doug_picks.csv) and Don (don_picks.csv; his alt fills a
-scratched slot, as in ticket_replay.py). For win/place/show and the boxes,
+horses that ran), Doug (doug_picks.csv), Don (don_picks.csv; his alt fills a
+scratched slot, as in ticket_replay.py) and, from 12/09, Random (random_picks.csv,
+a control group; the next horse in its random order fills a scratch). For win/place/show and the boxes,
 scratched horses drop out and the rest move up. Pick 3/4/5 follow the track's
 scratch rule instead (Doug, 2026-11-21): each leg uses the list as made, before
 scratches (no alt, no move-up), and a scratched pick runs as the post-time
@@ -39,7 +40,7 @@ PRED = [json.loads(l) for l in open(ROOT / "scripts_dpv1/logs/predictions.jsonl"
 PRED = [r for r in PRED if r["track"] == "DED"]
 CARDS = sorted(d for d in {r["race_date"] for r in PRED} if db.execute(
     f"select count(*) {J} where t.code='DED' and rd.race_date=? and e.official_finish_pos=1", (d,)).fetchone()[0])
-EXCLUDE = {"Model": {("2026-10-14", n) for n in (1, 2, 3, 4)}, "Don": {("2026-11-04", 1)}, "Doug": set()}
+EXCLUDE = {"Model": {("2026-10-14", n) for n in (1, 2, 3, 4)}, "Don": {("2026-11-04", 1)}, "Doug": set(), "Random": set()}
 # Record run = latest logged run not in excluded_runs.csv. A card whose record run was
 # built after the races has no model picks before post (Don's and Doug's still count).
 from excluded_runs import built_after_post, is_excluded
@@ -89,7 +90,7 @@ def model():
     return {k: sorted([p for p in runners[k] if p in ps], key=lambda p: -ps[p])
             for k, (_, ps) in best.items() if runners.get(k)}
 
-RAW = {"Model": {}, "Doug": {}, "Don": {}}   # lists as made, before scratches (Pick tickets)
+RAW = {"Model": {}, "Doug": {}, "Don": {}, "Random": {}}   # lists as made, before scratches (Pick tickets)
 
 def from_csv(name, use_alt, src):
     out = {}
@@ -108,7 +109,25 @@ def from_csv(name, use_alt, src):
         out[k] = keep
     return out
 
-SRC = {"Model": model(), "Doug": from_csv("doug_picks", False, "Doug"), "Don": from_csv("don_picks", True, "Don")}
+def random_src():
+    """Random control (from 12/09, random_picks.py): full random order made before post; post-scratch
+    promotion = the next horse in that order. Pick tickets use its top 1/2 as made, like the others."""
+    out = {}
+    f = ROOT / "scripts_dpv1/tracking/random_picks.csv"
+    if not f.exists():
+        return out
+    for r in csv.DictReader(open(f, encoding="utf-8")):
+        k = (r["race_date"], int(r["race_num"]))
+        if r["track"] != "DED" or r["race_date"] not in CARDS or not runners.get(k):
+            continue
+        order = r["order"].split("-")
+        RAW["Random"][k] = order[:4]
+        out[k] = [p for p in order if p in set(runners[k])]
+    return out
+
+SRC = {"Model": model(), "Doug": from_csv("doug_picks", False, "Doug"), "Don": from_csv("don_picks", True, "Don"),
+       "Random": random_src()}
+H2H = ["Model", "Doug", "Don"]   # head to head and the "any list" pool: Random is a control, not in them
 for s, ex in EXCLUDE.items():
     for k in ex:
         SRC[s].pop(k, None); RAW[s].pop(k, None)
@@ -193,9 +212,9 @@ def table(acc):
     return "\n".join(L)
 
 res = {s: tally(P, sorted(P), seqs_for([RAW[s]]), RAW[s]) for s, P in SRC.items()}
-common = sorted(set.intersection(*[set(P) for P in SRC.values()]))
-cseq = seqs_for(list(RAW.values()))
-cres = {s: tally(P, common, cseq, RAW[s]) for s, P in SRC.items()}
+common = sorted(set.intersection(*[set(SRC[s]) for s in H2H]))
+cseq = seqs_for([RAW[s] for s in H2H])
+cres = {s: tally(SRC[s], common, cseq, RAW[s]) for s in H2H}
 if BADFAV:
     print("races without exactly one chart favourite (Pick legs not substituted):", BADFAV)
 
@@ -212,7 +231,9 @@ if OUT.exists():
         o += [prev[prev.index("## Summary"):prev.index("## Rules")].rstrip(), ""]
 o += ["## Rules", "",
      "- **Picks:** model = post-scratch top four by P(ITM) from the latest logged run per race; Doug = `doug_picks.csv`; "
-     "Don = `don_picks.csv` (his alt fills a scratched slot, as in `ticket_replay.py`). For win/place/show and the boxes, scratched horses drop out and the rest move up.",
+     "Don = `don_picks.csv` (his alt fills a scratched slot, as in `ticket_replay.py`); Random = `random_picks.csv` (control group from 12/09: "
+     "a full random order per race made before post, seed recorded; a scratched horse's place goes to the next in its random order; "
+     "not in the head to head, consensus or any registered test). For win/place/show and the boxes, scratched horses drop out and the rest move up.",
      "- **Excluded:** the model's 10/14 R1-R4 (logged after post), " + "".join(
          f"the model's {d[5:7]}/{d[8:10]} card (built after post, {g[5:7]}/{g[8:10]} {g[11:16]}), " for d, g in sorted(AFTER_POST.items())) + "Don's 11/04 R1 (arrived after R1 ran), "
      "Doug's MISSING nights, PASS races (10/23 R3, R5) and the reference-only 11/19 R1. Don's 11/13 picks count, as logged.",
@@ -230,11 +251,11 @@ for s in SRC:
     o += [f"## {s}", "", f"{len(SRC[s])} races on {len(days[s])} cards; {len(seqs_for([RAW[s]]))} Pick sequences.", "", table(res[s]), ""]
 o += ["## Head to head: races all three picked", "",
       f"{len(common)} races on {len(sorted({k[0] for k in common}))} cards, and {len(cseq)} Pick sequences where all three had every leg.", ""]
-H = ["| Bet | " + " | ".join(f"{s} hits/opps" for s in SRC) + " | " + " | ".join(f"{s} ROI" for s in SRC) + " |",
-     "|---|" + "---:|" * (2 * len(SRC))]
+H = ["| Bet | " + " | ".join(f"{s} hits/opps" for s in H2H) + " | " + " | ".join(f"{s} ROI" for s in H2H) + " |",
+     "|---|" + "---:|" * (2 * len(H2H))]
 for name, _, _ in BETS:
-    hs = [f"{cres[s][name][1]} / {cres[s][name][0]}" for s in SRC]
-    rs = [f"{(cres[s][name][3] - cres[s][name][2]) / cres[s][name][2]:+.0%}" if cres[s][name][2] else "–" for s in SRC]
+    hs = [f"{cres[s][name][1]} / {cres[s][name][0]}" for s in H2H]
+    rs = [f"{(cres[s][name][3] - cres[s][name][2]) / cres[s][name][2]:+.0%}" if cres[s][name][2] else "–" for s in H2H]
     H.append(f"| {name} | " + " | ".join(hs) + " | " + " | ".join(rs) + " |")
 o += H + [""]
 
@@ -340,7 +361,7 @@ for d in CARDS:
                     nodata[(d, rn, pgm)] = trk
 nd_top = {s: [(k[0], k[1], P[k][0]) for k in P if (k[0], k[1], P[k][0]) in nodata] for s, P in SRC.items()}
 nd_any = {s: [(k[0], k[1], p) for k in P for p in P[k][:4] if (k[0], k[1], p) in nodata] for s, P in SRC.items()}
-nd_pool = sorted(set().union(*nd_any.values()))
+nd_pool = sorted(set().union(*[nd_any[s] for s in H2H]))
 nd_ran = [k for k in nodata if k in pay]
 
 o += ["## Subsets: place and show", "",

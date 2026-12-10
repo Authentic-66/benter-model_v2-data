@@ -1,0 +1,112 @@
+{
+ "cards": [
+  "2026-10-10",
+  "2026-12-05",
+  32
+ ],
+ "sims": 10000,
+ "results": {
+  "Model": {
+   "races": 262,
+   "cards": 31,
+   "exacta_races_random": 262,
+   "exacta_races_source": 262,
+   "win %": {
+    "random_median": 0.12595419847328243,
+    "random_p5": 0.0916030534351145,
+    "random_p95": 0.16030534351145037,
+    "source": 0.2786259541984733,
+    "percentile_vs_random": 1.0
+   },
+   "ITM %": {
+    "random_median": 0.37404580152671757,
+    "random_p5": 0.3282442748091603,
+    "random_p95": 0.42366412213740456,
+    "source": 0.6564885496183206,
+    "percentile_vs_random": 1.0
+   },
+   "$2 win ROI": {
+    "random_median": -0.27099236641221375,
+    "random_p5": -0.5305343511450381,
+    "random_p95": 0.054580152671755755,
+    "source": -0.24503816793893152,
+    "percentile_vs_random": 0.5577
+   },
+   "top-2 exacta box ROI": {
+    "random_median": -0.42423664122137406,
+    "random_p5": -0.8015267175572519,
+    "random_p95": 0.2687213740458012,
+    "source": -0.4480916030534351,
+    "percentile_vs_random": 0.46805
+   }
+  },
+  "Doug": {
+   "races": 208,
+   "cards": 25,
+   "exacta_races_random": 208,
+   "exacta_races_source": 207,
+   "win %": {
+    "random_median": 0.125,
+    "random_p5": 0.09134615384615384,
+    "random_p95": 0.16826923076923078,
+    "source": 0.2932692307692308,
+    "percentile_vs_random": 1.0
+   },
+   "ITM %": {
+    "random_median": 0.3798076923076923,
+    "random_p5": 0.3269230769230769,
+    "random_p95": 0.4375,
+    "source": 0.5865384615384616,
+    "percentile_vs_random": 1.0
+   },
+   "$2 win ROI": {
+    "random_median": -0.264423076923077,
+    "random_p5": -0.5490384615384616,
+    "random_p95": 0.11348557692307659,
+    "source": -0.11490384615384608,
+    "percentile_vs_random": 0.765
+   },
+   "top-2 exacta box ROI": {
+    "random_median": -0.42175480769230766,
+    "random_p5": -0.8276442307692308,
+    "random_p95": 0.34143028846153756,
+    "source": -0.11980676328502426,
+    "percentile_vs_random": 0.7664
+   }
+  },
+  "Don": {
+   "races": 264,
+   "cards": 31,
+   "exacta_races_random": 264,
+   "exacta_races_source": 264,
+   "win %": {
+    "random_median": 0.125,
+    "random_p5": 0.0946969696969697,
+    "random_p95": 0.1590909090909091,
+    "source": 0.3106060606060606,
+    "percentile_vs_random": 1.0
+   },
+   "ITM %": {
+    "random_median": 0.3787878787878788,
+    "random_p5": 0.32954545454545453,
+    "random_p95": 0.42803030303030304,
+    "source": 0.6212121212121212,
+    "percentile_vs_random": 1.0
+   },
+   "$2 win ROI": {
+    "random_median": -0.2488636363636363,
+    "random_p5": -0.5159280303030302,
+    "random_p95": 0.07577651515151479,
+    "source": -0.1295454545454543,
+    "percentile_vs_random": 0.7378
+   },
+   "top-2 exacta box ROI": {
+    "random_median": -0.4066287878787879,
+    "random_p5": -0.7903598484848484,
+    "random_p95": 0.31534090909090917,
+    "source": 0.03106060606060601,
+    "percentile_vs_random": 0.86335
+   }
+  }
+ }
+}
