@@ -4232,3 +4232,74 @@ then load the Sunday list into the LIVE DB with load_chart.py". Model on HOLD
   note in `hand_list.html`) and an open row in
   `tracking/chart_archive/known_gaps.csv`. FG is a live-DB track, so it goes
   live via load_chart.py on Doug's word when the file is in. No DB was touched.
+
+### Live-side data issue (found 2026-12-10, NOTHING CHANGED): extreme last-race speed figure and margin from a horse's own margin over an eased horse (DED 12/09 R7 #5 Black Iron)
+
+Read-only check (Doug 2026-12-10). No DB, model, feature or card file was
+changed. Script: session scratchpad `s1210/outliers.py` (reads the DED card
+snapshots and the live DB read-only).
+
+* **What the model saw.** DED 12/09 R7 #5 Black Iron (record run 15:16):
+  `last_race_speed_figure` **19.35** and `last_race_beaten_lengths` **55.25**
+  (reasons block: speed figure last race -1.18, margin over next finisher
+  +1.09). He was ranked last of 7 (P(ITM) 20.4%, base 28.5%; the reranker took
+  another -0.42 logit off). He ran **3rd at 9.6-1**.
+* **Where the values came from: the live DB, not the PP bridge.** The card
+  snapshot's `frame_pre_bridge` and `frame` hold the same values for him (the
+  bridge only fills NULL slots: "the database always wins"). His only DB start
+  is **ELP 2024-07-14 R9** (1 1/16 miles, MSW, 6th of 7): `beaten_lengths`
+  55.25 = his chart margin **over the 7th horse** (#8 Mission River,
+  "falter 5/16, eased"; Fin call "6 55 1/4"). The figure comes from
+  `speed_figures_dpv1.compute_entry_speed_figures`: horse time = final time
+  1:38.49 + 55.25 x 0.20 s = 109.54 s against a par of 97.41 s, so
+  80 + (97.41 - 109.54) x 5 = 19.35. That formula treats the horse's **own
+  margin over the next finisher** as lengths behind the winner: the known
+  issue in 1.4 bundle item 3 (PHASE_6D_ROADMAP "Speed-figure formula fix";
+  "Item 3, total lengths behind the winner" in the 11/30 entry above).
+  Summing the margins of the five horses ahead of him (neck + 0.1 + 2 + 5.5 +
+  0.75) puts him about **8.6 lengths behind the winner**, a figure of about
+  **66**, not 19.35.
+* **He was also a stale last race.** The PP shows his real last race, CD
+  2024-11-28 (741 days; Brisnet speed 76, beaten 14 lengths, $50,000, 8.5f).
+  CD is not a DB track, so the DB's last race was 878 days back and the bridge
+  did not step in. On the bridge's scale (`58.36 + 0.28 x Brisnet`) that race
+  would have given about 79.6.
+* **How many others on this meet's cards.** 31 DED record-run snapshots
+  (10/15 to 12/09; the excluded 12/02 rerun left out), 2,439 horse rows.
+  "Far outside" = figure below 45.8 or above 95.0 (the live corpus 0.5th and
+  99.5th percentiles of `computed_speed_figures_dpv1`) or margin of 22 lengths
+  or more (99th percentile of `entries.beaten_lengths`).
+  * **Bridged: 0.** A bridged figure is `58.36 + 0.28 x Brisnet` (about
+    58-92 for real Brisnet values), and a bridged margin exists only for a
+    1st-3rd finish (exact), so the bridge cannot produce these.
+  * **From the DB: 27 rows** (19 figure, 15 margin, 7 rows both).
+    Low figures (the Black Iron pattern) **8 rows**, 7 of them with a margin
+    of 22+: 10/15 R1 #7 First Class Harlow (42.7 / 36.5; 5th at 34-1), 10/15
+    R8 #6 Voodoo Lady (43.7 / 31.3; **won** at 2.9-1), 10/16 R9 #12 Whatdidwedo
+    (16.9 / 53.8; also-eligible, did not run) and again 11/04 R2 #1 (4th at 57-1), 10/17
+    R10 #4 Cat's Custom (44.3, margin normal; 4th), 10/21 R8 #6 Gab (21.7 /
+    33.3; 5th), 10/23 R6 #8 Wordsof Wisdom (45.6 / 46.0; 8th), 12/09 R7 #5
+    Black Iron (19.4 / 55.3; 3rd). Margin 22+ with a normal figure: 8 more
+    rows (e.g. Ripple's Rocket 24.0 twice, Louisiana Native 28.3). High
+    figures above 95: 11 rows; the same formula can push them up (a beaten
+    horse a nose clear of the next gets nearly the winner's time), not
+    checked one by one.
+  * About 1 horse in 90 on the meet's cards carries an extreme value, always
+    from the DB.
+* **Proposed fix (nothing applied; model on HOLD):**
+  1. **Proper fix = 1.4 bundle item 3**, already built and proved on scratch
+     (11/30): the speed figure from total lengths behind the winner, and
+     `last_race_beaten_lengths` as total lengths behind the winner. It changes
+     model inputs that 1.3.2 was fitted on, so it goes in only with a new
+     model version that passes its own pre-registered test, not as a patch
+     to the live 1.3.2.
+  2. **Interim, display only (needs Doug's OK):** in `card_picks.py`, a
+     warning line under any horse whose last-race figure is below 45.8 or
+     whose own margin is 22+ lengths ("extreme last-race input: margin over an
+     eased or trailing horse; check the PP"), and under any horse whose PP
+     days off are shorter than the DB's (the PP's newer last race is not in
+     the DB). Model inputs and P(ITM) unchanged; it only tells Doug which
+     ranks to distrust. Prove first that the picks CSV and predictions log
+     are byte-identical with the warning on.
+  3. Not recommended: clipping or blanking these values inside 1.3.2 (that
+     is a model-input change made without a test).

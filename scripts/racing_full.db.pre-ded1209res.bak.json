@@ -1,0 +1,16 @@
+{
+ "track": "DED",
+ "chart_date": "2026-12-09",
+ "backup": "racing_full.db.pre-ded1209res.bak",
+ "created_utc": "2026-12-10T15:23:32+00:00",
+ "sha256": "5795e22ede0c3f2b9de6886bb4c2f2a4f2a4ab282778990089d6c6974a8f69ef",
+ "integrity": "ok",
+ "day_in_backup": {
+  "race_day_id": 5051,
+  "source_pdf": "PP-SCHEDULED:Delta Downs\\ded-pps-files\\ded1209y.pdf",
+  "kind": "pre-race card",
+  "races": 8,
+  "entries": 70,
+  "with_finish": 0
+ }
+}
