@@ -8,7 +8,7 @@ Through 12/10 (34 cards; rerun 2026-12-10 with the 12/10 chart). The numbers bel
 
 - **Model:** show is still its best line (65% ITM, **−7%**, was −6%); win −26%; top-2 exacta box 12% (−46%). Head to head on 223 races it leads on show hits (148 vs Doug 130, Don 143; −8% vs −18% and −9%).
 - **Doug:** win 30% (**−11%**, was −14%: five winners on 12/10); top-2 exacta box −12% (36 of 223). Two Pick 4 top-2 hits.
-- **Don:** win 32% (−6%); still the best exotics player of the three. His 12/10 early Pick 4 ticket hit ($37.50 per $0.50; R2's two scratched ticket horses ran as the winning favourite).
+- **Don:** win 32% (−6%); still the best exotics player of the three. His 12/10 early Pick 4 ticket hit: **$112.50 on $36 (+$76.50)**, confirmed by Doug 12/11. R2's two scratched ticket horses (#10, #11) ran as the winning favourite #1, so three combinations paid 3 × $37.50 (the TwinSpires result line lists 1,10,11 as winning in that leg).
 - **Did any line make money?** **Don's top-2 exacta box: +4%** (55 of 280; was +5%); Don's top-1 Pick 3 +6%; head to head Don's exacta +2% and superfecta +2%. Everything else loses.
 - **Random, 2 cards:** 1 W, 7 ITM of 16; win −88%, show −29%. Sixteen races say nothing.
 - **Caveat:** samples are small (about 220–280 races, about 65 Pick 4/5 sequences), and exotic returns depend on a few payouts. None of these ROIs is evidence of an edge (11/20 overlay test: no model edge against the tote).

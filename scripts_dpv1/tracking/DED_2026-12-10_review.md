@@ -216,15 +216,16 @@ unchanged (scratch run first).
 | bet | ticket | cost | result |
 |---|---|---|---|
 | POD | R2 #5 Scar Ship (8-1 ML) | – | lost, 4th at 3.8-1 |
-| EP4 R2–R5 | 1,5,10,11 / 8,9,10 / 6,7,8 / 2,8 (72) | $36 | **HIT** 1-9-6-2, $37.50 per $0.50 |
+| EP4 R2–R5 | 1,5,10,11 / 8,9,10 / 6,7,8 / 2,8 (72) | $36 | **HIT** 1-9-6-2, $37.50 per $0.50 × 3 combos = **$112.50** (+$76.50; Doug confirmed 12/11) |
 | LP4 R5–R8 | 2,5,8 / 2,7,8 / 1,2 / 1,5,8 (54) | $27 | lost in R7 (#5, 7.5-1) and R8 (#6, 6.9-1); R8 #1 scratched → fav #5 (4th). Paid $359.70 |
 
 **EP4 and the scratch rule:** R2 #10 and #11, both on Don's leg, scratched
 and run as the post-time favourite #1, the winner. The leg then holds #1
 three times, so **three combinations pay: 3 × $37.50 = $112.50 on $36**
-(the chart lists the winning R2 numbers as 1/10/11). If only the #1 line is
-counted it is $37.50; Doug gave $37.50 as the payout, which is the per-$0.50
-price. Don 12/10: $63 on Pick 4s, $112.50 back under the rule; POD 0 of 1.
+(the chart lists the winning R2 numbers as 1/10/11). **Confirmed by Doug
+12/11: record $112.50 on $36 (+$76.50)**; the TwinSpires result line lists
+1,10,11 as winning in that leg. ($37.50 was the per-$0.50 price.) Don 12/10:
+$63 on Pick 4s, $112.50 back; POD 0 of 1.
 
 ### Doug's bets and bankroll (TwinSpires' actual payouts)
 

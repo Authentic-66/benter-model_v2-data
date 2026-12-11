@@ -119,3 +119,6 @@ date,event,amount,balance
 2026-12-10,"DED 12/10 R5 superfecta box stake (1,2,5,8 x $0.10, 24 combos)",-2.40,45.53
 2026-12-10,DED 12/10 R5 superfecta payout (TwinSpires $5.33; chart $5.35),5.33,50.86
 2026-12-10,"DED 12/10 PP refund PENDING, expected 12/11 morning (+3.85): 12/10 DED wagering $2.40 meets the $2 minimum. Not received; amount 0 until it posts",0.00,50.86
+2026-12-11,"CHECK: TwinSpires 50.86 at 9:37 AM 12/11 (Doug) = books. Neither the 12/10 refund nor the 12/11 PP charge had posted yet",0.00,50.86
+2026-12-11,DED 12/11 PP file purchase (ded1211y.pdf; charge not yet posted at 9:37 AM),-3.85,47.01
+2026-12-11,"DED 12/10 PP refund still PENDING, expected (+3.85); amount 0 until Doug confirms it posted. The 12/11 refund needs at least a $2 bet on the 12/11 DED card",0.00,47.01
