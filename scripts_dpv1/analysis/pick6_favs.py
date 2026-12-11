@@ -15,6 +15,11 @@ Rules
 - Expected all-6 = p^6 per sequence with p = that track's observed Pick 6 leg favourite win rate, summed.
 
     python scripts_dpv1/analysis/pick6_favs.py
+
+CAVEAT (found 2026-12-11 in pick_favs_value.py): the DB holds a Pick 6 payout row on only about 1 race day in 4
+(GP 350 of 1,531) and the recorded payouts average ~$227,000 per $1 at GP, so the sequences here are a SELECTED
+sample, mostly big-payout (longshot) days. The low leg favourite rate (24.6% vs 41.1%) is a selection artifact,
+not evidence that Pick 6 legs are harder for favourites: on the same days, non-leg favourites won 39.9%.
 """
 import collections
 import re
