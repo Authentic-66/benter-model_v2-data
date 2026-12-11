@@ -126,6 +126,54 @@ def main():
     print(f"\nFavourite ties across 2nd/3rd (broken by program number): "
           f"MSW {fav_ties['Maiden special weight']}, MCL {fav_ties['Maiden claiming']}")
 
+    # --- Morning-line favourites (added 2026-12-11) -------------------------------------------------------------
+    # Charts carry no morning line; the only DED ML on record is pp_entries_raw (PP files, DED cards from
+    # 2026-10-10). So this section covers only charted DED maiden races in that window, and shows the final-odds
+    # favourite box on the SAME races for a like-for-like comparison. Favourites are picked among the horses that
+    # started (a scratched ML favourite is not a bet); a race is used only if every starter has an ML.
+    key = {}
+    for rid, d, rn in c.execute(
+            "select r.id, d.race_date, r.race_num from races r join race_days d on d.id=r.race_day_id "
+            "join tracks t on t.id=d.track_id where t.code=?", (TRACK,)):
+        key[(d, rn)] = rid
+    ml = collections.defaultdict(dict)  # race -> interest -> lowest ML (decimal)
+    for d, rn, pgm, m in c.execute(
+            "select race_date, race_num, program_num, pp_ml_decimal from pp_entries_raw where track=?", (TRACK,)):
+        rid = key.get((d, rn))
+        if rid in ex and m is not None:
+            i = interest(pgm)
+            ml[rid][i] = min(m, ml[rid].get(i, m))
+    mlfav, mlfin = collections.defaultdict(new), collections.defaultdict(new)
+    ml_ties, ml_missing, ml_dates = collections.Counter(), 0, set()
+    for rid in ml:
+        tg = rtype_group(races[rid][0])
+        ints = odds[rid]
+        n = len(ints)
+        if tg == "All other races" or n < 2:
+            continue
+        if any(i not in ml[rid] for i in ints):
+            ml_missing += 1
+            continue
+        pnum = lambda i: int(i) if i.isdigit() else 99
+        ranked = sorted(ints, key=lambda i: (ml[rid][i], pnum(i)))
+        if n > 2 and ml[rid][ranked[1]] == ml[rid][ranked[2]]:
+            ml_ties[tg] += 1
+        fin = sorted(ints.items(), key=lambda kv: (kv[1], pnum(kv[0])))
+        for g in (tg, "All maiden races"):
+            add(mlfav[g], n, ex[rid], (ranked[0], ranked[1]))
+            add(mlfin[g], n, ex[rid], (fin[0][0], fin[1][0]))
+        ml_dates.add(next(d for (d, rn), r in key.items() if r == rid))
+    span = f"{min(ml_dates)} to {max(ml_dates)}" if ml_dates else "none"
+    print(f"\nMaiden races with a morning line on record (PP files; {len(ml_dates)} cards, {span}): "
+          f"top-two MORNING-LINE favourite box vs top-two final-odds favourite box on the same races")
+    print("| Group | Box | Races | Hits | Hit rate | Random-chance rate | Avg $1 payout | $1 box ROI |\n"
+          "|---|---|---|---|---|---|---|---|")
+    for g in ("Maiden special weight", "Maiden claiming", "All maiden races"):
+        for label, a in (("Top 2 ML favourites", mlfav[g]), ("Top 2 final-odds favourites", mlfin[g])):
+            print(row(f"{g} | {label}", a) if a["races"] else f"| {g} | {label} | 0 | | | | | |")
+    print(f"\nML ties across 2nd/3rd (broken by lower program number): MSW {ml_ties['Maiden special weight']}, "
+          f"MCL {ml_ties['Maiden claiming']}; maiden races skipped for a starter with no ML: {ml_missing}")
+
 
 if __name__ == "__main__":
     main()
