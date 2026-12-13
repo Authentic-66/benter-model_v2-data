@@ -295,7 +295,14 @@ ITM vs 8.63 summed P(ITM) (+5.37). Others unchanged.
 
 ## Bet-type hits (`DED_bet_type_hits.md`, re-run through 12/11)
 
-Re-run started 12/12 18:27 (`PYTHONHASHSEED=0`, about 10 minutes); summary added in a follow-up commit. Don's 12/11 lines wait for his list.
+35 cards (model's 12/02 excluded; `PYTHONHASHSEED=0`), rerun 12/12 evening with Don's 12/11 picks; summary by hand.
+* Model: show −6% (66%); win −23% (was −26%); top-2 exacta −46%. Head to head (232
+  races) show hits 155 vs Doug 134, Don 148.
+* Doug: win −12%; top-2 exacta −12%.
+* Don: win −5%; top-2 exacta box **+5%** (58 of 289); top-1 Pick 3 +23%; top-2
+  Pick 4 +15% (8 of 67).
+* Random (3 cards): 5 W, 13 ITM of 25; win −44%.
+* No line is evidence of an edge.
 
 ## Loose ends from the 12/11 status check
 
