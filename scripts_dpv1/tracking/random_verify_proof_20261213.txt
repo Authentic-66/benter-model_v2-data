@@ -1,0 +1,49 @@
+random_picks.py --verify fix: scratch proof, 2026-12-13 (non-card day)
+Scratch tree: D:/Benter Model_v2 Data/scratch_random_verify (old = the committed script at HEAD ad15ed9, new = this version; copies of racing_full.db, the four pre-ded12xxres.bak + .json, random_picks.csv; fail/prepost trees = hard links + tampered sidecars). Deleted after the proof.
+
+== OLD (committed HEAD) --verify, scratch copy
+DED 2026-12-09 seed 20261209466693: MISMATCH races ['2', '3', '4', '5', '6', '7', '8']
+exit 1
+DED 2026-12-10 seed 20261210700863: MISMATCH races ['1', '2', '3', '4', '5', '6', '7', '8']
+exit 1
+DED 2026-12-11 seed 20261211819457: MISMATCH races ['1', '2', '3', '4', '5', '6', '7', '8', '9']
+exit 1
+DED 2026-12-12 seed 20261212151252: MISMATCH races ['1', '2', '3', '4', '5', '6', '8', '9']
+exit 1
+== NEW --verify, scratch copy
+DED 2026-12-09 seed 20261209466693, card from racing_full.db.pre-ded1209res.bak (sha256 ok, 8 races, 70 entries, no results): all orders reproduce
+exit 0
+DED 2026-12-10 seed 20261210700863, card from racing_full.db.pre-ded1210res.bak (sha256 ok, 8 races, 74 entries, no results): all orders reproduce
+exit 0
+DED 2026-12-11 seed 20261211819457, card from racing_full.db.pre-ded1211res.bak (sha256 ok, 9 races, 72 entries, no results): all orders reproduce
+exit 0
+DED 2026-12-12 seed 20261212151252, card from racing_full.db.pre-ded1212res.bak (sha256 ok, 9 races, 71 entries, no results): all orders reproduce
+exit 0
+== NEW --verify, failure cases
+DED 2026-12-09: pre-chart backup racing_full.db.pre-ded1209res.bak (+ .json) not found; cannot verify
+exit 1
+DED 2026-12-10: racing_full.db.pre-ded1210res.bak.json is for DED 2026-12-09
+exit 1
+DED 2026-12-11: pre-chart backup racing_full.db.pre-ded1211res.bak (+ .json) not found; cannot verify
+exit 1
+DED 2026-12-12: racing_full.db.pre-ded1212res.bak sha256 does not match its .json sidecar
+exit 1
+no Random picks for 2026-12-13
+exit 1
+== NEW make() refusals (scratch): existing picks, and a date with results
+DED 2026-12-12 already has Random picks (no re-rolls); use --verify
+exit 1
+== NEW --verify, pre-post branch (scratch 'live DB' = 12/12 pre-chart state, no backup present)
+DED 2026-12-12 seed 20261212151252, card from live DB (results not loaded yet): all orders reproduce
+exit 0
+prepost UNCHANGED
+
+== sha256 of all 35 scratch files + 6 live files (racing_full.db, random_picks.csv, 4 pre-chart backups): before == after, UNCHANGED
+
+== Live repo run after the proof (same script, cmp-identical):
+DED 2026-12-09 seed 20261209466693, card from racing_full.db.pre-ded1209res.bak (sha256 ok, 8 races, 70 entries, no results): all orders reproduce
+DED 2026-12-10 seed 20261210700863, card from racing_full.db.pre-ded1210res.bak (sha256 ok, 8 races, 74 entries, no results): all orders reproduce
+DED 2026-12-11 seed 20261211819457, card from racing_full.db.pre-ded1211res.bak (sha256 ok, 9 races, 72 entries, no results): all orders reproduce
+DED 2026-12-12 seed 20261212151252, card from racing_full.db.pre-ded1212res.bak (sha256 ok, 9 races, 71 entries, no results): all orders reproduce
+Live files sha256 before == after: UNCHANGED. random_picks.csv not modified (git clean).
+Backup entry counts = each card's 'N on the card' note: 12/09 70, 12/10 74, 12/11 72, 12/12 71.

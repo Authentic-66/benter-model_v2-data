@@ -8,7 +8,9 @@ shuffled into a full random finishing order. Seed = <yyyymmdd> * 1,000,000 + a 6
 OS's secure random source, recorded with the UTC and local time it was made. The order is
 numpy.random.default_rng(seed).permutation of the card's program numbers sorted by (race, program number
 as written), one generator for the whole card, races in order. --verify rebuilds every order from the
-recorded seed and checks it.
+recorded seed and checks it. Before the chart is loaded it reads the card from the live DB; after, it reads
+the card's pre-chart backup scripts/racing_full.db.pre-ded<mmdd>res.bak (checked against its .json sidecar:
+date, no results, sha256), because the chart load replaces the PP entries with the chart's runners.
 
 Written to tracking/random_picks.csv in the pick-file format (track, race_date, race_num, pick1-pick4,
 alt, source, note) plus `order` (the full random order, dash-separated), `seed` and `generated_at`.
@@ -18,7 +20,7 @@ the next horse in the race's random order.
 Refuses: a card that already has Random picks (no re-rolls), and a card whose results are loaded (picks
 must be made before post). Random is NOT part of consensus, the short-price test or any registered test.
 """
-import argparse, csv, datetime as dt, secrets, sqlite3, sys
+import argparse, csv, datetime as dt, hashlib, json, secrets, sqlite3, sys
 from pathlib import Path
 
 import numpy as np
@@ -32,8 +34,8 @@ J = """from entries e join races r on r.id=e.race_id join race_days rd on rd.id=
        join tracks t on t.id=rd.track_id join horses h on h.id=e.horse_id"""
 
 
-def card(d, track="DED"):
-    db = sqlite3.connect(f"file:{ROOT}/scripts/racing_full.db?mode=ro", uri=True)
+def card(d, track="DED", db_path=None):
+    db = sqlite3.connect(f"file:{db_path or ROOT / 'scripts/racing_full.db'}?mode=ro", uri=True)
     rows = db.execute(f"select r.race_num, e.program_num, h.name, e.official_finish_pos {J} "
                       "where t.code=? and rd.race_date=? order by r.race_num, e.id", (track, d)).fetchall()
     return rows
@@ -83,14 +85,47 @@ def make(d):
         print(f"  R{r['race_num']}: " + " · ".join(top4))
 
 
+def pre_chart_db(d):
+    """The card's pre-chart backup (racing_full.db.pre-ded<mmdd>res.bak), checked against its .json sidecar.
+
+    Picks are made from the PP card; the chart load later replaces the card's entries with the chart's
+    runners (scratches drop out), so the live DB no longer holds the card the picks were made from. The
+    pre-chart backup does. Returns (path, note) or exits if the backup is missing or does not fit."""
+    bak = ROOT / f"scripts/racing_full.db.pre-ded{d[5:7]}{d[8:10]}res.bak"
+    side = Path(str(bak) + ".json")
+    if not bak.exists() or not side.exists():
+        raise SystemExit(f"DED {d}: pre-chart backup {bak.name} (+ .json) not found; cannot verify")
+    meta = json.load(open(side, encoding="utf-8"))
+    day = meta.get("day_in_backup") or {}
+    if meta.get("chart_date") != d or meta.get("track") != "DED":
+        raise SystemExit(f"DED {d}: {side.name} is for {meta.get('track')} {meta.get('chart_date')}")
+    if day.get("with_finish") != 0:
+        raise SystemExit(f"DED {d}: {bak.name} already holds results (with_finish={day.get('with_finish')})")
+    h = hashlib.sha256()
+    with open(bak, "rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 24), b""):
+            h.update(chunk)
+    if h.hexdigest() != meta.get("sha256"):
+        raise SystemExit(f"DED {d}: {bak.name} sha256 does not match its .json sidecar")
+    return bak, f"{bak.name} (sha256 ok, {day.get('races')} races, {day.get('entries')} entries, no results)"
+
+
 def verify(d):
     rs = [r for r in existing() if r["race_date"] == d]
     if not rs:
         raise SystemExit(f"no Random picks for {d}")
     seed = int(rs[0]["seed"])
-    got = orders(card(d), seed)
+    live = card(d)
+    if live and all(off is None for *_, off in live):
+        src, note = None, "live DB (results not loaded yet)"
+    else:
+        src, note = pre_chart_db(d)
+    rows = card(d, db_path=src)
+    got = orders(rows, seed)
     bad = [r["race_num"] for r in rs if "-".join(got.get(int(r["race_num"]), [])) != r["order"]]
-    print(f"DED {d} seed {seed}: " + ("all orders reproduce" if not bad else f"MISMATCH races {bad}"))
+    bad += [f"extra R{rn}" for rn in got if str(rn) not in {r["race_num"] for r in rs}]
+    print(f"DED {d} seed {seed}, card from {note}: "
+          + ("all orders reproduce" if not bad else f"MISMATCH races {bad}"))
     sys.exit(1 if bad else 0)
 
 
