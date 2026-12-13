@@ -271,6 +271,9 @@ Random: see the bet-type section below.
   **RECONCILED**.
 * $2.00 on the DED card meets the $2 minimum, so the **12/12 PP refund
   (+$3.85) is PENDING** (amount 0 until it posts).
+* **Update 12/13:** 12/12 PP refund **received** (+$3.85, by 11:03 AM 12/13).
+  Bankroll 39.86 + 3.85 = **$43.71** = TwinSpires at 11:03 AM 12/13:
+  **RECONCILED**, nothing pending.
 
 ## Data issues on the model's top picks (`top_pick_data_issues.csv`)
 
