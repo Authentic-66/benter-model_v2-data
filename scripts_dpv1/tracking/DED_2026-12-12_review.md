@@ -33,9 +33,11 @@ night**, all races on dirt.
     counts for all grading, four-horse lines included.** The correction note
     stays in `doug_picks.csv`. (Post-scratch it changes nothing at the top:
     #7 ran 5th; the R2 superfecta was 3-2-4-6, so the box misses either way.)
-  * **R9:** Doug's list 1-3-4-9 has a **#9, but R9 had only 8 horses** (no
-    #9 on the card or the chart). Recorded as sent; the four-horse lines skip
-    R9 for Doug (three valid picks). See open questions.
+  * **R9:** sent 5:44 PM as 1-3-4-9, but R9 had only 8 horses (no #9). A
+    phone typo for 8, corrected at 9:30 PM, after R9. **Doug's ruling (12/12):
+    1-3-4-8 counts for all grading, four-horse lines included**; the
+    correction note stays in `doug_picks.csv`. Top pick #1 unchanged. (The
+    R9 superfecta was 7-8-1-6, so the box misses.)
 * **Don:** received 4:24 PM CT (before R1). PODs R2 #7 Contrabandist and R8
   #5 The Boss Soss; EP4 and LP4. No alts.
 * **Random:** made **09:12:00 CST** (abaad34), before R1.
@@ -172,7 +174,7 @@ found no edge).
 * **R5 #7 Sir Tristan: WON** at 2.5-1 (fav), $7.00 / $4.40 / $2.80,
   "pressed, clear, urging". R5 #2 scratched (not a #1).
 * Matches Doug's count; no other race had all three #1s the same.
-* Doug's bets in these races: not known yet (Doug sends his 12/12 bets).
+* Doug's bets in these races: none in R1; R5 $1 exacta box 1,7 (lost).
 * File now **46 graded, 19 W, 34 ITM** ($2 win −8.6%).
 
 ## Doug short-price test (paper; card #4)
@@ -212,7 +214,7 @@ R8 #1 Prado's Priority 6.0 (3rd). Total 3 races, 0 W.**
 |---|---|---|---|---|---|
 | Model | 3 | 6 | $18.00 (0.0%) | 15/27 | 3 ($73.80) / 1 ($41.10) / 1 ($18.01) |
 | **Don** | **5** | **7** | **$32.80 (+82.2%)** | 16/27 | 2 ($54.90) / 1 ($62.60) / 0 (2 races skipped: a scratched pick) |
-| Doug | 4 | 6 | $28.00 (+55.6%) | 14/27 | 1 ($46.00) / 1 ($62.60) / 1 ($18.01) (R9 skipped: #9 not in the field) |
+| Doug | 4 | 6 | $28.00 (+55.6%) | 14/27 | 1 ($46.00) / 1 ($62.60) / 1 ($18.01) |
 | Random (control) | 0 | 2 | $0.00 (−100%) | 10/27 | 0 / 0 / 0 |
 
 Winners' prices on the #1s: Model R1 $3.00, R5 $7.00, R6 $8.00; Don R1 $3.00,
@@ -222,7 +224,8 @@ $11.80. Don's and Doug's #1s matched in 7 of 9 races.
 ### Meet to date ($2 win on #1, `ticket_replay.csv` re-run 12/12)
 
 The replay added **34 rows (model 12, Don 11, Doug 11)**; all 1,088 earlier
-rows unchanged (scratch run first).
+rows unchanged (scratch run first). Rerun after Doug's R9 correction: one row
+changed, Doug's 12/12 superfecta box (8 → 9 races, still 1 hit).
 
 | span | source | races | #1 W | $2 win ROI |
 |---|---|---|---|---|
@@ -257,12 +260,17 @@ Random: see the bet-type section below.
 
 ### Doug's bets and bankroll
 
-* **Doug's 12/12 bets and TwinSpires balance: not in yet** (Doug sends them
-  separately). Nothing for 12/12 bets is in `doug_bets.csv` or
-  `bankroll.csv`.
-* **12/11 PP refund (+$3.85): still PENDING.** No posting reported; the
-  books read **$38.01** after the 12/12 PP purchase ($41.86 once it posts).
-  Confirm with the 12/12 balance.
+| track | R | bet | cost | result |
+|---|---|---|---|---|
+| DED | 5 | $1 exacta box 1,7 (2), 6:26 PM | $2.00 | lost (7-8; #1 5th) |
+
+* **12/11 PP refund received, +$3.85** (by 9:17 PM 12/12; in the balance,
+  not yet in the TwinSpires history view).
+* 12/12 8:54 AM: 12/12 PP charge (−$3.85, already logged) **posted**.
+* Bankroll: 38.01 + 3.85 − 2.00 = **$39.86** = TwinSpires at 9:17 PM 12/12:
+  **RECONCILED**.
+* $2.00 on the DED card meets the $2 minimum, so the **12/12 PP refund
+  (+$3.85) is PENDING** (amount 0 until it posts).
 
 ## Data issues on the model's top picks (`top_pick_data_issues.csv`)
 
