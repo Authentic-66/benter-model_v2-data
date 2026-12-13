@@ -289,7 +289,23 @@ input warning said so); reranked to #1, ran 4th.
 
 ## Missing-last-race horses (`missing_last_race_tally.py --to 2026-12-12`)
 
-Running at the first commit (started 21:17 after `score_predictions.py`, about 20 minutes); filled in a follow-up commit.
+| R | horse | last race | why (tally) | model P(ITM) | odds | fin |
+|---|---|---|---|---|---|---|
+| 1 | #5 It's Notmyproblem | SWF 09-20 | no data for track | 0.469 | 22.7 | 6 |
+| 1 | #7 Helado | EUR 11-01 | no data for track | 0.282 | 11.4 | 5 |
+| 4 | #5 Superhero | EUR 10-17 | no data for track | 0.110 | 65.5 | 7 |
+| 9 | #1 Mama Glows | PRM 09-07 | no data for track | 0.353 | 1.5 (fav) | **3** |
+
+12/12: data tracks 0; no-data tracks 4 starters, 1 ITM vs 1.2 expected, 0 W
+vs 0.4. The `cards:` line includes 12-12. (R1 #5 and R4 #5 are the two
+stale-last-race input warnings.)
+
+| group (11/04–12/12) | starters | ITM | exp ITM | W | exp W |
+|---|---|---|---|---|---|
+| data tracks | 33 | 11 | 10.0 | 3 | 3.3 |
+| no-data tracks | 90 | **37** | **28.7** | 8 | 9.2 |
+| both | 123 | 48 | 38.7 | 11 | 12.5 |
+| all other starters | 1,498 | 567 | 527.1 | 194 | 176.4 |
 
 ## Key-race STRONG horses (12/12 report)
 
@@ -313,7 +329,18 @@ unchanged: T W.B. Calhoun 24 starts, 6 W, 14 ITM vs 8.63 (+5.37).
 
 ## Bet-type hits (`DED_bet_type_hits.md`, re-run through 12/12)
 
-Re-run started 21:22 (`PYTHONHASHSEED=0`, about 10–20 minutes) after the replay; summary, with the Random row, added in a follow-up commit.
+36 cards (model's 12/02 excluded; `PYTHONHASHSEED=0`), rerun after Doug's R9
+correction (the first rerun was stopped: it had read the old R9 list).
+
+| source | races | win | show | top-2 exacta box | top-1 Pick 3 | top-2 Pick 4 |
+|---|---:|---:|---:|---:|---:|---:|
+| Model | 296 | 29%, −22% | 66%, −6% | 12%, −35% | −39% | 3 of 68, −64% |
+| Doug | 242 | 30%, −9% | 58%, −19% | 16%, −5% | −53% | 3 of 56, −78% |
+| Don | 298 | 34%, −2% | 63%, −10% | 20%, **+11%** | **+19%** | 8 of 69, **+12%** |
+| Random (4 cards) | 34 | 15%, −59% | 44%, −25% | 3%, −92% | 0 of 26 | 0 of 8 |
+
+Head to head (241 races): show hits model 161, Doug 140, Don 155. No line is
+evidence of an edge.
 
 ## Don's 12/11 LP4 (confirmed)
 
