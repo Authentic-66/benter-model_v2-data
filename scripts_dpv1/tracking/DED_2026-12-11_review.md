@@ -10,11 +10,9 @@ picks file with the input warnings. Model on HOLD (HOLD_STATUS unchanged).
 Scored 2026-12-12 morning. Read-only on the live model. **Track fast all
 night**, all races on dirt.
 
-**Don's race-by-race picks for 12/11 are not on file** (no picks page on disk;
-the 12/10 page was not saved locally either). His tickets, POD and his #1s in
-R1 and R3 come from Doug's 12/12 close-out note. Don's per-race scoring, his
-12/11 replay rows and his 12/11 bet-type lines are **pending** until the list
-arrives; nothing is logged as MISSING (he did send picks).
+**Don's race-by-race picks** were not on file at the first scoring; Doug sent
+them 12/12 evening (taken at scoring, not logged before post). Don's lines
+below were filled in then (update 12/12 evening).
 
 ## Side-by-side (part C)
 
@@ -29,8 +27,8 @@ arrives; nothing is logged as MISSING (he did send picks).
 * **Doug:** taken 12/12 from `DED_Picks.xlsx`, sheet "DED 12.11.26" (read from
   a copy). The workbook was last saved **4:02 PM CT 12/11**; R1 off **4:41
   PM**, so the sheet existed before every race: **all 9 races valid**.
-* **Don:** POD R5 #4 Kingscote, EP4, LP4 (from Doug's note). Race picks not
-  on file (see above).
+* **Don:** POD R5 #4 Kingscote, EP4, LP4 (from Doug's note); race picks
+  given by Doug 12/12 evening.
 * **Random:** made **09:45:15 CST** (24097e5), before R1. Orders reproduce
   from the seed against the pre-chart backup (see loose end e).
 * Post times (CT, chart): R1 4:41, R2 5:10, R3 5:37, R4 6:05, R5 6:34, R6
@@ -140,12 +138,12 @@ Not evidence of anything (Test 1 failed 11/29; the OOS check found no edge).
 ## Consensus (`consensus_top1.csv`)
 
 * **R1 #7 Crescent Sky: LOST**, 6th at 1.7-1 (fav), "pressed, faded".
-  Three-way #1 (model, Doug, Don per Doug's note); R1 #1 scratched (the model's
-  2nd, not a #1).
+  Three-way #1 (model, Doug, Don); R1 #1 scratched (the model's 2nd, not a
+  #1).
 * **R3 #2 Money Train: WON** at 3.5-1, $9.00 / $3.20 / $2.40, "speed, clear,
   urging"; #6 Strike Power Queen (model and Doug 2nd) 2nd. Doug had a $0.10
   super part-wheel in R3 (lost: #3 3rd).
-* Don's half of both rows rests on Doug's note until Don's list is on file.
+* Don's list (12/12 evening) confirms his #1 in both races (R1 #7, R3 #2).
 * File now **44 graded, 17 W, 32 ITM**.
 
 ## Doug short-price test (paper; card #3)
@@ -170,20 +168,20 @@ not a verdict).
 
 | R | Model #1 | fin | Don #1 | fin | Doug #1 | fin | Random #1 | fin |
 |---|---|---|---|---|---|---|---|---|
-| 1 | #7 | 6th | #7 (Doug's note) | 6th | #7 | 6th | #2 | **1st** |
-| 2 | #2 (#9 scr) | **1st** | pending (his #1 scratched) | | #2 | **1st** | #2 | **1st** |
-| 3 | #2 | **1st** | #2 (Doug's note) | **1st** | #2 | **1st** | #5 | 7th |
-| 4 | #5 | **1st** | pending | | #7 | **2nd** | #5 | **1st** |
-| 5 | #4 | **1st** | #4 (POD) | **1st** | #7 | 5th | #4 | **1st** |
-| 6 | #5 | 4th | pending | | #3 | 6th | #7 | **2nd** |
-| 7 | #7 | **2nd** | pending | | #7 | **2nd** | #1 | 7th |
-| 8 | #6 | **1st** | pending | | #4 | 4th | #1 | **2nd** |
-| 9 | #4 | **2nd** | pending | | #6 | 6th | #8 (#11 scr) | 4th |
+| 1 | #7 | 6th | #7 | 6th | #7 | 6th | #2 | **1st** |
+| 2 | #2 (#9 scr) | **1st** | #8 (#3, #1 scr) | 5th | #2 | **1st** | #2 | **1st** |
+| 3 | #2 | **1st** | #2 | **1st** | #2 | **1st** | #5 | 7th |
+| 4 | #5 | **1st** | #5 | **1st** | #7 | **2nd** | #5 | **1st** |
+| 5 | #4 | **1st** | #4 | **1st** | #7 | 5th | #4 | **1st** |
+| 6 | #5 | 4th | #5 | 4th | #3 | 6th | #7 | **2nd** |
+| 7 | #7 | **2nd** | #4 | **1st** | #7 | **2nd** | #1 | 7th |
+| 8 | #6 | **1st** | #4 | 4th | #4 | 4th | #1 | **2nd** |
+| 9 | #4 | **2nd** | #7 | **1st** | #6 | 6th | #8 (#11 scr) | 4th |
 
 | | #1 wins | #1 ITM | $2 win on #1 | top-3 overlap | exacta / tri / super box hits |
 |---|---|---|---|---|---|
 | **Model** | **5** | **7** | **$32.00 (+77.8%)** | 17/27 | 1 ($10.20) / 1 ($8.15) / 3 ($19.81) |
-| Don | pending | | | | |
+| Don | 5 | 5 | $27.60 (+53.3%) | 16/27 | 3 ($21.00) / 2 ($30.60) / 1 ($3.75) |
 | Doug | 2 | 4 | $15.20 (−15.6%) | 16/27 | 2 ($16.50) / 1 ($8.15) / 1 ($3.75) |
 | Random (control) | 4 | 6 | $24.20 (+34.4%) | 15/27 | 1 ($5.60) / 1 ($18.05) / 1 ($3.75) |
 
@@ -192,17 +190,17 @@ four of the winners (R1 at 3.2 among them). One card says nothing.
 
 ### Meet to date ($2 win on #1, `ticket_replay.csv` re-run 12/12)
 
-The replay added **23 rows (model 12, Doug 11; Don's 12/11 rows wait for his
-list)**; all 1,054 earlier rows unchanged (scratch run first). Rerun it when
-Don's picks arrive (expect +11).
+The replay added **34 rows (model 12, Doug 11, Don 11)**: 23 on the first
+run (all 1,054 earlier rows unchanged), then Don's 11 on 12/12 evening (all
+1,077 earlier rows unchanged; scratch run first both times).
 
 | span | source | races | #1 W | #1 ITM | $2 win ROI |
 |---|---|---|---|---|---|
 | after the 12/01 release | Model | 51 | 12 | 31 | −40.7% |
-| | Don | 50 (12/11 pending) | 16 | 35 | −1.1% |
+| | Don | 59 | 21 | 40 | **+7.2%** |
 | | Doug | 51 | 16 | 29 | **+15.0%** |
 | Meet (35 cards) | Model | 291 | 83 | 190 | −20.8% |
-| | Don | 281 (12/11 pending) | 92 | 178 | −6.0% |
+| | Don | 290 | 97 | 183 | −4.1% |
 | | Doug | 233 | 69 | 135 | −11.7% |
 | | Random | 25 (3 cards) | 5 | 13 | see bet-type file |
 
@@ -218,12 +216,12 @@ Don's picks arrive (expect +11).
   scratched and run as the post-time favourite #2 Quikonthetrigger, the
   winner; R5 #9 scratched and runs as the favourite #4 Kingscote, the winner,
   already on the ticket. 2 (R2) × 1 × 1 × 2 (R5) = **4 winning combinations**.
-* **LP4 also hit.** Doug's note only said R9 #5 scratched. Under the same
-  rule, #5 runs as the R9 favourite #7 Magamak, the winner, already on the
-  ticket, so **2 combinations pay** ($48.25 per $0.50 on the chart; the chart
-  lists the R9 numbers as 5/7/11). R6 #6 scratched but was not on the
-  ticket. **Needs Doug's OK** (TwinSpires line), as for the 12/10 EP4.
-* Don 12/11: $63 on Pick 4s, $218.30 back (if the LP4 stands); POD 1 of 1.
+* **LP4 also hit: CONFIRMED 12/12 and recorded.** Under the same rule, R9 #5
+  runs as the favourite #7 Magamak, the winner, already on the ticket, so **2
+  combinations pay** ($48.25 per $0.50). The chart's Pick 4 payout line lists
+  the R9 leg as **5/7/11**, which includes the scratched #5 (and the R6 leg as
+  2/6). R6 #6 was not on the ticket.
+* Don 12/11: $63 on Pick 4s, $218.30 back; POD 1 of 1.
 
 ### Doug's bets and bankroll (TwinSpires' actual payouts)
 
@@ -335,7 +333,8 @@ errors, all with a finish. Not reloaded (a second load would duplicate).
   (P(ITM) 35.6).
 * **b.** **R2 lost three horses to vet scratches** (#1 Deal Me Trips, #3
   Steel Argument, #9 Gypsy Squall), including **both the model's top pick
-  (#9) and Don's**. Post-scratch the model's #2 Quikonthetrigger won at 2.1
+  (#9) and Don's (#3)**; program #1 Deal Me Trips (his 3rd pick) went too, so
+  his top pick moved to his 2nd, #8 Dixie's Astro (5th). Post-scratch the model's #2 Quikonthetrigger won at 2.1
   (fav), as did Doug's and Random's #1.
 * **c.** The R7 winner #4 No Mo Rich (1.7 fav) was also a first-time starter
   with the wrong shipper flag; the model had him 4th.
