@@ -221,8 +221,11 @@ def main():
             add("3 other", trk, ds, why)
     for t, d, stt in _known_gaps():
         if stt == "open" and len(d) == 10:
-            add("3 other", t, d, "known_gaps.csv (open)" + ("; the copy on disk is damaged: download again and save "
-                "over it" if (t, d) in disk else ""), damaged=True)
+            inb = Path("D:/Benter Model_v2 Data/hand_downloads/inbox") / f"{d.replace('-', '')}-usa-{t.lower()}-a-d.standard.pdf"
+            add("3 other", t, d, "known_gaps.csv (open)" + (
+                "; already downloaded and in the inbox, but the parser cannot read it (FanDuel-era header): needs "
+                "parser work, no download" if inb.exists() else
+                "; the copy on disk is damaged: download again and save over it" if (t, d) in disk else ""), damaged=True)
     kg_ranges = [(t, d) for t, d, stt in _known_gaps() if stt == "open" and len(d) != 10]
     # ---- last: CT, GP, MNR catch-up since 11/14, in date order (training data, not DED cards)
     catch = sorted(((ds, trk, why) for trk in ("CT", "GP", "MNR") for ds, why in cal[trk]))
@@ -231,7 +234,7 @@ def main():
 
     for i, r in enumerate(rows, 1):
         r["rank"] = i
-        r["set"] = 1 if i <= n1 else (i - n1 - 1) // SET + 2
+        r["set"] = 1 if i <= n1 else (i - n1 - 1) // SET + (2 if n1 else 1)
         r["route"] = ("LIVE via load_chart.py (backup + checks) + shadow.db" if r["track"] in DB8
                       else "scratch archive.db + shadow.db only (12/06 rule)")
         r["save_as"] = equibase_name(r["track"], r["date"], tr)

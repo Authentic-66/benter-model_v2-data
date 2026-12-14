@@ -1,0 +1,9 @@
+{
+ "track": "CT",
+ "chart_date": "2026-12-12",
+ "backup": "racing_full.db.pre-ct1212res.bak",
+ "created_utc": "2026-12-14T18:56:52+00:00",
+ "sha256": "ea2602a5d58da4cf94a1cf20f7fad827f69846aaa9319b903cfbd703567660d5",
+ "integrity": "ok",
+ "day_in_backup": null
+}

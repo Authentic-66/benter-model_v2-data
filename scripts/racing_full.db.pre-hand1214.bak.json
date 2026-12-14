@@ -1,0 +1,12 @@
+{
+ "db": "racing_full.db",
+ "backup": "racing_full.db.pre-hand1214.bak",
+ "purpose": "whole-DB backup before the 12/14 hand-download live load (55 charts)",
+ "sha256": "36013775baf07ed28a30c1788832df8e9845eb8c8343c5f0fc2c38c0908eb736",
+ "live_sha256": "36013775baf07ed28a30c1788832df8e9845eb8c8343c5f0fc2c38c0908eb736",
+ "integrity": "ok",
+ "race_days": 5011,
+ "races": 44367,
+ "entries": 330350,
+ "created_utc": "2026-12-14T18:32:14+00:00"
+}

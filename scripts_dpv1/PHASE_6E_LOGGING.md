@@ -4353,3 +4353,64 @@ card the warnings appear in the saved .txt.
 The side-by-side for 12/10 ran while the script was being edited; its
 card_picks runs compare main and side with the same code and do not read the
 warning (result clean, 74 rows, 0 diffs).
+
+### Input change: 12/14 hand-download round, 109 charts (55 LIVE, 54 scratch, all 109 shadow), 2026-12-14
+
+Doug 2026-12-14: hand-downloaded every available chart on the 12/14 priority list
+(`hand_downloads/priority_list.py`, `7327644`) and approved the load ("once the
+rehearsal is clean, run the real load as planned"). Model on HOLD (unchanged);
+no model, feature, runbook or pipeline change. Non-card day.
+
+* **Inbox:** 113 PDFs. 109 loaded; 2 byte-identical "(1)" copies (TP 2026-02-13,
+  FG 2026-12-11) moved to `inbox/duplicates/`; FAN 2022-08-06 and FAN 2024-10-22
+  stay in the inbox (FanDuel-era header the parser cannot read; note in
+  `_notes.txt`, known_gaps rows stay open).
+* **Not downloaded (22 of the 132 listed):** FG 11/22 and 11/29 and CT 11/26
+  (Thanksgiving) were not race dates; 19 unavailable at Equibase (fully corrupted
+  there, or race data missing): MNR 2026-10-05, KEE 2025-10-04, LS 2022-04-29,
+  LS 2026-04-24 and the 15 damaged-on-disk known gaps (CD, OP x2, PRM, PRX, PEN
+  x2, FL x2, WO, LRL x2, DEL, BAQ, TAM). All 22 are `permanent` in
+  `tracking/chart_archive/known_gaps.csv` (18 rows changed, 4 added).
+* **Rehearsal first** (`process_inbox.py --sandbox --execute` on copies of live and
+  scratch): 55/55 live-route and 54/54 scratch-route loads clean, 0 errors, both
+  copies integrity ok. Sandbox and `<repo>/_inbox_sandbox` deleted after.
+* **Backups:** `scripts/racing_full.db.pre-hand1214.bak` (whole DB, sha256
+  36013775baf07ed2... = live, integrity ok, 5,011 / 44,367 / 330,350;
+  manifest `.json`); `scratch_archive_impact/archive.db.pre-hand1214.bak`;
+  `shadow/shadow.db.pre-hand1214.bak` (sha256 = shadow, integrity ok, 15,989 /
+  142,216 / 995,046). Plus `load_chart.py`'s checked per-chart backup for each
+  live chart (55 `racing_full.db.pre-<trk><mmdd>res.bak`, about 44 GB; their
+  `.json` committed).
+* **LIVE load** (`process_inbox.py --execute`, live route = `load_chart.py`
+  unchanged): **55 of 55, 0 refused, "errors": 0 each**: FG 2026-11-27, 12-03..06,
+  12-10..13 (9); CT 2026-11-18..12-12 (15); GP 2026-11-15..12-13 (16); MNR
+  2026-11-15..12-08 (15). +55 race days, **+472 races, +3,328 entries** (= the
+  rehearsal). After: 5,066 / 44,839 / 333,678; integrity_check ok. Latest loaded:
+  FG 12/13, GP 12/13, CT 12/12, MNR 12/08.
+* **Scratch load** (archive.db): 54 of 54 (TP 39, KD 9, CD 2, EUR 2, GRP 1, SAR 1;
+  GRP and SAR new tracks), +543 races, +5,061 entries, integrity ok.
+* **shadow.db:** all 109 (live-track via `load_chart.py --db <shadow> --no-backup-check`
+  as `shadow_card.py chart`; other tracks via `process_inbox.load_scratch`, which
+  creates GRP/SAR in the same transaction): 109/109, +1,015 races, +8,389
+  entries; after 16,098 / 143,231 / 1,003,435, integrity ok. **This is before
+  shadow card #6 (the next DED card)**; noted in
+  `tracking/shadow_forward_test_notes.csv` (not as a row in
+  `shadow_forward_test.csv`: `shadow_card.py` totals every row of that file as
+  numbers and rewrites it with fixed columns).
+* **Meet starters' last race in shadow** (DED 10/09-12/12, 2,508 starts by 1,371
+  horses, 2,345 with a previous race): before 9 starts (9 horses) had no
+  last-race chart; **8 gain one** (Lady Orient SAR 8/02, K Dog and Uxmal EUR
+  10/31, Obsidian Storm GRP 9/27, Fifth Prince KD 9/06, Flashy Rich Deal CD
+  6/27, Daryl's Bolt and Cloudy Past EUR 10/24); **1 still has none** (11/05 R7
+  #2 Wave Maker, MNR 10/05, unavailable). Kentucky charts named in meet
+  starters' PP lines now held: CD 76/76, KEE 27/28, TP 40/40, KD 10/10, ELP 29/29.
+* **Side-by-side streak restarts:** reset row in `incremental_side_by_side.csv`
+  (it was 3 of 14 after 12/12, clean); `status` reads 0 of 14, so the next card
+  (Wednesday 12/16) is 1 of 14. The next card build (runbook B) rebuilds the
+  features on live as usual; the CT/GP/MNR/FG charts change those tracks'
+  history (and FG shippers' last races) for that build.
+* **Hand list rebuilt** (`hand_downloads/hand_list.html`): 1 chart left, FAN
+  2022-08-06 (needs parser work, no download). Earlier lists in
+  `hand_downloads/previous_lists/`.
+* **Kept:** the three whole-DB `pre-hand1214.bak` files and the 55 per-chart
+  backups (about 44 GB), until Doug says they can go.

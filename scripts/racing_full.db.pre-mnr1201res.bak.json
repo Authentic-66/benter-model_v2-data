@@ -1,0 +1,9 @@
+{
+ "track": "MNR",
+ "chart_date": "2026-12-01",
+ "backup": "racing_full.db.pre-mnr1201res.bak",
+ "created_utc": "2026-12-14T18:46:44+00:00",
+ "sha256": "569f055ca18fd72ce58595b57c910089d963803f70b16dbe4f98b2cfa67c22a3",
+ "integrity": "ok",
+ "day_in_backup": null
+}
