@@ -4412,5 +4412,15 @@ no model, feature, runbook or pipeline change. Non-card day.
 * **Hand list rebuilt** (`hand_downloads/hand_list.html`): 1 chart left, FAN
   2022-08-06 (needs parser work, no download). Earlier lists in
   `hand_downloads/previous_lists/`.
-* **Kept:** the three whole-DB `pre-hand1214.bak` files and the 55 per-chart
-  backups (about 44 GB), until Doug says they can go.
+* **Kept:** the three whole-DB `pre-hand1214.bak` files (live, scratch
+  `archive.db`, `shadow.db`).
+* **55 per-chart backups deleted 2026-12-15 (Doug's OK)**, 44,319,830,016
+  bytes (41.3 GiB; `racing_full.db.pre-<trk><mmdd>res.bak` for FG 9, CT 15,
+  GP 16, MNR 15; the list is exactly the 55 `.json` records added in
+  ed3b95c, each checked: created 2026-12-14, name = track/date, not a DED or
+  `-run` backup; the committed `.json` records stay). Checked first: live
+  `pre-hand1214.bak` sha256 36013775baf0... = its record = pre-load live,
+  integrity ok, counts 5,011 / 44,367 / 330,350 = pre-load live. Not touched:
+  35 `ded*-run.bak` (incl. Doug's `.partial`), 33 `pre-ded*res.bak`,
+  `pre-fg1121/1126/1128res.bak` (12/10), `pre-gapload1206.bak` and every
+  other backup. D: free 604 GB -> 645 GB.
