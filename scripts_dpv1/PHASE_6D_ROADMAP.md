@@ -8647,3 +8647,35 @@ running total is not a verdict; the verdict is at 100 races (or the meet's end).
 up?). Model #1 = highest logged P(ITM) among horses that ran, from the record run
 (`excluded_runs.csv` rules; a run built after post is left out), final odds > 5.0.
 Same columns (arm `MODEL_LONG`), reported with a 95% interval; no pass mark.
+
+## Final-fraction study (2026-12-16, read-only): PARKED
+
+Doug's question: does the starter whose last race had the fastest final fraction win or
+hit the board more often, and is that already in the odds? Registered before any result
+(e114f72, `scripts_dpv1/analysis/final_fraction.py`): figure = leader's final split +
+0.2 s per length gained or lost from the call nearest the last fraction to the finish,
+in seconds per furlong; fastest closer = lowest last-race figure in the field (at least 2
+starters with one); shadow.db, Thoroughbred races; discovery 2019-23, holdout 2024-26.
+
+**Result (c62a549):** passed the market check by a hair (+0.2 pts, ROI -23%); not a
+betting edge; candidate feature for a future version only if the overlap with
+last_str_gain is low.
+* Holdout, 68,736 races: fastest closer won 17.6% vs 17.4% implied, actual - implied
+  +0.22 pts (90% interval +0.0002 to +0.44); $2 win ROI -23.0% vs -25.7% betting every
+  starter. Discovery (59,303 races): +0.5 pts (+0.3 to +0.8), ROI -19.9% vs -24.9%.
+* Last race on a different surface: -0.5 in the holdout. DED alone (about 1,900 races a
+  period) is too small to tell (+0.1, interval about +-1.3).
+
+**Redundancy check (2026-12-16, `analysis/final_fraction_overlap.py`):** the overlap
+with the model's own stretch-run pair is HIGH.
+* Figure vs `last_str_gain`, per starter: Pearson 0.77, Spearman 0.72 (DED 0.77 / 0.75).
+* Within-field rank vs `last_str_gain_rank_pct`: 0.994 (DED 0.999). Inside one race
+  everyone shares the leader's split, so the rank is the stretch-gain rank whenever the
+  last fraction falls at the stretch call (64% of races).
+* The fastest closer is also the top `last_str_gain` horse in 54.4% of races (chance
+  19.9%; DED 52.7% vs 17.4%). What the figure adds is mainly the race's final-split
+  time, i.e. comparing closers across different last races.
+
+**Status: PARKED** (Doug, 2026-12-16). No feature test registered or run. Revisit only
+for a future version, and only as the cross-race part (the final-split time), since the
+within-field part duplicates `last_str_gain_rank_pct`. Model on HOLD; nothing changed.

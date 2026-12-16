@@ -1,0 +1,11 @@
+CORRELATIONS (per starter; + = the two measures agree)
+  all                figure vs gain: n  749265, Pearson 0.765, Spearman 0.721 | rank vs rank: n  749264, Pearson 0.994, Spearman 0.994
+  DED                figure vs gain: n   24976, Pearson 0.767, Spearman 0.749 | rank vs rank: n   24976, Pearson 0.999, Spearman 0.999
+  discovery 2019-23  figure vs gain: n  338560, Pearson 0.763, Spearman 0.713 | rank vs rank: n  338560, Pearson 0.994, Spearman 0.994
+  holdout 2024-26    figure vs gain: n  410705, Pearson 0.767, Spearman 0.727 | rank vs rank: n  410704, Pearson 0.994, Spearman 0.994
+
+FASTEST CLOSER = TOP last_str_gain HORSE (study race set)
+  all                races 128039: same horse  54.4%  (chance 19.9%)
+  DED                races   3841: same horse  52.7%  (chance 17.4%)
+  discovery 2019-23  races  59303: same horse  54.9%  (chance 20.5%)
+  holdout 2024-26    races  68736: same horse  54.0%  (chance 19.3%)
