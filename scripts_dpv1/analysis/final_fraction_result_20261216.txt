@@ -1,0 +1,23 @@
+
+DISCOVERY 2019-2023
+                              races  win%  ITM%  rWin  rITM  impl   a-i  90% interval   ROI%  base%
+all                           59303  17.4  49.1  14.0  42.1  16.9  +0.5 [ +0.3, +0.8]  -19.9  -24.9
+last race sprint              42804  17.3  49.2  14.1  42.3  16.9  +0.5 [ +0.2, +0.7]  -21.3  -24.8
+last race route               16499  17.6  48.9  13.8  41.5  16.9  +0.8 [ +0.3, +1.2]  -16.2  -25.2
+same surface                  45931  18.1  50.7  14.1  42.2  17.5  +0.7 [ +0.4, +1.0]  -19.3  -25.0
+different surface             11668  14.9  43.5  14.1  42.4  14.7  +0.2 [ -0.3, +0.7]  -21.4  -24.8
+DED only                       2012  17.2  48.0  12.7  38.0  16.6  +0.6 [ -0.7, +1.9]  -20.3  -26.1
+exact call only (check)       37895  17.8  49.5  14.1  42.4  17.3  +0.5 [ +0.2, +0.8]  -20.1  -25.0
+no-figure starters per race: mean 1.88, races with any 72%
+
+HOLDOUT 2024-2026
+                              races  win%  ITM%  rWin  rITM  impl   a-i  90% interval   ROI%  base%
+all                           68736  17.6  49.7  14.2  42.5  17.4  +0.2 [ +0.0, +0.4]  -23.0  -25.7
+last race sprint              49133  17.6  49.9  14.3  42.9  17.5  +0.2 [ -0.1, +0.4]  -23.5  -25.7
+last race route               19603  17.5  49.3  13.9  41.6  17.1  +0.4 [ -0.0, +0.8]  -21.8  -25.7
+same surface                  52881  18.5  51.5  14.2  42.7  18.0  +0.5 [ +0.2, +0.7]  -21.8  -25.6
+different surface             12871  14.6  43.7  14.2  42.5  15.1  -0.5 [ -1.0, -0.0]  -26.9  -26.6
+DED only                       1829  17.2  48.5  12.7  38.0  17.1  +0.1 [ -1.3, +1.4]  -17.0  -23.5
+exact call only (check)       44100  18.0  50.6  14.3  42.8  17.8  +0.2 [ -0.1, +0.5]  -22.4  -25.4
+no-figure starters per race: mean 1.57, races with any 64%
+PASS RULE (holdout, all): PASS (a-i +0.22, lower +0.00, ROI -23.0 vs base -25.7)
