@@ -19,3 +19,4 @@ run_at,night,track,step,side_mode,reason,seeds_new,seeds_changed,seeds_removed,a
 2026-12-11T15:52:32+00:00,2026-12-11,DED,card,incremental,ok,290,0,74,5,1018,137064,79.2,330296,330296,0,0,0,0,True,72,0,clean,2,
 2026-12-12T15:18:41+00:00,2026-12-12,DED,card,incremental,ok,132,0,72,2,132,83557,49.7,330356,330356,0,0,0,0,True,71,0,clean,3,
 2026-12-14T19:04:22+00:00,2026-12-14,DED,note,,"live hand-download load 2026-12-14 (55 charts: FG 2026-11-27..12-13 x9, CT/GP/MNR 2026-11-15..12-13 x46; PHASE_6E 2026-12-14); restart at 0 from the next card",,,,,,,,,,,,,,,,,reset,0,
+2026-12-16T15:10:12+00:00,2026-12-16,DED,card,full,closure 330083 rows is over 60% of 333741,,,,,,,189.3,333741,333741,0,0,0,0,True,63,0,fallback,0,

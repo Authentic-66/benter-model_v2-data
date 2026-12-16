@@ -138,3 +138,4 @@ date,event,amount,balance
 2026-12-12,"DED 12/12 PP refund PENDING, expected (+3.85): 12/12 DED wagering $2.00 meets the $2 minimum. Amount 0 until it posts. RECEIVED by 11:03 AM 12/13 (+3.85, logged 12/13 below)",0.00,39.86
 2026-12-13,"DED 12/12 PP refund RECEIVED by 11:03 AM 12/13 (12/12 DED wagering $2.00 qualified)",3.85,43.71
 2026-12-13,CHECK: TwinSpires balance 11:03 AM 12/13 = $43.71 (Doug) = books. RECONCILED; nothing pending,0.00,43.71
+2026-12-16,"DED 12/16 PP file purchase (ded1216y.pdf, downloaded 8:55 AM). Refund needs at least $2 wagered on the 12/16 DED card",-3.85,39.86
