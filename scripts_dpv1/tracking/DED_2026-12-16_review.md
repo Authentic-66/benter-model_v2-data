@@ -322,7 +322,17 @@ T Ronnie P. Ward 61 starts, 7 W, 24 ITM vs 19.14 (+4.86); J Devin H. Magnon
 
 ## Bet-type hits (`DED_bet_type_hits.md`, re-run through 12/16)
 
-Running in the background; filled in a follow-up commit.
+37 cards (model's 12/02 excluded; `PYTHONHASHSEED=0`).
+
+| source | races | win | show | top-2 exacta box | top-1 Pick 3 | top-2 Pick 4 |
+|---|---:|---:|---:|---:|---:|---:|
+| Model | 304 | 28%, −24% | 65%, −6% | 12%, −35% | −41% | 3 of 70, −65% |
+| Doug | 250 | 30%, −9% | 58%, −18% | 16%, −7% | −48% | 3 of 58, −79% |
+| Don | 306 | 34%, −2% | 63%, −10% | 20%, **+10%** | **+21%** | 8 of 71, **+9%** |
+| Random (5 cards) | 42 | 12%, −67% | 40%, −28% | 2%, −93% | 0 of 32 | 0 of 10 |
+
+Head to head (249 races): show hits model 165, Doug 144, Don 160. No line is
+evidence of an edge.
 
 ## Notes for information (Doug)
 
