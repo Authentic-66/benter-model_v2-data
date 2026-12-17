@@ -279,7 +279,24 @@ warning said so; coverage 54%): 4th at 9.8.
 
 ## Missing-last-race horses (`missing_last_race_tally.py --to 2026-12-16`)
 
-Running in the background (about 20 min); filled in a follow-up commit.
+| R | horse | last race | why (tally) | model P(ITM) | odds | fin |
+|---|---|---|---|---|---|---|
+| 1 | #1 Tufsi | RP 10-21 | no data for track | 0.207 | 9.4 | **1** |
+| 2 | #3 Champion Levi | ARP 07-26 | no data for track | 0.335 | 25.1 | 7 |
+| 2 | #5 Mo Town Jerome | RP 10-17 | no data for track | 0.373 | 3.3 | **2** |
+| 5 | #4 Quinquela | HOU 03-01 | no data for track | 0.498 | 5.7 | 6 |
+| 6 | #3 JJ's Joker | RP 10-24 | no data for track | 0.258 | 11.4 | 4 |
+
+12/16: data tracks 0; no-data tracks 5 starters, 2 ITM vs 1.7 expected, 1 W
+vs 0.5. The `cards:` line includes 12-16. (R5 #4 and R6 #3 are the two
+stale-last-race input warnings; three of the five last raced at RP.)
+
+| group (11/04–12/16) | starters | ITM | exp ITM | W | exp W |
+|---|---|---|---|---|---|
+| data tracks | 33 | 11 | 10.0 | 3 | 3.3 |
+| no-data tracks | 95 | **39** | **30.4** | 9 | 9.7 |
+| both | 128 | 50 | 40.4 | 12 | 13.0 |
+| all other starters | 1,552 | 589 | 548.2 | 201 | 183.5 |
 
 ## Key-race STRONG horses (12/16 report)
 
