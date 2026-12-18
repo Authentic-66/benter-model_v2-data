@@ -336,3 +336,28 @@ are already in `ticket_replay.csv` (above).
   follows (model on HOLD).
 * **c.** Tonight the model's best race was R2 (trifecta and superfecta box
   hits, top three = the first three).
+
+## Doug's answers (12/18 afternoon, before the 12/18 card)
+
+1. **Bet-type rerun:** yes, on its own, after the 12/18 card is closed out,
+   with nothing else running. From now on the heavy jobs (bet-type rerun,
+   missing-last-race tally, side-by-side, shadow) run **one at a time**.
+2. **12/18 R4 at 1m70yds:** (a) the 14:20 saved picks stay the record; not
+   rebuilt or re-saved. Logged in `chart_archive/known_gaps.csv`. (b)
+   Information-only scratch check, **not the record**: on a copy of the live
+   DB (taken 15:27, live sha256 unchanged after) with R4 set to 1,830 yards and
+   R4's features rebuilt, `card_picks --race 4` without `--save` gave the
+   **same order, 8-1-4-5-6-2-7-3**. P(ITM) went from 56.2 / 54.4 / 49.3 /
+   38.2 / 35.8 / 32.0 / 22.5 / 11.6 to 57.2 / 53.8 / 51.8 / 38.9 / 34.7 /
+   30.8 / 21.8 / 11.0, and coverage from 89% to 92%. The note is in
+   `D:/Benter Model_v2 Data/scratch_r4_1m70_1218/`; the scratch DB copy was
+   deleted. (c) Next non-card day: fix the PP loader's distance parser for
+   mile-plus-yards forms ("1m70yds", "1m40yds"), prove it on a scratch copy,
+   check earlier PP and chart distances for the same mis-parse, and report
+   before applying it live.
+3. **The 12/17 questions are closed:** the 12/16 PP row amended to 35.46 and
+   marked POSTED is OK, and the 12/12 R5 consensus quoting fix was right.
+4. **Next non-card day:** propose (don't build yet) a display-only change so
+   that a horse whose newer race is at a no-data track (e.g. 12/18 R6 #9
+   Champagne On Ice, last raced BTP) gets the shipper warning, not only the
+   stale-last-race warning.
