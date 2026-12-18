@@ -7178,6 +7178,21 @@ the logged 1.3.2 record run reproduced row for row on every card. In short:
   change, 2026-11-04"). Rows carry `name_matching` "on"/"off"; when the
   qualifying races are tallied, report the two parts separately as well as
   pooled.
+* **RESULT 2026-12-18: the reranker review is CLOSED at 40; the reranker
+  STAYS ON** (race 40 = DED 12/17 R4, graded at the 12/17 scoring;
+  `tracking/reranker_changes.csv`, `tracking/DED_2026-12-17_review.md`).
+  * Pooled 40, as logged (`both_ran` = 1): **reranked #1 9 W / 25 ITM, base
+    #1 10 W / 20 ITM; summed P(ITM) log loss base 204.11, reranked 202.81.**
+  * Races 1–27 (old reader): reranked 6 / 17, base 8 / 13, LL 137.37 →
+    136.44. Races 28–40 (fixed reader): reranked 3 / 8, base 2 / 7, LL
+    66.74 → 66.36.
+  * Neither turn-off condition holds: the reranked #1 has 5 **more** ITM
+    (the rule needs 6 or more fewer), and its log loss is 1.30 **lower**
+    (the rule needs equal or higher). As registered, this reads "not clearly
+    worse", not "better" (wins 9 vs 10; a 5-ITM gap in 40 is within chance).
+  * Reranker #1 changes after race 40 are still logged in
+    `reranker_changes.csv` for the record only (first: 12/18 R4); they are
+    not review races. Model on HOLD; nothing changes.
 
 ### High-confidence #1 forward test (pre-registered 2026-11-06, before seeing more results)
 
