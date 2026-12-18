@@ -1,6 +1,6 @@
 type,name,window,first_date,starts,wins,itm,win_pct,itm_pct,roi_2_win,logged_starts,model_sum_p_itm,logged_actual_itm,itm_minus_model
-trainer,Ronnie P. Ward,2026 meet,2026-10-10,61,7,24,0.115,0.393,-0.582,61,19.14,24,4.86
-trainer,Ronnie P. Ward,all DED in DB,2021-01-05,762,64,262,0.084,0.344,-0.419,61,19.14,24,4.86
+trainer,Ronnie P. Ward,2026 meet,2026-10-10,62,8,25,0.129,0.403,-0.511,62,19.53,25,5.47
+trainer,Ronnie P. Ward,all DED in DB,2021-01-05,763,65,263,0.085,0.345,-0.413,62,19.53,25,5.47
 jockey,Devin H. Magnon,2026 meet,2026-10-10,35,4,11,0.114,0.314,0.137,35,11.1,11,-0.1
 jockey,Devin H. Magnon,all DED in DB,2021-01-04,663,68,261,0.103,0.394,-0.244,35,11.1,11,-0.1
 trainer,Rylee Magnon,2026 meet,2026-10-14,11,1,2,0.091,0.182,1.036,11,3.67,2,-1.67
