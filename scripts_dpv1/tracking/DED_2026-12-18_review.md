@@ -239,7 +239,7 @@ DED bets:
 
 | R | bet | cost | result |
 |---|---|---|---|
-| 1 | $0.10 superfecta box 2,3,5,6 (24), 4:40 PM | $2.40 | **WON** 2-5-3-6: TwinSpires **$9.07** (chart $9.11) |
+| 1 | $0.10 superfecta box 2,3,5,6 (24), 4:45:26 PM (TwinSpires time, corrected 12/19) | $2.40 | **WON** 2-5-3-6: TwinSpires **$9.07** (chart $9.11) |
 | 2 | $0.10 superfecta key 1 / 3,6 / 3,6 / 2-7 (8), 5:06 PM | $0.80 | lost (3-2-5-7; #1 West Island 5th) |
 | 9 | $1 exacta box 9,10 (2), 8:30 PM | $2.00 | lost (5-6; #9 4th, #10 6th) |
 
@@ -254,6 +254,11 @@ DED bets:
   2.00 (R9) = 19.53; − 2.40 (RP R6) = **$17.13 = TwinSpires at 9:01 PM 12/18:
   RECONCILED**.
 * 12/18 refund +3.85 PENDING (amount-0 row).
+* After the 9:01 PM reconcile (reported 12/19, personal, all lost): WBM R11
+  $0.20 Super High Five 4/7/5/8/1 ($0.20), CT R8 $0.10 superfecta box
+  1,5,6,7 ($2.40), RP R8 $0.10 superfecta box 2,3,4,6 ($2.40): −$5.00 →
+  $12.13. 12/19 PP −3.85 → **$8.28 = TwinSpires 1:53 PM 12/19, RECONCILED**;
+  the 12/18 refund was still pending then.
 
 ## Data issues on the model's top picks (`top_pick_data_issues.csv`)
 
