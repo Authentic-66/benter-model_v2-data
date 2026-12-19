@@ -239,7 +239,7 @@ DED bets:
 
 | R | bet | cost | result |
 |---|---|---|---|
-| 1 | $0.10 superfecta box 2,3,5,6 (24), 4:45:26 PM (TwinSpires time, corrected 12/19) | $2.40 | **WON** 2-5-3-6: TwinSpires **$9.07** (chart $9.11) |
+| 1 | $0.10 superfecta box 2,3,5,6 (24), placed 4:40:45 PM (TwinSpires; settled 4:45:26 PM, per Doug 12/19) | $2.40 | **WON** 2-5-3-6: TwinSpires **$9.07** (chart $9.11) |
 | 2 | $0.10 superfecta key 1 / 3,6 / 3,6 / 2-7 (8), 5:06 PM | $0.80 | lost (3-2-5-7; #1 West Island 5th) |
 | 9 | $1 exacta box 9,10 (2), 8:30 PM | $2.00 | lost (5-6; #9 4th, #10 6th) |
 
