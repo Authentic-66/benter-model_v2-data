@@ -362,3 +362,9 @@ loses. Small samples; no edge claimed.
   scratch copy, check earlier PP cards for the same misread, and report
   before applying anything live. The 12/18 picks stand as the record. Logged
   as its own row in `chart_archive/known_gaps.csv`.
+* **Loader scope (decided):** parse only the clear mile-plus-yards forms
+  ("1m70yds" = 1,830 yards, "1m40yds" = 1,800 yards, and any other "Nm##yds"
+  form that reads cleanly); leave garbled-character distances blank unless
+  they can be proved. Also check the "™OClm" lead for starter optional
+  claiming races. Same rules: scratch copy first, check earlier PP cards,
+  report before applying anything live.

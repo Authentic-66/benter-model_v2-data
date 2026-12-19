@@ -221,6 +221,11 @@ is ambiguous, and guessing a distance wrong is worse than a NULL when
 > 12/18): fix the PP loader for mile-plus-yards distances and the starter
 > optional claiming race type, prove it on a scratch copy, check earlier PP
 > cards for the same misreads, and report before anything is applied live.
+>
+> **Scope decided (Doug, 2026-12-18 night):** parse only clean
+> mile-plus-yards forms ("1m70yds" = 1,830 yd, "1m40yds" = 1,800 yd, any
+> other "Nm##yds" that reads cleanly); garbled-glyph distances stay NULL
+> unless proved. Check the "™OClm" lead for starter optional claiming.
 
 Four of the six (`last_class`, `class_delta`, `last_dist`, `distance_delta`) are
 **redundant** with chart-derived DPv1 features that have full corpus coverage
