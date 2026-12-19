@@ -226,6 +226,14 @@ is ambiguous, and guessing a distance wrong is worse than a NULL when
 > mile-plus-yards forms ("1m70yds" = 1,830 yd, "1m40yds" = 1,800 yd, any
 > other "Nm##yds" that reads cleanly); garbled-glyph distances stay NULL
 > unless proved. Check the "™OClm" lead for starter optional claiming.
+>
+> **Race-type rule decided (Doug, 2026-12-19):** treat "OClm" itself as
+> starter optional claiming ("OC" stays allowance optional claiming) and drop
+> the "™" lead. Basis: a read-only check at the 12/19 card build found all 20
+> DED races since 10/10 whose PP line reads "OClm" were charted
+> STARTEROPTIONALCLAIMING, and the glyph appears on "OC" and "OClm" lines
+> alike. Same rules: scratch copy first, check earlier cards, report before
+> anything goes live.
 
 Four of the six (`last_class`, `class_delta`, `last_dist`, `distance_delta`) are
 **redundant** with chart-derived DPv1 features that have full corpus coverage
