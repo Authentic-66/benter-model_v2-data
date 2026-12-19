@@ -313,14 +313,25 @@ P. Ward 62 starts, 8 W, 25 ITM vs 19.53 (+5.47); J Devin H. Magnon 35, 4 W,
 11 ITM (−0.10); T Rylee Magnon 11, 1 W, 2 ITM (−1.67); T W.B. Calhoun 24, 6
 W, 14 ITM (+5.37). (12/18 card: R4 #3 Girl Thirsty, trainer Ward.)
 
-## Bet-type hits (`DED_bet_type_hits.md`, re-run through 12/17)
+## Bet-type hits (`DED_bet_type_hits.md`, re-run through 12/18)
 
-**PENDING.** The rerun (`PYTHONHASHSEED=0`) started 14:48 and was stopped
-at 15:09 by Claude Code because the machine ran low on memory (three heavy
-jobs had run alongside it). The script writes only at the end, so
-`DED_bet_type_hits.md` is unchanged (still through 12/16, 7a5f4a7). Rerun
-it on its own after tonight's card and fill this section. The 12/17 rows
-are already in `ticket_replay.csv` (above).
+The 12/17 rerun was stopped for low memory (see the 12/17 afternoon note in
+git); it was re-run **on its own on 12/18 night** after the 12/18 close-out
+(`PYTHONHASHSEED=0`), 39 cards, so the table includes 12/18 (see the 12/18
+review for that card).
+
+| source | races | win | place | show | top-2 exacta box | top-1 Pick 3 | top-2 Pick 4 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Model | 321 | 28%, −26% | 48%, −14% | 64%, −8% | 12%, −37% | 3%, −44% | 3 of 74, −67% |
+| Doug | 267 | 30%, −9% | 46%, −22% | 57%, −18% | 15%, −11% | 2%, −52% | 4 of 62, −76% |
+| Don | 323 | 34%, −3% | 52%, −12% | 63%, −9% | 19%, +5% | 4%, +15% | 9 of 75, +6% |
+| Random (7 cards) | 59 | 10%, −71% | 32%, −26% | 41%, −30% | 3%, −78% | 0 of 45 | 0 of 14 |
+
+12/17 changes: model 0 W of 8, trifecta and superfecta box R2 ($30.70,
+$25.60); **Doug** +1 W (R1 $9.60), exacta box $12.40 and trifecta box
+$12.00; **Don** +3 W, superfecta box $25.60 (R5 skipped: a scratched pick);
+**Random** +1 W (R3), exacta box $20.20. No Pick 3/4/5 hit for any source on
+12/17 (early Pick 4 $3,011.25, late $415.40).
 
 ## Notes for information (Doug)
 

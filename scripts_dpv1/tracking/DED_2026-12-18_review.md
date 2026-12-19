@@ -285,7 +285,20 @@ tonight: live 0.4909, shadow 0.4903 (tie).
 
 ## Missing-last-race horses (`missing_last_race_tally.py --to 2026-12-18`)
 
-PENDING (running alone, filled below when it finishes).
+| R | horse | last race | why (tally) | model P(ITM) | odds | fin |
+|---|---|---|---|---|---|---|
+| 6 | #9 Champagne On Ice | BTP 10-03 | no data for track | 0.449 | 4.4 | 6 |
+| 7 | #3 Rockaway Beach | BTP 10-03 | no data for track | 0.320 | 3.5 | 5 |
+
+12/18: data tracks 0; no-data tracks 2 starters, 0 ITM vs 0.8 expected, 0 W
+vs 0.3. The `cards:` line includes 12-18. (The two real BTP shippers above.)
+
+| group (11/04–12/18) | starters | ITM | exp ITM | W | exp W |
+|---|---|---|---|---|---|
+| data tracks | 33 | 11 | 10.0 | 3 | 3.3 |
+| no-data tracks | 99 | **40** | **31.9** | 9 | 10.2 |
+| both | 132 | 51 | 41.8 | 12 | 13.5 |
+| all other starters | 1,676 | 639 | 595.9 | 218 | 199.4 |
 
 ## Key-race STRONG horses (12/18 report)
 
@@ -311,7 +324,24 @@ Calhoun 24, 6 W, 14 ITM (+5.37).
 
 ## Bet-type hits (`DED_bet_type_hits.md`, re-run through 12/18)
 
-PENDING (runs alone after everything else tonight; covers 12/17 and 12/18).
+Re-run 12/18 night **on its own** (`PYTHONHASHSEED=0`), 39 cards, covering
+12/17 and 12/18 (the 12/17 rerun had been stopped for low memory).
+
+| source | races | win | place | show | top-2 exacta box | top-1 Pick 3 | top-2 Pick 4 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Model | 321 | 28%, −26% | 48%, −14% | 64%, −8% | 12%, −37% | 3%, −44% | 3 of 74, −67% |
+| Doug | 267 | 30%, −9% | 46%, −22% | 57%, −18% | 15%, −11% | 2%, −52% | 4 of 62, −76% |
+| Don | 323 | 34%, −3% | 52%, −12% | 63%, −9% | 19%, +5% | 4%, +15% | 9 of 75, +6% |
+| Random (7 cards) | 59 | 10%, −71% | 32%, −26% | 41%, −30% | 3%, −78% | 0 of 45 | 0 of 14 |
+
+12/18 changes: model +3 W (all favourites), exacta and trifecta box R7,
+superfecta box R1; **Doug** +3 W, superfecta box R1, R3, R5, and the top-2
+Pick 4 (R2–R5, 3-4-4-1, $19.50) and Pick 5 (R1–R5, $55.65); **Don** +2 W,
+superfecta box R1, top-2 Pick 4 and Pick 5 (the same sequences); **Random**
+0 W, superfecta box R2 ($14.60). Top-2 Pick 3 hits: model 2 ($40.15),
+Doug 3 and Don 3 ($29.25 each). Don's lines still lead (exacta box +5%,
+top-1 Pick 3 +15%, top-2 Pick 4 +6%, top-2 Pick 5 +9%); everything else
+loses. Small samples; no edge claimed.
 
 ## Notes for information (Doug)
 
