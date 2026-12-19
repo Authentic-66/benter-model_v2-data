@@ -353,3 +353,12 @@ loses. Small samples; no edge claimed.
 * **c.** R4 had two PP-side input misreads: distance (known) and race type
   (new; starter optional claiming read as allowance optional claiming). The
   winner was the model's 3rd either way.
+
+## Doug's answer (12/18 night)
+
+* **R4 race type:** yes, add the misread (PP read allowance optional
+  claiming; the chart says starter optional claiming) to the non-card-day PP
+  loader work, alongside the 1m70yds distance fix. Same rules: prove it on a
+  scratch copy, check earlier PP cards for the same misread, and report
+  before applying anything live. The 12/18 picks stand as the record. Logged
+  as its own row in `chart_archive/known_gaps.csv`.
