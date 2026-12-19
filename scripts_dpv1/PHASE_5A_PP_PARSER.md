@@ -211,6 +211,17 @@ mile-and-fraction headers where Brisnet renders the fraction as a mangled glyph
 is ambiguous, and guessing a distance wrong is worse than a NULL when
 `racing_full.db` already carries exact `distance_yards` from the result charts.
 
+> **Note 2026-12-18 (DED card, nothing changed here yet).** The premise above
+> holds for charted races, not for a pre-race card: on DED 12/18 R4
+> ("1m70yds", the first such DED PP race) the PP load left `distance_yards`
+> NULL, so R4 ran with NULL distance features (the chart later filled 1,830
+> yd). The same R4 line ("™OClm 10000") was also read as allowance optional
+> claiming; the chart says starter optional claiming. Both are logged in
+> `tracking/chart_archive/known_gaps.csv` and queued for a non-card day (Doug
+> 12/18): fix the PP loader for mile-plus-yards distances and the starter
+> optional claiming race type, prove it on a scratch copy, check earlier PP
+> cards for the same misreads, and report before anything is applied live.
+
 Four of the six (`last_class`, `class_delta`, `last_dist`, `distance_delta`) are
 **redundant** with chart-derived DPv1 features that have full corpus coverage
 (`class_score_change_from_last`, `distance_change_bucket`). Their low coverage
