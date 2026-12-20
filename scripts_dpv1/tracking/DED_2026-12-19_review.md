@@ -246,14 +246,22 @@ Random: see the bet-type section below.
 
 ### Doug's bets and bankroll
 
-* **Doug's 12/19 bets and TwinSpires balance: not yet sent** (Doug will send
-  them separately). Nothing for 12/19 is in `doug_bets.csv` or
-  `bankroll.csv` yet.
-* **12/18 refund (+$3.85): still PENDING** in the log. The last entry is
-  the 1:53 PM 12/19 reconcile ($8.28), which noted it had not posted; no
-  later word.
-* The 12/19 refund needs at least $2 bet on the DED card; check when the
-  bets arrive.
+DED bets (reported by Doug 12/20):
+
+| R | bet | cost | result |
+|---|---|---|---|
+| 4 | $0.10 superfecta box 3,4,5,7 (24), 5:47 PM (off 6:11) | $2.40 | lost (3-7-5-1; #4 Timeto Party 5th) |
+
+* DED: $2.40 wagered, $0 back. $2.40 meets the $2 minimum: the **12/19 PP
+  refund (+$3.85) qualified and was received 5:43 AM 12/20**.
+* Other track (personal, out of DED scoring and the replay): RP R2 $2 win
+  #1, 5:29 PM, **won, paid $5.00** (+$3.00).
+* Bankroll: $8.28 (12/19 PP charge posted 1:52 PM; reconciled 1:53 PM) +
+  3.00 (RP R2) − 2.40 (DED R4) = **$8.88 = TwinSpires at 9:39 PM 12/19:
+  RECONCILED**. The 12/18 refund had not posted by then.
+* 12/20: **12/18 refund +3.85 received 5:39 AM** (overdue flag cleared) →
+  $12.73; **12/19 refund +3.85 received 5:43 AM** → **$16.58 = TwinSpires at
+  10:08 AM 12/20: RECONCILED. Nothing pending.**
 
 ## Data issues on the model's top picks (`top_pick_data_issues.csv`)
 

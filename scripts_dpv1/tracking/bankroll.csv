@@ -172,9 +172,16 @@ date,event,amount,balance
 2026-12-18,"DED 12/18 R9 exacta box stake (9,10 x $1, 2 combos, 8:30 PM, lost: 5-6)",-2.00,19.53
 2026-12-18,"RP 12/18 R6 superfecta part-wheel stake (7/1,2/1,2,4,5,7/1-7 x $0.10, 24 combos, 8:50 PM, lost; personal). Day: $5.20 wagered on DED (meets the $2 minimum for the PP refund), $7.60 wagered in all, $9.07 returned, net +1.47",-2.40,17.13
 2026-12-18,CHECK: TwinSpires balance 9:01 PM 12/18 = $17.13 (Doug) = books. RECONCILED,0.00,17.13
-2026-12-18,"DED 12/18 PP refund PENDING, expected (+3.85): 12/18 DED wagering $5.20 meets the $2 minimum. Not posted by 9:01 PM 12/18. Amount 0 until it posts. Still not posted at 1:53 PM 12/19 (Doug)",0.00,17.13
+2026-12-18,"DED 12/18 PP refund PENDING, expected (+3.85): 12/18 DED wagering $5.20 meets the $2 minimum. Not posted by 9:01 PM 12/18. Amount 0 until it posts. Still not posted at 1:53 PM or 9:39 PM 12/19 (Doug). RECEIVED 12/20 5:39 AM (row below); overdue flag cleared",0.00,17.13
 2026-12-18,"WBM 12/18 R11 Super High Five stake (4/7/5/8/1 x $0.20, 1 combo, 9:35 PM, lost; personal; after the 9:01 PM reconcile)",-0.20,16.93
 2026-12-18,"CT 12/18 R8 superfecta box stake (1,5,6,7 x $0.10, 24 combos, 9:39 PM, lost; personal)",-2.40,14.53
 2026-12-18,"RP 12/18 R8 superfecta box stake (2,3,4,6 x $0.10, 24 combos, 9:45 PM, lost; personal). Late 12/18 bets: $5.00 wagered, $0 back",-2.40,12.13
-2026-12-19,"DED 12/19 PP file purchase (ded1219y.pdf, downloaded by 1:53 PM 12/19), POSTED (Doug). Refund needs at least $2 wagered on the 12/19 DED card",-3.85,8.28
+2026-12-19,"DED 12/19 PP file purchase (ded1219y.pdf, charge posted 1:52 PM 12/19 per TwinSpires), POSTED (Doug). Refund needs at least $2 wagered on the 12/19 DED card",-3.85,8.28
 2026-12-19,CHECK: TwinSpires balance 1:53 PM 12/19 = $8.28 (Doug) = books. RECONCILED. The 12/18 refund (+3.85) is still pending (row above),0.00,8.28
+2026-12-19,"RP 12/19 R2 $2 win stake (#1, 5:29 PM; personal)",-2.00,6.28
+2026-12-19,"RP 12/19 R2 win payout (#1 won, $5.00; +$3.00 net; personal)",5.00,11.28
+2026-12-19,"DED 12/19 R4 superfecta box stake (3,4,5,7 x $0.10, 24 combos, 5:47 PM, before the 6:11 off; lost: 3-7-5-1, #4 5th). Day: $2.40 wagered on DED (meets the $2 minimum for the 12/19 PP refund), $4.40 wagered in all, $5.00 returned, net +0.60",-2.40,8.88
+2026-12-19,CHECK: TwinSpires balance 9:39 PM 12/19 = $8.88 (Doug) = books. RECONCILED. The 12/18 refund had not posted by then,0.00,8.88
+2026-12-20,DED 12/18 PP refund RECEIVED 5:39 AM 12/20 (12/18 DED wagering $5.20 qualified); clears the pending row,3.85,12.73
+2026-12-20,DED 12/19 PP refund RECEIVED 5:43 AM 12/20 (12/19 DED wagering $2.40 qualified),3.85,16.58
+2026-12-20,CHECK: TwinSpires balance 10:08 AM 12/20 = $16.58 (Doug) = books. RECONCILED; nothing pending,0.00,16.58
