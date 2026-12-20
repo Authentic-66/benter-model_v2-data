@@ -274,7 +274,18 @@ missing); R4 #4 Timeto Party carried the display-only speed figure warning
 
 ## Missing-last-race horses (`missing_last_race_tally.py --to 2026-12-19`)
 
-_(pending: the tally is running.)_
+None on 12/19: data tracks 0, no-data tracks 0 (every horse's last race
+is in the DB; no shippers). The `cards:` line includes 12-19.
+
+| group (11/04–12/19) | starters | ITM | exp ITM | W | exp W |
+|---|---|---|---|---|---|
+| data tracks | 33 | 11 | 10.0 | 3 | 3.3 |
+| no-data tracks | 99 | **40** | **31.9** | 9 | 10.2 |
+| both | 132 | 51 | 41.8 | 12 | 13.5 |
+| all other starters | 1,753 | 666 | 622.4 | 227 | 208.3 |
+
+The meet groups are unchanged from 12/18; only "all other starters" grew
+(+77 starters, +27 ITM vs +26.5 expected).
 
 ## Key-race STRONG horses (12/19 report)
 
