@@ -354,3 +354,20 @@ still lead (exacta box +4%, top-1 Pick 3 +11%, top-2 Pick 4 +4%, top-2 Pick
 * **c.** R2: the model's #1 and the favourite (Simplexity, 3.2) was eased.
   The race was the "OClm" race type misread; the winner (7.3-1) was the
   model's 4th.
+
+## Schedule (Doug, 2026-12-20)
+
+* Break until the next card. **DED races Wed 12/23 and Thu 12/24**, then
+  stops for the holidays and **resumes Wed 2027-01-06**.
+* State going in: everything for 12/19 scored and committed; bankroll
+  **$16.58 RECONCILED** (10:08 AM 12/20), nothing pending; side-by-side
+  streak **3 of 14** (12/23 would be 4 if clean); shadow forward test **9 of
+  20** cards; post-test high-confidence log at #42; short-price test 21 of
+  100; Random control 8 cards. Model on HOLD.
+* Non-card-day work still queued (report before anything goes live): PP
+  loader mile-plus-yards parsing and the "OClm" = starter optional claiming
+  rule (scratch copy, earlier-card check); propose (not build) a
+  no-data-track shipper warning.
+* At 12/23: the card's PP charge and refund rules as usual; the 12/23 chart
+  is scored at the 12/24 build; 12/24 is scored on or after its chart
+  (there is no next-day card until 1/06).
