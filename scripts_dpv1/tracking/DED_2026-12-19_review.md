@@ -319,7 +319,22 @@ Devin H. Magnon 35, 4 W, 11 ITM (−0.10); T Rylee Magnon 11, 1 W, 2 ITM
 
 ## Bet-type hits (`DED_bet_type_hits.md`, re-run through 12/19)
 
-_(pending: to be re-run on its own after the tally.)_
+Re-run 12/19 night **on its own** (`PYTHONHASHSEED=0`), 40 cards, after the
+missing-last-race tally had finished.
+
+| source | races | win | place | show | top-2 exacta box | top-1 Pick 3 | top-2 Pick 4 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Model | 330 | 28%, −26% | 48%, −15% | 63%, −10% | 12%, −38% | 3%, −46% | 3 of 76, −68% |
+| Doug | 276 | 29%, −11% | 45%, −23% | 57%, −19% | 15%, −13% | 2%, −53% | 4 of 64, −77% |
+| Don | 332 | 33%, −5% | 51%, −14% | 64%, −9% | 19%, +4% | 4%, +11% | 9 of 77, +4% |
+| Random (8 cards) | 68 | 10%, −66% | 31%, −31% | 41%, −29% | 3%, −81% | 0 of 52 | 0 of 16 |
+
+12/19 changes: model +2 W, exacta box R6, superfecta box R1; **Doug** +1 W,
+exacta box R6, superfecta box R1; **Don** +1 W, exacta box R7, trifecta box
+R8 and R9, top-2 Pick 3 R7–R9 ($38.30); **Random** +1 W ($11.20), no box
+hits. No top-2 Pick 4 or Pick 5 hit for anyone (the R6 DQ). Don's lines
+still lead (exacta box +4%, top-1 Pick 3 +11%, top-2 Pick 4 +4%, top-2 Pick
+5 +6%); everything else loses. Small samples; no edge claimed.
 
 ## Notes for information (Doug)
 
