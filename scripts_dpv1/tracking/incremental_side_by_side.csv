@@ -23,3 +23,4 @@ run_at,night,track,step,side_mode,reason,seeds_new,seeds_changed,seeds_removed,a
 2026-12-17T21:03:34+00:00,2026-12-17,DED,card,incremental,ok,123,0,63,1,123,82932,49.7,333801,333801,0,0,0,0,True,64,0,clean,1,
 2026-12-18T20:36:21+00:00,2026-12-18,DED,card,incremental,ok,132,0,64,6,132,84044,65.4,333869,333869,0,0,0,0,True,72,0,clean,2,
 2026-12-19T20:10:00+00:00,2026-12-19,DED,card,incremental,ok,147,0,72,1,147,84070,49.1,333944,333944,0,0,0,0,True,79,0,clean,3,
+2026-12-22T00:35:20+00:00,2026-12-22,DED,card,incremental,ok,222,0,79,29,222,90704,57.9,334087,334087,0,0,0,0,True,80,0,clean,4,
