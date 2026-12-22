@@ -40,4 +40,5 @@ is pending**.
 Bankroll: $16.58 − 1.40 (GP 12/20 R5, two Pick 6 tickets, personal; the OP
 R1 superfecta was cancelled, no charge) = $15.18; − 3.85 (12/21 PP, posted
 3:44 PM) = $11.33; − 3.80 (DED R8) = **$7.53 = TwinSpires at 6:14 PM 12/21:
-RECONCILED**. Then the 12/22 PP (−3.85) → **$3.68**.
+RECONCILED**. Then the 12/22 PP (−3.85, posted) → **$3.68 = TwinSpires at
+6:53 PM 12/21: RECONCILED**. The 12/21 refund is still pending.

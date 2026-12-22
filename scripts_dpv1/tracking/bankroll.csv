@@ -193,4 +193,5 @@ date,event,amount,balance
 2026-12-21,"DED 12/21 R8 exacta box stake (4,6 x $1, 4:25 PM, before the 4:27 off; lost: 7-1). Day: $3.80 wagered on DED (meets the $2 minimum for the 12/21 PP refund), $0 returned",-2.00,7.53
 2026-12-21,CHECK: TwinSpires balance 6:14 PM 12/21 = $7.53 (Doug) = books. RECONCILED,0.00,7.53
 2026-12-21,"DED 12/21 PP refund PENDING, expected (+3.85): 12/21 DED wagering $3.80 meets the $2 minimum. Amount 0 until it posts",0.00,7.53
-2026-12-21,"DED 12/22 PP file purchase (ded1222y.pdf, downloaded 6:15 PM 12/21, after the 6:14 PM reconcile). Refund needs at least $2 wagered on the 12/22 DED card",-3.85,3.68
+2026-12-21,"DED 12/22 PP file purchase (ded1222y.pdf, downloaded 6:15 PM 12/21, after the 6:14 PM reconcile). POSTED by 6:53 PM 12/21 (Doug). Refund needs at least $2 wagered on the 12/22 DED card",-3.85,3.68
+2026-12-21,CHECK: TwinSpires balance 6:53 PM 12/21 = $3.68 (Doug) = books. RECONCILED. The 12/21 refund (+3.85) is still pending (row above),0.00,3.68

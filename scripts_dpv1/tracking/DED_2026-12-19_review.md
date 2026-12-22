@@ -357,6 +357,10 @@ still lead (exacta box +4%, top-1 Pick 3 +11%, top-2 Pick 4 +4%, top-2 Pick
 
 ## Schedule (Doug, 2026-12-20)
 
+> **SUPERSEDED 2026-12-21 (Doug):** the DED calendar flyer was wrong. Equibase
+> shows 12/21, 12/22, 12/23 and 12/28; January dates are not posted, so the
+> 1/06 restart is dropped until Doug confirms. See `DED_2026-12-22_review.md`.
+
 * Break until the next card. **DED races Wed 12/23 and Thu 12/24**, then
   stops for the holidays and **resumes Wed 2027-01-06**.
 * State going in: everything for 12/19 scored and committed; bankroll
