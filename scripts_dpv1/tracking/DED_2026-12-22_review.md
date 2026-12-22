@@ -31,3 +31,25 @@ Model on HOLD.
   RECONCILED**.
 * 12/21 refund (+$3.85) still pending. The 12/22 refund needs at least $2
   wagered on the 12/22 DED card.
+
+## To do after the races (handoff, written before scoring)
+
+1. **Picks:** Doug's and Don's had not been logged when this was written. If
+   they arrive after 1:15 PM CT, confirm with Doug when they were made
+   before marking any race valid; otherwise log them as MISSING.
+2. **Chart:** RUNBOOK section A with `DED122226USA.pdf`, then
+   `shadow_card.py chart` (card #10), score, and the usual checklist.
+3. **Grade:** post-test #43 (R3 #1) and #44 (R8 #8); the three reranker rows
+   (R1, R2, R9, record only); Random; the short-price test; consensus; watch
+   list (all in R8: #3 and #6 Ward, #8 Calhoun); STRONG key-race horses.
+4. **Look at:** R2 #7 Spamalot (live 55.0, 2nd; shadow 33.5, 5th, because
+   only the shadow has its newer races) and R6 #8 Pollito Tito. R4 #4 Mr.
+   Sensei and R6 #5 Ambrose have 1 start each in the live DB, but at least 10
+   in the PP. R7: the PP has J. Hernandez on #1 and #11 and E. Del Cid on #4
+   and #12, so check for late jockey changes.
+5. **Bankroll:** from $3.68: 12/21 refund (+$3.85) when posted, Doug's 12/22
+   bets, and whether they reach $2 on DED for the 12/22 refund.
+6. **One at a time, after scoring:** missing-last-race tally, then the
+   bet-type rerun.
+7. **Next card 12/23:** load the 12/22 chart before building; check the PP's
+   first-post time (side-by-side 5 of 14 if clean; shadow card #11).
