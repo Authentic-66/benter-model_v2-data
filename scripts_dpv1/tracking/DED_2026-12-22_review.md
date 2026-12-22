@@ -14,7 +14,10 @@ Model on HOLD.
 * Shadow card #10: no #1 differences.
 * Random: made 6:25 PM CT 12/21 (5c83133).
 * No-data shippers: R2 #7 Spamalot (CNL 7/23), R6 #8 Pollito Tito (RP 11/11).
-* **Doug and Don:** picks to come from Doug before 1:15 PM CT.
+* **Doug:** picks logged from `DED_Picks.xlsx` (sheet 12.22.26, saved 9:27 AM
+  CT 12/22), before first post: all 9 races valid. Same #1 as the model in R4
+  (#9), R5 (#2) and R7 (#5); consensus there only if Don's #1 also matches.
+* **Don:** not received yet (picks, POD, Pick 4s).
 
 ## Schedule (corrected by Doug, 2026-12-21)
 
@@ -34,8 +37,8 @@ Model on HOLD.
 
 ## To do after the races (handoff, written before scoring)
 
-1. **Picks:** Doug's and Don's had not been logged when this was written. If
-   they arrive after 1:15 PM CT, confirm with Doug when they were made
+1. **Picks:** Doug's are logged; Don's had not arrived when this was written.
+   If they arrive after 1:15 PM CT, confirm with Doug when they were made
    before marking any race valid; otherwise log them as MISSING.
 2. **Chart:** RUNBOOK section A with `DED122226USA.pdf`, then
    `shadow_card.py chart` (card #10), score, and the usual checklist.
