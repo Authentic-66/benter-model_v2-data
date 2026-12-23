@@ -203,5 +203,7 @@ date,event,amount,balance
 2026-12-22,"DED 12/22 R8 superfecta box stake (1,2,7,8 x $0.10, 24 combos, 4:27 PM, before the 4:31 off; lost: 8-5-7-1)",-2.40,10.33
 2026-12-22,"DED 12/22 R9 superfecta part-wheel stake (5,9/5,9/2-4,9/1-4,6-9 x $0.10, 36 combos, 4:54 PM, before the 4:55 off; lost: 3-2-5-9). Day: $9.60 wagered on DED (meets the $2 minimum for the 12/22 PP refund), $9.20 returned, net -0.40",-3.60,6.73
 2026-12-22,CHECK: TwinSpires balance 5:18 PM 12/22 = $6.73 (Doug) = books. RECONCILED,0.00,6.73
-2026-12-22,"DED 12/22 PP refund PENDING, expected (+3.85): 12/22 DED wagering $9.60 meets the $2 minimum. Amount 0 until it posts",0.00,6.73
-2026-12-22,"DED 12/23 PP file purchase (ded1223y.pdf, downloaded by 5:21 PM 12/22, after the 5:18 PM reconcile), per Doug. Refund needs at least $2 wagered on the 12/23 DED card",-3.85,2.88
+2026-12-22,"DED 12/22 PP refund PENDING, expected (+3.85): 12/22 DED wagering $9.60 meets the $2 minimum. Amount 0 until it posts. RECEIVED by 10:44 AM 12/23, +3.85 (row below)",0.00,6.73
+2026-12-22,"DED 12/23 PP file purchase (ded1223y.pdf, downloaded by 5:21 PM 12/22, after the 5:18 PM reconcile), per Doug. POSTED by 10:44 AM 12/23 (Doug). Refund needs at least $2 wagered on the 12/23 DED card",-3.85,2.88
+2026-12-23,DED 12/22 PP refund RECEIVED by 10:44 AM 12/23 (12/22 DED wagering $9.60 qualified; Doug); clears the pending row,3.85,6.73
+2026-12-23,CHECK: TwinSpires balance 10:44 AM 12/23 = $6.73 (Doug) = books. RECONCILED. Nothing pending; the 12/23 PP refund needs at least $2 wagered on the 12/23 DED card,0.00,6.73

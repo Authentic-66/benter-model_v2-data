@@ -31,9 +31,18 @@ Model on HOLD.
 * **Key-race STRONG, 26:** R1 #1; R2 #2; R3 #3; R4 #1, #2, #4, #7, #8; R5 #1,
   #2, #3, #5, #8, #9; R6 #2, #3, #9; R7 #6, #8, #9; R8 #3, #10; R9 #3, #5, #9,
   #12. (R3 #1's last race is not on file.)
-* **Doug, Don:** not received yet.
+* **Doug** (sent 10:42 AM CT, before post): R1 6-1-5-3, R2 5-4-7-2, R3 5-3-7-2,
+  R4 2-5-1-6, R5 7-3-9-5, R6 5-1-4-7, R7 5-3-9-8, R8 5-10-6-2, R9 1-4-3-10.
+* **Don** (received 10:42 AM CT, before post): R1 1-5-6-3, R2 2-4-3-5, R3
+  5-3-7-1, R4 5-1-2-3, R5 9-7-3-5, R6 5-1-7-8, R7 3-5-6-8, R8 10-2-5-6, R9
+  1-4-9-3. POD R8 #10 Moonie Pie (8-1). EP4 R2-R5 2,4 / 1,3,5,7 / 1,2,5 / 7,9
+  (48 combos, $24). LP4 R6-R9 1,5 / 3,5 / 2,5,10 / 1,4,9 (36 combos, $18).
+* **Consensus before scratches, 2:** R6 #5 Sand Street and R9 #1 Little Miss
+  Jess (also a high-confidence #1). Rows go in `consensus_top1.csv` at scoring,
+  after scratches.
 
 ## Bankroll
 
-* 12/23 PP charge logged: $6.73 − 3.85 = **$2.88**. The 12/22 refund (+$3.85)
-  is pending. The 12/23 refund needs at least $2 wagered on the 12/23 DED card.
+* The 12/22 refund (+$3.85) and the 12/23 PP charge (-$3.85) have both posted.
+  TwinSpires 10:44 AM 12/23 = **$6.73** = books, **RECONCILED**. Nothing pending.
+* The 12/23 refund needs at least $2 wagered on the 12/23 DED card.
