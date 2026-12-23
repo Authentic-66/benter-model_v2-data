@@ -23,6 +23,14 @@ Model on HOLD.
   Bossier City Run, R9 #6 Get My Money, R9 #10 Miss Genevieve.
 * Race types and distances: all 9 match the PP headers; no OClm race, no
   mile-and-yards distance.
+* Other input notes: R1 #1 Hedge, R5 #7 North Lake Kate and R6 #3 Runhappy
+  d'Oro have 3-4 starts in the live DB but at least 10 in the PP; R9 #12 Fully
+  Blessed has a 28.5-length DB margin (last race, likely an eased horse behind).
+* **Shadow card #11:** #1 differs in **R7** only: live #3 C Note Gia (63.4; #5
+  55.9), shadow #5 Cincy's Player (62.0; #3 60.0).
+* **Key-race STRONG, 26:** R1 #1; R2 #2; R3 #3; R4 #1, #2, #4, #7, #8; R5 #1,
+  #2, #3, #5, #8, #9; R6 #2, #3, #9; R7 #6, #8, #9; R8 #3, #10; R9 #3, #5, #9,
+  #12. (R3 #1's last race is not on file.)
 * **Doug, Don:** not received yet.
 
 ## Bankroll
