@@ -46,3 +46,29 @@ Model on HOLD.
 * The 12/22 refund (+$3.85) and the 12/23 PP charge (-$3.85) have both posted.
   TwinSpires 10:44 AM 12/23 = **$6.73** = books, **RECONCILED**. Nothing pending.
 * The 12/23 refund needs at least $2 wagered on the 12/23 DED card.
+
+## To do after the races (handoff, written before scoring)
+
+1. **Picks:** Doug's, Don's and Random's are all logged before post (65e4746,
+   c5eaa42). If Doug changes one, score the change only if it was made before
+   that race's chart off time.
+2. **Chart:** RUNBOOK section A with the 12/23 chart, then `shadow_card.py
+   chart` (card #11), score, and the usual checklist (scratches against Doug's
+   list, DNFs, DQs, dead heats, late jockey changes).
+3. **Grade:** post-test #45-50 (R1 #1, R2 #4, R3 #3, R4 #2, R7 #3, R9 #1; if a
+   #1 is scratched, the next horse takes its place only if its own logged
+   P(ITM) is over 60); consensus after scratches (R6 #5 and R9 #1 before
+   scratches); the short-price test; Random; the reranker row (R8, record
+   only); watch list; the 26 STRONG horses; the real shipper R3 #1.
+4. **Don's tickets:** POD R8 #10, EP4 and LP4 are in `don_bets.csv` as "Not
+   graded yet"; replace that note. A scratched pick runs as the post-time
+   favourite.
+5. **Look at:** R7, the only race where the shadow #1 differs (live #3, shadow
+   #5; Don has #3, Doug #5).
+6. **Bankroll:** from $6.73: Doug's 12/23 bets, and whether they reach $2 on
+   DED for the 12/23 refund.
+7. **One at a time, after scoring:** missing-last-race tally (about 25 min),
+   then the bet-type rerun (about 35 min, run alone).
+8. **Next card 12/28:** load the 12/23 chart before building; check the PP's
+   first-post time (side-by-side 6 of 14 if clean; shadow card #12). January
+   dates were not posted as of 12/21.
