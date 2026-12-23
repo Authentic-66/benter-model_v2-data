@@ -1,9 +1,9 @@
 type,name,window,first_date,starts,wins,itm,win_pct,itm_pct,roi_2_win,logged_starts,model_sum_p_itm,logged_actual_itm,itm_minus_model
-trainer,Ronnie P. Ward,2026 meet,2026-10-10,66,8,25,0.121,0.379,-0.541,66,20.47,25,4.53
-trainer,Ronnie P. Ward,all DED in DB,2021-01-05,767,65,263,0.085,0.343,-0.417,66,20.47,25,4.53
+trainer,Ronnie P. Ward,2026 meet,2026-10-10,67,8,25,0.119,0.373,-0.548,67,20.85,25,4.15
+trainer,Ronnie P. Ward,all DED in DB,2021-01-05,768,65,263,0.085,0.342,-0.417,67,20.85,25,4.15
 jockey,Devin H. Magnon,2026 meet,2026-10-10,35,4,11,0.114,0.314,0.137,35,11.1,11,-0.1
 jockey,Devin H. Magnon,all DED in DB,2021-01-04,663,68,261,0.103,0.394,-0.244,35,11.1,11,-0.1
 trainer,Rylee Magnon,2026 meet,2026-10-14,11,1,2,0.091,0.182,1.036,11,3.67,2,-1.67
 trainer,Rylee Magnon,all DED in DB,2021-01-04,261,35,124,0.134,0.475,-0.128,11,3.67,2,-1.67
-trainer,W.B. Calhoun,2026 meet,2026-10-10,24,6,14,0.25,0.583,0.162,24,8.63,14,5.37
-trainer,W.B. Calhoun,all DED in DB,2021-01-12,213,44,101,0.207,0.474,-0.04,24,8.63,14,5.37
+trainer,W.B. Calhoun,2026 meet,2026-10-10,25,7,15,0.28,0.6,0.192,25,9.36,15,5.64
+trainer,W.B. Calhoun,all DED in DB,2021-01-12,214,45,102,0.21,0.477,-0.036,25,9.36,15,5.64

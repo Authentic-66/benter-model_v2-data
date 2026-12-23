@@ -192,6 +192,15 @@ date,event,amount,balance
 2026-12-21,"DED 12/21 R8 superfecta part-wheel stake (4,6/4,6/1,5,7/1,3-7 x $0.10, 18 combos, 4:24 PM, before the 4:27 off; lost: 7-1-4-5)",-1.80,9.53
 2026-12-21,"DED 12/21 R8 exacta box stake (4,6 x $1, 4:25 PM, before the 4:27 off; lost: 7-1). Day: $3.80 wagered on DED (meets the $2 minimum for the 12/21 PP refund), $0 returned",-2.00,7.53
 2026-12-21,CHECK: TwinSpires balance 6:14 PM 12/21 = $7.53 (Doug) = books. RECONCILED,0.00,7.53
-2026-12-21,"DED 12/21 PP refund PENDING, expected (+3.85): 12/21 DED wagering $3.80 meets the $2 minimum. Amount 0 until it posts",0.00,7.53
+2026-12-21,"DED 12/21 PP refund PENDING, expected (+3.85): 12/21 DED wagering $3.80 meets the $2 minimum. Amount 0 until it posts. RECEIVED overnight, +3.85 (row below)",0.00,7.53
 2026-12-21,"DED 12/22 PP file purchase (ded1222y.pdf, downloaded 6:15 PM 12/21, after the 6:14 PM reconcile). POSTED by 6:53 PM 12/21 (Doug). Refund needs at least $2 wagered on the 12/22 DED card",-3.85,3.68
 2026-12-21,CHECK: TwinSpires balance 6:53 PM 12/21 = $3.68 (Doug) = books. RECONCILED. The 12/21 refund (+3.85) is still pending (row above),0.00,3.68
+2026-12-21,"WBM 12/21 R6 $0.20 Pick 5 stake (2/10/5/6/4, 1 combo, 7:35 PM, lost; personal; after the 6:53 PM reconcile)",-0.20,3.48
+2026-12-21,"WBM 12/21 R6 $0.20 Pick 5 stake (7/10/6/9/6, 1 combo, 7:37 PM, lost; personal)",-0.20,3.28
+2026-12-22,"DED 12/21 PP refund RECEIVED overnight 12/21-22 (12/21 DED wagering $3.80 qualified; in the balance, not shown in the TwinSpires history view); clears the pending row",3.85,7.13
+2026-12-22,"DED 12/22 R5 superfecta part-wheel stake (2,7,9/2,7,9/2,7,9/1-9 x $0.10, 36 combos, 3:06 PM, before the 3:10 off)",-3.60,3.53
+2026-12-22,DED 12/22 R5 superfecta payout (7-2-9-8; TwinSpires $9.20; chart $9.24; +$5.60 net),9.20,12.73
+2026-12-22,"DED 12/22 R8 superfecta box stake (1,2,7,8 x $0.10, 24 combos, 4:27 PM, before the 4:31 off; lost: 8-5-7-1)",-2.40,10.33
+2026-12-22,"DED 12/22 R9 superfecta part-wheel stake (5,9/5,9/2-4,9/1-4,6-9 x $0.10, 36 combos, 4:54 PM, before the 4:55 off; lost: 3-2-5-9). Day: $9.60 wagered on DED (meets the $2 minimum for the 12/22 PP refund), $9.20 returned, net -0.40",-3.60,6.73
+2026-12-22,CHECK: TwinSpires balance 5:18 PM 12/22 = $6.73 (Doug) = books. RECONCILED,0.00,6.73
+2026-12-22,"DED 12/22 PP refund PENDING, expected (+3.85): 12/22 DED wagering $9.60 meets the $2 minimum. Amount 0 until it posts",0.00,6.73
