@@ -280,7 +280,21 @@ scratched. Meet tally: Ward 67 starts, 8 W, 25 ITM vs 20.85 (+4.15); Calhoun
 
 ## Bet-type hits (`DED_bet_type_hits.md`, re-run through 12/22)
 
-Pending: the rerun is in progress.
+Re-run 12/22 night **on its own** (`PYTHONHASHSEED=0`), 41 cards, after the
+missing-last-race tally had finished.
+
+| source | races | win | place | show | top-2 exacta box | top-1 Pick 3 | top-2 Pick 4 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Model | 339 | 27%, −27% | 48%, −15% | 63%, −10% | 12%, −40% | 3%, −47% | 3 of 78, −69% |
+| Doug | 285 | 29%, −8% | 45%, −23% | 57%, −19% | 15%, −15% | 2%, −55% | 4 of 66, −78% |
+| Don | 341 | 33%, −4% | 52%, −13% | 64%, −9% | 19%, **+3%** | 4%, **+8%** | 9 of 79, **+1%** |
+| Random (9 cards) | 77 | 13%, −54% | 32%, −29% | 45%, −23% | 4%, −74% | 0 of 59 | 0 of 18 |
+
+12/22 changes: model +2 W and two superfecta boxes (that line −30%, from −35%);
+Doug +2 W and a trifecta box; Don +4 W, exacta, trifecta and superfecta boxes;
+Random +3 W and an exacta box. No Pick 3, 4 or 5 hit for anyone. Only Don's
+lines are still at or above break-even (exacta box +3%, top-1 Pick 3 +8%, top-2 Pick 4 +1%,
+top-2 Pick 5 +3%), all lower than on 12/19. Small samples; no edge claimed.
 
 ## Schedule
 
