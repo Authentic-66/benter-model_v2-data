@@ -303,7 +303,22 @@ unchanged.
 
 ## Bet-type hits (`DED_bet_type_hits.md`, re-run through 12/23)
 
-Pending: the rerun is in progress.
+Re-run 12/24 **on its own** (`PYTHONHASHSEED=0`), 42 cards, after the
+missing-last-race tally had finished.
+
+| source | races | win | place | show | top-2 exacta box | top-1 Pick 3 | top-2 Pick 4 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Model | 348 | 28%, −26% | 47%, −16% | 62%, −11% | 11%, −41% | 3%, −48% | 4 of 80, −65% |
+| Doug | 294 | 29%, −8% | 45%, −24% | 57%, −18% | 15%, −17% | 2%, −56% | 4 of 68, −78% |
+| Don | 350 | 33%, −5% | 52%, −13% | 64%, −9% | 19%, **+1%** | 4%, **+6%** | 9 of 81, −2% |
+| Random (10 cards) | 86 | 14%, −52% | 33%, −30% | 45%, −24% | 5%, −63% | 0 of 66 | 0 of 20 |
+
+12/23 changes: model +3 W, a trifecta box, four top-2 Pick 3s, the early top-2
+Pick 4 and the early top-2 Pick 5 ($205.90; that line −63%, from −78%); Doug +3
+W, two superfecta boxes, an exacta box and a top-2 Pick 3; Don +3 W, one box of
+each kind and a top-2 Pick 3; Random +2 W and one box of each kind. Only three
+of Don's lines are above break-even (exacta box +1%, top-1 Pick 3 +6%, top-2 Pick
+5 +1%), all lower than on 12/22. Small samples; no edge claimed.
 
 ## Schedule
 
