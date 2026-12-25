@@ -357,7 +357,7 @@ still lead (exacta box +4%, top-1 Pick 3 +11%, top-2 Pick 4 +4%, top-2 Pick
 
 ## Schedule (Doug, 2026-12-20)
 
-> **SUPERSEDED 2026-12-21 (Doug):** the DED calendar flyer was wrong. Equibase
+> **SUPERSEDED 2026-12-21 (Doug):** ~~the DED calendar flyer was wrong~~ (CORRECTED 2026-12-25: this schedule note was wrong, not the flyer; see `DED_2026-12-28_review.md`). Equibase
 > shows 12/21, 12/22, 12/23 and 12/28; January dates are not posted, so the
 > 1/06 restart is dropped until Doug confirms. See `DED_2026-12-22_review.md`.
 
