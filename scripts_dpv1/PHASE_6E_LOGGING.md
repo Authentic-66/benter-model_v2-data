@@ -4461,3 +4461,9 @@ Report: `candidate_loader_fix/REPORT_2026-12-25.md`; proofs: `candidate_loader_f
 * **Backups:** `racing_full.db`, `shadow.db`, `archive.db` each `.pre-loaderfix1225.bak` (sha256 =
   source, integrity ok); code in `D:/Benter Model_v2 Data/loaderfix_backup_20261225/`; plus
   `load_chart.py`'s 15 per-chart live backups (about 12 GB).
+* **15 per-chart backups deleted 2026-12-25 (Doug's OK)**, 12,223,258,624 bytes (11.4 GiB;
+  `racing_full.db.pre-<trk><mmdd>res.bak` for LAD 1, MNR 1, CT 4, FG 4, GP 5; each checked against
+  its `.json` record: created 2026-12-25, not DED; the committed `.json` records stay). Checked
+  first: live `pre-loaderfix1225.bak` sha256 ebe4de0531d4... = its record, integrity ok, counts
+  5,073 / 44,900 / 334,146 = pre-change live. Nothing else in `scripts/` removed: 40 `ded*-run.bak`,
+  40 `pre-ded*res.bak` and every other backup stay. D: free 619.6 -> 631.0 GiB.
