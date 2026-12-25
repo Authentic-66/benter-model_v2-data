@@ -19,6 +19,9 @@ Order (Doug, 2026-12-14) only decides the set a file lands in:
 Live-track calendar: a date counts when a PP running line or a chart's Last Raced field shows racing there
 ("confirmed"), or when it is the track's usual race day (2026 weekdays of the last three loaded weeks, plus
 the days it raced in the same week of 2025 while its 2025 season was running). ELP/EVD/LAD: confirmed only.
+Where race_dates_*.csv covers a track and date (a published calendar), that decides instead: a date on it is
+listed, a date it does not show (holidays, end of season) is left out and reported (12/25/2026).
+Horses entered at DED but scratched count too (12/25/2026): "entered, scratched" in the reason, after the starters.
 The 90-starter missing-last-race tally (--mlr-json) is used as a cross-check only.
 
     python scripts_dpv1/hand_downloads/priority_list.py --mlr-json <tally.json> --pp-lines <pp_lines.json>
@@ -79,6 +82,16 @@ def equibase_name(trk, d, tr):
     return f"{trk}{d[5:7]}{d[8:10]}{d[2:4]}{ctry}.pdf"
 
 
+def published_dates():
+    """race_dates_*.csv -> ({(track, date) racing}, {track: (first, last)}) from a published calendar."""
+    on, span = set(), {}
+    for f in sorted(HERE.glob("race_dates_*.csv")):
+        for r in csv.DictReader(open(f, encoding="utf-8")):
+            span[r["track"]] = (r["first"], r["last"])
+            on |= {(r["track"], f"{r['first'][:8]}{int(x):02d}") for x in r["race_dates"].split()}
+    return on, span
+
+
 def starters_run(db):
     """(date, race, pgm) of every DED runner this meet (the chart keeps only the horses that ran)."""
     return {(d, rn, str(p)) for d, rn, p in db.execute(
@@ -118,6 +131,10 @@ def main():
         if h["lines"]:
             t, d = h["lines"][0][:2]
             lastrace[(t, d)].append((h["race_date"], h["race"], h["pgm"], h["horse"]))
+    entered = defaultdict(list)                        # same, for horses entered but scratched
+    for h in pp:
+        if h["lines"] and (h["race_date"], h["race"], str(h["pgm"])) not in ran:
+            entered[tuple(h["lines"][0][:2])].append((h["race_date"], h["race"], h["pgm"], h["horse"]))
     usage = Counter()                                  # track -> DED starts whose last race was there
     for (t, d), hs in lastrace.items():
         usage[t] += len(hs)
@@ -148,7 +165,8 @@ def main():
 
     # ---- live-track calendar: dates after the track's last loaded chart
     W = "Mon Tue Wed Thu Fri Sat Sun".split()
-    alast, cal = {}, {}
+    alast, cal, dark = {}, {}, []
+    pub_on, pub_span = published_dates()
     for trk in sorted(DB8):
         mine = sorted(d for t, d in held if t == trk)
         last = mine[-1]
@@ -161,7 +179,13 @@ def main():
         out = []
         while d.isoformat() <= yday:
             ds, d25 = d.isoformat(), (d - timedelta(days=364)).isoformat()
-            if (trk, ds) in evidence:
+            lo, hi = pub_span.get(trk, ("9", "0"))
+            if lo <= ds <= hi:                         # a published calendar covers this date: it decides
+                if (trk, ds) in pub_on or (trk, ds) in evidence:
+                    out.append((ds, "race date on the published calendar"))
+                elif d.weekday() in recent:
+                    dark.append((trk, ds))
+            elif (trk, ds) in evidence:
                 out.append((ds, "confirmed: " + ("PP running line" if (trk, ds) in ev_pp else "chart Last Raced field")))
             elif trk == "FG" and d.weekday() >= 3:     # FG races Thu-Sun; from 11/19, any date not loaded
                 out.append((ds, f"usual day ({W[d.weekday()]}); unconfirmed: skip if Equibase has no chart"))
@@ -197,6 +221,13 @@ def main():
         add(section, *k, f"Kentucky: in the PP lines (not the last race) of {len(ky_any[k])} DED starter(s): "
             + ", ".join(sorted(ky_any[k])[:6]) + (" ..." if len(ky_any[k]) > 6 else ""))
 
+    ent = sorted((k for k in entered if k not in held and k not in lastrace),
+                 key=lambda k: (-len({x[3] for x in entered[k]}), -int(k[1].replace("-", ""))))
+
+    def ent_add(section, k):
+        add(section, *k, f"last race of {len({x[3] for x in entered[k]})} horse(s) entered at DED, scratched: "
+            + "; ".join(f"{c[5:]} R{r} #{p} {n}" for c, r, p, n in sorted(entered[k])))
+
     while any(pool.values()):                          # every missing last race fits in set 1 (7 on 12/14)
         for t in track_order:
             if pool[t] and len(rows) < SET:
@@ -204,6 +235,8 @@ def main():
                 add("1 last race", *k, who(k))
         if len(rows) >= SET:
             break
+    while ent and len(rows) < SET:
+        ent_add("1 last race", ent.pop(0))
     while ky_more and len(rows) < SET:
         ky_add("1 Kentucky", ky_more.pop(0))
     n1 = len(rows)
@@ -213,18 +246,22 @@ def main():
             if pool[t]:
                 k = pool[t].pop(0)
                 add("2 last race", *k, who(k))
+    for k in ent:
+        ent_add("2 last race", k)
     for k in ky_more:
         ky_add("2 Kentucky", k)
     # ---- confirmed live-track dates not yet listed (ELP/EVD/LAD: confirmed only), open known gaps
     for trk in ("DED", "ELP", "EVD", "LAD", "FG"):
         for ds, why in cal[trk]:
             add("3 other", trk, ds, why)
+    unread = []
     for t, d, stt in _known_gaps():
         if stt == "open" and len(d) == 10:
             inb = Path("D:/Benter Model_v2 Data/hand_downloads/inbox") / f"{d.replace('-', '')}-usa-{t.lower()}-a-d.standard.pdf"
+            if inb.exists():                           # downloaded already; the parser cannot read it
+                unread.append((t, d))
+                continue
             add("3 other", t, d, "known_gaps.csv (open)" + (
-                "; already downloaded and in the inbox, but the parser cannot read it (FanDuel-era header): needs "
-                "parser work, no download" if inb.exists() else
                 "; the copy on disk is damaged: download again and save over it" if (t, d) in disk else ""), damaged=True)
     kg_ranges = [(t, d) for t, d, stt in _known_gaps() if stt == "open" and len(d) != 10]
     # ---- last: CT, GP, MNR catch-up since 11/14, in date order (training data, not DED cards)
@@ -270,9 +307,10 @@ def main():
         "mlr_starters": len(mlr), "mlr_races": len(mlr_keys),
         "mlr_races_not_in_pp": sorted(f"{t} {d}" for t, d in mlr_keys if (t, d) not in lastrace),
         "on_disk_not_loaded": ondisk,
-        "known_gap_ranges_not_listed": [f"{t} {d}" for t, d in kg_ranges],
+        "known_gap_ranges_not_listed": [f"{t} {d}" for t, d in unread + kg_ranges],
         "fan": usage.get("FAN", 0),
         "recent_cut": recent_cut,
+        "not_race_dates": [f"{t} {d}" for t, d in dark],
     }
     (out / "hand_list_summary.json").write_text(json.dumps(summ, indent=1), encoding="utf-8")
     write_html(out / "hand_list.html", rows, summ, a.today)
@@ -308,7 +346,7 @@ def write_html(path, rows, summ, today):
          "<h1>Chart hand-download list</h1>",
          f"<p>Built {e(summ['built'][:16].replace('T', ' '))} (read-only). <b>{summ['charts']} charts</b> missing from both the "
          "live DB and shadow.db; <span id='count'>0</span> ticked. Save each file into "
-         "<code>D:/Benter Model_v2 Data/hand_downloads/inbox/</code> under the name shown, one set at a time, then ask "
+         "<code>D:/Benter Model_v2 Data/hand_downloads/inbox/</code> under either name shown, one set at a time, then ask "
          "Claude to run the inbox script. Ticks are kept in this browser.</p>",
          "<h2>Most-used last-race tracks this meet</h2>",
          f"<p>{summ['ded_starts']} DED starts on the {summ['ded_cards']} cards from 10/09 to {e(summ['last_card'][5:].replace('-', '/'))} by {summ['ded_horses']} horses; {summ['with_last_race']} had "
@@ -328,21 +366,21 @@ def write_html(path, rows, summ, today):
         f"Kentucky in set 1: {e(', '.join(summ['kentucky_in_set1']) or 'none')}.</li>",
         "<li><b>Kentucky coverage</b>: charts named anywhere in this meet's starters' PP lines, held / total: "
         + e(", ".join(f"{t} {v['held']}/{v['charts']}" for t, v in summ["kentucky_any_line"].items())) + ". "
-        "Turfway (TP) and Kentucky Downs (KD) are the gaps; CD, KEE and ELP are nearly complete.</li>",
+        "The missing ones are on this list, unless Equibase has no chart.</li>",
         "<li><b>Next sets</b>: any remaining race a DED starter last ran in, then the rest of the Kentucky charts "
         "(most DED starters first, then latest).</li>",
         "<li>Then <b>other gaps</b>: open rows of known_gaps.csv, and ELP/EVD/LAD dates confirmed by a PP line or chart "
         "(these three are listed only when confirmed). "
         + ("Not listed: " + e("; ".join(summ["known_gap_ranges_not_listed"])) + " (needs parser work, not a download). "
            if summ["known_gap_ranges_not_listed"] else "") + "</li>",
-        "<li><b>Last: CT, GP and MNR catch-up</b> since 11/14 (MNR since 11/11), in date order: training data, not DED "
-        "cards. These are the tracks' usual race days unless marked confirmed; some may be dark, so if Equibase has no "
-        "chart for a date, skip it. Last loaded: "
+        "<li><b>Last: CT, GP and MNR catch-up</b> since each track's last loaded chart, in date order: training data, not DED "
+        "cards. Usual race days left out because the published calendar shows no racing: "
+        + (e(", ".join(summ["not_race_dates"])) or "none") + ". Last loaded: "
         + ", ".join(f"{t} {d[5:]}" for t, d in sorted(summ["live_last_loaded"].items())) + ".</li>",
         "<li><b>Load target</b> (12/06 rule): live tracks (CT, DED, ELP, EVD, FG, GP, LAD, MNR) load LIVE with "
         "load_chart.py (backup and checks) and into shadow.db; every other track goes to scratch archive.db and shadow.db "
         "only. Shown per set.</li>",
-        f"<li>Missing-last-race tally (90 starters since 11/04): {summ['mlr_races']} races, all covered by the PP lines"
+        f"<li>Missing-last-race tally ({summ['mlr_starters']} starters since 11/04): {summ['mlr_races']} races, all covered by the PP lines"
         + ("" if not summ["mlr_races_not_in_pp"] else " except " + e(", ".join(summ["mlr_races_not_in_pp"]))) + ". "
         + ("FAN appears (" + str(summ["fan"]) + ")." if summ["fan"] else "FAN does not appear this meet.") + "</li>"]
     if summ["on_disk_not_loaded"]:
@@ -360,7 +398,7 @@ def write_html(path, rows, summ, today):
             rt.append(f"{ns} other-track: <b>scratch archive.db + shadow.db only</b>")
         secs = ", ".join(dict.fromkeys(SECTION[r["section"]] for r in rs))
         P.append(f"<h2 id='set{k}'>Set {k}: {len(rs)} files ({e(secs)})</h2><p class='route'>Loads into: {'; '.join(rt)}.</p>")
-        P.append("<table><thead><tr><th>✓</th><th>#</th><th>Track</th><th>Date</th><th>Save as</th><th>Section</th>"
+        P.append("<table><thead><tr><th>✓</th><th>#</th><th>Track</th><th>Date</th><th>File (either name works)</th><th>Loads into</th><th>Section</th>"
                  "<th class='n'>horses</th><th class='n'>weight</th><th>Why</th><th>Link</th></tr></thead><tbody>")
         for r in rs:
             note = r.get("link_note") or ""
@@ -368,18 +406,19 @@ def write_html(path, rows, summ, today):
             key = f"{r['track']}-{r['date']}"
             P.append(f"<tr><td><input type='checkbox' data-k='{key}' aria-label='{key} downloaded'></td>"
                      f"<td class='n'>{r['rank']}</td><td>{e(r['track'])}</td><td>{r['date']}</td>"
-                     f"<td><code>{e(r['save_as'])}</code></td><td><span class='tag'>{e(SECTION[r['section']])}</span></td>"
+                     f"<td><code>{e(r['save_as'])}</code><br><code>{e(r['url'].rsplit('/', 1)[-1])}</code></td>"
+                     f"<td>{'LIVE' if r['track'] in DB8 else 'scratch'} + shadow</td><td><span class='tag'>{e(SECTION[r['section']])}</span></td>"
                      f"<td class='n'>{r['last_of'] or ''}</td><td class='n'>{r['score'] or ''}</td>"
                      f"<td class='why'>{e(r['why'])}</td><td>{link}</td></tr>")
         P.append("</tbody></table>")
     P.append("""<script>
-const KEY='hand_list_20261214';let s={};try{s=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const KEY='hand_list_BUILD';let s={};try{s=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
 function paint(){let n=0;document.querySelectorAll('input[data-k]').forEach(b=>{b.checked=!!s[b.dataset.k];
 b.closest('tr').classList.toggle('done',b.checked);if(b.checked)n++});document.getElementById('count').textContent=n}
 document.addEventListener('change',ev=>{const b=ev.target;if(!b.dataset||!b.dataset.k)return;
 if(b.checked)s[b.dataset.k]=1;else delete s[b.dataset.k];try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}paint()});
 paint();</script></body></html>""")
-    Path(path).write_text("\n".join(P), encoding="utf-8")
+    Path(path).write_text("\n".join(P).replace("hand_list_BUILD", "hand_list_" + today.replace("-", "")), encoding="utf-8")
 
 
 if __name__ == "__main__":
