@@ -1,0 +1,27 @@
+[78s] data\Delta Downs\ded-pps-files\ded1223y.pdf --db D:\Benter Model_v2 Data\scratch_loader_fix\ded1223.db --no-backup-check -> 0
+[5s] nter-model_v2-data\scripts_dpv1\speed_figures_dpv1.py compute --db D:\Benter Model_v2 Data\scratch_loader_fix\ded1223.db -> 0
+[188s] nter-model_v2-data\scripts_dpv1\feature_builder_dpv1.py build --db D:\Benter Model_v2 Data\scratch_loader_fix\ded1223.db -> 0
+record 2026-12-22T18:30:01 cf5a7f690a78185d40e439ecb28d73bc8b9bbab9
+R1 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R2 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R3 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R4 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R5 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R6 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R7 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R8 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R9 cond {} | feature columns changed {} | max dP 0.0000 | order same
+page: warning lines {'+ FTS': '3 (R[3, 9])', '- SHIPPER': '3 (R[3, 9])', '- old FTS note': '3 (R[3, 9])'}
+page: other changed lines by race {9: 13}
+    - ========================================================================
+    -  CARD SUMMARY — top pick per race
+    - ========================================================================
+    -  R             top pick  P(ITM)%  ML  cov%
+    -  1             #1 Hedge     75.7 9/5    92
+    -  2 #4 Robbiesstormangel     61.3 7/2    92
+    -  3       #3 Iron Cutter     66.7 2/1    83
+    -  4          #2 D'busker     65.6 2/1    92
+    -  5   #7 North Lake Kate     49.5 4/1    90
+    -  6       #5 Sand Street     52.6 7/2    92
+    -  7        #3 C Note Gia     63.4 2/1    90
+    -  8         #5 Jojo Bean     48.2 4/1    92

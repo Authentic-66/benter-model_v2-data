@@ -831,13 +831,17 @@ def shipper_flags(card, per_horse_cov, db, race_date: str) -> list[bool]:
 #   (2026-12-10).
 # * stale last race: the PP's last race is newer than the DB's (the newer
 #   race is at a track or on a date the DB does not hold).
-# * shipper flag on a first-time starter: no PP race lines, so the horse is
-#   unraced, not a shipper (DED 12/09 R4 Mark's Diva).
+# * first-time starters: printed as FIRST-TIME STARTER, not SHIPPER, by
+#   ``horse_notes`` below (Doug 2026-12-25; before that, a line here said the
+#   shipper flag was wrong).
 # -----------------------------------------------------------------------------
 WARN_FIG_LOW = 45.8
 WARN_FIG_HIGH = 95.0
 WARN_MARGIN = 22.0
 WARN_STALE_DAYS = 3
+# Tracks whose charts load into the live DB. Named here, not read from the DB,
+# because the shadow DB holds every track and must print the same page.
+DISPLAY_LIVE_TRACKS = ("CT", "DED", "ELP", "EVD", "FG", "GP", "LAD", "MNR")
 
 
 def _num(v) -> float:
@@ -869,17 +873,46 @@ def input_warnings(frame_pre, programs, shipper, db, track: str, date: str,
                         f"(likely ahead of an eased or trailing horse)")
         p = pp.get(key) or {}
         ppd = _num(p.get("pp_days_off"))
-        starts = _num(p.get("pp_career_starts"))
         if (np.isfinite(ppd) and ppd > 0 and np.isfinite(dbd)
                 and dbd - ppd > WARN_STALE_DAYS):
             msgs.append(f"stale last race: PP says {ppd:.0f} days off, the DB's "
                         f"last race is {dbd:.0f} days back (newer race not in "
                         f"the DB)")
-        if i < len(shipper) and shipper[i] and np.isfinite(starts) and starts == 0:
-            msgs.append("first-time starter (no PP race lines): the shipper "
-                        "flag is wrong")
         if msgs:
             out[key] = msgs
+    return out
+
+
+def horse_notes(frame_pre, names, programs, db, track: str, date: str,
+                race_num: int, pp_file) -> dict:
+    """``normalised program number -> note``; display only (Doug 2026-12-25).
+
+    ``{"fts": True}``: no PP race lines and no PP starts, a first-time starter.
+    ``{"track", "date", "db_days"}``: the horse's newest PP race was at a track
+    the live DB does not hold. The shipper flag misses it when older DB races
+    keep its coverage up (103 of 185 such entries at DED, 10/15-12/23).
+
+    The logged ``shipper_flag`` is unchanged, and nothing here reaches the
+    model, the ranking, the CSV, the log or the snapshot.
+    """
+    from equibase_pdf_parser import normalize_name
+    pp = pp_rows_for_race(db, track, date, race_num)
+    index = _pp_bundle(pp_file, None)["index"] if pp_file else {}
+    out: dict = {}
+    for i, (name, pgm) in enumerate(zip(names, programs)):
+        key = _norm_pgm(pgm)
+        starts = _num((pp.get(key) or {}).get("pp_career_starts"))
+        h = index.get((int(race_num), normalize_name(name)))
+        last_trk = (h or {}).get("pp_last_race_track")
+        if last_trk is None:
+            if np.isfinite(starts) and starts == 0:
+                out[key] = {"fts": True}
+        elif last_trk not in DISPLAY_LIVE_TRACKS:
+            dbd = (_num(frame_pre.iloc[i]["days_since_last_race"])
+                   if "days_since_last_race" in frame_pre.columns
+                   else float("nan"))
+            out[key] = {"track": last_trk, "date": h.get("pp_last_race_date"),
+                        "db_days": None if np.isnan(dbd) else int(dbd)}
     return out
 
 
@@ -1066,6 +1099,13 @@ def one_race(track: str, date: str, race_num: int, model, db, pp_file,
     except Exception as exc:  # noqa: BLE001
         log.warning("R%s: input warnings skipped (%s)", race_num, exc)
         out["input_warnings"] = {}
+    try:  # display only; never allowed to stop the card
+        out["horse_notes"] = horse_notes(frame_pre, card.names(),
+                                         card.programs(), db, track, date,
+                                         race_num, pp_file)
+    except Exception as exc:  # noqa: BLE001
+        log.warning("R%s: horse notes skipped (%s)", race_num, exc)
+        out["horse_notes"] = {}
     out["snapshot_inputs"] = {"frame_pre": frame_pre, "frame_post": frame_post,
                               "base_cov": base_cov,
                               "pp_rows": pp_rows, "shipper": shipper,
@@ -1188,6 +1228,7 @@ def print_race(r: dict) -> None:
 
     d = r["table"].copy()
     r_warn = r.get("input_warnings") or {}   # display only (see input_warnings)
+    r_note = r.get("horse_notes") or {}      # display only (see horse_notes)
     # "+/-" makes visible WHEN the reranker acted and in WHICH direction, so a
     # reader is never left guessing whether a pick is the base model's opinion
     # or an adjusted one. Blank below the threshold to keep the page quiet.
@@ -1214,7 +1255,17 @@ def print_race(r: dict) -> None:
             print(f"        ↑ {label:<32} {val:+.2f}")
         for label, val in r["neg"]:
             print(f"        ↓ {label:<32} {val:+.2f}")
-        if row.get("_shipper"):
+        note = r_note.get(_norm_pgm(row["pgm"])) or {}
+        if note.get("fts"):
+            print("        ⚠ FIRST-TIME STARTER — no past races; check works "
+                  "and breeding")
+        elif note.get("track") and not row.get("_shipper"):
+            when = f"{note['date']:%d%b%y} " if note.get("date") else ""
+            back = (f"; the DB's last race is {note['db_days']} days back"
+                    if note.get("db_days") is not None else "")
+            print(f"        ⚠ SHIPPER — last race {when}at {note['track']} "
+                  f"(track not in the live DB){back}. Check PP directly")
+        elif row.get("_shipper"):
             print("        ⚠ SHIPPER — check PP directly, model may be blind "
                   "to prior form")
         for msg in r_warn.get(_norm_pgm(row["pgm"]), []):

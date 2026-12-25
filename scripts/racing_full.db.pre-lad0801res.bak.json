@@ -1,0 +1,9 @@
+{
+ "track": "LAD",
+ "chart_date": "2021-08-01",
+ "backup": "racing_full.db.pre-lad0801res.bak",
+ "created_utc": "2026-12-25T15:49:15+00:00",
+ "sha256": "ebe4de0531d4920bbbe34954d90fd5db96739d7caacdbb79fddf1c25efb6e482",
+ "integrity": "ok",
+ "day_in_backup": null
+}

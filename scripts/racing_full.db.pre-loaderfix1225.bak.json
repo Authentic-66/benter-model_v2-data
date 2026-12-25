@@ -1,0 +1,10 @@
+{
+ "source": "scripts/racing_full.db",
+ "backup": "scripts/racing_full.db.pre-loaderfix1225.bak",
+ "sha256_source": "ebe4de0531d4920bbbe34954d90fd5db96739d7caacdbb79fddf1c25efb6e482",
+ "sha256_backup": "ebe4de0531d4920bbbe34954d90fd5db96739d7caacdbb79fddf1c25efb6e482",
+ "integrity": "ok",
+ "entries": 334146,
+ "made": "2026-12-25T08:51:55",
+ "reason": "before the PP loader / display changes and the 12/25 hand-download load"
+}

@@ -1,0 +1,34 @@
+shadow card: DED 2026-12-23  shadow D:\Benter Model_v2 Data\scratch_loader_fix\st\shadow.db  PP ded1223y.pdf
+  $ D:\Benter Model_v2 Data\benter-model_v2-data\scripts_dpv1\load_pp_card.py load D:\Benter Model_v2 Data\benter-model_v2-data\Delta Downs\ded-pps-files\ded1223y.pdf --db D:\Benter Model_v2 Data\scratch_loader_fix\st\shadow.db --no-backup-check
+    Next: rebuild features so the card gets scored on the full feature set:
+      python scripts_dpv1/speed_figures_dpv1.py compute
+      python scripts_dpv1/feature_builder_dpv1.py build
+    2026-12-25 09:22:57,887 [INFO] name matching ON: {'core': 59, 'exact': 102, 'new': 1} (log D:\Benter Model_v2 Data\scratch_loader_fix\st\logs\name_matches.jsonl)
+  $ D:\Benter Model_v2 Data\benter-model_v2-data\scripts_dpv1\speed_figures_dpv1.py compute --db D:\Benter Model_v2 Data\scratch_loader_fix\st\shadow.db
+    2026-12-25 09:23:01,136 [INFO]     track 6: 20981/24545 (85.5%)
+    2026-12-25 09:23:01,138 [INFO]     track 7: 24453/28280 (86.5%)
+    2026-12-25 09:23:01,138 [INFO]     track 8: 13342/16476 (81.0%)
+    2026-12-25 09:23:03,121 [INFO] Wrote 334158 rows to computed_speed_figures_dpv1
+  $ D:\Benter Model_v2 Data\benter-model_v2-data\scripts_dpv1\candidate_1_4\feature_builder_targets.py build --db D:\Benter Model_v2 Data\scratch_loader_fix\st\shadow.db --targets DED --table entry_features_dpv1 --allow-main-table --lowmem
+    2026-12-25 09:25:24,029 [INFO]     superseded by an earlier frame: ['gate_break_avg_last_3', 'surface_change_from_last_race']
+    2026-12-25 09:25:24,032 [INFO] Final frame: 33064 rows x 132 columns
+    2026-12-25 09:25:24,032 [INFO] Writing entry_features_dpv1 (drop-and-replace)…
+    2026-12-25 09:25:27,895 [INFO] done - 33064 rows to entry_features_dpv1 in 143.9s; peak working set 1096 MB
+  $ D:\Benter Model_v2 Data\benter-model_v2-data\scripts_dpv1\card_picks.py --track DED --date 2026-12-23 --pp-file D:\Benter Model_v2 Data\benter-model_v2-data\Delta Downs\ded-pps-files\ded1223y.pdf --db D:\Benter Model_v2 Data\scratch_loader_fix\st\shadow.db --save --log-file D:\Benter Model_v2 Data\scratch_loader_fix\st\logs\predictions.jsonl --outdir D:\Benter Model_v2 Data\scratch_loader_fix\st\picks
+    saved D:\Benter Model_v2 Data\scratch_loader_fix\st\picks\DED_2026-12-23_20261225-0926.txt
+    saved D:\Benter Model_v2 Data\scratch_loader_fix\st\picks\DED_2026-12-23_20261225-0926.csv
+    logged 81 predictions -> D:\Benter Model_v2 Data\scratch_loader_fix\st\logs\predictions.jsonl
+    snapshot -> D:\Benter Model_v2 Data\scratch_loader_fix\st\logs\card_snapshots\DED_2026-12-23_20261225-092627.json.gz (0.03 MB)
+DED 2026-12-23: live run 2026-12-22T18:30:01 vs shadow run 2026-12-25T09:26:27   (* = shipper; top 4 in logged rank order)
+
+R1  live 1 3 2 7                shadow 1 3 2 7               
+R2  live 4 5 2 7                shadow 4 5 2 7               
+R3  live 3 8 5 7                shadow 3 8 5 7               
+R4  live 2 5 1 3                shadow 2 5 1 3               
+R5  live 7 9 5 3                shadow 7 9 5 3               
+R6  live 5 1 6 8                shadow 5 1 6 8               
+R7  live 3 5 6 7                shadow 3 5 6 7               
+R8  live 5 10 2 6               shadow 5 10 2 6              
+R9  live 1 4 2 3                shadow 1 4 2 3               
+
+#1 differs in 0 of 9 races; shippers on the card: 1

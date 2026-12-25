@@ -1,0 +1,46 @@
+2026-12-25 09:41:14,246 [INFO] Loading race times…
+2026-12-25 09:41:14,503 [INFO]   43953 races with a distance + surface
+2026-12-25 09:41:14,576 [INFO] Pars: FROZEN version pars-v1-20261108 (2 timed cells not in it -> coarse fallback)
+2026-12-25 09:41:14,576 [INFO]   356 (track, surf, dist, cond) par cells
+2026-12-25 09:41:14,576 [INFO]     fine         171 cells
+2026-12-25 09:41:14,576 [INFO]     coarse       163 cells
+2026-12-25 09:41:14,576 [INFO]     insufficient 22 cells
+2026-12-25 09:41:15,824 [INFO] Scoring 335166 entries…
+2026-12-25 09:41:16,382 [INFO]   284604 with a figure (84.9%)
+2026-12-25 09:41:16,421 [INFO]     track 1: 103368/121608 (85.0%)
+2026-12-25 09:41:16,421 [INFO]     track 2: 49905/58189 (85.8%)
+2026-12-25 09:41:16,421 [INFO]     track 3: 33973/41016 (82.8%)
+2026-12-25 09:41:16,421 [INFO]     track 4: 10015/11686 (85.7%)
+2026-12-25 09:41:16,437 [INFO]     track 5: 28307/33052 (85.6%)
+2026-12-25 09:41:16,437 [INFO]     track 6: 20981/24545 (85.5%)
+2026-12-25 09:41:16,437 [INFO]     track 7: 24683/28549 (86.5%)
+2026-12-25 09:41:16,437 [INFO]     track 8: 13372/16521 (80.9%)
+2026-12-25 09:41:18,633 [INFO] Wrote 335166 rows to computed_speed_figures_dpv1
+2026-12-25 09:41:19,573 [INFO] Loading entries across all loaded tracks…
+2026-12-25 09:41:25,297 [INFO]   335166 entries; by track: {'GP': 121608, 'CT': 58189, 'MNR': 41016, 'DED': 33052, 'FG': 28549, 'EVD': 24545, 'LAD': 16521, 'ELP': 11686}
+2026-12-25 09:41:25,297 [INFO] Deriving row-local columns…
+2026-12-25 09:41:33,864 [INFO]   detecting trouble in trip comments…
+2026-12-25 09:41:35,227 [INFO] Config dpv1.5.5 — 125 active features
+2026-12-25 09:41:35,227 [INFO] Building prior-race context…
+2026-12-25 09:41:40,624 [INFO]   prior-race lookup in 5.4s
+2026-12-25 09:41:40,624 [INFO] Building career counts…
+2026-12-25 09:42:49,330 [INFO]   [dpv1 aggregates] 39 cols in 67.2s
+2026-12-25 09:42:49,361 [INFO]   [dpv1 class_change] 5 cols in 0.0s
+2026-12-25 09:42:54,493 [INFO]   [dpv1 class_change/trainer] 4 cols in 5.1s
+2026-12-25 09:43:00,067 [INFO]   [dpv1 class_context] 11 cols in 5.6s
+2026-12-25 09:43:05,565 [INFO]   [dpv1 recent_form] 6 cols in 5.5s
+2026-12-25 09:43:13,691 [INFO]   [dpv1 cross_track] 11 cols in 8.1s
+2026-12-25 09:43:20,563 [INFO]   [dpv1 pace_bias] 7 cols in 6.9s
+2026-12-25 09:43:20,723 [INFO]   [dpv1 pedigree] 0 cols in 0.2s
+2026-12-25 09:43:20,977 [INFO]   [dpv1 equipment] 6 cols in 0.2s
+2026-12-25 09:43:26,128 [INFO]   [dpv1 field_experience] 13 cols in 5.2s
+2026-12-25 09:43:27,367 [INFO]   [dpv1 extras] 4 cols in 1.2s
+2026-12-25 09:43:47,726 [INFO]   [dpv1 stretch_run] 2 cols in 20.3s
+2026-12-25 09:43:47,757 [INFO]   [v1 bucket 1] 8 cols in 0.0s
+2026-12-25 09:43:50,757 [INFO]   [v1 bucket 6] 7 cols in 3.0s
+2026-12-25 09:43:50,772 [INFO]   [v1 bucket 7] 4 cols in 0.0s
+2026-12-25 09:43:50,772 [INFO] Merging 15 frames…
+2026-12-25 09:43:50,811 [INFO]     superseded by an earlier frame: ['gate_break_avg_last_3', 'surface_change_from_last_race']
+2026-12-25 09:43:50,811 [INFO] Final frame: 335166 rows x 132 columns
+2026-12-25 09:43:50,876 [INFO] Writing entry_features_dpv1 (drop-and-replace)…
+2026-12-25 09:44:05,536 [INFO] done — 335166 rows to entry_features_dpv1 in 166.0s

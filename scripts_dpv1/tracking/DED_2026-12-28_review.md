@@ -33,7 +33,9 @@ race dates to 12/23 and the DB has 45, all the same dates; no disagreement.
 1:16), and 12/24 is on it as no racing. So this flyer does not match the 12/20
 schedule note (12/23 and 12/24 next, 12/21 and 12/22 missing), which was wrong.
 
-## Before the 12/28 build: open for Doug
+## Before the 12/28 build: done 12/25
 
-* PP loader fixes proved on scratch 12/25, NOT applied: see `scripts_dpv1/candidate_loader_fix/REPORT_2026-12-25.md`.
-* Hand-download list rebuilt 12/25: 21 charts (set 1 = 11, set 2 = 10), nothing loaded yet.
+* PP loader fixes and the two display lines are APPLIED and proved; 21 hand-downloaded charts loaded
+  (15 live + shadow, 6 scratch + shadow). See PHASE_6E 2026-12-25.
+* Side-by-side restarts: 12/28 is 1 of 14. Shadow card #12, Random card #11, next post-test number #49.
+* New lines on the page: "FIRST-TIME STARTER" and "SHIPPER — last race <date> at <track>". Display only.

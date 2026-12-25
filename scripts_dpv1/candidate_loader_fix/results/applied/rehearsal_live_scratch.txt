@@ -1,0 +1,48 @@
+live DB:    D:\Benter Model_v2 Data\scratch_loader_fix\sb\live.db  (STAND-IN, --sandbox)
+            <- tracks already in it: CT, DED, ELP, EVD, FG, GP, LAD, MNR (load_chart.py, its backup and refusals)
+scratch DB: D:\Benter Model_v2 Data\scratch_loader_fix\sb\scratch.db
+            <- every other track (stays in scratch until a model trained on it passes its own test)
+  20210801-usa-lad-a-d.standard.pdf: LAD 2021-08-01 -> LIVE DB (load_chart.py); file to Louisiana Downs\lad-results-2021\20210801-usa-lad-a-d.standard.pdf
+  20250629-usa-cd-a-d.standard.pdf: CD 2025-06-29 -> scratch DB; file to Churchill Downs\cd-results-2025\20250629-usa-cd-a-d.standard.pdf
+  20260211-usa-tp-a-d.standard.pdf: TP 2026-02-11 -> scratch DB; file to Turfway Park\tp-results-2026\20260211-usa-tp-a-d.standard.pdf
+  20260225-usa-tp-a-d.standard.pdf: TP 2026-02-25 -> scratch DB; file to Turfway Park\tp-results-2026\20260225-usa-tp-a-d.standard.pdf
+  20260314-usa-tp-a-d.standard.pdf: TP 2026-03-14 -> scratch DB; file to Turfway Park\tp-results-2026\20260314-usa-tp-a-d.standard.pdf
+  20260325-usa-tp-a-d.standard.pdf: TP 2026-03-25 -> scratch DB; file to Turfway Park\tp-results-2026\20260325-usa-tp-a-d.standard.pdf
+  20261202-usa-rp-a-d.standard.pdf: RP 2026-12-02 -> scratch DB; file to Remington Park\rp-results-2026\20261202-usa-rp-a-d.standard.pdf
+  20261209-usa-mnr-a-d.standard.pdf: MNR 2026-12-09 -> LIVE DB (load_chart.py); file to Mountaineer\mnr-results-2026\20261209-usa-mnr-a-d.standard.pdf
+  20261216-usa-ct-a-d.standard.pdf: CT 2026-12-16 -> LIVE DB (load_chart.py); file to CharlesTown\ct-results-2026\20261216-usa-ct-a-d.standard.pdf
+  20261217-usa-ct-a-d.standard.pdf: CT 2026-12-17 -> LIVE DB (load_chart.py); file to CharlesTown\ct-results-2026\20261217-usa-ct-a-d.standard.pdf
+  20261217-usa-fg-a-d.standard.pdf: FG 2026-12-17 -> LIVE DB (load_chart.py); file to Fair Grounds\fg-results-2026\20261217-usa-fg-a-d.standard.pdf
+  20261217-usa-gp-a-d.standard.pdf: GP 2026-12-17 -> LIVE DB (load_chart.py); file to Gulfstream Park\gp-results-2026\20261217-usa-gp-a-d.standard.pdf
+  20261218-usa-ct-a-d.standard.pdf: CT 2026-12-18 -> LIVE DB (load_chart.py); file to CharlesTown\ct-results-2026\20261218-usa-ct-a-d.standard.pdf
+  20261218-usa-fg-a-d.standard.pdf: FG 2026-12-18 -> LIVE DB (load_chart.py); file to Fair Grounds\fg-results-2026\20261218-usa-fg-a-d.standard.pdf
+  20261218-usa-gp-a-d.standard.pdf: GP 2026-12-18 -> LIVE DB (load_chart.py); file to Gulfstream Park\gp-results-2026\20261218-usa-gp-a-d.standard.pdf
+  20261219-usa-ct-a-d.standard.pdf: CT 2026-12-19 -> LIVE DB (load_chart.py); file to CharlesTown\ct-results-2026\20261219-usa-ct-a-d.standard.pdf
+  20261219-usa-fg-a-d.standard.pdf: FG 2026-12-19 -> LIVE DB (load_chart.py); file to Fair Grounds\fg-results-2026\20261219-usa-fg-a-d.standard.pdf
+  20261219-usa-gp-a-d.standard.pdf: GP 2026-12-19 -> LIVE DB (load_chart.py); file to Gulfstream Park\gp-results-2026\20261219-usa-gp-a-d.standard.pdf
+  20261220-usa-fg-a-d.standard.pdf: FG 2026-12-20 -> LIVE DB (load_chart.py); file to Fair Grounds\fg-results-2026\20261220-usa-fg-a-d.standard.pdf
+  20261220-usa-gp-a-d.standard.pdf: GP 2026-12-20 -> LIVE DB (load_chart.py); file to Gulfstream Park\gp-results-2026\20261220-usa-gp-a-d.standard.pdf
+  20261224-usa-gp-a-d.standard.pdf: GP 2026-12-24 -> LIVE DB (load_chart.py); file to Gulfstream Park\gp-results-2026\20261224-usa-gp-a-d.standard.pdf
+  20220806-usa-fan-a-d.standard.pdf: STAYS in the inbox: no chart header found on page 1 (first line: 'FanDuelSportsbookandHorse Racing-August6,2022-Race1')
+  20241022-usa-fan-a-d.standard.pdf: STAYS in the inbox: no chart header found on page 1 (first line: 'FanDuelSportsbookandHorseRacing-October22,2024-Race1')
+  LAD 2021-08-01 (live): OK   20210801-usa-lad-a-d.standard.pdf             LAD 2021-08-01  +7r 45e | {"races": 7, "entries": 45, "exotics": 34, "purged_entries": 0, "cards": 1, "errors": 0, "not_charts": 0} | loaded: LAD 2021-08-01 7 races, 45 entries, 45 with a finish
+  CD 2025-06-29 (scratch): OK loaded 11 races, 94 entries
+  TP 2026-02-11 (scratch): OK loaded 10 races, 85 entries
+  TP 2026-02-25 (scratch): OK loaded 10 races, 95 entries
+  TP 2026-03-14 (scratch): OK loaded 10 races, 85 entries
+  TP 2026-03-25 (scratch): OK loaded 10 races, 86 entries
+  RP 2026-12-02 (scratch): OK loaded 8 races, 55 entries
+  MNR 2026-12-09 (live): OK   20261209-usa-mnr-a-d.standard.pdf             MNR 2026-12-09  +8r 59e | {"races": 8, "entries": 59, "exotics": 35, "purged_entries": 0, "cards": 1, "errors": 0, "not_charts": 0} | loaded: MNR 2026-12-09 8 races, 59 entries, 59 with a finish
+  CT 2026-12-16 (live): OK   20261216-usa-ct-a-d.standard.pdf              CT 2026-12-16  +8r 73e | {"races": 8, "entries": 73, "exotics": 46, "purged_entries": 0, "cards": 1, "errors": 0, "not_charts": 0} | loaded: CT 2026-12-16 8 races, 73 entries, 69 with a finish
+  CT 2026-12-17 (live): OK   20261217-usa-ct-a-d.standard.pdf              CT 2026-12-17  +9r 76e | {"races": 9, "entries": 76, "exotics": 47, "purged_entries": 0, "cards": 1, "errors": 0, "not_charts": 0} | loaded: CT 2026-12-17 9 races, 76 entries, 76 with a finish
+  FG 2026-12-17 (live): OK   20261217-usa-fg-a-d.standard.pdf              FG 2026-12-17  +9r 63e | {"races": 9, "entries": 63, "exotics": 48, "purged_entries": 0, "cards": 1, "errors": 0, "not_charts": 0} | loaded: FG 2026-12-17 9 races, 63 entries, 63 with a finish
+  GP 2026-12-17 (live): OK   20261217-usa-gp-a-d.standard.pdf              GP 2026-12-17  +9r 62e | {"races": 9, "entries": 62, "exotics": 49, "purged_entries": 0, "cards": 1, "errors": 0, "not_charts": 0} | loaded: GP 2026-12-17 9 races, 62 entries, 62 with a finish
+  CT 2026-12-18 (live): OK   20261218-usa-ct-a-d.standard.pdf              CT 2026-12-18  +9r 79e | {"races": 9, "entries": 79, "exotics": 47, "purged_entries": 0, "cards": 1, "errors": 0, "not_charts": 0} | loaded: CT 2026-12-18 9 races, 79 entries, 79 with a finish
+  FG 2026-12-18 (live): OK   20261218-usa-fg-a-d.standard.pdf              FG 2026-12-18  +8r 51e | {"races": 8, "entries": 51, "exotics": 42, "purged_entries": 0, "cards": 1, "errors": 0, "not_charts": 0} | loaded: FG 2026-12-18 8 races, 51 entries, 50 with a finish
+  GP 2026-12-18 (live): OK   20261218-usa-gp-a-d.standard.pdf              GP 2026-12-18  +9r 63e | {"races": 9, "entries": 63, "exotics": 49, "purged_entries": 0, "cards": 1, "errors": 0, "not_charts": 0} | loaded: GP 2026-12-18 9 races, 63 entries, 63 with a finish
+  CT 2026-12-19 (live): OK   20261219-usa-ct-a-d.standard.pdf              CT 2026-12-19  +9r 77e | {"races": 9, "entries": 77, "exotics": 48, "purged_entries": 0, "cards": 1, "errors": 0, "not_charts": 0} | loaded: CT 2026-12-19 9 races, 77 entries, 77 with a finish
+  FG 2026-12-19 (live): OK   20261219-usa-fg-a-d.standard.pdf              FG 2026-12-19  +12r 94e | {"races": 12, "entries": 94, "exotics": 63, "purged_entries": 0, "cards": 1, "errors": 0, "not_charts": 0} | loaded: FG 2026-12-19 12 races, 94 entries, 94 with a finish
+  GP 2026-12-19 (live): OK   20261219-usa-gp-a-d.standard.pdf              GP 2026-12-19  +11r 76e | {"races": 11, "entries": 76, "exotics": 59, "purged_entries": 0, "cards": 1, "errors": 0, "not_charts": 0} | loaded: GP 2026-12-19 11 races, 76 entries, 76 with a finish
+  FG 2026-12-20 (live): OK   20261220-usa-fg-a-d.standard.pdf              FG 2026-12-20  +8r 61e | {"races": 8, "entries": 61, "exotics": 43, "purged_entries": 0, "cards": 1, "errors": 0, "not_charts": 0} | loaded: FG 2026-12-20 8 races, 61 entries, 60 with a finish
+  GP 2026-12-20 (live): OK   20261220-usa-gp-a-d.standard.pdf              GP 2026-12-20  +10r 65e | {"races": 10, "entries": 65, "exotics": 56, "purged_entries": 0, "cards": 1, "errors": 0, "not_charts": 0} | loaded: GP 2026-12-20 10 races, 65 entries, 65 with a finish
+  GP 2026-12-24 (live): OK   20261224-usa-gp-a-d.standard.pdf              GP 2026-12-24  +10r 76e | {"races": 10, "entries": 76, "exotics": 55, "purged_entries": 0, "cards": 1, "errors": 0, "not_charts": 0} | loaded: GP 2026-12-24 10 races, 76 entries, 76 with a finish

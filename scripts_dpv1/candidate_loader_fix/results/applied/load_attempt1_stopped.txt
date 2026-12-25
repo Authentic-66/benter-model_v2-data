@@ -1,0 +1,37 @@
+live DB:    D:\Benter Model_v2 Data\benter-model_v2-data\scripts\racing_full.db  (LIVE)
+            <- tracks already in it: CT, DED, ELP, EVD, FG, GP, LAD, MNR (load_chart.py, its backup and refusals)
+scratch DB: D:\Benter Model_v2 Data\scratch_archive_impact\archive.db
+            <- every other track (stays in scratch until a model trained on it passes its own test)
+  20210801-usa-lad-a-d.standard.pdf: LAD 2021-08-01 -> duplicate (already on disk or in the live DB), to inbox/duplicates/
+  20250629-usa-cd-a-d.standard.pdf: CD 2025-06-29 -> duplicate (already on disk or in the scratch DB), to inbox/duplicates/
+  20260211-usa-tp-a-d.standard.pdf: TP 2026-02-11 -> duplicate (already on disk or in the scratch DB), to inbox/duplicates/
+  20260225-usa-tp-a-d.standard.pdf: TP 2026-02-25 -> duplicate (already on disk or in the scratch DB), to inbox/duplicates/
+  20260314-usa-tp-a-d.standard.pdf: TP 2026-03-14 -> duplicate (already on disk or in the scratch DB), to inbox/duplicates/
+  20260325-usa-tp-a-d.standard.pdf: TP 2026-03-25 -> duplicate (already on disk or in the scratch DB), to inbox/duplicates/
+  20261202-usa-rp-a-d.standard.pdf: RP 2026-12-02 -> duplicate (already on disk or in the scratch DB), to inbox/duplicates/
+  20261209-usa-mnr-a-d.standard.pdf: MNR 2026-12-09 -> duplicate (already on disk or in the live DB), to inbox/duplicates/
+  20261216-usa-ct-a-d.standard.pdf: CT 2026-12-16 -> duplicate (already on disk or in the live DB), to inbox/duplicates/
+  20261217-usa-ct-a-d.standard.pdf: CT 2026-12-17 -> duplicate (already on disk or in the live DB), to inbox/duplicates/
+  20261217-usa-fg-a-d.standard.pdf: FG 2026-12-17 -> duplicate (already on disk or in the live DB), to inbox/duplicates/
+  20261217-usa-gp-a-d.standard.pdf: GP 2026-12-17 -> duplicate (already on disk or in the live DB), to inbox/duplicates/
+  20261218-usa-ct-a-d.standard.pdf: CT 2026-12-18 -> duplicate (already on disk or in the live DB), to inbox/duplicates/
+  20261218-usa-fg-a-d.standard.pdf: FG 2026-12-18 -> duplicate (already on disk or in the live DB), to inbox/duplicates/
+  20261218-usa-gp-a-d.standard.pdf: GP 2026-12-18 -> duplicate (already on disk or in the live DB), to inbox/duplicates/
+  20261219-usa-ct-a-d.standard.pdf: CT 2026-12-19 -> duplicate (already on disk or in the live DB), to inbox/duplicates/
+  20261219-usa-fg-a-d.standard.pdf: FG 2026-12-19 -> duplicate (already on disk or in the live DB), to inbox/duplicates/
+  20261219-usa-gp-a-d.standard.pdf: GP 2026-12-19 -> duplicate (already on disk or in the live DB), to inbox/duplicates/
+  20261220-usa-fg-a-d.standard.pdf: FG 2026-12-20 -> duplicate (already on disk or in the live DB), to inbox/duplicates/
+  20261220-usa-gp-a-d.standard.pdf: GP 2026-12-20 -> duplicate (already on disk or in the live DB), to inbox/duplicates/
+  20261224-usa-gp-a-d.standard.pdf: GP 2026-12-24 -> duplicate (already on disk or in the live DB), to inbox/duplicates/
+  20220806-usa-fan-a-d.standard.pdf: STAYS in the inbox: no chart header found on page 1 (first line: 'FanDuelSportsbookandHorse Racing-August6,2022-Race1')
+  20241022-usa-fan-a-d.standard.pdf: STAYS in the inbox: no chart header found on page 1 (first line: 'FanDuelSportsbookandHorseRacing-October22,2024-Race1')
+Traceback (most recent call last):
+  File "D:\Benter Model_v2 Data\benter-model_v2-data\scripts_dpv1\hand_downloads\process_inbox.py", line 297, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\Benter Model_v2 Data\benter-model_v2-data\scripts_dpv1\hand_downloads\process_inbox.py", line 289, in main
+    cov.write_hand_list(rows, summ, hand)
+  File "D:\Benter Model_v2 Data\benter-model_v2-data\scripts_dpv1\hand_downloads\coverage.py", line 283, in write_hand_list
+    f"<td class='n'>{r['starts']}</td><td class='n'>{r['as_last_race']}</td>"
+                     ~^^^^^^^^^^
+KeyError: 'starts'

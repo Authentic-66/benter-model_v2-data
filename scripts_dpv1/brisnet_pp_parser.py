@@ -1724,6 +1724,17 @@ def last_race_date_from_block(block):
     dates = [d for d in (_pp_line_date(line) for line in block) if d]
     return max(dates, default=None)
 
+
+def last_race_track_from_block(block):
+    """Track code of the most recent PP race line, or None. Display only
+    (card_picks' shipper warning, 2026-12-25)."""
+    dated = [(d, line) for d, line in ((_pp_line_date(l), l) for l in block) if d]
+    if not dated:
+        return None
+    m = re.match(r'^\s*\d{1,2}[A-Za-z]{3}\d{2}([A-Za-z]+)',
+                 max(dated, key=lambda x: x[0])[1])
+    return m.group(1).upper() if m else None
+
 _OWN_ANCHOR_RE = re.compile(r'^\s*(?:(\d{1,2}(?:/\d{1,2})?)\s+)?Own:')
 
 # Horse-name line: "4 Olympiad's Choice (NA 0) ..." -- name, optional country
@@ -2184,6 +2195,8 @@ def parse_brisnet(text, track_code='GP', race_date=None, header_boxes=None,
                 'jt_winpct': jt_winpct, 'beaten_len': beaten_len,
                 'last_fin_pos': last_fin, 'margin_next_last': margin_next,
                 'last_class': last_class, 'last_dist': last_dist,
+                'last_race_track': last_race_track_from_block(block),
+                'last_race_date': last_race,
                 'horse_starts': horse_starts,
                 'speed_fig_slope':      traj_feats['speed_fig_slope'],
                 'beaten_lengths_slope': traj_feats['beaten_lengths_slope'],
@@ -2492,6 +2505,9 @@ def parse_pp_file(filepath, track_code: str | None = None) -> dict:
             rec["pp_today_weight"] = _num(h.get("today_weight"))
             rec["pp_today_lasix"] = h.get("today_lasix")
             rec["pp_today_blinkers"] = h.get("today_blinkers")
+            # Display only (card_picks shipper / first-time-starter lines).
+            rec["pp_last_race_track"] = h.get("last_race_track")
+            rec["pp_last_race_date"] = h.get("last_race_date")
             horses.append(rec)
         out["races"].append({
             "race_num": rn,

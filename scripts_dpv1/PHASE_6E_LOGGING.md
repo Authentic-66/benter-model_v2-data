@@ -4424,3 +4424,40 @@ no model, feature, runbook or pipeline change. Non-card day.
   35 `ded*-run.bak` (incl. Doug's `.partial`), 33 `pre-ded*res.bak`,
   `pre-fg1121/1126/1128res.bak` (12/10), `pre-gapload1206.bak` and every
   other backup. D: free 604 GB -> 645 GB.
+
+### Input change: PP loader fixes + display lines + 21-chart load (Doug's YES to all five), 2026-12-25
+
+Lands **after shadow card #11 (12/23) and before card #12 (12/28)**. One side-by-side
+reset covers all of it. Model on HOLD (unchanged); no model, feature or pick-rule change.
+Report: `candidate_loader_fix/REPORT_2026-12-25.md`; proofs: `candidate_loader_fix/results/applied/`.
+
+* **`load_pp_card.py` (what the model is fed):** (1) "1m70yds" = 1,830 yards; (1b) the PDF's
+  1/16 and 1/8 characters (U+02C6, U+201E) read, so 1 1/16 is no longer 1 mile; (2) "OClm" =
+  STARTEROPTIONALCLAIMING ("OC" stays ALLOWANCEOPTIONALCLAIMING). Garbled forms stay blank.
+* **Display only:** `card_picks.py` `horse_notes` prints (3) "SHIPPER — last race <date> at <track>
+  (track not in the live DB)" when the newest PP race is at a track outside the 8 live ones and
+  the old shipper line did not already fire; (4) "FIRST-TIME STARTER — no past races" in place of
+  SHIPPER and of the old "shipper flag is wrong" note. `brisnet_pp_parser.py` passes the newest PP
+  line's track and date for this; neither is staged or modelled. The logged `shipper_flag` is
+  unchanged. The "shipping in today" input gap is left alone (Doug).
+* **Live and shadow:** `shadow_card.py` runs these same files, so one edit covers both.
+* **Proof on the applied code:** all 888 PP headers read as the tested candidate. 12/03, 12/18, 12/19
+  rebuilt from their `-run.bak`: race results identical to the report's scratch proof; only 12/03
+  R1 R4 R8, 12/18 R4, 12/19 R2 change; no #1 changes. 12/23 rebuilt end to end: all 9 races'
+  inputs and probabilities = the saved card; only 3 display lines differ (first-time starters,
+  R3 and R9). 12/23 through `shadow_card.py` on a scratch copy: top 4 same in 9 of 9.
+* **Charts, 21 of 21, 0 errors:** LIVE 15 (FG 12/17-12/20; CT 12/16-12/19; GP 12/17-12/20, 12/24;
+  MNR 12/09; LAD 2021-08-01): +15 days, +136 races, +1,020 entries, now 5,088 / 45,036 / 335,166.
+  Scratch 6 (TP 2026-02-11, 02-25, 03-14, 03-25; CD 2025-06-29; RP 2026-12-02): now 15,851 /
+  141,166 / 990,325. shadow.db all 21: +195 races, +1,520 entries, now 16,126 / 143,487 /
+  1,005,423. Integrity ok on all three; totals = the rehearsal on copies; a full speed + feature
+  build ran clean on the post-load copy before the real load. LAD 2021-08-01 is now LAD's
+  earliest live day (was 2022-05-07).
+* **First load attempt stopped, nothing loaded:** the rehearsal's `_inbox_sandbox` was still in the
+  repo, so the inbox script took all 21 as duplicates (moved to `duplicates/`), then stopped
+  ticking off the hand list (its columns differ from the 12/14-style list). PDFs checked
+  byte-identical, moved back, sandbox deleted, all three DBs confirmed = their backups, re-run clean.
+* **Still in the inbox:** FAN 2022-08-06 and 2024-10-22 (header the parser cannot read).
+* **Backups:** `racing_full.db`, `shadow.db`, `archive.db` each `.pre-loaderfix1225.bak` (sha256 =
+  source, integrity ok); code in `D:/Benter Model_v2 Data/loaderfix_backup_20261225/`; plus
+  `load_chart.py`'s 15 per-chart live backups (about 12 GB).
