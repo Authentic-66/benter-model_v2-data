@@ -1,0 +1,30 @@
+2026-12-22 R2 +         ⚠ SHIPPER — last race 23Jul26 at CNL (track not in the DB); the DB's last race is 299 days back. Check PP directly
+2026-12-22 new shipper lines 1, first-time starter lines 0; everything else on the page identical
+
+2026-12-18 R1 +         ⚠ FIRST-TIME STARTER — no past races; check works and breeding
+2026-12-18 R1 -         ⚠ SHIPPER — check PP directly, model may be blind to prior form
+2026-12-18 R1 -         ⚠ INPUT — first-time starter (no PP race lines): the shipper flag is wrong
+2026-12-18 R1 +         ⚠ FIRST-TIME STARTER — no past races; check works and breeding
+2026-12-18 R1 -         ⚠ SHIPPER — check PP directly, model may be blind to prior form
+2026-12-18 R1 -         ⚠ INPUT — first-time starter (no PP race lines): the shipper flag is wrong
+2026-12-18 R3 +         ⚠ FIRST-TIME STARTER — no past races; check works and breeding
+2026-12-18 R3 -         ⚠ SHIPPER — check PP directly, model may be blind to prior form
+2026-12-18 R3 -         ⚠ INPUT — first-time starter (no PP race lines): the shipper flag is wrong
+2026-12-18 R3 +         ⚠ FIRST-TIME STARTER — no past races; check works and breeding
+2026-12-18 R3 -         ⚠ SHIPPER — check PP directly, model may be blind to prior form
+2026-12-18 R3 -         ⚠ INPUT — first-time starter (no PP race lines): the shipper flag is wrong
+2026-12-18 R3 +         ⚠ FIRST-TIME STARTER — no past races; check works and breeding
+2026-12-18 R3 -         ⚠ SHIPPER — check PP directly, model may be blind to prior form
+2026-12-18 R3 -         ⚠ INPUT — first-time starter (no PP race lines): the shipper flag is wrong
+2026-12-18 R3 +         ⚠ FIRST-TIME STARTER — no past races; check works and breeding
+2026-12-18 R3 -         ⚠ SHIPPER — check PP directly, model may be blind to prior form
+2026-12-18 R3 -         ⚠ INPUT — first-time starter (no PP race lines): the shipper flag is wrong
+2026-12-18 R3 +         ⚠ FIRST-TIME STARTER — no past races; check works and breeding
+2026-12-18 R3 -         ⚠ SHIPPER — check PP directly, model may be blind to prior form
+2026-12-18 R3 -         ⚠ INPUT — first-time starter (no PP race lines): the shipper flag is wrong
+2026-12-18 R6 +         ⚠ SHIPPER — last race 03Oct26 at BTP (track not in the DB); the DB's last race is 653 days back. Check PP directly
+2026-12-18 new shipper lines 1, first-time starter lines 7; everything else on the page identical
+
+2026-12-17 R2 +         ⚠ SHIPPER — last race 03Jul26 at LS (track not in the DB); the DB's last race is 309 days back. Check PP directly
+2026-12-17 new shipper lines 1, first-time starter lines 0; everything else on the page identical
+

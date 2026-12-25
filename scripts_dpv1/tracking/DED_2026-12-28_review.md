@@ -32,3 +32,8 @@ race dates to 12/23 and the DB has 45, all the same dates; no disagreement.
 12/21, 12/22 and 12/23 are all on it as 1:15 PM cards (R1 off 1:16, 1:17,
 1:16), and 12/24 is on it as no racing. So this flyer does not match the 12/20
 schedule note (12/23 and 12/24 next, 12/21 and 12/22 missing), which was wrong.
+
+## Before the 12/28 build: open for Doug
+
+* PP loader fixes proved on scratch 12/25, NOT applied: see `scripts_dpv1/candidate_loader_fix/REPORT_2026-12-25.md`.
+* Hand-download list rebuilt 12/25: 21 charts (set 1 = 11, set 2 = 10), nothing loaded yet.

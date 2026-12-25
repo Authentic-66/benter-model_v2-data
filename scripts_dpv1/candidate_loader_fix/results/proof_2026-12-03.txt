@@ -1,0 +1,16 @@
+[59s] data\Delta Downs\ded-pps-files\ded1203y.pdf --db D:\Benter Model_v2 Data\scratch_loader_fix\ded1203.db --no-backup-check -> 0
+[4s] nter-model_v2-data\scripts_dpv1\speed_figures_dpv1.py compute --db D:\Benter Model_v2 Data\scratch_loader_fix\ded1203.db -> 0
+[172s] nter-model_v2-data\scripts_dpv1\feature_builder_dpv1.py build --db D:\Benter Model_v2 Data\scratch_loader_fix\ded1203.db -> 0
+record 2026-12-03T10:00:09 30045e8ea4c234b8f27c98a02160524b7453c485
+R1 cond {'distance_yards': (1760, 1870)} | feature columns changed {'distance_change_from_last_race': 9, 'distance_furlongs': 9, 'distance_yards': 9, 'track_distance_par_time_sec': 9} | max dP 0.0000 | order same
+R2 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R3 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R4 cond {'race_type': ('ALLOWANCEOPTIONALCLAIMING', 'STARTEROPTIONALCLAIMING')} | feature columns changed {'class_change_from_last': 3, 'class_direction': 1, 'class_drop_signed': 8, 'class_drop_signed_x_last_up': 6, 'class_score': 8, 'class_score_change_from_last': 8, 'last_class_direction_fine': 2, 'last_class_move_clipped': 3, 'race_type': 8, 'trainer_dropping_class_win_pct': 1, 'trainer_rising_class_win_pct': 2} | max dP 0.0314 | order CHANGED
+  before [('7', 0.5424), ('5', 0.4911), ('1', 0.4297), ('3', 0.4193), ('4', 0.335), ('2', 0.3176), ('6', 0.2556), ('8', 0.2093)]
+  after  [('7', 0.5738), ('5', 0.4734), ('1', 0.4141), ('3', 0.4016), ('2', 0.3307), ('4', 0.3213), ('6', 0.2846), ('8', 0.2005)]
+R5 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R6 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R7 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R8 cond {'distance_yards': (None, 1830)} | feature columns changed {'distance_change_from_last_race': 8, 'distance_furlongs': 8, 'distance_specialist_flag': 5, 'distance_yards': 8, 'jockey_at_distance_winrate_shrunk': 8, 'track_distance_par_time_sec': 8, 'trainer_at_distance_winrate_shrunk': 8} | max dP 0.0330 | order same
+  before [('3', 0.5744), ('2', 0.5473), ('8', 0.5044), ('1', 0.4658), ('4', 0.249), ('5', 0.2359), ('7', 0.2222), ('6', 0.201)]
+  after  [('3', 0.5712), ('2', 0.5664), ('8', 0.5155), ('1', 0.4988), ('4', 0.2311), ('5', 0.2213), ('7', 0.2037), ('6', 0.192)]

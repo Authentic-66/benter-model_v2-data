@@ -1,0 +1,15 @@
+[65s] data\Delta Downs\ded-pps-files\ded1218y.pdf --db D:\Benter Model_v2 Data\scratch_loader_fix\ded1218.db --no-backup-check -> 0
+[5s] nter-model_v2-data\scripts_dpv1\speed_figures_dpv1.py compute --db D:\Benter Model_v2 Data\scratch_loader_fix\ded1218.db -> 0
+[175s] nter-model_v2-data\scripts_dpv1\feature_builder_dpv1.py build --db D:\Benter Model_v2 Data\scratch_loader_fix\ded1218.db -> 0
+record 2026-12-18T14:20:45 7a5f4a779220cc269c7db40f260e4960dd5dc5ea
+R1 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R2 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R3 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R4 cond {'distance_yards': (None, 1830), 'race_type': ('ALLOWANCEOPTIONALCLAIMING', 'STARTEROPTIONALCLAIMING')} | feature columns changed {'class_change_from_last': 8, 'class_direction': 4, 'class_drop_signed': 8, 'class_drop_signed_x_last_up': 7, 'class_score': 8, 'class_score_change_from_last': 8, 'distance_change_from_last_race': 8, 'distance_furlongs': 8, 'distance_specialist_flag': 5, 'distance_yards': 8, 'jockey_at_distance_winrate_shrunk': 8, 'last_class_direction_fine': 6, 'last_class_move_clipped': 8, 'lowvar_x_dropping': 1, 'lowvar_x_rising': 1, 'race_type': 8, 'track_distance_par_time_sec': 8, 'trainer_at_distance_winrate_shrunk': 8, 'trainer_dropping_class_win_pct': 1, 'trainer_rising_class_win_pct': 7} | max dP 0.0275 | order same
+  before [('8', 0.5624), ('1', 0.5442), ('4', 0.4935), ('5', 0.3817), ('6', 0.3579), ('2', 0.3196), ('7', 0.2248), ('3', 0.1159)]
+  after  [('8', 0.579), ('1', 0.549), ('4', 0.4959), ('5', 0.3963), ('6', 0.3508), ('2', 0.317), ('7', 0.1973), ('3', 0.1147)]
+R5 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R6 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R7 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R8 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R9 cond {} | feature columns changed {} | max dP 0.0000 | order same

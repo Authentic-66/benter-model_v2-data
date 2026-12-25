@@ -1,0 +1,15 @@
+[78s] data\Delta Downs\ded-pps-files\ded1219y.pdf --db D:\Benter Model_v2 Data\scratch_loader_fix\ded1219.db --no-backup-check -> 0
+[5s] nter-model_v2-data\scripts_dpv1\speed_figures_dpv1.py compute --db D:\Benter Model_v2 Data\scratch_loader_fix\ded1219.db -> 0
+[177s] nter-model_v2-data\scripts_dpv1\feature_builder_dpv1.py build --db D:\Benter Model_v2 Data\scratch_loader_fix\ded1219.db -> 0
+record 2026-12-19T14:01:49 a07070b93f7e85284580ea100ad0a14a26c723b2
+R1 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R2 cond {'race_type': ('ALLOWANCEOPTIONALCLAIMING', 'STARTEROPTIONALCLAIMING')} | feature columns changed {'avg_class_recent': 2, 'class_change_from_last': 4, 'class_direction': 1, 'class_drop_signed': 8, 'class_drop_signed_x_last_up': 6, 'class_score': 10, 'class_score_change_from_last': 10, 'last_class_direction_fine': 3, 'last_class_move_clipped': 8, 'race_type': 10, 'trainer_dropping_class_win_pct': 1, 'trainer_rising_class_win_pct': 3} | max dP 0.0375 | order CHANGED
+  before [('6', 0.4626), ('10', 0.3842), ('4', 0.3611), ('7', 0.3434), ('2', 0.3424), ('5', 0.3406), ('1', 0.2821), ('3', 0.238), ('9', 0.1395), ('8', 0.1061)]
+  after  [('6', 0.4468), ('5', 0.3728), ('10', 0.3691), ('4', 0.346), ('7', 0.3278), ('2', 0.3256), ('3', 0.2755), ('1', 0.2688), ('9', 0.1598), ('8', 0.1078)]
+R3 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R4 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R5 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R6 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R7 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R8 cond {} | feature columns changed {} | max dP 0.0000 | order same
+R9 cond {} | feature columns changed {} | max dP 0.0000 | order same

@@ -1,0 +1,31 @@
+--- a/scripts_dpv1/load_pp_card.py
++++ b/scripts_dpv1/load_pp_card.py
+@@ -142,6 +142,18 @@
+         return None, None
+     c = conditions.replace("Miles", "Mile")
+ 
++    # "1m70yds" = 1 mile 70 yards. Exact form only; anything garbled stays blank.
++    m = re.search(r"(?<!\S)(\d)m(\d{2})yds(?!\S)", c)
++    if m:
++        yards = int(m.group(1)) * 1760 + int(m.group(2))
++        return yards / 220, yards
++
++    # The PDF prints 1/16 as U+02C6 and 1/8 as U+201E, not "^" and the fraction.
++    m = re.search(r"(?<!\S)(\d)([\u02c6\u201e]) Mile(?!\S)", c)
++    if m:
++        furlongs = (int(m.group(1)) + {"\u02c6": 0.0625, "\u201e": 0.125}[m.group(2)]) * 8.0
++        return furlongs, int(round(furlongs * 220))
++
+     m = re.search(r"(\d+)?\s*([½¼¾⅜⅝⅛^])?\s*Mile", c)
+     if m and "Furlong" not in c:
+         whole = float(m.group(1)) if m.group(1) else 1.0
+@@ -183,6 +195,9 @@
+     tag = " ".join([up] + [t.upper() for t in conditions.split()[1:2]])
+     if re.match(r"ALW\s*\d+S\b", tag):
+         return "STARTERALLOWANCE"
++    # "OClm" is starter optional claiming (52 of 52 charted); "OC" is allowance.
++    if up == "OCLM":
++        return "STARTEROPTIONALCLAIMING"
+     for token, race_type in RACE_TYPE_TOKENS:
+         if up.startswith(token):
+             return race_type
